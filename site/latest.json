@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-11-30",
-  "generated_at": "2026-11-29T20:54:35.867334+00:00",
+  "generated_at": "2026-11-29T21:33:49.626197+00:00",
   "status": "ready",
   "sets": [
     {
@@ -19,7 +19,7 @@
               "label": "A",
               "text": {
                 "en": "The bill was passed in 2024 after significant amendments.",
-                "hi": "महत्वपूर्ण संशोधनों के बाद 2024 में विधेयक पारित किया गया।"
+                "hi": "महत्वपूर्ण संशोधनों के बाद बिल 2024 में पारित किया गया।"
               }
             },
             {
@@ -101,7 +101,7 @@
           "correct_option_id": "b",
           "explanation": {
             "en": "The title directly states the Labour Minister's focus: 'Creating more blue collared jobs a focus amid AI rise'.\nSource: https://www.thehindu.com/news/national/telangana/creating-more-blue-collared-jobs-a-focus-amid-ai-rise-labour-minister-vivek-venkataswamy/article71758459.ece",
-            "hi": "शीर्षक सीधे तौर पर श्रम मंत्री के फोकस को बताता है: 'एआई के उदय के बीच अधिक नीली कॉलर वाली नौकरियां पैदा करने पर ध्यान केंद्रित किया गया है।'\nस्रोत: https://www.thehindu.com/news/national/telangana/creating-more-blue-collared-jobs-a-focus-amid-ai-rise-labour-minister-vivek-venkataswamy/article71758459.ece"
+            "hi": "शीर्षक सीधे तौर पर श्रम मंत्री के फोकस को बताता है: 'एआई के उदय के बीच अधिक नीली कॉलर वाली नौकरियां पैदा करना फोकस है।'\nस्रोत: https://www.thehindu.com/news/national/telangana/creating-more-blue-collared-jobs-a-focus-amid-ai-rise-labour-minister-vivek-venkataswamy/article71758459.ece"
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.thehindu.com/news/national/telangana/creating-more-blue-collared-jobs-a-focus-amid-ai-rise-labour-minister-vivek-venkataswamy/article71758459.ece",
@@ -517,6 +517,465 @@
           "warnings": [],
           "page": 1,
           "id": "2026-11-30-10"
+        },
+        {
+          "prompt": {
+            "en": "According to the Karjat-Jamkhed MLA, what is the primary reason for the opposition to the delimitation Bill?",
+            "hi": "कर्जत-जामखेड विधायक के मुताबिक, परिसीमन विधेयक के विरोध का मुख्य कारण क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "widespread resentment among party workers against the Bill",
+                "hi": "विधेयक के खिलाफ पार्टी कार्यकर्ताओं में व्यापक आक्रोश"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "lack of proper parliamentary debate",
+                "hi": "उचित संसदीय बहस का अभाव"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "concerns about federal structure",
+                "hi": "संघीय ढांचे को लेकर चिंता"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "potential impact on regional parties",
+                "hi": "क्षेत्रीय पार्टियों पर संभावित असर"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states that the Karjat-Jamkhed MLA said 'there is widespread resentment among party workers against the Bill', indicating this as the reason for opposition.\nSource: https://www.thehindu.com/news/national/maharashtra/do-not-support-delimitation-bill-rohit-tells-sule-says-bjp-sympathisers-in-ncp-sp-pushing-move/article71758071.ece",
+            "hi": "अंश में कहा गया है कि कर्जत-जामखेड विधायक ने कहा कि 'विधेयक के खिलाफ पार्टी कार्यकर्ताओं में व्यापक नाराजगी है', जो इसे विरोध का कारण बताता है।\nस्रोत: https://www.thehindu.com/news/national/maharashtra/do-not-support-delimitation-bill-rohit-tells-sule-says-bjp-sympathisers-in-ncp-sp-pushing-move/article71758071.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/maharashtra/do-not-support-delimitation-bill-rohit-tells-sule-says-bjp-sympathisers-in-ncp-sp-pushing-move/article71758071.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-29"
+        },
+        {
+          "prompt": {
+            "en": "What specific additional parliamentary seats has the NPF requested for Nagaland under the delimitation process?",
+            "hi": "परिसीमन प्रक्रिया के तहत एनपीएफ ने नागालैंड के लिए कौन सी विशिष्ट अतिरिक्त संसदीय सीटों का अनुरोध किया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "one more Lok Sabha berth and two additional RS seats",
+                "hi": "एक और लोकसभा सीट और दो अतिरिक्त राज्यसभा सीटें"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "two more Lok Sabha berths, one additional RS seat for Nagaland under delimitation",
+                "hi": "परिसीमन के तहत नागालैंड के लिए दो और लोकसभा सीटें, एक अतिरिक्त राज्यसभा सीट"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "three more Lok Sabha berths and no additional RS seat",
+                "hi": "तीन और लोकसभा सीटें और कोई अतिरिक्त राज्यसभा सीट नहीं"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "one more Lok Sabha berth and one additional RS seat",
+                "hi": "एक और लोकसभा सीट और एक अतिरिक्त राज्यसभा सीट"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The NPF's demand is explicitly stated as 'two more Lok Sabha berths, one additional RS seat for Nagaland under delimitation'.\nSource: https://www.thehindu.com/news/national/nagaland/npf-seeks-two-more-lok-sabha-berths-one-additional-rs-seat-for-nagaland-under-delimitation/article71758535.ece",
+            "hi": "एनपीएफ की मांग स्पष्ट रूप से 'परिसीमन के तहत नागालैंड के लिए दो और लोकसभा सीटें, एक अतिरिक्त राज्यसभा सीट' के रूप में बताई गई है।\nस्रोत: https://www.thehindu.com/news/national/nagaland/npf-seeks-two-more-lok-sabha-berths-one-additional-rs-seat-for-nagaland-under-delimitation/article71758535.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/nagaland/npf-seeks-two-more-lok-sabha-berths-one-additional-rs-seat-for-nagaland-under-delimitation/article71758535.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-30"
+        },
+        {
+          "prompt": {
+            "en": "How many seats does Nagaland currently hold in each of the two houses of Parliament?",
+            "hi": "नागालैंड के पास वर्तमान में संसद के दोनों सदनों में कितनी सीटें हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "two seats in Lok Sabha and one in Rajya Sabha",
+                "hi": "दो सीटें लोकसभा में और एक राज्यसभा में"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "one seat each in the two houses of Parliament",
+                "hi": "संसद के दोनों सदनों में एक-एक सीट"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "one seat in Lok Sabha and two in Rajya Sabha",
+                "hi": "लोकसभा में एक सीट और राज्यसभा में दो सीटें"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "two seats each in both houses of Parliament",
+                "hi": "संसद के दोनों सदनों में दो-दो सीटें"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The source explicitly states, 'Nagaland currently has one seat each in the two houses of Parliament'.\nSource: https://www.thehindu.com/news/national/nagaland/npf-seeks-two-more-lok-sabha-berths-one-additional-rs-seat-for-nagaland-under-delimitation/article71758535.ece",
+            "hi": "सूत्र ने स्पष्ट रूप से कहा, 'नागालैंड के पास वर्तमान में संसद के दोनों सदनों में एक-एक सीट है।'\nस्रोत: https://www.thehindu.com/news/national/nagaland/npf-seeks-two-more-lok-sabha-berths-one-additional-rs-seat-for-nagaland-under-delimitation/article71758535.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/nagaland/npf-seeks-two-more-lok-sabha-berths-one-additional-rs-seat-for-nagaland-under-delimitation/article71758535.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-31"
+        },
+        {
+          "prompt": {
+            "en": "What is Tejashwi's stated condition for supporting 50% reservation for women?",
+            "hi": "महिलाओं के लिए 50% आरक्षण के समर्थन के लिए तेजस्वी की बताई गई शर्त क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "if it includes a provision for rural women",
+                "hi": "यदि इसमें ग्रामीण महिलाओं के लिए प्रावधान शामिल है"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "if the bill is passed unanimously",
+                "hi": "यदि बिल सर्वसम्मति से पारित हो जाता है"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "if there is sub-quota for vulnerable sections",
+                "hi": "यदि कमजोर वर्गों के लिए उप-कोटा है"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "if it is implemented within a year",
+                "hi": "यदि इसे एक वर्ष के भीतर लागू किया जाता है"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "Tejashwi's statement clearly indicates support for 50% reservation for women 'if there is sub-quota for vulnerable sections'.\nSource: https://www.thehindu.com/news/national/will-support-50-reservation-for-women-if-there-is-sub-quota-for-vulnerable-sections-tejashwi/article71758709.ece",
+            "hi": "तेजस्वी का बयान स्पष्ट रूप से महिलाओं के लिए 50% आरक्षण के समर्थन का संकेत देता है 'अगर कमजोर वर्गों के लिए उप-कोटा है'।\nस्रोत: https://www.thehindu.com/news/national/will-support-50-reservation-for-women-if-there-is-sub-quota-for-vulnerable-sections-tejashwi/article71758709.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/will-support-50-reservation-for-women-if-there-is-sub-quota-for-vulnerable-sections-tejashwi/article71758709.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-32"
+        },
+        {
+          "prompt": {
+            "en": "Which bill related to women's reservation was passed in 2023, according to the RJD leader?",
+            "hi": "राजद नेता के मुताबिक 2023 में महिला आरक्षण से जुड़ा कौन सा बिल पास हुआ?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Mahila Samman Bill",
+                "hi": "महिला सम्मान बिल"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Gender Equality Bill",
+                "hi": "लैंगिक समानता विधेयक"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Women's Empowerment Act",
+                "hi": "महिला सशक्तिकरण अधिनियम"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Nari Shakti Vandan Adhiniyam",
+                "hi": "नारी शक्ति वंदन अधिनियम"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The RJD leader specifically referred to 'the Nari Shakti Vandan Adhiniyam' as the bill passed in 2023.\nSource: https://www.thehindu.com/news/national/will-support-50-reservation-for-women-if-there-is-sub-quota-for-vulnerable-sections-tejashwi/article71758709.ece",
+            "hi": "राजद नेता ने विशेष रूप से 2023 में पारित विधेयक के रूप में 'नारी शक्ति वंदन अधिनियम' का उल्लेख किया।\nस्रोत: https://www.thehindu.com/news/national/will-support-50-reservation-for-women-if-there-is-sub-quota-for-vulnerable-sections-tejashwi/article71758709.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/will-support-50-reservation-for-women-if-there-is-sub-quota-for-vulnerable-sections-tejashwi/article71758709.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-33"
+        },
+        {
+          "prompt": {
+            "en": "What was the outcome of the INDIA bloc's efforts to convince Stalin and Pawar regarding the delimitation Bills?",
+            "hi": "परिसीमन विधेयकों के संबंध में स्टालिन और पवार को समझाने के इंडिया ब्लॉक के प्रयासों का परिणाम क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills",
+                "hi": "इंडिया ब्लॉक की पहुंच परिसीमन विधेयकों के खिलाफ स्टालिन, पवार को मनाने में विफल रही"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Stalin agreed, but Pawar remained unconvinced",
+                "hi": "स्टालिन सहमत हो गए, लेकिन पवार असंबद्ध रहे"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Pawar agreed, but Stalin remained unconvinced",
+                "hi": "पवार सहमत हो गए, लेकिन स्टालिन असंबद्ध रहे"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Stalin and Pawar agreed to support the Bills",
+                "hi": "स्टालिन और पवार विधेयकों का समर्थन करने पर सहमत हुए"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title of the article explicitly states, 'INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills'.\nSource: https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
+            "hi": "लेख के शीर्षक में स्पष्ट रूप से कहा गया है, 'भारत गुट की पहुंच स्टालिन, पवार को परिसीमन विधेयक के खिलाफ समझाने में विफल रही।'\nस्रोत: https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-34"
+        },
+        {
+          "prompt": {
+            "en": "How many foreigners were rescued by India after busting a cyberfraud and trafficking network?",
+            "hi": "साइबर धोखाधड़ी और तस्करी नेटवर्क का भंडाफोड़ करने के बाद भारत ने कितने विदेशियों को बचाया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "rescuing 120 foreigners",
+                "hi": "120 विदेशियों को बचाया"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "rescuing 200 foreigners",
+                "hi": "200 विदेशियों को बचाया"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "rescuing 164 foreigners",
+                "hi": "164 विदेशियों को बचाया"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "rescuing 80 foreigners",
+                "hi": "80 विदेशियों को बचाया"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The article explicitly mentions 'rescuing 164 foreigners' as the outcome of busting the network.\nSource: BBC News · https://www.bbc.co.uk/news/articles/crkgvjy7q83wo?at_medium=RSS&at_campaign=rss",
+            "hi": "लेख में स्पष्ट रूप से नेटवर्क के भंडाफोड़ के परिणाम के रूप में '164 विदेशियों को बचाने' का उल्लेख है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/crkgvjy7q83wo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/crkgvjy7q83wo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-35"
+        },
+        {
+          "prompt": {
+            "en": "What was Rahul Gandhi's cryptic comment after the meeting regarding the delimitation Bills?",
+            "hi": "परिसीमन विधेयकों को लेकर बैठक के बाद राहुल गांधी की क्या थी गूढ़ टिप्पणी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "“The fight continues”",
+                "hi": "\"लड़ाई जारी है\""
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "“We have reached a consensus”",
+                "hi": "\"हम आम सहमति पर पहुंच गए हैं\""
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "“More discussions are needed”",
+                "hi": "\"अधिक चर्चा की आवश्यकता है\""
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "“It’s all good”",
+                "hi": "\"यह सब अच्छा है\""
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt directly quotes Rahul Gandhi's comment as 'says “It’s all good”'.\nSource: https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
+            "hi": "अंश सीधे तौर पर राहुल गांधी की टिप्पणी को उद्धृत करता है, 'कहते हैं \"यह सब अच्छा है\"।\nस्रोत: https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-36"
+        },
+        {
+          "prompt": {
+            "en": "What was Supriya Sule's action after the meeting of Opposition leaders with Sharad Pawar, as mentioned in the article?",
+            "hi": "शरद पवार के साथ विपक्षी नेताओं की बैठक के बाद सुप्रिया सुले ने क्या कदम उठाया, जैसा कि लेख में बताया गया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "She issued a press statement condemning the Bill.",
+                "hi": "उन्होंने एक प्रेस बयान जारी कर विधेयक की निंदा की।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "She updated her WhatsApp status to ‘Delhi’ after the meet.",
+                "hi": "मुलाकात के बाद उन्होंने अपने व्हाट्सएप स्टेटस को 'दिल्ली' में अपडेट किया।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "She joined the Opposition leaders in a protest.",
+                "hi": "वह विरोध प्रदर्शन में विपक्षी नेताओं के साथ शामिल हुईं।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "She announced her support for the delimitation Bill.",
+                "hi": "उन्होंने परिसीमन विधेयक को समर्थन देने की घोषणा की."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The article states that Supriya Sule 'updated her WhatsApp status to ‘Delhi’ after the meet'.\nSource: https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+            "hi": "लेख में कहा गया है कि सुप्रिया सुले ने 'मुलाकात के बाद अपना व्हाट्सएप स्टेटस 'दिल्ली' में अपडेट किया।'\nस्रोत: https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-37"
         }
       ],
       "quarantined": [],
@@ -788,7 +1247,7 @@
         {
           "prompt": {
             "en": "What tariff rates has the USTR proposed on India, both generally and under a trade deal?",
-            "hi": "यूएसटीआर ने आम तौर पर और व्यापार समझौते के तहत भारत पर क्या टैरिफ दरें प्रस्तावित की हैं?"
+            "hi": "यूएसटीआर ने आम तौर पर और व्यापार समझौते के तहत भारत पर कौन सी टैरिफ दरें प्रस्तावित की हैं?"
           },
           "options": [
             {
@@ -839,7 +1298,7 @@
         {
           "prompt": {
             "en": "What is a potential consequence of a harsh winter in Europe, according to an agency boss?",
-            "hi": "एक एजेंसी बॉस के अनुसार, यूरोप में कड़ाके की सर्दी का संभावित परिणाम क्या हो सकता है?"
+            "hi": "एक एजेंसी बॉस के अनुसार, यूरोप में कड़ाके की सर्दी का संभावित परिणाम क्या है?"
           },
           "options": [
             {
@@ -878,7 +1337,7 @@
           "correct_option_id": "b",
           "explanation": {
             "en": "The headline directly quotes the warning: 'Harsh winter in Europe could drive energy prices 'even higher', agency boss warns'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-            "hi": "शीर्षक सीधे तौर पर चेतावनी को उद्धृत करता है: 'यूरोप में कड़ाके की सर्दी ऊर्जा की कीमतों को 'और भी अधिक' बढ़ा सकती है, एजेंसी बॉस ने चेतावनी दी है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+            "hi": "शीर्षक सीधे चेतावनी को उद्धृत करता है: 'यूरोप में कठोर सर्दी ऊर्जा की कीमतों को 'और भी अधिक' बढ़ा सकती है, एजेंसी बॉस ने चेतावनी दी है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
           },
           "section": "Economy, Business & Finance",
           "source_label": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
@@ -929,7 +1388,7 @@
           "correct_option_id": "d",
           "explanation": {
             "en": "Dr. Fatih Birol of the IEA states that 'it is \"impossible\" to imagine the energy system will return to how it was pre-war'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-            "hi": "आईईए के डॉ. फातिह बिरोल का कहना है कि 'यह कल्पना करना \"असंभव\" है कि ऊर्जा प्रणाली युद्ध-पूर्व की स्थिति में वापस आ जाएगी।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+            "hi": "आईईए के डॉ. फ़तिह बिरोल का कहना है कि 'यह कल्पना करना \"असंभव\" है कि ऊर्जा प्रणाली युद्ध-पूर्व जैसी स्थिति में वापस आ जाएगी।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
           },
           "section": "Economy, Business & Finance",
           "source_label": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
@@ -991,6 +1450,528 @@
         },
         {
           "prompt": {
+            "en": "According to the article, what mandatory action is triggered for Tata Steel following the purchase of APL Apollo, concerning public shareholders?",
+            "hi": "लेख के अनुसार, सार्वजनिक शेयरधारकों के संबंध में, एपीएल अपोलो की खरीद के बाद टाटा स्टील के लिए कौन सी अनिवार्य कार्रवाई शुरू हो गई है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "a mandatory open offer for up to an additional 26% holding, ⁠allowing public shareholders to sell their stakes to Tata Steel",
+                "hi": "अतिरिक्त 26% हिस्सेदारी के लिए एक अनिवार्य खुली पेशकश, सार्वजनिक शेयरधारकों को टाटा स्टील को अपनी हिस्सेदारी बेचने की अनुमति देती है"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "a voluntary buyback scheme for employees",
+                "hi": "कर्मचारियों के लिए एक स्वैच्छिक बायबैक योजना"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "a preferential share allotment to institutional investors",
+                "hi": "संस्थागत निवेशकों को तरजीही शेयर आवंटन"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "a rights issue to existing shareholders",
+                "hi": "मौजूदा शेयरधारकों के लिए एक राइट्स इश्यू"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt clearly states, 'The purchase triggers ​a mandatory open offer for up to an additional 26% holding, ⁠allowing public shareholders to sell their stakes to Tata Steel'.\nSource: https://www.thehindu.com/business/Industry/tata-steel-board-to-weigh-feedback-on-apl-apollo-offer/article71758641.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है, 'यह खरीद अतिरिक्त 26% होल्डिंग के लिए एक अनिवार्य खुली पेशकश को ट्रिगर करती है, जिससे सार्वजनिक शेयरधारकों को टाटा स्टील को अपनी हिस्सेदारी बेचने की अनुमति मिलती है।'\nस्रोत: https://www.thehindu.com/business/Industry/tata-steel-board-to-weigh-feedback-on-apl-apollo-offer/article71758641.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/tata-steel-board-to-weigh-feedback-on-apl-apollo-offer/article71758641.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-38"
+        },
+        {
+          "prompt": {
+            "en": "What specific classification has the SP Group requested for the monetisation process from Tata Sons?",
+            "hi": "एसपी समूह ने मुद्रीकरण प्रक्रिया के लिए टाटा संस से किस विशिष्ट वर्गीकरण का अनुरोध किया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "a standalone commercial transaction, not a capital restructuring exercise",
+                "hi": "एक स्टैंडअलोन वाणिज्यिक लेनदेन, पूंजी पुनर्गठन अभ्यास नहीं"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "a debt refinancing arrangement",
+                "hi": "एक ऋण पुनर्वित्त व्यवस्था"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "a capital restructuring exercise",
+                "hi": "एक पूंजी पुनर्गठन अभ्यास"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "a strategic partnership agreement",
+                "hi": "एक रणनीतिक साझेदारी समझौता"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states, 'SP Group has asked for the monetisation to be considered a standalone commercial transaction, not a capital restructuring exercise'.\nSource: https://www.thehindu.com/business/Industry/sp-group-asks-tata-sons-for-25000-crore-buyback/article71758327.ece",
+            "hi": "अंश में कहा गया है, 'एसपी ग्रुप ने मुद्रीकरण को एक स्टैंडअलोन वाणिज्यिक लेनदेन माना जाना चाहिए, न कि पूंजी पुनर्गठन अभ्यास।'\nस्रोत: https://www.thehindu.com/business/Industry/sp-group-asks-tata-sons-for-25000-crore-buyback/article71758327.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/sp-group-asks-tata-sons-for-25000-crore-buyback/article71758327.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-39"
+        },
+        {
+          "prompt": {
+            "en": "What was the total record investment amount made by Foreign Portfolio Investors (FPIs) in Indian equities during November?",
+            "hi": "नवंबर के दौरान विदेशी पोर्टफोलियो निवेशकों (एफपीआई) द्वारा भारतीय इक्विटी में की गई कुल रिकॉर्ड निवेश राशि क्या थी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "₹1.20 lakh crore",
+                "hi": "₹1.20 लाख करोड़"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "₹1.35 lakh crore",
+                "hi": "₹1.35 लाख करोड़"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "record ₹1.54 lakh crore in Indian equities in November",
+                "hi": "नवंबर में भारतीय इक्विटी में रिकॉर्ड ₹1.54 लाख करोड़ का उछाल"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "₹1.68 lakh crore",
+                "hi": "₹1.68 लाख करोड़"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The article clearly states that FPIs invested 'record ₹1.54 lakh crore in Indian equities in November'.\nSource: https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece",
+            "hi": "लेख में स्पष्ट रूप से कहा गया है कि एफपीआई ने 'नवंबर में भारतीय इक्विटी में रिकॉर्ड ₹1.54 लाख करोड़ का निवेश किया।'\nस्रोत: https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-40"
+        },
+        {
+          "prompt": {
+            "en": "What two main factors, according to NSDL data, are cited as driving the highest-ever monthly FPI inflow into Indian equities?",
+            "hi": "एनएसडीएल डेटा के अनुसार, भारतीय इक्विटी में अब तक के सबसे अधिक मासिक एफपीआई प्रवाह को चलाने के लिए कौन से दो मुख्य कारकों का हवाला दिया गया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "government policy changes and reduced interest rates",
+                "hi": "सरकार की नीति में बदलाव और ब्याज दरों में कमी"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "strong rupee performance and increased foreign direct investment",
+                "hi": "रुपये का मजबूत प्रदर्शन और प्रत्यक्ष विदेशी निवेश में वृद्धि"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "lower crude oil prices and stable inflation",
+                "hi": "कच्चे तेल की कम कीमतें और स्थिर मुद्रास्फीति"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "driven by a global sell-off in AI-linked stocks and robust earnings growth of domestic companies",
+                "hi": "एआई-लिंक्ड शेयरों में वैश्विक बिकवाली और घरेलू कंपनियों की मजबूत आय वृद्धि से प्रेरित"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt attributes the FPI inflow to being 'driven by a global sell-off in AI-linked stocks and robust earnings growth of domestic companies'.\nSource: https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece",
+            "hi": "अंश में एफपीआई प्रवाह को 'एआई-लिंक्ड शेयरों में वैश्विक बिकवाली और घरेलू कंपनियों की मजबूत आय वृद्धि से प्रेरित' बताया गया है।\nस्रोत: https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-41"
+        },
+        {
+          "prompt": {
+            "en": "What are the key details announced for the fifth edition of JLR's 'Defender Journeys' starting in March 2027?",
+            "hi": "मार्च 2027 में शुरू होने वाले जेएलआर के 'डिफेंडर जर्नीज़' के पांचवें संस्करण के लिए घोषित मुख्य विवरण क्या हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "will be limited to international participants only",
+                "hi": "केवल अंतर्राष्ट्रीय प्रतिभागियों तक ही सीमित रहेगा"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "will start in April 2027 with 5 itineraries and 20 rotations",
+                "hi": "अप्रैल 2027 में 5 यात्रा कार्यक्रमों और 20 रोटेशन के साथ शुरू होगा"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "will begin its fifth edition from March 2027, featuring at least 8 itineraries and 38 rotations across India",
+                "hi": "मार्च 2027 से इसका पाँचवाँ संस्करण शुरू होगा, जिसमें पूरे भारत में कम से कम 8 यात्रा कार्यक्रम और 38 चक्कर लगेंगे"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "will focus solely on off-road driving experiences",
+                "hi": "पूरी तरह से ऑफ-रोड ड्राइविंग अनुभवों पर ध्यान केंद्रित करेगा"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The article specifies that 'Defender Journeys’ will begin its fifth edition from March 2027, featuring at least 8 itineraries and 38 rotations across India'.\nSource: https://www.thehindu.com/business/jlr-announces-5thedition-of-defender-journeys/article71755523.ece",
+            "hi": "लेख निर्दिष्ट करता है कि 'डिफेंडर जर्नीज़' मार्च 2027 से अपना पांचवां संस्करण शुरू करेगा, जिसमें पूरे भारत में कम से कम 8 यात्रा कार्यक्रम और 38 रोटेशन शामिल होंगे।'\nस्रोत: https://www.thehindu.com/business/jlr-announces-5thedition-of-defender-journeys/article71755523.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/jlr-announces-5thedition-of-defender-journeys/article71755523.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-42"
+        },
+        {
+          "prompt": {
+            "en": "According to the International Energy Agency's Dr Fatih Birol, what could be the impact of a harsh winter in Europe on energy prices?",
+            "hi": "अंतर्राष्ट्रीय ऊर्जा एजेंसी के डॉ. फ़तिह बिरोल के अनुसार, यूरोप में कड़ाके की सर्दी का ऊर्जा की कीमतों पर क्या असर हो सकता है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "stabilize energy prices",
+                "hi": "ऊर्जा की कीमतें स्थिर करें"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "have no significant impact on energy prices",
+                "hi": "ऊर्जा की कीमतों पर कोई महत्वपूर्ण प्रभाव नहीं पड़ेगा"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "cause a slight decrease in energy prices",
+                "hi": "ऊर्जा की कीमतों में थोड़ी कमी आएगी"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "drive energy prices 'even higher'",
+                "hi": "ऊर्जा की कीमतें 'और भी अधिक' बढ़ाएं"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "Dr Fatih Birol warns that a harsh winter in Europe could 'drive energy prices 'even higher''.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+            "hi": "डॉ. फातिह बिरोल ने चेतावनी दी है कि यूरोप में कड़ाके की सर्दी 'ऊर्जा की कीमतों को और भी अधिक बढ़ा सकती है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-43"
+        },
+        {
+          "prompt": {
+            "en": "What specific concern do Poundland fans voice about the potential closure of the store in relation to the high street?",
+            "hi": "हाई स्ट्रीट के संबंध में स्टोर के संभावित बंद होने के बारे में पाउंडलैंड के प्रशंसक क्या विशेष चिंता व्यक्त करते हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "it will lead to increased competition",
+                "hi": "इससे प्रतिस्पर्धा बढ़ेगी"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "it will reduce shopping options for bargains",
+                "hi": "इससे सस्ते दाम पर खरीदारी के विकल्प कम हो जाएंगे"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "it will cause a decline in property values",
+                "hi": "इससे संपत्ति के मूल्यों में गिरावट आएगी"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "the high street doesn't need more empty shops",
+                "hi": "हाई स्ट्रीट को और अधिक खाली दुकानों की आवश्यकता नहीं है"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "Fans of Poundland express concern that 'the high street doesn't need more empty shops'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+            "hi": "पाउंडलैंड के प्रशंसक चिंता व्यक्त करते हैं कि 'हाई स्ट्रीट को और अधिक खाली दुकानों की आवश्यकता नहीं है'।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-44"
+        },
+        {
+          "prompt": {
+            "en": "According to the BBC, what types of professionals are involved in rogue trader networks that are scamming customers on a large scale?",
+            "hi": "बीबीसी के अनुसार, बड़े पैमाने पर ग्राहकों को धोखा देने वाले दुष्ट व्यापारी नेटवर्क में किस प्रकार के पेशेवर शामिल हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Networks of plumbers and electricians are scamming people on a large scale",
+                "hi": "प्लंबर और इलेक्ट्रीशियन का नेटवर्क बड़े पैमाने पर लोगों को चूना लगा रहा है"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Networks of financial advisors and consultants",
+                "hi": "वित्तीय सलाहकारों और सलाहकारों के नेटवर्क"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Networks of real estate agents and brokers",
+                "hi": "रियल एस्टेट एजेंटों और दलालों के नेटवर्क"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Networks of car mechanics and body shops",
+                "hi": "कार मैकेनिकों और बॉडी शॉप्स के नेटवर्क"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The BBC reveals that 'Networks of plumbers and electricians are scamming people on a large scale'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+            "hi": "बीबीसी ने खुलासा किया है कि 'प्लंबर और इलेक्ट्रिशियन के नेटवर्क बड़े पैमाने पर लोगों को चूना लगा रहे हैं।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-45"
+        },
+        {
+          "prompt": {
+            "en": "What specific profession is experiencing a shortage of skilled workers despite offering good pay and ample work opportunities?",
+            "hi": "अच्छा वेतन और पर्याप्त कार्य अवसर प्रदान करने के बावजूद किस विशिष्ट पेशे में कुशल श्रमिकों की कमी का सामना करना पड़ रहा है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "software developers",
+                "hi": "सॉफ्टवेयर डेवलपर्स"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "construction workers",
+                "hi": "निर्माण श्रमिक"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "healthcare professionals",
+                "hi": "स्वास्थ्य देखभाल पेशेवर"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "shortage of 'wizard' elevator mechanics",
+                "hi": "'जादूगर' लिफ्ट यांत्रिकी की कमी"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The article highlights a 'shortage of 'wizard' elevator mechanics' despite favorable working conditions.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+            "hi": "लेख अनुकूल कामकाजी परिस्थितियों के बावजूद 'जादूगर' लिफ्ट यांत्रिकी की कमी' पर प्रकाश डालता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-46"
+        },
+        {
+          "prompt": {
+            "en": "What significant development concerning Nvidia's leadership led to a 'rollercoaster ride' for Asian stocks?",
+            "hi": "एनवीडिया के नेतृत्व से संबंधित किस महत्वपूर्ण विकास ने एशियाई शेयरों के लिए 'रोलरकोस्टर राइड' का नेतृत्व किया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Nvidia's quarterly earnings report",
+                "hi": "एनवीडिया की तिमाही आय रिपोर्ट"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "a new product launch by Nvidia",
+                "hi": "एनवीडिया द्वारा एक नया उत्पाद लॉन्च"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Jensen Huang's shock return as Nvidia CEO",
+                "hi": "एनवीडिया के सीईओ के रूप में जेन्सेन हुआंग की चौंकाने वाली वापसी"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "a major acquisition by Nvidia",
+                "hi": "एनवीडिया द्वारा एक बड़ा अधिग्रहण"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "Asian stocks experienced volatility 'after Jensen Huang's shock return as Nvidia CEO'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+            "hi": "'एनवीडिया सीईओ के रूप में जेन्सेन हुआंग की चौंकाने वाली वापसी के बाद' एशियाई शेयरों में अस्थिरता का अनुभव हुआ।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-47"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 2,
+      "release_at": "2026-11-30T13:00:00+05:30"
+    },
+    {
+      "title": "Science, Environment & World Affairs",
+      "source_filename": "daily-2026-11-30.json",
+      "questions": [
+        {
+          "prompt": {
             "en": "What warnings have been issued for Scotland due to anticipated weather conditions?",
             "hi": "अनुमानित मौसम स्थितियों के कारण स्कॉटलैंड के लिए क्या चेतावनियाँ जारी की गई हैं?"
           },
@@ -1033,7 +2014,7 @@
             "en": "The headline explicitly states, 'Flood risk and travel warning as heavy rain to hit Scotland'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
             "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'स्कॉटलैंड में भारी बारिश के रूप में बाढ़ का खतरा और यात्रा चेतावनी।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
           },
-          "section": "Economy, Business & Finance",
+          "section": "Science, Environment & World Affairs",
           "source_label": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
@@ -1059,7 +2040,7 @@
               "label": "B",
               "text": {
                 "en": "The Macy's Thanksgiving Day Parade returns for 100th year after historic postponement.",
-                "hi": "मैसी की थैंक्सगिविंग डे परेड ऐतिहासिक स्थगन के बाद 100वें वर्ष के लिए लौट आई है।"
+                "hi": "मैसी की थैंक्सगिविंग डे परेड ऐतिहासिक स्थगन के बाद 100वें वर्ष के लिए लौटी।"
               }
             },
             {
@@ -1084,7 +2065,7 @@
             "en": "The headline explicitly states, 'Macy's Thanksgiving Day Parade returns for 100th year after historic postponement'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
             "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'ऐतिहासिक स्थगन के बाद मैसी की थैंक्सगिविंग डे परेड 100वें साल में लौट आई है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss"
           },
-          "section": "Economy, Business & Finance",
+          "section": "Science, Environment & World Affairs",
           "source_label": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
@@ -1135,7 +2116,7 @@
             "en": "The headline states, 'Israeli leadership rivals discuss differences but no more talks planned, reports say'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
             "hi": "शीर्षक में कहा गया है, 'इज़राइली नेतृत्व के प्रतिद्वंद्वी मतभेदों पर चर्चा करते हैं लेकिन रिपोर्टों के अनुसार और अधिक बातचीत की योजना नहीं है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
           },
-          "section": "Economy, Business & Finance",
+          "section": "Science, Environment & World Affairs",
           "source_label": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
@@ -1186,7 +2167,7 @@
             "en": "The headline states, 'Ex-president's murder trial to re-open memories of violent drug war'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
             "hi": "शीर्षक में कहा गया है, 'पूर्व राष्ट्रपति की हत्या का मुकदमा हिंसक ड्रग युद्ध की यादों को फिर से खोल देगा।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
           },
-          "section": "Economy, Business & Finance",
+          "section": "Science, Environment & World Affairs",
           "source_label": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
@@ -1237,7 +2218,7 @@
             "en": "The headline clearly states, 'Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
             "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'ताइवान के विपक्ष ने बीजिंग के आलोचक को ताइपे मेयर पद पर बने रहने से रोक दिया।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
           },
-          "section": "Economy, Business & Finance",
+          "section": "Science, Environment & World Affairs",
           "source_label": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
@@ -1288,7 +2269,7 @@
             "en": "The headline explicitly states, 'Switzerland votes to ease strict arms export rules'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
             "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'स्विट्जरलैंड ने सख्त हथियार निर्यात नियमों को आसान बनाने के लिए मतदान किया।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
           },
-          "section": "Economy, Business & Finance",
+          "section": "Science, Environment & World Affairs",
           "source_label": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
@@ -1339,7 +2320,7 @@
             "en": "The source explains that 'The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
             "hi": "सूत्र बताते हैं कि 'इस कदम से 36 पश्चिमी देशों को हथियार बेचने की अनुमति मिल जाएगी, भले ही वे युद्ध में हों, लेकिन विरोधियों ने चेतावनी दी है कि इससे देश की तटस्थता को खतरा है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
           },
-          "section": "Economy, Business & Finance",
+          "section": "Science, Environment & World Affairs",
           "source_label": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
@@ -1390,7 +2371,7 @@
             "en": "The headline states, 'About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
             "hi": "शीर्षक में कहा गया है, 'ग्रीक अधिकारियों का कहना है कि शुक्रवार से लगभग 2,000 प्रवासी नाव से क्रेते पहुंचे हैं।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
           },
-          "section": "Economy, Business & Finance",
+          "section": "Science, Environment & World Affairs",
           "source_label": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
@@ -1441,20 +2422,530 @@
             "en": "Greece's migration minister stated that 'The large influx of migrants over the weekend has been the most difficult of the year'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
             "hi": "ग्रीस के प्रवासन मंत्री ने कहा कि 'सप्ताहांत में प्रवासियों की बड़ी आमद साल की सबसे कठिन स्थिति रही है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
           },
-          "section": "Economy, Business & Finance",
+          "section": "Science, Environment & World Affairs",
           "source_label": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
           "id": "2026-11-30-28"
+        },
+        {
+          "prompt": {
+            "en": "According to investigators, what specific types of content are being weaponized by perpetrators to control victims in the surge of online abuse?",
+            "hi": "जांचकर्ताओं के अनुसार, ऑनलाइन दुरुपयोग में वृद्धि के दौरान पीड़ितों को नियंत्रित करने के लिए अपराधियों द्वारा किस विशिष्ट प्रकार की सामग्री को हथियार बनाया जा रहा है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "publicly available personal data",
+                "hi": "सार्वजनिक रूप से उपलब्ध व्यक्तिगत डेटा"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "perpetrators weaponise intimate images, morphed content and AI-generated material to threaten, shame and control victims",
+                "hi": "अपराधी पीड़ितों को धमकाने, शर्मिंदा करने और नियंत्रित करने के लिए अंतरंग छवियों, रूपांतरित सामग्री और एआई-जनित सामग्री को हथियार बनाते हैं"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "financial records and banking details",
+                "hi": "वित्तीय रिकॉर्ड और बैंकिंग विवरण"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "private conversations and messages",
+                "hi": "निजी बातचीत और संदेश"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt details that 'perpetrators weaponise intimate images, morphed content and AI-generated material to threaten, shame and control victims'.\nSource: https://www.thehindu.com/sci-tech/technology/cybercrime-takes-a-darker-turn-deepfakes-revenge-and-stalking-fuel-surge-in-online-abuse/article71752293.ece",
+            "hi": "अंश में विवरण दिया गया है कि 'अपराधी पीड़ितों को धमकाने, शर्मिंदा करने और नियंत्रित करने के लिए अंतरंग छवियों, रूपांतरित सामग्री और एआई-जनित सामग्री को हथियार बनाते हैं।'\nस्रोत: https://www.thehindu.com/sci-tech/technology/cybercrime-takes-a-darker-turn-deepfakes-revenge-and-stalking-fuel-surge-in-online-abuse/article71752293.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/technology/cybercrime-takes-a-darker-turn-deepfakes-revenge-and-stalking-fuel-surge-in-online-abuse/article71752293.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-48"
+        },
+        {
+          "prompt": {
+            "en": "What phenomena are identified as fueling a surge in online abuse, leading to a 'darker turn' in cybercrime?",
+            "hi": "किस घटना को ऑनलाइन दुरुपयोग में वृद्धि को बढ़ावा देने के रूप में पहचाना जाता है, जिससे साइबर अपराध में 'गहरा मोड़' आ जाता है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "phishing scams and identity theft",
+                "hi": "फ़िशिंग घोटाले और पहचान की चोरी"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Deepfakes, revenge and stalking fuel surge in online abuse",
+                "hi": "डीपफेक, बदला और पीछा करने से ऑनलाइन दुरुपयोग में वृद्धि हुई है"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "ransomware attacks and data breaches",
+                "hi": "रैंसमवेयर हमले और डेटा उल्लंघन"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "online gaming addiction and cyberbullying",
+                "hi": "ऑनलाइन गेमिंग की लत और साइबरबुलिंग"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title and text state that 'Deepfakes, revenge and stalking fuel surge in online abuse'.\nSource: https://www.thehindu.com/sci-tech/technology/cybercrime-takes-a-darker-turn-deepfakes-revenge-and-stalking-fuel-surge-in-online-abuse/article71752293.ece",
+            "hi": "शीर्षक और पाठ में कहा गया है कि 'डीपफेक, बदला और पीछा करने से ऑनलाइन दुरुपयोग में वृद्धि हुई है।'\nस्रोत: https://www.thehindu.com/sci-tech/technology/cybercrime-takes-a-darker-turn-deepfakes-revenge-and-stalking-fuel-surge-in-online-abuse/article71752293.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/technology/cybercrime-takes-a-darker-turn-deepfakes-revenge-and-stalking-fuel-surge-in-online-abuse/article71752293.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-49"
+        },
+        {
+          "prompt": {
+            "en": "Which organization has issued an Expression of Interest to the Indian industry for developing a human spaceflight analog simulation facility?",
+            "hi": "किस संगठन ने मानव अंतरिक्ष उड़ान एनालॉग सिमुलेशन सुविधा विकसित करने के लिए भारतीय उद्योग को रुचि की अभिव्यक्ति जारी की है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The Indian Space Research Organisation (ISRO)",
+                "hi": "भारतीय अंतरिक्ष अनुसंधान संगठन (इसरो)"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The Bengaluru-based HSFC has issued an Expression of Interest in this regard on November 26, 2026.",
+                "hi": "बेंगलुरु स्थित एचएसएफसी ने 26 नवंबर, 2026 को इस संबंध में रुचि की अभिव्यक्ति जारी की है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The Department of Space (DoS)",
+                "hi": "अंतरिक्ष विभाग (DoS)"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The National Aerospace Laboratories (NAL)",
+                "hi": "राष्ट्रीय एयरोस्पेस प्रयोगशालाएँ (एनएएल)"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt explicitly states, 'The Bengaluru-based HSFC has issued an Expression of Interest in this regard on November 26, 2026.' HSFC is the Human Space Flight Centre, a part of ISRO.\nSource: https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है, 'बेंगलुरु स्थित एचएसएफसी ने 26 नवंबर, 2026 को इस संबंध में रुचि की अभिव्यक्ति जारी की है।' एचएसएफसी मानव अंतरिक्ष उड़ान केंद्र है, जो इसरो का एक हिस्सा है।\nस्रोत: https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-50"
+        },
+        {
+          "prompt": {
+            "en": "What was the size of the ozone hole on September 20, as mentioned in the article?",
+            "hi": "जैसा कि लेख में बताया गया है, 20 सितंबर को ओजोन छिद्र का आकार क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "20.5 million sq. km",
+                "hi": "20.5 मिलियन वर्ग कि.मी"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "25.0 million sq. km",
+                "hi": "25.0 मिलियन वर्ग कि.मी"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "30.1 million sq. km",
+                "hi": "30.1 मिलियन वर्ग कि.मी"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "27.3 million sq. km",
+                "hi": "27.3 मिलियन वर्ग कि.मी"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The article states, 'The ozone hole covered 27.3 million sq. km on September 20'.\nSource: https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece",
+            "hi": "लेख में कहा गया है, '20 सितंबर को ओजोन छिद्र 27.3 मिलियन वर्ग किमी में फैल गया।'\nस्रोत: https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-51"
+        },
+        {
+          "prompt": {
+            "en": "What is the overall trend regarding the ozone layer, despite the recent large size of the ozone hole?",
+            "hi": "हाल ही में ओजोन छिद्र के बड़े आकार के बावजूद, ओजोन परत के संबंध में समग्र रुझान क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "it is expanding rapidly",
+                "hi": "इसका तेजी से विस्तार हो रहा है"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "world remains on track to shrinking it",
+                "hi": "दुनिया इसे सिकोड़ने की राह पर बनी हुई है"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "it has stabilized at its current size",
+                "hi": "यह अपने वर्तमान आकार में स्थिर हो गया है"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "its future is uncertain",
+                "hi": "इसका भविष्य अनिश्चित है"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The article's title explicitly states, 'world remains on track to shrinking it'.\nSource: https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece",
+            "hi": "लेख के शीर्षक में स्पष्ट रूप से कहा गया है, 'दुनिया सिकुड़ने की राह पर बनी हुई है।'\nस्रोत: https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-52"
+        },
+        {
+          "prompt": {
+            "en": "What specific compounds, found in natural environments like forests and gardens, are having their profiles altered by climate change?",
+            "hi": "जंगलों और बगीचों जैसे प्राकृतिक वातावरण में पाए जाने वाले कौन से विशिष्ट यौगिक, जलवायु परिवर्तन के कारण अपनी प्रोफ़ाइल बदल रहे हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "volatile organic compounds, whose profiles climate change is beginning to alter",
+                "hi": "वाष्पशील कार्बनिक यौगिक, जिनकी प्रोफाइल जलवायु परिवर्तन से बदलने लगी है"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "nitrogen oxides",
+                "hi": "नाइट्रोजन ऑक्साइड"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "carbon dioxide emissions",
+                "hi": "कार्बन डाइऑक्साइड उत्सर्जन"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "sulfur dioxide",
+                "hi": "सल्फर डाइऑक्साइड"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The article states that 'the air is enriched in volatile organic compounds, whose profiles climate change is beginning to alter'.\nSource: https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece",
+            "hi": "लेख में कहा गया है कि 'हवा वाष्पशील कार्बनिक यौगिकों से समृद्ध है, जिनकी प्रोफाइल जलवायु परिवर्तन से बदलने लगी है।'\nस्रोत: https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-53"
+        },
+        {
+          "prompt": {
+            "en": "During which monsoon season does pollution from northern India travel over the Bay of Bengal to Sri Lanka, potentially affecting its air quality?",
+            "hi": "किस मानसून के मौसम के दौरान उत्तरी भारत से प्रदूषण बंगाल की खाड़ी से श्रीलंका तक जाता है, जिससे संभवतः इसकी वायु गुणवत्ता प्रभावित होती है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "during the southwest monsoon",
+                "hi": "दक्षिण पश्चिम मानसून के दौरान"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "during the pre-monsoon season",
+                "hi": "प्री-मानसून सीज़न के दौरान"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "during the post-monsoon season, excluding crop burning",
+                "hi": "मानसून के बाद के मौसम में, फसल जलाने को छोड़कर"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "during the northeast monsoon, and crop burning is part of that mix",
+                "hi": "पूर्वोत्तर मानसून के दौरान, और फसल जलाना उस मिश्रण का हिस्सा है"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt specifies that pollution travels to Sri Lanka 'during the northeast monsoon, and crop burning is part of that mix'.\nSource: https://www.thehindu.com/sci-tech/science/is-stubble-burning-in-punjab-affecting-sri-lankas-air-quality/article71750848.ece",
+            "hi": "अंश निर्दिष्ट करता है कि प्रदूषण 'उत्तर-पूर्व मानसून के दौरान श्रीलंका तक जाता है, और फसल जलाना उस मिश्रण का हिस्सा है।'\nस्रोत: https://www.thehindu.com/sci-tech/science/is-stubble-burning-in-punjab-affecting-sri-lankas-air-quality/article71750848.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/is-stubble-burning-in-punjab-affecting-sri-lankas-air-quality/article71750848.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-54"
+        },
+        {
+          "prompt": {
+            "en": "Besides reducing cancer incidence and slowing ageing, what two pathways were uncovered by researchers regarding the benefits of early sugar restriction?",
+            "hi": "कैंसर की घटनाओं को कम करने और उम्र बढ़ने को धीमा करने के अलावा, शोधकर्ताओं ने प्रारंभिक चीनी प्रतिबंध के लाभों के संबंध में किन दो मार्गों को उजागर किया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "improved cognitive function and better sleep patterns",
+                "hi": "बेहतर संज्ञानात्मक कार्य और बेहतर नींद पैटर्न"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "increased physical activity and reduced stress levels",
+                "hi": "शारीरिक गतिविधि में वृद्धि और तनाव का स्तर कम हुआ"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "people unexposed to sugar early ate smaller quantities, and maintained healthier, more diverse diets five decades later; they also exhibited a longer leukocyte telomere",
+                "hi": "चीनी के संपर्क में न आने वाले लोगों ने कम मात्रा में खाना खाया और पांच दशक बाद भी अधिक स्वस्थ, विविध आहार बनाए रखा; उन्होंने एक लंबे ल्यूकोसाइट टेलोमेर का भी प्रदर्शन किया"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "enhanced immune response and improved cardiovascular health",
+                "hi": "बढ़ी हुई प्रतिरक्षा प्रतिक्रिया और हृदय स्वास्थ्य में सुधार"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The study found that 'people unexposed to sugar early ate smaller quantities, and maintained healthier, more diverse diets five decades later; they also exhibited a longer leukocyte telomere'.\nSource: https://www.thehindu.com/sci-tech/health/sugar-restriction-during-first-1000-days-of-life-reduces-cancer-incidence-pace-of-ageing-study/article71749630.ece",
+            "hi": "अध्ययन में पाया गया कि 'शुरुआत में चीनी के संपर्क में न आने वाले लोगों ने कम मात्रा में खाना खाया, और पांच दशक बाद भी अधिक स्वस्थ, विविध आहार बनाए रखा; उन्होंने एक लंबे ल्यूकोसाइट टेलोमेर का भी प्रदर्शन किया।\nस्रोत: https://www.thehindu.com/sci-tech/health/sugar-restriction-during-first-1000-days-of-life-reduces-cancer-incidence-pace-of-ageing-study/article71749630.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/health/sugar-restriction-during-first-1000-days-of-life-reduces-cancer-incidence-pace-of-ageing-study/article71749630.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-55"
+        },
+        {
+          "prompt": {
+            "en": "What was the approximate value fetched by Stephen Hawking's doctoral thesis at auction on November 8, 2018?",
+            "hi": "8 नवंबर, 2018 को नीलामी में स्टीफन हॉकिंग की डॉक्टरेट थीसिस का अनुमानित मूल्य क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "fetched almost £585,000",
+                "hi": "लगभग £585,000 प्राप्त हुए"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "almost £300,000",
+                "hi": "लगभग £300,000"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "over £1 million",
+                "hi": "£1 मिलियन से अधिक"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "around £150,000",
+                "hi": "लगभग £150,000"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states that a copy of his doctoral thesis 'fetched almost £585,000'.\nSource: https://www.thehindu.com/sci-tech/science/hawking-the-celebrity-theoretical-physicist/article71630590.ece",
+            "hi": "अंश में कहा गया है कि उनकी डॉक्टरेट थीसिस की एक प्रति 'लगभग £585,000 में बिकी'।\nस्रोत: https://www.thehindu.com/sci-tech/science/hawking-the-celebrity-theoretical-physicist/article71630590.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/hawking-the-celebrity-theoretical-physicist/article71630590.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-56"
+        },
+        {
+          "prompt": {
+            "en": "Which agency issued a warning for Scotland regarding flood risk and heavy rain?",
+            "hi": "किस एजेंसी ने बाढ़ के खतरे और भारी बारिश के संबंध में स्कॉटलैंड के लिए चेतावनी जारी की?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The Scottish Environmental Protection Agency",
+                "hi": "स्कॉटिश पर्यावरण संरक्षण एजेंसी"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The Scottish Government",
+                "hi": "स्कॉटिश सरकार"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The UK Department for Environment, Food & Rural Affairs",
+                "hi": "यूके पर्यावरण, खाद्य और ग्रामीण मामलों का विभाग"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The Met Office has issued a warning stretching from the southern coast to the Highlands",
+                "hi": "मौसम कार्यालय ने दक्षिणी तट से लेकर हाइलैंड्स तक चेतावनी जारी की है"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The article specifies that 'The Met Office has issued a warning stretching from the southern coast to the Highlands'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+            "hi": "लेख में बताया गया है कि 'मौसम कार्यालय ने दक्षिणी तट से लेकर हाइलैंड्स तक चेतावनी जारी की है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-11-30-57"
         }
       ],
       "quarantined": [],
       "warnings": [
         "AI-generated from linked public news sources. Check important facts against the source."
       ],
-      "release_wave": 2,
-      "release_at": "2026-11-30T13:00:00+05:30"
+      "release_wave": 3,
+      "release_at": "2026-11-30T18:00:00+05:30"
     }
   ],
   "sources": [
@@ -1504,6 +2995,11 @@
       "published": "2026-11-29T22:39:23+05:30"
     },
     {
+      "title": "Cybercrime takes a darker turn: Deepfakes, revenge and stalking fuel surge in online abuse",
+      "url": "https://www.thehindu.com/sci-tech/technology/cybercrime-takes-a-darker-turn-deepfakes-revenge-and-stalking-fuel-surge-in-online-abuse/article71752293.ece",
+      "published": "2026-11-29T16:00:15+05:30"
+    },
+    {
       "title": "JLR announces 5th edition of Defender Journeys",
       "url": "https://www.thehindu.com/business/jlr-announces-5thedition-of-defender-journeys/article71755523.ece",
       "published": "2026-11-29T11:15:12+05:30"
@@ -1512,6 +3008,36 @@
       "title": "Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks?",
       "url": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece",
       "published": "2026-11-29T11:13:03+05:30"
+    },
+    {
+      "title": "ISRO invites Indian industry to develop human spaceflight analog simulation facility",
+      "url": "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece",
+      "published": "2026-11-29T16:00:34+05:30"
+    },
+    {
+      "title": "Ozone hole largest in a decade — yet world remains on track to shrinking it",
+      "url": "https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece",
+      "published": "2026-11-29T15:03:42+05:30"
+    },
+    {
+      "title": "The changing scents of a warming world",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece",
+      "published": "2026-11-29T13:41:16+05:30"
+    },
+    {
+      "title": "Is stubble burning in Punjab affecting Sri Lanka’s air quality?",
+      "url": "https://www.thehindu.com/sci-tech/science/is-stubble-burning-in-punjab-affecting-sri-lankas-air-quality/article71750848.ece",
+      "published": "2026-11-28T12:15:00+05:30"
+    },
+    {
+      "title": "Sugar restriction during first 1000 days of life reduces cancer incidence, pace of ageing: study",
+      "url": "https://www.thehindu.com/sci-tech/health/sugar-restriction-during-first-1000-days-of-life-reduces-cancer-incidence-pace-of-ageing-study/article71749630.ece",
+      "published": "2026-11-28T10:11:18+05:30"
+    },
+    {
+      "title": "Hawking, the celebrity theoretical physicist",
+      "url": "https://www.thehindu.com/sci-tech/science/hawking-the-celebrity-theoretical-physicist/article71630590.ece",
+      "published": "2026-11-27T15:58:32+05:30"
     },
     {
       "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
@@ -1532,6 +3058,21 @@
       "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
       "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-28T01:12:28+00:00"
+    },
+    {
+      "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
+      "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-27T00:58:49+00:00"
+    },
+    {
+      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-27T00:02:19+00:00"
+    },
+    {
+      "title": "Asia made a big AI bet on Nvidia. What happens now?",
+      "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-26T23:08:12+00:00"
     },
     {
       "title": "Flood risk and travel warning as heavy rain to hit Scotland",
@@ -1567,6 +3108,16 @@
       "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
       "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-29T17:36:28+00:00"
+    },
+    {
+      "title": "Find courage to withstand pressure: Rohit Pawar urges Supriya Sule to oppose delimitation Bill",
+      "url": "https://www.thehindu.com/news/national/maharashtra/do-not-support-delimitation-bill-rohit-tells-sule-says-bjp-sympathisers-in-ncp-sp-pushing-move/article71758071.ece",
+      "published": "2026-11-30T02:02:31+05:30"
+    },
+    {
+      "title": "NPF seeks two more Lok Sabha berths, one additional RS seat for Nagaland under delimitation",
+      "url": "https://www.thehindu.com/news/national/nagaland/npf-seeks-two-more-lok-sabha-berths-one-additional-rs-seat-for-nagaland-under-delimitation/article71758535.ece",
+      "published": "2026-11-30T01:34:46+05:30"
     }
   ]
 }
