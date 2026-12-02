@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-03",
-  "generated_at": "2026-12-02T14:02:10.981041+00:00",
+  "generated_at": "2026-12-02T15:45:00.098773+00:00",
   "status": "ready",
   "sets": [
     {
@@ -10,42 +10,47 @@
       "questions": [
         {
           "prompt": {
-            "en": "During the special Parliament session on delimitation, what did PM Modi state about the current moment in Rajya Sabha?"
+            "en": "During the special Parliament session on delimitation, what did PM Modi state about the current moment in Rajya Sabha?",
+            "hi": "परिसीमन पर विशेष संसद सत्र के दौरान राज्यसभा में पीएम मोदी ने मौजूदा पल पर क्या कहा?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "It is a moment for economic liberalization and growth."
+                "en": "It is a moment for economic liberalization and growth.",
+                "hi": "यह आर्थिक उदारीकरण और विकास का क्षण है।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "It marks the beginning of a new era of federal cooperation."
+                "en": "It marks the beginning of a new era of federal cooperation.",
+                "hi": "यह संघीय सहयोग के एक नए युग की शुरुआत का प्रतीक है।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "The nation is facing unprecedented challenges that require unity."
+                "en": "The nation is facing unprecedented challenges that require unity.",
+                "hi": "राष्ट्र अभूतपूर्व चुनौतियों का सामना कर रहा है जिसके लिए एकता की आवश्यकता है।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "We have arrived at a pivotal moment for women's empowerment."
+                "en": "We have arrived at a pivotal moment for women's empowerment.",
+                "hi": "हम महिला सशक्तिकरण के निर्णायक क्षण पर आ गये हैं।"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
             "en": "PM Modi stated in the Rajya Sabha that 'We have arrived at a pivotal moment for women's empowerment,' during the special Parliament session on delimitation.\nSource: https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
-            "hi": null
+            "hi": "परिसीमन पर विशेष संसद सत्र के दौरान पीएम मोदी ने राज्यसभा में कहा कि 'हम महिला सशक्तिकरण के निर्णायक क्षण पर पहुंच गए हैं।'\nस्रोत: https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece"
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
@@ -56,42 +61,47 @@
         },
         {
           "prompt": {
-            "en": "What accusation did Mallikarjun Kharge make regarding the BJP's motivation for introducing the Constitution Amendment Bill during the special Parliament session?"
+            "en": "What accusation did Mallikarjun Kharge make regarding the BJP's motivation for introducing the Constitution Amendment Bill during the special Parliament session?",
+            "hi": "मल्लिकार्जुन खड़गे ने विशेष संसद सत्र के दौरान संविधान संशोधन विधेयक पेश करने के लिए भाजपा की प्रेरणा के संबंध में क्या आरोप लगाया?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "To address long-standing economic disparities across states."
+                "en": "To address long-standing economic disparities across states.",
+                "hi": "राज्यों में लंबे समय से चली आ रही आर्थिक असमानताओं को दूर करना।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "To strengthen the federal structure of the Indian Union."
+                "en": "To strengthen the federal structure of the Indian Union.",
+                "hi": "भारतीय संघ के संघीय ढांचे को मजबूत करना।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "BJP bringing Constitution Amendment Bill only to remain in power permanently."
+                "en": "BJP bringing Constitution Amendment Bill only to remain in power permanently.",
+                "hi": "भाजपा केवल स्थायी रूप से सत्ता में बने रहने के लिए संविधान संशोधन विधेयक ला रही है।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "To streamline legislative processes and improve parliamentary efficiency."
+                "en": "To streamline legislative processes and improve parliamentary efficiency.",
+                "hi": "विधायी प्रक्रियाओं को सुव्यवस्थित करना और संसदीय दक्षता में सुधार करना।"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
             "en": "Mallikarjun Kharge explicitly stated that the 'BJP bringing Constitution Amendment Bill only to remain in power permanently,' indicating his view on the party's motivation.\nSource: https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
-            "hi": null
+            "hi": "मल्लिकार्जुन खड़गे ने स्पष्ट रूप से कहा कि 'भाजपा केवल स्थायी रूप से सत्ता में बने रहने के लिए संविधान संशोधन विधेयक ला रही है,' जो पार्टी की प्रेरणा पर उनके विचार को दर्शाता है।\nस्रोत: https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece"
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
@@ -102,42 +112,47 @@
         },
         {
           "prompt": {
-            "en": "What specific campaign by the TDP did Telangana Congress leader Jagga Reddy denounce, and what warning did he issue?"
+            "en": "What specific campaign by the TDP did Telangana Congress leader Jagga Reddy denounce, and what warning did he issue?",
+            "hi": "तेलंगाना कांग्रेस नेता जग्गा रेड्डी ने टीडीपी के किस विशिष्ट अभियान की निंदा की और क्या चेतावनी जारी की?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "He denounced TDP’s alleged ‘Green Revolution’ campaign and warned of agricultural reforms."
+                "en": "He denounced TDP’s alleged ‘Green Revolution’ campaign and warned of agricultural reforms.",
+                "hi": "उन्होंने टीडीपी के कथित 'हरित क्रांति' अभियान की निंदा की और कृषि सुधारों की चेतावनी दी."
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "He denounced TDP’s alleged ‘Blue Print’ campaign for industrial development and warned of policy reversals."
+                "en": "He denounced TDP’s alleged ‘Blue Print’ campaign for industrial development and warned of policy reversals.",
+                "hi": "उन्होंने औद्योगिक विकास के लिए टीडीपी के कथित 'ब्लू प्रिंट' अभियान की निंदा की और नीति में बदलाव की चेतावनी दी।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "He denounced TDP’s alleged ‘White Paper’ campaign on state finances and warned of fiscal austerity."
+                "en": "He denounced TDP’s alleged ‘White Paper’ campaign on state finances and warned of fiscal austerity.",
+                "hi": "उन्होंने राज्य के वित्त पर टीडीपी के कथित 'श्वेत पत्र' अभियान की निंदा की और वित्तीय मितव्ययिता की चेतावनी दी।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "He denounced TDP’s alleged ‘Red Book’ campaign against political opponents and warns of severe consequences if Congress party comes to power in Andhra Pradesh."
+                "en": "He denounced TDP’s alleged ‘Red Book’ campaign against political opponents and warns of severe consequences if Congress party comes to power in Andhra Pradesh.",
+                "hi": "उन्होंने राजनीतिक विरोधियों के खिलाफ टीडीपी के कथित 'रेड बुक' अभियान की निंदा की और आंध्र प्रदेश में कांग्रेस पार्टी के सत्ता में आने पर गंभीर परिणाम भुगतने की चेतावनी दी।"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
             "en": "The excerpt states that Jagga Reddy 'denounces TDP’s alleged ‘Red Book’ campaign against political opponents and warns of severe consequences if Congress party comes to power in Andhra Pradesh'.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/telangana-congress-leader-jagga-reddy-faults-arrest-of-aamanchi-krishna-mohan/article71768799.ece",
-            "hi": null
+            "hi": "अंश में कहा गया है कि जग्गा रेड्डी 'राजनीतिक विरोधियों के खिलाफ टीडीपी के कथित 'रेड बुक' अभियान की निंदा करते हैं और आंध्र प्रदेश में कांग्रेस पार्टी के सत्ता में आने पर गंभीर परिणाम की चेतावनी देते हैं।'\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/telangana-congress-leader-jagga-reddy-faults-arrest-of-aamanchi-krishna-mohan/article71768799.ece"
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/telangana-congress-leader-jagga-reddy-faults-arrest-of-aamanchi-krishna-mohan/article71768799.ece",
@@ -148,42 +163,47 @@
         },
         {
           "prompt": {
-            "en": "In which city were applications invited for Vishwakarma scholarships, according to the news?"
+            "en": "In which city were applications invited for Vishwakarma scholarships, according to the news?",
+            "hi": "खबर के मुताबिक किस शहर में विश्वकर्मा छात्रवृत्ति के लिए आवेदन आमंत्रित किये गये थे?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Bengaluru"
+                "en": "Bengaluru",
+                "hi": "बेंगलुरु"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Dharwad"
+                "en": "Dharwad",
+                "hi": "धारवाड़"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Mysuru"
+                "en": "Mysuru",
+                "hi": "मैसूरु"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Mangaluru"
+                "en": "Mangaluru",
+                "hi": "मंगलुरु"
               }
             }
           ],
           "correct_option_id": "b",
           "explanation": {
             "en": "The headline explicitly states, 'Applications invited in Dharwad for Vishwakarma scholarships', indicating Dharwad as the location.\nSource: https://www.thehindu.com/news/national/karnataka/applications-invited-in-dharwad-for-vishwakarma-scholarships/article71765576.ece",
-            "hi": null
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'विश्वकर्मा छात्रवृत्ति के लिए धारवाड़ में आवेदन आमंत्रित', जिसमें स्थान धारवाड़ को दर्शाया गया है।\nस्रोत: https://www.thehindu.com/news/national/karnataka/applications-invited-in-dharwad-for-vishwakarma-scholarships/article71765576.ece"
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.thehindu.com/news/national/karnataka/applications-invited-in-dharwad-for-vishwakarma-scholarships/article71765576.ece",
@@ -194,42 +214,47 @@
         },
         {
           "prompt": {
-            "en": "What specific infrastructure development has been urged to the NHAI in Nellore?"
+            "en": "What specific infrastructure development has been urged to the NHAI in Nellore?",
+            "hi": "नेल्लोर में एनएचएआई से किस विशिष्ट बुनियादी ढांचे के विकास का आग्रह किया गया है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "To construct a new bypass road around Nellore city."
+                "en": "To construct a new bypass road around Nellore city.",
+                "hi": "नेल्लोर शहर के चारों ओर एक नई बाईपास सड़क का निर्माण करना।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "To upgrade NH-16 to a 6-lane expressway within Nellore."
+                "en": "To upgrade NH-16 to a 6-lane expressway within Nellore.",
+                "hi": "नेल्लोर के भीतर NH-16 को 6-लेन एक्सप्रेसवे में अपग्रेड करना।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "NHAI urged to link NH-67, NH-16 in Nellore with connecting 4-lane road."
+                "en": "NHAI urged to link NH-67, NH-16 in Nellore with connecting 4-lane road.",
+                "hi": "एनएचएआई ने नेल्लोर में एनएच-67, एनएच-16 को 4-लेन सड़क से जोड़ने का आग्रह किया।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "To build a new flyover at the intersection of NH-67 and NH-16."
+                "en": "To build a new flyover at the intersection of NH-67 and NH-16.",
+                "hi": "NH-67 और NH-16 के चौराहे पर एक नया फ्लाईओवर बनाना।"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
             "en": "The title clearly states, 'NHAI urged to link NH-67, NH-16 in Nellore with connecting 4-lane road', detailing the specific request.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/nhai-urged-to-link-nh-67-nh-16-in-nellore-with-connecting-4-lane-road/article71769406.ece",
-            "hi": null
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'एनएचएआई ने नेल्लोर में एनएच-67, एनएच-16 को कनेक्टिंग 4-लेन सड़क से जोड़ने का आग्रह किया,' विशिष्ट अनुरोध का विवरण देते हुए।\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/nhai-urged-to-link-nh-67-nh-16-in-nellore-with-connecting-4-lane-road/article71769406.ece"
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/nhai-urged-to-link-nh-67-nh-16-in-nellore-with-connecting-4-lane-road/article71769406.ece",
@@ -240,42 +265,47 @@
         },
         {
           "prompt": {
-            "en": "What event is planned where 1.2 lakh women are expected to welcome PM Modi?"
+            "en": "What event is planned where 1.2 lakh women are expected to welcome PM Modi?",
+            "hi": "किस कार्यक्रम की योजना बनाई गई है जहां 1.2 लाख महिलाओं द्वारा पीएम मोदी का स्वागत करने की उम्मीद है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Mahila Samman Samaroh"
+                "en": "Mahila Samman Samaroh",
+                "hi": "महिला सम्मान समारोह"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Nari Shakti Harathi"
+                "en": "Nari Shakti Harathi",
+                "hi": "नारी शक्ति हरथी"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Stree Shakti Abhinandan"
+                "en": "Stree Shakti Abhinandan",
+                "hi": "स्त्री शक्ति अभिनन्दन"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Women's Empowerment Rally"
+                "en": "Women's Empowerment Rally",
+                "hi": "महिला सशक्तिकरण रैली"
               }
             }
           ],
           "correct_option_id": "b",
           "explanation": {
             "en": "The headline explicitly mentions 'Nari Shakti Harathi: 1.2 lakh women to welcome PM Modi', identifying the event.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/nari-shakti-harathi-12-lakh-women-to-welcome-pm-modi/article71769340.ece",
-            "hi": null
+            "hi": "शीर्षक में घटना की पहचान करते हुए स्पष्ट रूप से 'नारी शक्ति हरथी: 1.2 लाख महिलाएं पीएम मोदी का स्वागत करेंगी' का उल्लेख किया गया है।\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/nari-shakti-harathi-12-lakh-women-to-welcome-pm-modi/article71769340.ece"
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/nari-shakti-harathi-12-lakh-women-to-welcome-pm-modi/article71769340.ece",
@@ -286,42 +316,47 @@
         },
         {
           "prompt": {
-            "en": "During the special Parliament session, whose speech was interrupted numerous times by Amit Shah and Kiren Rijiju?"
+            "en": "During the special Parliament session, whose speech was interrupted numerous times by Amit Shah and Kiren Rijiju?",
+            "hi": "संसद के विशेष सत्र के दौरान अमित शाह और किरण रिजिजू ने किसके भाषण को कई बार बाधित किया?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "The Prime Minister's"
+                "en": "The Prime Minister's",
+                "hi": "प्रधानमंत्री का"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "The Speaker's"
+                "en": "The Speaker's",
+                "hi": "स्पीकर का"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "A Union Minister's"
+                "en": "A Union Minister's",
+                "hi": "एक केंद्रीय मंत्री का"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "The Leader of Opposition's"
+                "en": "The Leader of Opposition's",
+                "hi": "विपक्ष के नेता का"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
             "en": "The excerpt states, 'LoP's speech interrupted numerous times by Amit Shah and Kiren Rijiju', where LoP stands for Leader of Opposition.\nSource: https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
-            "hi": null
+            "hi": "अंश में कहा गया है, 'एलओपी के भाषण को अमित शाह और किरण रिजिजू ने कई बार बाधित किया', जहां एलओपी का मतलब विपक्ष के नेता से है।\nस्रोत: https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece"
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
@@ -332,42 +367,47 @@
         },
         {
           "prompt": {
-            "en": "What is a central question raised by the BBC report regarding India's desire for a bigger parliament?"
+            "en": "What is a central question raised by the BBC report regarding India's desire for a bigger parliament?",
+            "hi": "भारत की बड़ी संसद की इच्छा के संबंध में बीबीसी की रिपोर्ट में उठाया गया केंद्रीय प्रश्न क्या है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "How will the increased number of MPs impact legislative efficiency?"
+                "en": "How will the increased number of MPs impact legislative efficiency?",
+                "hi": "सांसदों की बढ़ी हुई संख्या विधायी दक्षता पर क्या प्रभाव डालेगी?"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "What are the financial implications of expanding the parliamentary complex?"
+                "en": "What are the financial implications of expanding the parliamentary complex?",
+                "hi": "संसदीय परिसर के विस्तार के वित्तीय निहितार्थ क्या हैं?"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Who wins, who loses?"
+                "en": "Who wins, who loses?",
+                "hi": "कौन जीतता है, कौन हारता है?"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Will the expansion lead to a more diverse representation of social groups?"
+                "en": "Will the expansion lead to a more diverse representation of social groups?",
+                "hi": "क्या विस्तार से सामाजिक समूहों का अधिक विविध प्रतिनिधित्व हो सकेगा?"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
             "en": "The title of the article directly poses the question: 'India wants a bigger parliament – but who wins, who loses?'\nSource: BBC News · https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-            "hi": null
+            "hi": "लेख का शीर्षक सीधे सवाल खड़ा करता है: 'भारत एक बड़ी संसद चाहता है - लेकिन कौन जीतता है, कौन हारता है?'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
@@ -378,42 +418,47 @@
         },
         {
           "prompt": {
-            "en": "What international recognition has Chinese cuisine recently gained?"
+            "en": "What international recognition has Chinese cuisine recently gained?",
+            "hi": "हाल ही में चीनी व्यंजनों को कौन सी अंतर्राष्ट्रीय पहचान मिली है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "World's Best Culinary Destination Award"
+                "en": "World's Best Culinary Destination Award",
+                "hi": "विश्व का सर्वश्रेष्ठ पाक गंतव्य पुरस्कार"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Global Food Innovation Prize"
+                "en": "Global Food Innovation Prize",
+                "hi": "वैश्विक खाद्य नवाचार पुरस्कार"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Unesco cultural heritage status"
+                "en": "Unesco cultural heritage status",
+                "hi": "यूनेस्को सांस्कृतिक विरासत का दर्जा"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "International Culinary Excellence Seal"
+                "en": "International Culinary Excellence Seal",
+                "hi": "अंतर्राष्ट्रीय पाककला उत्कृष्टता सील"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
             "en": "The headline clearly states, 'Chinese cuisine gains Unesco cultural heritage status'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
-            "hi": null
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'चीनी व्यंजनों को यूनेस्को की सांस्कृतिक विरासत का दर्जा मिला है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss"
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
@@ -424,42 +469,47 @@
         },
         {
           "prompt": {
-            "en": "What was Warren Buffett's well-known nickname, and what did he urge fellow billionaires to do?"
+            "en": "What was Warren Buffett's well-known nickname, and what did he urge fellow billionaires to do?",
+            "hi": "वॉरेन बफेट का प्रसिद्ध उपनाम क्या था और उन्होंने साथी अरबपतियों से क्या करने का आग्रह किया?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "The 'Oracle of Wall Street'; to invest in emerging markets."
+                "en": "The 'Oracle of Wall Street'; to invest in emerging markets.",
+                "hi": "'वॉल स्ट्रीट का ओरेकल'; उभरते बाजारों में निवेश करना।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "The 'Titan of Industry'; to focus on sustainable business practices."
+                "en": "The 'Titan of Industry'; to focus on sustainable business practices.",
+                "hi": "'उद्योग का टाइटन'; स्थायी व्यावसायिक प्रथाओं पर ध्यान केंद्रित करना।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "The 'Sage of Omaha'; to donate large parts of their wealth."
+                "en": "The 'Sage of Omaha'; to donate large parts of their wealth.",
+                "hi": "'ओमाहा के ऋषि'; अपनी संपत्ति का बड़ा हिस्सा दान करना।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "The 'King of Capital'; to engage in political philanthropy."
+                "en": "The 'King of Capital'; to engage in political philanthropy.",
+                "hi": "'पूंजी का राजा'; राजनीतिक परोपकार में संलग्न होना।"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
             "en": "The source states he was 'nicknamed the \"Sage of Omaha\"' and 'urged fellow billionaires to donate large parts of their wealth'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-            "hi": null
+            "hi": "सूत्र का कहना है कि उन्हें 'ओमाहा के ऋषि' का उपनाम दिया गया था और उन्होंने साथी अरबपतियों से अपनी संपत्ति का बड़ा हिस्सा दान करने का आग्रह किया था।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss"
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
@@ -467,6 +517,57 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-03-15"
+        },
+        {
+          "prompt": {
+            "en": "What two distinct calls were made regarding the Krishna waters issue in Karnataka?",
+            "hi": "कर्नाटक में कृष्णा जल मुद्दे के संबंध में कौन से दो अलग-अलग आह्वान किए गए?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A call for united political opposition and a request for national project status for Upper Krishna Project third phase.",
+                "hi": "एकजुट राजनीतिक विरोध का आह्वान और अपर कृष्णा परियोजना के तीसरे चरण को राष्ट्रीय परियोजना का दर्जा देने का अनुरोध।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A call for judicial intervention and a request for a new dam construction.",
+                "hi": "न्यायिक हस्तक्षेप का आह्वान और नए बांध निर्माण का अनुरोध।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A call for international arbitration and a demand for private funding.",
+                "hi": "अंतरराष्ट्रीय मध्यस्थता का आह्वान और निजी फंडिंग की मांग।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A call for bilateral talks with Maharashtra and a demand for immediate water release.",
+                "hi": "महाराष्ट्र के साथ द्विपक्षीय वार्ता का आह्वान और तत्काल पानी छोड़ने की मांग."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states, \"Minister calls for united political opposition, while members seek national project status for Upper Krishna Project third phase\".\nSource: https://www.thehindu.com/news/national/karnataka/maharashtra-trying-to-divert-krishna-waters-to-latur-says-savadi/article71770090.ece",
+            "hi": "अंश में कहा गया है, \"मंत्री एकजुट राजनीतिक विरोध का आह्वान करते हैं, जबकि सदस्य ऊपरी कृष्णा परियोजना के तीसरे चरण के लिए राष्ट्रीय परियोजना का दर्जा चाहते हैं।\"\nस्रोत: https://www.thehindu.com/news/national/karnataka/maharashtra-trying-to-divert-krishna-waters-to-latur-says-savadi/article71770090.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/maharashtra-trying-to-divert-krishna-waters-to-latur-says-savadi/article71770090.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-33"
         }
       ],
       "quarantined": [],
@@ -475,6 +576,783 @@
       ],
       "release_wave": 1,
       "release_at": "2026-12-03T06:30:00+05:30"
+    },
+    {
+      "title": "Economy, Business & Finance",
+      "source_filename": "daily-2026-12-03.json",
+      "questions": [
+        {
+          "prompt": {
+            "en": "What are the primary demands of the paper industry as their margins face pressure?",
+            "hi": "कागज उद्योग की प्राथमिक मांगें क्या हैं क्योंकि उनके मार्जिन पर दबाव है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Reduced corporate tax and export subsidies.",
+                "hi": "कॉर्पोरेट टैक्स और निर्यात सब्सिडी में कमी।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Paper industry seeks 5% GST, higher import duty.",
+                "hi": "कागज उद्योग 5% जीएसटी, अधिक आयात शुल्क चाहता है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Increased government procurement and infrastructure support.",
+                "hi": "सरकारी खरीद और बुनियादी ढांचे के समर्थन में वृद्धि।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Lower interest rates on loans and access to cheaper raw materials.",
+                "hi": "ऋण पर कम ब्याज दरें और सस्ते कच्चे माल तक पहुंच।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The headline clearly states, 'Paper industry seeks 5% GST, higher import duty as margins come under pressure', outlining their demands.\nSource: https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'कागज उद्योग 5% जीएसटी चाहता है, उच्च आयात शुल्क चाहता है क्योंकि मार्जिन दबाव में है', उनकी मांगों को रेखांकित करते हुए।\nस्रोत: https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-9"
+        },
+        {
+          "prompt": {
+            "en": "What trend in imports has contributed to the pressure on the paper industry's margins?",
+            "hi": "आयात में किस प्रवृत्ति ने कागज उद्योग के मार्जिन पर दबाव में योगदान दिया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Imports of wastepaper decreased significantly, leading to raw material shortages.",
+                "hi": "रद्दी कागज के आयात में उल्लेखनीय कमी आई, जिससे कच्चे माल की कमी हो गई।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Imports of paper and paperboard rose to 1.96 million tonnes in 2025-26 from 1.15 million tonnes in 2021-22.",
+                "hi": "कागज और पेपरबोर्ड का आयात 2021-22 में 1.15 मिलियन टन से बढ़कर 2025-26 में 1.96 मिलियन टन हो गया।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Exports of finished paper declined due to global economic slowdown.",
+                "hi": "वैश्विक आर्थिक मंदी के कारण तैयार कागज के निर्यात में गिरावट आई।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Domestic production capacity outstripped demand, leading to oversupply.",
+                "hi": "घरेलू उत्पादन क्षमता मांग से अधिक हो गई, जिससे आपूर्ति अधिक हो गई।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt explicitly states, 'Imports of paper and paperboard rose to 1.96 million tonnes in 2025-26 from 1.15 million tonnes in 2021-22', which is cited as a reason for manufacturers seeking higher duties.\nSource: https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है, 'कागज और पेपरबोर्ड का आयात 2021-22 में 1.15 मिलियन टन से बढ़कर 2025-26 में 1.96 मिलियन टन हो गया, जिसे निर्माताओं द्वारा उच्च शुल्क मांगने का एक कारण बताया गया है।\nस्रोत: https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-10"
+        },
+        {
+          "prompt": {
+            "en": "What were the primary factors contributing to the Sensex diving 852 points for the second consecutive day?",
+            "hi": "लगातार दूसरे दिन सेंसेक्स के 852 अंक लुढ़कने में योगदान देने वाले प्राथमिक कारक क्या थे?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Rising oil prices, RBI rate hike fears.",
+                "hi": "तेल की बढ़ती कीमतें, आरबीआई की दरें बढ़ने की आशंका।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Global trade tensions and a slowdown in manufacturing output.",
+                "hi": "वैश्विक व्यापार तनाव और विनिर्माण उत्पादन में मंदी।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Weak corporate earnings reports and political instability.",
+                "hi": "कमजोर कॉर्पोरेट आय रिपोर्ट और राजनीतिक अस्थिरता।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Increased foreign institutional investor selling and currency depreciation.",
+                "hi": "विदेशी संस्थागत निवेशकों की बिकवाली बढ़ी और मुद्रा का अवमूल्यन हुआ।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The headline directly attributes the Sensex fall to 'rising oil prices, RBI rate hike fears'.\nSource: https://www.thehindu.com/business/markets/stock-markets-fall-for-second-day-sensex-dives-852-points-amid-rising-oil-prices-rbi-rate-hike-fears/article71769065.ece",
+            "hi": "शीर्षक सीधे तौर पर सेंसेक्स में गिरावट का कारण 'तेल की बढ़ती कीमतें, आरबीआई की दर में बढ़ोतरी की आशंका' को बताता है।\nस्रोत: https://www.thehindu.com/business/markets/stock-markets-fall-for-second-day-sensex-dives-852-points-amid-rising-oil-prices-rbi-rate-hike-fears/article71769065.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/markets/stock-markets-fall-for-second-day-sensex-dives-852-points-amid-rising-oil-prices-rbi-rate-hike-fears/article71769065.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-11"
+        },
+        {
+          "prompt": {
+            "en": "Which company secured the contract for the construction of Terminal-2 Phase-II of Bengaluru airport?",
+            "hi": "बेंगलुरु हवाई अड्डे के टर्मिनल-2 चरण-II के निर्माण का ठेका किस कंपनी को मिला?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "GMR Infrastructure",
+                "hi": "जीएमआर इंफ्रास्ट्रक्चर"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Adani Enterprises",
+                "hi": "अदानी इंटरप्राइजेज"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "L&T",
+                "hi": "एल एंड टी"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Tata Projects",
+                "hi": "टाटा प्रोजेक्ट्स"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The headline clearly states, 'L&T bags contract for construction of Terminal-2 Phase-II of Bengaluru airport'.\nSource: https://www.thehindu.com/news/cities/bangalore/lt-bagscontractfor-construction-of-terminal-2phase-iiof-bengaluru-airport/article71768404.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'एलएंडटी को बेंगलुरु हवाई अड्डे के टर्मिनल-2 चरण-2 के निर्माण का ठेका मिला है।'\nस्रोत: https://www.thehindu.com/news/cities/bangalore/lt-bagscontractfor-construction-of-terminal-2phase-iiof-bengaluru-airport/article71768404.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/news/cities/bangalore/lt-bagscontractfor-construction-of-terminal-2phase-iiof-bengaluru-airport/article71768404.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-12"
+        },
+        {
+          "prompt": {
+            "en": "According to Forbes, what was Warren Buffett's ranking among the world's richest men, and what was he well known for?",
+            "hi": "फोर्ब्स के अनुसार, दुनिया के सबसे अमीर व्यक्तियों में वॉरेन बफेट की रैंकिंग क्या थी और वह किस लिए जाने जाते थे?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Third-richest; for his innovative business models.",
+                "hi": "तीसरा सबसे अमीर; अपने इनोवेटिव बिजनेस मॉडल के लिए।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Fifth-richest; for his political activism.",
+                "hi": "पांचवां सबसे अमीर; उनकी राजनीतिक सक्रियता के लिए."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Seventh-richest; for promising to give most of his fortune away.",
+                "hi": "सातवां सबसे अमीर; अपने भाग्य का अधिकांश हिस्सा देने का वादा करने के लिए।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Tenth-richest; for his technological advancements.",
+                "hi": "दसवां सबसे अमीर; उसकी तकनीकी प्रगति के लिए।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The source states, 'Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.'\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+            "hi": "सूत्र का कहना है, 'फोर्ब्स के अनुसार, बफेट दुनिया के सातवें सबसे अमीर आदमी थे - और इसमें से अधिकांश देने का वादा करने के लिए जाने जाते थे।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-16"
+        },
+        {
+          "prompt": {
+            "en": "What financial incentive is available to the Bengaluru North Civic Corporation (BNCC) upon issuing its municipal bond for the first time?",
+            "hi": "बेंगलुरु नॉर्थ सिविक कॉर्पोरेशन (बीएनसीसी) को पहली बार अपना नगरपालिका बांड जारी करने पर क्या वित्तीय प्रोत्साहन उपलब्ध है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A direct subsidy of ₹200 crore from SEBI.",
+                "hi": "सेबी से ₹200 करोड़ की सीधी सब्सिडी।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A waiver on interest payments for the first five years of the bond.",
+                "hi": "बांड के पहले पांच वर्षों के लिए ब्याज भुगतान पर छूट।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Automatic qualification for a loan from the Reserve Bank of India.",
+                "hi": "भारतीय रिज़र्व बैंक से ऋण के लिए स्वचालित योग्यता।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Eligibility for a ₹26 crore grant from the Union government under the AMRUT 2.0 scheme.",
+                "hi": "अमृत ​​2.0 योजना के तहत केंद्र सरकार से ₹26 करोड़ अनुदान के लिए पात्रता।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states, \"Once the BNCC issues the municipal bond, it will automatically be eligible to get ₹26 crore from the Union government under the AMRUT 2.0 scheme as a first-time bond issuer.\"\nSource: https://www.thehindu.com/news/cities/bangalore/bengaluru-north-civic-body-gets-sebi-nod-for-200-crore-municipal-bond/article71770089.ece",
+            "hi": "अंश में कहा गया है, \"एक बार जब बीएनसीसी नगरपालिका बांड जारी करता है, तो यह स्वचालित रूप से पहली बार बांड जारीकर्ता के रूप में अमृत 2.0 योजना के तहत केंद्र सरकार से ₹26 करोड़ प्राप्त करने के लिए पात्र होगा।\"\nस्रोत: https://www.thehindu.com/news/cities/bangalore/bengaluru-north-civic-body-gets-sebi-nod-for-200-crore-municipal-bond/article71770089.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/news/cities/bangalore/bengaluru-north-civic-body-gets-sebi-nod-for-200-crore-municipal-bond/article71770089.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-17"
+        },
+        {
+          "prompt": {
+            "en": "What is Honda's strategic objective behind developing a sub-four-metre car for launch in 2028?",
+            "hi": "2028 में लॉन्च के लिए चार मीटर से कम की कार विकसित करने के पीछे होंडा का रणनीतिक उद्देश्य क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To exclusively focus on the electric SUV segment.",
+                "hi": "विशेष रूप से इलेक्ट्रिक एसयूवी सेगमेंट पर ध्यान केंद्रित करना।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To return to the mass-market segment after a period of limited product offerings.",
+                "hi": "सीमित उत्पाद पेशकशों की अवधि के बाद बड़े पैमाने पर बाजार खंड में लौटने के लिए।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To exit the Indian market by 2028.",
+                "hi": "2028 तक भारतीय बाजार से बाहर निकलना।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To compete directly with luxury car manufacturers.",
+                "hi": "लक्जरी कार निर्माताओं के साथ सीधे प्रतिस्पर्धा करने के लिए।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The text explicitly states that Honda is \"signalling its intention to return to the mass-market segment after years of a relatively limited product pipeline\" by developing a sub-four-metre car.\nSource: https://www.thehindu.com/business/Industry/honda-launches-first-india-made-electric-suv-says-a-variety-of-powertrains-on-anvil/article71769519.ece",
+            "hi": "पाठ में स्पष्ट रूप से कहा गया है कि होंडा चार-मीटर से कम की कार विकसित करके \"अपेक्षाकृत सीमित उत्पाद पाइपलाइन के वर्षों के बाद बड़े पैमाने पर बाजार खंड में लौटने के अपने इरादे का संकेत दे रही है\"।\nस्रोत: https://www.thehindu.com/business/Industry/honda-launches-first-india-made-electric-suv-says-a-variety-of-powertrains-on-anvil/article71769519.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/honda-launches-first-india-made-electric-suv-says-a-variety-of-powertrains-on-anvil/article71769519.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-18"
+        },
+        {
+          "prompt": {
+            "en": "What specific tariff adjustments are paper manufacturers seeking to alleviate pressure on their margins?",
+            "hi": "कागज निर्माता अपने मार्जिन पर दबाव कम करने के लिए कौन से विशिष्ट टैरिफ समायोजन करना चाह रहे हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Lower duties on finished paper and higher duties on wastepaper.",
+                "hi": "तैयार कागज पर कम शुल्क और रद्दी कागज पर अधिक शुल्क।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Higher duties on finished paper and lower duties on wastepaper.",
+                "hi": "तैयार कागज पर अधिक शुल्क और रद्दी कागज पर कम शुल्क।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Uniform duties across all paper products.",
+                "hi": "सभी कागज उत्पादों पर एक समान शुल्क।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Complete removal of all import duties.",
+                "hi": "सभी आयात शुल्कों को पूर्णतः हटाना।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The source states that \"manufacturers seek higher duties on finished paper and lower duties on wastepaper\" to address margin pressure.\nSource: https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece",
+            "hi": "सूत्र का कहना है कि मार्जिन दबाव को दूर करने के लिए \"निर्माता तैयार कागज पर अधिक शुल्क और बेकार कागज पर कम शुल्क चाहते हैं\"।\nस्रोत: https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-19"
+        },
+        {
+          "prompt": {
+            "en": "What trend has been observed in the imports of paper and paperboard in India between 2021-22 and 2025-26?",
+            "hi": "2021-22 और 2025-26 के बीच भारत में कागज और पेपरबोर्ड के आयात में क्या प्रवृत्ति देखी गई है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Imports decreased from 1.96 million tonnes to 1.15 million tonnes.",
+                "hi": "आयात 1.96 मिलियन टन से घटकर 1.15 मिलियन टन हो गया।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Imports remained stable at approximately 1.15 million tonnes.",
+                "hi": "आयात लगभग 1.15 मिलियन टन पर स्थिर रहा।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Imports fluctuated significantly without a clear trend.",
+                "hi": "स्पष्ट रुझान के बिना आयात में काफी उतार-चढ़ाव आया।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Imports rose from 1.15 million tonnes to 1.96 million tonnes.",
+                "hi": "आयात 1.15 मिलियन टन से बढ़कर 1.96 मिलियन टन हो गया।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states, \"Imports of paper and paperboard rose to 1.96 million tonnes in 2025-26 from 1.15 million tonnes in 2021-22\".\nSource: https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece",
+            "hi": "अंश में कहा गया है, \"कागज और पेपरबोर्ड का आयात 2021-22 में 1.15 मिलियन टन से बढ़कर 2025-26 में 1.96 मिलियन टन हो गया।\"\nस्रोत: https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-20"
+        },
+        {
+          "prompt": {
+            "en": "What was the activity of Foreign Institutional Investors (FIIs) in the Indian equity market on December 1, according to exchange data?",
+            "hi": "एक्सचेंज डेटा के मुताबिक, 1 दिसंबर को भारतीय इक्विटी बाजार में विदेशी संस्थागत निवेशकों (एफआईआई) की गतिविधि क्या थी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "FIIs sold equities worth ₹604.06 crore.",
+                "hi": "एफआईआई ने ₹604.06 करोड़ की इक्विटी बेची।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "FIIs remained net neutral in their equity transactions.",
+                "hi": "एफआईआई अपने इक्विटी लेनदेन में शुद्ध तटस्थ रहे।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "FIIs withdrew ₹852 crore from the market.",
+                "hi": "एफआईआई ने बाजार से निकाले ₹852 करोड़"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "FIIs bought equities worth ₹604.06 crore.",
+                "hi": "एफआईआई ने ₹604.06 करोड़ की इक्विटी खरीदी।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The text explicitly mentions, \"Foreign Institutional Investors (FIIs) bought equities worth ₹604.06 crore on December 1, according to exchange data\".\nSource: https://www.thehindu.com/business/markets/stock-markets-fall-for-second-day-sensex-dives-852-points-amid-rising-oil-prices-rbi-rate-hike-fears/article71769065.ece",
+            "hi": "पाठ में स्पष्ट रूप से उल्लेख किया गया है, \"एक्सचेंज डेटा के अनुसार, विदेशी संस्थागत निवेशकों (एफआईआई) ने 1 दिसंबर को ₹604.06 करोड़ की इक्विटी खरीदी\"।\nस्रोत: https://www.thehindu.com/business/markets/stock-markets-fall-for-second-day-sensex-dives-852-points-amid-rising-oil-prices-rbi-rate-hike-fears/article71769065.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/markets/stock-markets-fall-for-second-day-sensex-dives-852-points-amid-rising-oil-prices-rbi-rate-hike-fears/article71769065.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-21"
+        },
+        {
+          "prompt": {
+            "en": "What is the individual financial commitment from Accenture and Jio for their 50:50 AI joint venture?",
+            "hi": "एक्सेंचर और जियो की 50:50 एआई संयुक्त उद्यम के लिए व्यक्तिगत वित्तीय प्रतिबद्धता क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "$240 million each.",
+                "hi": "प्रत्येक $240 मिलियन."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "$120 million each.",
+                "hi": "प्रत्येक $120 मिलियन."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "$480 million each.",
+                "hi": "प्रत्येक $480 मिलियन।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "$500 million each.",
+                "hi": "प्रत्येक $500 मिलियन।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt specifies, \"with each partner committing $240 million\".\nSource: https://www.thehindu.com/business/Industry/accenture-jio-to-invest-480-million-in-5050-ai-joint-venture/article71768926.ece",
+            "hi": "अंश निर्दिष्ट करता है, \"प्रत्येक भागीदार $240 मिलियन का वचन देता है\"।\nस्रोत: https://www.thehindu.com/business/Industry/accenture-jio-to-invest-480-million-in-5050-ai-joint-venture/article71768926.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/accenture-jio-to-invest-480-million-in-5050-ai-joint-venture/article71768926.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-22"
+        },
+        {
+          "prompt": {
+            "en": "What is the value of the municipal bond for which the Bengaluru North civic body has received SEBI approval?",
+            "hi": "नगरपालिका बांड का मूल्य क्या है जिसके लिए बेंगलुरु उत्तरी नागरिक निकाय को सेबी की मंजूरी मिल गई है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "₹26 crore.",
+                "hi": "₹26 करोड़।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "₹50 crore.",
+                "hi": "₹50 करोड़।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "₹100 crore.",
+                "hi": "₹100 करोड़."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "₹200 crore.",
+                "hi": "₹200 करोड़।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title clearly states, \"Bengaluru North civic body gets SEBI nod for ₹200-crore municipal bond\".\nSource: https://www.thehindu.com/news/cities/bangalore/bengaluru-north-civic-body-gets-sebi-nod-for-200-crore-municipal-bond/article71770089.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, \"बेंगलुरु उत्तरी नागरिक निकाय को ₹200 करोड़ के नगरपालिका बांड के लिए सेबी की मंजूरी मिली\"।\nस्रोत: https://www.thehindu.com/news/cities/bangalore/bengaluru-north-civic-body-gets-sebi-nod-for-200-crore-municipal-bond/article71770089.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/news/cities/bangalore/bengaluru-north-civic-body-gets-sebi-nod-for-200-crore-municipal-bond/article71770089.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-23"
+        },
+        {
+          "prompt": {
+            "en": "What significant product launch has Honda recently made in India?",
+            "hi": "होंडा ने हाल ही में भारत में कौन सा महत्वपूर्ण उत्पाद लॉन्च किया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Its first India-made compact sedan.",
+                "hi": "यह पहली भारत निर्मित कॉम्पैक्ट सेडान है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Its first India-made hybrid truck.",
+                "hi": "यह पहला भारत निर्मित हाइब्रिड ट्रक है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Its first India-made luxury hatchback.",
+                "hi": "यह पहली भारत निर्मित लक्जरी हैचबैक है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Its first India-made electric SUV.",
+                "hi": "यह पहली भारत निर्मित इलेक्ट्रिक एसयूवी है।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title states, \"Honda launches first India-made electric SUV\".\nSource: https://www.thehindu.com/business/Industry/honda-launches-first-india-made-electric-suv-says-a-variety-of-powertrains-on-anvil/article71769519.ece",
+            "hi": "शीर्षक में कहा गया है, \"होंडा ने पहली भारत निर्मित इलेक्ट्रिक एसयूवी लॉन्च की\"।\nस्रोत: https://www.thehindu.com/business/Industry/honda-launches-first-india-made-electric-suv-says-a-variety-of-powertrains-on-anvil/article71769519.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/honda-launches-first-india-made-electric-suv-says-a-variety-of-powertrains-on-anvil/article71769519.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-24"
+        },
+        {
+          "prompt": {
+            "en": "What is one of the key demands of the paper industry to address the pressure on its margins?",
+            "hi": "अपने मार्जिन पर दबाव को दूर करने के लिए कागज उद्योग की प्रमुख मांगों में से एक क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A reduction in export duties.",
+                "hi": "निर्यात शुल्क में कमी."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A 5% GST rate.",
+                "hi": "5% जीएसटी दर।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Government subsidies for paper production.",
+                "hi": "कागज उत्पादन के लिए सरकारी सब्सिडी।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Lower duties on finished paper.",
+                "hi": "तैयार कागज पर कम शुल्क।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title mentions, \"Paper industry seeks 5% GST, higher import duty as margins come under pressure\".\nSource: https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece",
+            "hi": "शीर्षक में उल्लेख है, \"कागज उद्योग 5% जीएसटी, उच्च आयात शुल्क चाहता है क्योंकि मार्जिन दबाव में है\"।\nस्रोत: https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-25"
+        },
+        {
+          "prompt": {
+            "en": "What is the total investment planned by Accenture and Jio for their AI joint venture?",
+            "hi": "एक्सेंचर और जियो ने अपने एआई संयुक्त उद्यम के लिए कुल कितने निवेश की योजना बनाई है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "$480 million.",
+                "hi": "$480 मिलियन."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "$240 million.",
+                "hi": "$240 मिलियन."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "$960 million.",
+                "hi": "$960 मिलियन."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "$1 billion.",
+                "hi": "$1 बिलियन."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title states, \"Accenture, Jio to invest $480 million in 50:50 AI joint venture\".\nSource: https://www.thehindu.com/business/Industry/accenture-jio-to-invest-480-million-in-5050-ai-joint-venture/article71768926.ece",
+            "hi": "शीर्षक में कहा गया है, \"एक्सेंचर, जियो 50:50 एआई संयुक्त उद्यम में 480 मिलियन डॉलर का निवेश करेंगे।\"\nस्रोत: https://www.thehindu.com/business/Industry/accenture-jio-to-invest-480-million-in-5050-ai-joint-venture/article71768926.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/accenture-jio-to-invest-480-million-in-5050-ai-joint-venture/article71768926.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-26"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 2,
+      "release_at": "2026-12-03T13:00:00+05:30"
     }
   ],
   "sources": [
@@ -504,9 +1382,34 @@
       "published": "2026-12-02T19:24:18+05:30"
     },
     {
+      "title": "Paper industry seeks 5% GST, higher import duty as margins come under pressure",
+      "url": "https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece",
+      "published": "2026-12-02T18:58:59+05:30"
+    },
+    {
+      "title": "Stock markets fall for second day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears",
+      "url": "https://www.thehindu.com/business/markets/stock-markets-fall-for-second-day-sensex-dives-852-points-amid-rising-oil-prices-rbi-rate-hike-fears/article71769065.ece",
+      "published": "2026-12-02T17:50:59+05:30"
+    },
+    {
+      "title": "Accenture, Jio to invest $480 million in 50:50 AI joint venture",
+      "url": "https://www.thehindu.com/business/Industry/accenture-jio-to-invest-480-million-in-5050-ai-joint-venture/article71768926.ece",
+      "published": "2026-12-02T17:26:56+05:30"
+    },
+    {
+      "title": "L&T bags contract for construction of Terminal-2 Phase-II of Bengaluru airport",
+      "url": "https://www.thehindu.com/news/cities/bangalore/lt-bagscontractfor-construction-of-terminal-2phase-iiof-bengaluru-airport/article71768404.ece",
+      "published": "2026-12-02T16:16:08+05:30"
+    },
+    {
       "title": "India wants a bigger parliament – but who wins, who loses?",
       "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-02T01:15:13+00:00"
+    },
+    {
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T09:37:40+00:00"
     },
     {
       "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
@@ -517,6 +1420,21 @@
       "title": "Chinese cuisine gains Unesco cultural heritage status",
       "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-02T08:23:26+00:00"
+    },
+    {
+      "title": "Maharashtra trying to divert Krishna waters to Latur, says Savadi",
+      "url": "https://www.thehindu.com/news/national/karnataka/maharashtra-trying-to-divert-krishna-waters-to-latur-says-savadi/article71770090.ece",
+      "published": "2026-12-02T21:07:13+05:30"
+    },
+    {
+      "title": "Bengaluru North civic body gets SEBI nod for ₹200-crore municipal bond",
+      "url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-north-civic-body-gets-sebi-nod-for-200-crore-municipal-bond/article71770089.ece",
+      "published": "2026-12-02T21:04:06+05:30"
+    },
+    {
+      "title": "Honda launches first India-made electric SUV, says a variety of powertrains on anvil",
+      "url": "https://www.thehindu.com/business/Industry/honda-launches-first-india-made-electric-suv-says-a-variety-of-powertrains-on-anvil/article71769519.ece",
+      "published": "2026-12-02T20:42:31+05:30"
     }
   ]
 }
