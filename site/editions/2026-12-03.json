@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-03",
-  "generated_at": "2026-12-02T15:45:00.098773+00:00",
+  "generated_at": "2026-12-02T17:45:39.443787+00:00",
   "status": "ready",
   "sets": [
     {
@@ -568,6 +568,159 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-03-33"
+        },
+        {
+          "prompt": {
+            "en": "What was the Uttar Pradesh Public Service Commission's (UPPSC) stance regarding the postponement of its December 6 preliminary exam?",
+            "hi": "उत्तर प्रदेश लोक सेवा आयोग (यूपीपीएससी) का 6 दिसंबर की प्रारंभिक परीक्षा स्थगित करने के संबंध में क्या रुख था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The UPPSC ruled out postponement, stating no competent court had stayed it.",
+                "hi": "यूपीपीएससी ने स्थगन से इनकार करते हुए कहा कि किसी भी सक्षम अदालत ने इस पर रोक नहीं लगाई है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The UPPSC decided to postpone the exam only if a court order was issued.",
+                "hi": "कोर्ट का आदेश जारी होने पर ही यूपीपीएससी ने परीक्षा स्थगित करने का फैसला किया।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The UPPSC announced a postponement due to ongoing protests.",
+                "hi": "चल रहे विरोध के कारण यूपीपीएससी ने स्थगन की घोषणा की।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The UPPSC was still deliberating on the request for postponement.",
+                "hi": "यूपीपीएससी अभी भी स्थगन के अनुरोध पर विचार-विमर्श कर रहा था।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt clearly states, 'The Uttar Pradesh Public Service Commission rules out postponement of December 6 preliminary exam, saying no competent court has stayed it'.\nSource: https://www.thehindu.com/news/national/uttar-pradesh/aspirants-continue-sit-in-protest-outside-uppsc-office-over-their-demands/article71770066.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है, 'उत्तर प्रदेश लोक सेवा आयोग ने 6 दिसंबर की प्रारंभिक परीक्षा को स्थगित करने से इनकार करते हुए कहा कि किसी भी सक्षम अदालत ने इस पर रोक नहीं लगाई है।'\nस्रोत: https://www.thehindu.com/news/national/uttar-pradesh/aspirants-continue-sit-in-protest-outside-uppsc-office-over-their-demands/article71770066.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/uttar-pradesh/aspirants-continue-sit-in-protest-outside-uppsc-office-over-their-demands/article71770066.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-34"
+        },
+        {
+          "prompt": {
+            "en": "What was the hope expressed by the Jammu & Kashmir CM regarding the Delimitation Bill?",
+            "hi": "परिसीमन विधेयक को लेकर जम्मू-कश्मीर के सीएम ने क्या जताई उम्मीद?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "That the Bill would fail to pass in the Rajya Sabha.",
+                "hi": "कि ये बिल राज्यसभा में पास नहीं हो पाएगा."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "That the Bill would be sent to a select committee for further review.",
+                "hi": "कि विधेयक को आगे की समीक्षा के लिए एक चयन समिति को भेजा जाएगा।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "That the Bill would be passed unanimously in both Houses of Parliament.",
+                "hi": "कि यह विधेयक संसद के दोनों सदनों में सर्वसम्मति से पारित हो जाएगा।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "That the Bill would be withdrawn by the government.",
+                "hi": "कि सरकार इस बिल को वापस ले लेगी."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt explicitly states, 'The Jammu & Kashmir CM hoped the Bill would fail to pass in the Rajya Sabha'.\nSource: https://www.thehindu.com/news/national/jammu-and-kashmir/omar-mehbooba-raise-concerns-over-delimitation-bill-say-jk-became-first-victim/article71770180.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है, 'जम्मू-कश्मीर के मुख्यमंत्री को उम्मीद थी कि विधेयक राज्यसभा में पारित होने में विफल रहेगा।'\nस्रोत: https://www.thehindu.com/news/national/jammu-and-kashmir/omar-mehbooba-raise-concerns-over-delimitation-bill-say-jk-became-first-victim/article71770180.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/jammu-and-kashmir/omar-mehbooba-raise-concerns-over-delimitation-bill-say-jk-became-first-victim/article71770180.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-35"
+        },
+        {
+          "prompt": {
+            "en": "What specific actions were taken by the RJD and Azad Samaj Party leader Chandrashekhar Azad concerning the Constitution (132nd Amendment) Bill, 2026?",
+            "hi": "संविधान (132वां संशोधन) विधेयक, 2026 के संबंध में राजद और आज़ाद समाज पार्टी के नेता चन्द्रशेखर आज़ाद द्वारा क्या विशिष्ट कार्रवाई की गई?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Both parties issued a joint statement supporting the Bill's passage.",
+                "hi": "दोनों दलों ने विधेयक के पारित होने का समर्थन करते हुए एक संयुक्त बयान जारी किया।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "RJD confirmed its MPs voted for the Bill, and Chandrashekhar Azad praised the Bill.",
+                "hi": "राजद ने पुष्टि की कि उसके सांसदों ने विधेयक के पक्ष में मतदान किया और चन्द्रशेखर आज़ाद ने विधेयक की प्रशंसा की।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "RJD denied its MPs voted for the Bill, and Chandrashekhar Azad sought an inquiry into his unrecorded vote against it.",
+                "hi": "राजद ने अपने सांसदों को विधेयक के पक्ष में वोट देने से इनकार कर दिया और चन्द्रशेखर आजाद ने इसके खिलाफ अपने गैर-रिकॉर्ड किए गए वोट की जांच की मांग की।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Both parties announced disciplinary action against members who voted for the Bill.",
+                "hi": "दोनों दलों ने विधेयक के पक्ष में मतदान करने वाले सदस्यों के खिलाफ अनुशासनात्मक कार्रवाई की घोषणा की।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt details that 'RJD continues to deny that three of its four MPs voted in favour of the Constitution (132nd Amendment) Bill, 2026' and 'Azad Samaj Party leader Chandrashekhar Azad has written to Speaker Om Birla seeking an inquiry into why his vote against the Bill had not been recorded'.\nSource: https://www.thehindu.com/news/national/sp-trinamool-aap-to-act-against-members-for-cross-voting-and-absence/article71770237.ece",
+            "hi": "अंश में बताया गया है कि 'राजद इस बात से इनकार करता रहा है कि उसके चार में से तीन सांसदों ने संविधान (132वां संशोधन) विधेयक, 2026 के पक्ष में मतदान किया' और 'आजाद समाज पार्टी के नेता चंद्रशेखर आजाद ने स्पीकर ओम बिरला को पत्र लिखकर इस बात की जांच करने की मांग की है कि विधेयक के खिलाफ उनका वोट क्यों दर्ज नहीं किया गया।'\nस्रोत: https://www.thehindu.com/news/national/sp-trinamool-aap-to-act-against-members-for-cross-voting-and-absence/article71770237.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/sp-trinamool-aap-to-act-against-members-for-cross-voting-and-absence/article71770237.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-36"
         }
       ],
       "quarantined": [],
@@ -871,7 +1024,7 @@
               "label": "D",
               "text": {
                 "en": "Eligibility for a ₹26 crore grant from the Union government under the AMRUT 2.0 scheme.",
-                "hi": "अमृत ​​2.0 योजना के तहत केंद्र सरकार से ₹26 करोड़ अनुदान के लिए पात्रता।"
+                "hi": "अमृत 2.0 योजना के तहत केंद्र सरकार से ₹26 करोड़ अनुदान के लिए पात्रता।"
               }
             }
           ],
@@ -1345,6 +1498,210 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-03-26"
+        },
+        {
+          "prompt": {
+            "en": "Under the National Critical Mineral Mission, in which four states are critical mineral processing parks proposed to be established?",
+            "hi": "राष्ट्रीय क्रिटिकल मिनरल मिशन के अंतर्गत किन चार राज्यों में क्रिटिकल मिनरल प्रोसेसिंग पार्क स्थापित किये जाने का प्रस्ताव है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Karnataka, Tamil Nadu, Rajasthan, and West Bengal",
+                "hi": "कर्नाटक, तमिलनाडु, राजस्थान और पश्चिम बंगाल"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Uttar Pradesh, Madhya Pradesh, Punjab, and Kerala",
+                "hi": "उत्तर प्रदेश, मध्य प्रदेश, पंजाब और केरल"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Andhra Pradesh, Gujarat, Odisha, and Maharashtra",
+                "hi": "आंध्र प्रदेश, गुजरात, ओडिशा और महाराष्ट्र"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Bihar, Jharkhand, Chhattisgarh, and Telangana",
+                "hi": "बिहार, झारखंड, छत्तीसगढ़ और तेलंगाना"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt clearly states, 'The National Critical Mineral Mission proposes to establish four critical mineral processing parks, each in Andhra Pradesh, Gujarat, Odisha and Maharashtra'.\nSource: https://www.thehindu.com/business/Industry/500-crore-critical-mineral-parks-andhra-pradesh-land-acquisition-nears-completion-odisha-next/article71770302.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है, 'नेशनल क्रिटिकल मिनरल मिशन ने आंध्र प्रदेश, गुजरात, ओडिशा और महाराष्ट्र में चार महत्वपूर्ण खनिज प्रसंस्करण पार्क स्थापित करने का प्रस्ताव रखा है।'\nस्रोत: https://www.thehindu.com/business/Industry/500-crore-critical-mineral-parks-andhra-pradesh-land-acquisition-nears-completion-odisha-next/article71770302.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/500-crore-critical-mineral-parks-andhra-pradesh-land-acquisition-nears-completion-odisha-next/article71770302.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-37"
+        },
+        {
+          "prompt": {
+            "en": "What are the key focus areas for growth identified by Axis Bank's New Economy Group in targeting deep-tech startups?",
+            "hi": "डीप-टेक स्टार्टअप्स को लक्षित करने में एक्सिस बैंक के न्यू इकोनॉमी ग्रुप द्वारा पहचाने गए विकास के प्रमुख फोकस क्षेत्र क्या हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "E-commerce, food delivery, logistics, and traditional retail.",
+                "hi": "ई-कॉमर्स, खाद्य वितरण, लॉजिस्टिक्स और पारंपरिक खुदरा।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Artificial intelligence, space-tech, defence-tech, semiconductors, climate-tech, and advanced manufacturing.",
+                "hi": "कृत्रिम बुद्धिमत्ता, अंतरिक्ष-तकनीक, रक्षा-तकनीक, अर्धचालक, जलवायु-तकनीक और उन्नत विनिर्माण।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Fintech, ed-tech, health-tech, and media & entertainment.",
+                "hi": "फिनटेक, एड-टेक, हेल्थ-टेक और मीडिया एवं मनोरंजन।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Biotechnology, pharmaceuticals, automotive, and real estate.",
+                "hi": "जैव प्रौद्योगिकी, फार्मास्यूटिकल्स, ऑटोमोटिव, और रियल एस्टेट।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt explicitly lists 'Artificial intelligence, space-tech, defence-tech, semiconductors, climate-tech, and advanced manufacturing' as the key focus areas.\nSource: https://www.thehindu.com/business/Industry/axis-bank-targets-1200-deep-tech-startups-in-three-years/article71770229.ece",
+            "hi": "अंश में स्पष्ट रूप से 'कृत्रिम बुद्धिमत्ता, अंतरिक्ष-तकनीक, रक्षा-तकनीक, अर्धचालक, जलवायु-तकनीक और उन्नत विनिर्माण' को प्रमुख फोकस क्षेत्रों के रूप में सूचीबद्ध किया गया है।\nस्रोत: https://www.thehindu.com/business/Industry/axis-bank-targets-1200-deep-tech-startups-in-three-years/article71770229.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/axis-bank-targets-1200-deep-tech-startups-in-three-years/article71770229.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-38"
+        },
+        {
+          "prompt": {
+            "en": "What was India's coal production in November, and by what percentage did it rise?",
+            "hi": "नवंबर में भारत का कोयला उत्पादन कितना था और इसमें कितने प्रतिशत की वृद्धि हुई?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "85.2 MT, rising by 3.5%",
+                "hi": "85.2 मीट्रिक टन, 3.5% की वृद्धि"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "78.9 MT, rising by 2.8%",
+                "hi": "2.8% की वृद्धि के साथ 78.9 मीट्रिक टन"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "102.1 MT, rising by 5.1%",
+                "hi": "102.1 मीट्रिक टन, 5.1% की वृद्धि"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "96.6 MT, rising by 4.2%",
+                "hi": "96.6 मीट्रिक टन, 4.2% की वृद्धि"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The headline states, 'India’s coal production rises 4.2% to 96.6 MT in November', providing both the production figure and the percentage increase.\nSource: https://www.thehindu.com/business/Economy/indias-coal-production-rises-42-to-966-mt-in-november-offtake-jumps-93/article71769853.ece",
+            "hi": "शीर्षक में कहा गया है, 'नवंबर में भारत का कोयला उत्पादन 4.2% बढ़कर 96.6 मीट्रिक टन हो गया', जो उत्पादन के आंकड़े और प्रतिशत वृद्धि दोनों प्रदान करता है।\nस्रोत: https://www.thehindu.com/business/Economy/indias-coal-production-rises-42-to-966-mt-in-november-offtake-jumps-93/article71769853.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Economy/indias-coal-production-rises-42-to-966-mt-in-november-offtake-jumps-93/article71769853.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-39"
+        },
+        {
+          "prompt": {
+            "en": "By what percentages did coal dispatches to the power sector and the non-regulated sector increase?",
+            "hi": "विद्युत क्षेत्र और गैर-विनियमित क्षेत्र को कोयला प्रेषण में कितने प्रतिशत की वृद्धि हुई?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Power sector 7.2%, non-regulated sector 6.5%",
+                "hi": "बिजली क्षेत्र 7.2%, गैर-विनियमित क्षेत्र 6.5%"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Power sector 10.1%, non-regulated sector 9.3%",
+                "hi": "विद्युत क्षेत्र 10.1%, गैर-विनियमित क्षेत्र 9.3%"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Power sector 9.5%, non-regulated sector 8.9%",
+                "hi": "बिजली क्षेत्र 9.5%, गैर-विनियमित क्षेत्र 8.9%"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Power sector 8.0%, non-regulated sector 7.5%",
+                "hi": "विद्युत क्षेत्र 8.0%, गैर-विनियमित क्षेत्र 7.5%"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt clearly states, 'Dispatches to the power sector increased about 9.5% and non-regulated sector 8.9%'.\nSource: https://www.thehindu.com/business/Economy/indias-coal-production-rises-42-to-966-mt-in-november-offtake-jumps-93/article71769853.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है, 'बिजली क्षेत्र में प्रेषण लगभग 9.5% और गैर-विनियमित क्षेत्र में 8.9% बढ़ गया।'\nस्रोत: https://www.thehindu.com/business/Economy/indias-coal-production-rises-42-to-966-mt-in-november-offtake-jumps-93/article71769853.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Economy/indias-coal-production-rises-42-to-966-mt-in-november-offtake-jumps-93/article71769853.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-03-40"
         }
       ],
       "quarantined": [],
@@ -1435,6 +1792,36 @@
       "title": "Honda launches first India-made electric SUV, says a variety of powertrains on anvil",
       "url": "https://www.thehindu.com/business/Industry/honda-launches-first-india-made-electric-suv-says-a-variety-of-powertrains-on-anvil/article71769519.ece",
       "published": "2026-12-02T20:42:31+05:30"
+    },
+    {
+      "title": "Aspirants continue sit-in protest outside UPPSC office over their demands",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/aspirants-continue-sit-in-protest-outside-uppsc-office-over-their-demands/article71770066.ece",
+      "published": "2026-12-02T23:07:37+05:30"
+    },
+    {
+      "title": "Omar, Mehbooba raise concerns over Delimitation Bill, say J&K became ‘first victim’",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/omar-mehbooba-raise-concerns-over-delimitation-bill-say-jk-became-first-victim/article71770180.ece",
+      "published": "2026-12-02T23:07:14+05:30"
+    },
+    {
+      "title": "SP, Trinamool, AAP to act against members for cross-voting and absence",
+      "url": "https://www.thehindu.com/news/national/sp-trinamool-aap-to-act-against-members-for-cross-voting-and-absence/article71770237.ece",
+      "published": "2026-12-02T23:06:49+05:30"
+    },
+    {
+      "title": "₹500-crore critical mineral parks: Andhra Pradesh land acquisition nears completion, Odisha next",
+      "url": "https://www.thehindu.com/business/Industry/500-crore-critical-mineral-parks-andhra-pradesh-land-acquisition-nears-completion-odisha-next/article71770302.ece",
+      "published": "2026-12-02T22:55:22+05:30"
+    },
+    {
+      "title": "Axis Bank targets 1,200 deep-tech startups in three years",
+      "url": "https://www.thehindu.com/business/Industry/axis-bank-targets-1200-deep-tech-startups-in-three-years/article71770229.ece",
+      "published": "2026-12-02T22:42:45+05:30"
+    },
+    {
+      "title": "India’s coal production rises 4.2% to 96.6 MT in November; offtake jumps 9.3%",
+      "url": "https://www.thehindu.com/business/Economy/indias-coal-production-rises-42-to-966-mt-in-november-offtake-jumps-93/article71769853.ece",
+      "published": "2026-12-02T22:16:04+05:30"
     }
   ]
 }
