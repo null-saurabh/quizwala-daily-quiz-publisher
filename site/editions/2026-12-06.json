@@ -1,0 +1,2501 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-05T20:54:52.160972+00:00",
+  "status": "ready",
+  "sets": [
+    {
+      "title": "National Affairs, Policy & Governance",
+      "source_filename": "daily-2026-12-06.json",
+      "questions": [
+        {
+          "prompt": {
+            "en": "In West Bengal, which administrative body was responsible for rescuing individuals from bonded labour-like conditions?",
+            "hi": "पश्चिम बंगाल में, बंधुआ मजदूर जैसी स्थितियों से व्यक्तियों को बचाने के लिए कौन सा प्रशासनिक निकाय जिम्मेदार था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "District Administration",
+                "hi": "जिला प्रशासन"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "State Police Department",
+                "hi": "राज्य पुलिस विभाग"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "National Human Rights Commission",
+                "hi": "राष्ट्रीय मानवाधिकार आयोग"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Labour Welfare Board",
+                "hi": "श्रमिक कल्याण बोर्ड"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states, 'These rescues were carried out by the district administration from brick kilns, fish net making units, makhana plantations and cold storage and other industrial units of the State across several districts of West Bengal,' clearly indicating the district administration as the responsible body.\nSource: https://www.thehindu.com/news/national/west-bengal/64-rescued-from-bonded-labour-like-condition-in-bengal-over-past-six-months/article71781476.ece",
+            "hi": "अंश में कहा गया है, 'ये बचाव जिला प्रशासन द्वारा पश्चिम बंगाल के कई जिलों में ईंट भट्टों, मछली जाल बनाने वाली इकाइयों, मखाना बागानों और कोल्ड स्टोरेज और राज्य की अन्य औद्योगिक इकाइयों से किए गए थे,' यह स्पष्ट रूप से जिला प्रशासन को जिम्मेदार निकाय के रूप में इंगित करता है।\nस्रोत: https://www.thehindu.com/news/national/west-bengal/64-rescued-from-bonded-labour-like-condition-in-bengal-over-past-six-months/article71781476.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/west-bengal/64-rescued-from-bonded-labour-like-condition-in-bengal-over-past-six-months/article71781476.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-1"
+        },
+        {
+          "prompt": {
+            "en": "What specific alternative are activists urging the Chief Minister to consider for use in temples?",
+            "hi": "कार्यकर्ता मुख्यमंत्री से मंदिरों में उपयोग के लिए किस विशिष्ट विकल्प पर विचार करने का आग्रह कर रहे हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Robotic temple guards",
+                "hi": "रोबोटिक मंदिर रक्षक"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Digital prayer systems",
+                "hi": "डिजिटल प्रार्थना प्रणाली"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Mechanical elephants",
+                "hi": "यांत्रिक हाथी"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Automated ceremonial vehicles",
+                "hi": "स्वचालित औपचारिक वाहन"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title of the article clearly states, 'Activists urge CM to opt for mechanical elephants in temples,' indicating that mechanical elephants are the specific alternative being advocated.\nSource: https://www.thehindu.com/news/cities/chennai/activists-urge-cm-to-opt-for-mechanical-elephants-in-temples/article71781650.ece",
+            "hi": "लेख का शीर्षक स्पष्ट रूप से बताता है, 'कार्यकर्ता सीएम से मंदिरों में यांत्रिक हाथियों को चुनने का आग्रह करते हैं,' यह दर्शाता है कि यांत्रिक हाथी ही वह विशिष्ट विकल्प है जिसकी वकालत की जा रही है।\nस्रोत: https://www.thehindu.com/news/cities/chennai/activists-urge-cm-to-opt-for-mechanical-elephants-in-temples/article71781650.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/cities/chennai/activists-urge-cm-to-opt-for-mechanical-elephants-in-temples/article71781650.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-2"
+        },
+        {
+          "prompt": {
+            "en": "What is the primary reason two IAS officers have approached the Madras High Court?",
+            "hi": "दो आईएएस अधिकारियों द्वारा मद्रास उच्च न्यायालय का दरवाजा खटखटाने का प्राथमिक कारण क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To seek documents related to a tender irregularities case",
+                "hi": "निविदा अनियमितता मामले से संबंधित दस्तावेज मांगने के लिए"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To challenge their suspension orders",
+                "hi": "उनके निलंबन आदेशों को चुनौती देने के लिए"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To file a defamation suit against DVAC",
+                "hi": "डीवीएसी के खिलाफ मानहानि का मुकदमा दायर करने के लिए"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To request a transfer to a different department",
+                "hi": "किसी भिन्न विभाग में स्थानांतरण का अनुरोध करने के लिए"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title explicitly states, 'Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporation tender irregularities case,' indicating their primary objective is to obtain documents.\nSource: https://www.thehindu.com/news/national/tamil-nadu/two-ias-officers-move-madras-high-court-seeking-documents-in-9825-crore-corporation-tender-irregularities-case/article71780852.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'दो आईएएस अधिकारियों ने ₹98.25 करोड़ के निगम निविदा अनियमितता मामले में दस्तावेजों की मांग करते हुए मद्रास उच्च न्यायालय का रुख किया,' यह दर्शाता है कि उनका प्राथमिक उद्देश्य दस्तावेज प्राप्त करना है।\nस्रोत: https://www.thehindu.com/news/national/tamil-nadu/two-ias-officers-move-madras-high-court-seeking-documents-in-9825-crore-corporation-tender-irregularities-case/article71780852.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/two-ias-officers-move-madras-high-court-seeking-documents-in-9825-crore-corporation-tender-irregularities-case/article71780852.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-3"
+        },
+        {
+          "prompt": {
+            "en": "What was the subject of Anbumani's objection regarding the Congress party's remarks?",
+            "hi": "कांग्रेस पार्टी की टिप्पणी को लेकर अंबुमणि की आपत्ति का विषय क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Congress's stance on economic policy",
+                "hi": "आर्थिक नीति पर कांग्रेस का रुख"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Congress's criticism of the Union Budget",
+                "hi": "केंद्रीय बजट पर कांग्रेस की आलोचना"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Congress’ remarks against MPs who backed delimitation Bills",
+                "hi": "परिसीमन विधेयकों का समर्थन करने वाले सांसदों के खिलाफ कांग्रेस की टिप्पणी"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Congress's comments on state elections",
+                "hi": "राज्य चुनावों पर कांग्रेस की टिप्पणियाँ"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title explicitly states, 'Anbumani objects to Congress’ remarks against MPs who backed delimitation Bills,' directly identifying the subject of his objection.\nSource: https://www.thehindu.com/news/national/tamil-nadu/anbumani-objects-to-congress-remarks-against-mps-who-backed-delimitation-bills/article71781670.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'अंबुमणि ने परिसीमन विधेयकों का समर्थन करने वाले सांसदों के खिलाफ कांग्रेस की टिप्पणियों पर आपत्ति जताई है,' सीधे तौर पर उनकी आपत्ति के विषय की पहचान की गई है।\nस्रोत: https://www.thehindu.com/news/national/tamil-nadu/anbumani-objects-to-congress-remarks-against-mps-who-backed-delimitation-bills/article71781670.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-objects-to-congress-remarks-against-mps-who-backed-delimitation-bills/article71781670.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-4"
+        },
+        {
+          "prompt": {
+            "en": "Which demographic group is the primary beneficiary of the projects recently launched by the Chennai Mayor?",
+            "hi": "हाल ही में चेन्नई मेयर द्वारा शुरू की गई परियोजनाओं का प्राथमिक लाभार्थी कौन सा जनसांख्यिकीय समूह है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Senior citizens",
+                "hi": "वरिष्ठ नागरिक"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Women entrepreneurs",
+                "hi": "महिला उद्यमी"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Children",
+                "hi": "बच्चे"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Youth employment",
+                "hi": "युवाओं को रोजगार"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title 'Chennai Mayor launches projects for children' directly indicates that children are the primary beneficiaries.\nSource: https://www.thehindu.com/news/national/tamil-nadu/chennai-mayor-launches-projects-for-children/article71781439.ece",
+            "hi": "शीर्षक 'चेन्नई मेयर ने बच्चों के लिए परियोजनाएं शुरू कीं' सीधे तौर पर इंगित करता है कि बच्चे प्राथमिक लाभार्थी हैं।\nस्रोत: https://www.thehindu.com/news/national/tamil-nadu/chennai-mayor-launches-projects-for-children/article71781439.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/chennai-mayor-launches-projects-for-children/article71781439.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-5"
+        },
+        {
+          "prompt": {
+            "en": "What initiative has the Chennai Corporation undertaken to promote environmental sustainability?",
+            "hi": "पर्यावरणीय स्थिरता को बढ़ावा देने के लिए चेन्नई कॉर्पोरेशन ने क्या पहल की है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Holding a door-to-door drive to promote waste segregation",
+                "hi": "अपशिष्ट पृथक्करण को बढ़ावा देने के लिए घर-घर जाकर अभियान चलाना"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Implementing a ban on single-use plastics",
+                "hi": "एकल-उपयोग प्लास्टिक पर प्रतिबंध लागू करना"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Launching a city-wide tree plantation campaign",
+                "hi": "शहरव्यापी वृक्षारोपण अभियान शुरू करना"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Introducing new public transportation options",
+                "hi": "नए सार्वजनिक परिवहन विकल्पों का परिचय"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title states, 'Chennai Corporation holds door-to-door drive to promote waste segregation,' which is the specific initiative mentioned.\nSource: https://www.thehindu.com/news/national/tamil-nadu/chennai-corporation-holds-door-to-door-drive-to-promote-waste-segregation/article71781679.ece",
+            "hi": "शीर्षक में कहा गया है, 'चेन्नई कॉर्पोरेशन अपशिष्ट पृथक्करण को बढ़ावा देने के लिए घर-घर जाकर अभियान चलाता है,' जो उल्लिखित विशिष्ट पहल है।\nस्रोत: https://www.thehindu.com/news/national/tamil-nadu/chennai-corporation-holds-door-to-door-drive-to-promote-waste-segregation/article71781679.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/chennai-corporation-holds-door-to-door-drive-to-promote-waste-segregation/article71781679.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-6"
+        },
+        {
+          "prompt": {
+            "en": "What is the significant impact of Delhi's air quality on the daily lives of its residents, even for those with financial means?",
+            "hi": "दिल्ली की वायु गुणवत्ता का यहां के निवासियों के दैनिक जीवन पर, यहां तक कि आर्थिक रूप से सक्षम लोगों के लिए भी, महत्वपूर्ण प्रभाव क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It has led to a boom in the tourism sector.",
+                "hi": "इससे पर्यटन क्षेत्र में तेजी आई है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It has necessitated a complete overhaul of the public transport system.",
+                "hi": "इसके लिए सार्वजनिक परिवहन प्रणाली में आमूलचूल बदलाव की आवश्यकता है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It has rewritten the terms of everyday life.",
+                "hi": "इसने रोजमर्रा की जिंदगी की शर्तों को फिर से लिखा है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It has resulted in a mass exodus of residents to other cities.",
+                "hi": "इसके परिणामस्वरूप बड़े पैमाने पर निवासियों का दूसरे शहरों की ओर पलायन हुआ है।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states, 'Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life,' directly answering the question.\nSource: BBC News · https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'यहां तक कि उन लोगों के लिए भी जो अपनी सुरक्षा के लिए पैसे से कुछ भी खरीद सकते हैं, दिल्ली की हवा ने रोजमर्रा की जिंदगी की शर्तों को फिर से लिख दिया है,' सीधे सवाल का जवाब देते हुए।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-7"
+        },
+        {
+          "prompt": {
+            "en": "What significant milestone has Starlink announced regarding its operations in India?",
+            "hi": "स्टारलिंक ने भारत में अपने परिचालन के संबंध में किस महत्वपूर्ण मील के पत्थर की घोषणा की है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It has secured all necessary financial investments.",
+                "hi": "इसने सभी आवश्यक वित्तीय निवेश सुरक्षित कर लिए हैं।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It has cleared security requirements for India launch.",
+                "hi": "इसने भारत में लॉन्च के लिए सुरक्षा आवश्यकताओं को मंजूरी दे दी है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It has established its first ground station.",
+                "hi": "इसने अपना पहला ग्राउंड स्टेशन स्थापित किया है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It has begun pre-orders for its services.",
+                "hi": "इसने अपनी सेवाओं के लिए प्री-ऑर्डर शुरू कर दिया है।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title explicitly states, 'Starlink says it has cleared security requirements for India launch,' indicating this as the significant milestone.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'स्टारलिंक का कहना है कि उसने भारत में लॉन्च के लिए सुरक्षा आवश्यकताओं को पूरा कर लिया है,' यह एक महत्वपूर्ण मील का पत्थर दर्शाता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-8"
+        },
+        {
+          "prompt": {
+            "en": "What are the two key pieces of information Starlink expects to announce after receiving final approvals and spectrum allocation for its India launch?",
+            "hi": "भारत में अपने लॉन्च के लिए अंतिम मंजूरी और स्पेक्ट्रम आवंटन प्राप्त होने के बाद स्टारलिंक किन दो प्रमुख सूचनाओं की घोषणा करने की उम्मीद करता है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Partnership details and service coverage",
+                "hi": "साझेदारी विवरण और सेवा कवरेज"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Technology specifications and employment opportunities",
+                "hi": "प्रौद्योगिकी विशिष्टताएँ और रोजगार के अवसर"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Pricing and a launch date",
+                "hi": "मूल्य निर्धारण और लॉन्च की तारीख"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Investment figures and regulatory compliance",
+                "hi": "निवेश के आँकड़े और विनियामक अनुपालन"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt clearly states, 'Starlink says pricing and a launch date will follow final approvals and spectrum allocation,' directly answering the question.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है, 'स्टारलिंक का कहना है कि मूल्य निर्धारण और लॉन्च की तारीख अंतिम अनुमोदन और स्पेक्ट्रम आवंटन के बाद होगी,' सीधे सवाल का जवाब देते हुए।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-9"
+        },
+        {
+          "prompt": {
+            "en": "What is the primary objective of the bills introduced by the Modi government that have been cleared by lawmakers?",
+            "hi": "मोदी सरकार द्वारा पेश किए गए बिलों का प्राथमिक उद्देश्य क्या है जिन्हें सांसदों ने मंजूरी दे दी है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To reduce the number of parliamentary constituencies",
+                "hi": "संसदीय निर्वाचन क्षेत्रों की संख्या कम करना"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To streamline parliamentary procedures",
+                "hi": "संसदीय प्रक्रियाओं को सुव्यवस्थित करना"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To introduce a new voting system",
+                "hi": "एक नई मतदान प्रणाली शुरू करना"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To dramatically expand parliament",
+                "hi": "संसद का नाटकीय रूप से विस्तार करना"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title clearly states, 'Modi's bills to dramatically expand parliament cleared by lawmakers,' indicating the primary objective.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'संसद में नाटकीय रूप से विस्तार करने वाले मोदी के विधेयकों को सांसदों ने मंजूरी दे दी,' जो प्राथमिक उद्देश्य को दर्शाता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-10"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 1,
+      "release_at": "2026-12-06T06:30:00+05:30"
+    },
+    {
+      "title": "Economy, Business & Finance",
+      "source_filename": "daily-2026-12-06.json",
+      "questions": [
+        {
+          "prompt": {
+            "en": "What was a key strategic shift in Warren Buffett's focus for Berkshire Hathaway, particularly concerning its financial strength?",
+            "hi": "बर्कशायर हैथवे के लिए वॉरेन बफेट के फोकस में एक महत्वपूर्ण रणनीतिक बदलाव क्या था, खासकर इसकी वित्तीय ताकत के संबंध में?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Investing heavily in technology startups",
+                "hi": "टेक्नोलॉजी स्टार्टअप्स में भारी निवेश"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Diversifying into real estate development",
+                "hi": "रियल एस्टेट विकास में विविधता लाना"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Focusing solely on manufacturing industries",
+                "hi": "केवल विनिर्माण उद्योगों पर ध्यान केंद्रित करना"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Building insurance operations that generated reliable floats",
+                "hi": "विश्वसनीय फ़्लोट्स उत्पन्न करने वाले बीमा परिचालन का निर्माण"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states, 'Buffett’s focus shifted to building insurance operations that generated reliable floats while maintaining the company’s financial strength,' directly answering the question.\nSource: https://www.thehindu.com/business/berkshire-hathaway-the-power-of-compounding/article71781923.ece",
+            "hi": "अंश में कहा गया है, 'बफेट का ध्यान बीमा संचालन के निर्माण पर केंद्रित हो गया, जिसने कंपनी की वित्तीय ताकत को बनाए रखते हुए विश्वसनीय फ़्लोट उत्पन्न किया,' सीधे सवाल का जवाब देते हुए।\nस्रोत: https://www.thehindu.com/business/berkshire-hathaway-the-power-of-compounding/article71781923.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/berkshire-hathaway-the-power-of-compounding/article71781923.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-11"
+        },
+        {
+          "prompt": {
+            "en": "What was the dual objective of Warren Buffett's strategy for Berkshire Hathaway's insurance operations?",
+            "hi": "बर्कशायर हैथवे के बीमा परिचालन के लिए वॉरेन बफेट की रणनीति का दोहरा उद्देश्य क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To reduce operational costs and expand market share",
+                "hi": "परिचालन लागत को कम करना और बाजार हिस्सेदारी का विस्तार करना"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To generate reliable floats and maintain the company’s financial strength",
+                "hi": "विश्वसनीय फ़्लोट्स उत्पन्न करना और कंपनी की वित्तीय ताकत बनाए रखना"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To acquire smaller insurance firms and diversify investment portfolios",
+                "hi": "छोटी बीमा कंपनियों का अधिग्रहण करना और निवेश पोर्टफोलियो में विविधता लाना"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To increase shareholder dividends and minimize regulatory oversight",
+                "hi": "शेयरधारक लाभांश बढ़ाने और नियामक निरीक्षण को कम करने के लिए"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt clearly states, 'Buffett’s focus shifted to building insurance operations that generated reliable floats while maintaining the company’s financial strength,' highlighting these two objectives.\nSource: https://www.thehindu.com/business/berkshire-hathaway-the-power-of-compounding/article71781923.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है, 'बफेट का ध्यान बीमा संचालन के निर्माण पर केंद्रित हो गया, जिसने कंपनी की वित्तीय ताकत को बनाए रखते हुए विश्वसनीय फ्लोट उत्पन्न किया,' इन दो उद्देश्यों पर प्रकाश डाला गया।\nस्रोत: https://www.thehindu.com/business/berkshire-hathaway-the-power-of-compounding/article71781923.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/berkshire-hathaway-the-power-of-compounding/article71781923.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-12"
+        },
+        {
+          "prompt": {
+            "en": "Which of the following is identified as a significant threat to India's transition to higher-value electronics manufacturing?",
+            "hi": "निम्नलिखित में से किसे भारत के उच्च-मूल्य वाले इलेक्ट्रॉनिक्स विनिर्माण में परिवर्तन के लिए एक महत्वपूर्ण खतरे के रूप में पहचाना जाता है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Import dependence",
+                "hi": "आयात निर्भरता"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Strong domestic consumer demand",
+                "hi": "मजबूत घरेलू उपभोक्ता मांग"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Excessive government subsidies",
+                "hi": "अत्यधिक सरकारी सब्सिडी"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Abundant skilled labor",
+                "hi": "प्रचुर मात्रा में कुशल श्रमिक"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt explicitly lists 'Import dependence, skills shortages, weak vendor networks and limited access to capital for MSMEs threaten the transition to higher-value manufacturing,' with import dependence being one of the threats.\nSource: https://www.thehindu.com/business/industry-flags-gaps-in-indias-electronics-manufacturing-push/article71780419.ece",
+            "hi": "अंश में स्पष्ट रूप से सूचीबद्ध किया गया है 'आयात निर्भरता, कौशल की कमी, कमजोर विक्रेता नेटवर्क और एमएसएमई के लिए पूंजी तक सीमित पहुंच उच्च मूल्य वाले विनिर्माण में संक्रमण को खतरे में डालती है,' आयात निर्भरता खतरों में से एक है।\nस्रोत: https://www.thehindu.com/business/industry-flags-gaps-in-indias-electronics-manufacturing-push/article71780419.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/industry-flags-gaps-in-indias-electronics-manufacturing-push/article71780419.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-13"
+        },
+        {
+          "prompt": {
+            "en": "According to industry experts, what are two critical challenges hindering India's electronics manufacturing push, particularly for Micro, Small, and Medium Enterprises (MSMEs)?",
+            "hi": "उद्योग विशेषज्ञों के अनुसार, विशेष रूप से सूक्ष्म, लघु और मध्यम उद्यमों (एमएसएमई) के लिए भारत के इलेक्ट्रॉनिक्स विनिर्माण को आगे बढ़ाने में बाधा डालने वाली दो महत्वपूर्ण चुनौतियाँ क्या हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Over-regulation and high export duties",
+                "hi": "अति-विनियमन और उच्च निर्यात शुल्क"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Skills shortages and limited access to capital for MSMEs",
+                "hi": "कौशल की कमी और एमएसएमई के लिए पूंजी तक सीमित पहुंच"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Lack of foreign investment and intellectual property theft",
+                "hi": "विदेशी निवेश की कमी और बौद्धिक संपदा की चोरी"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Strong domestic competition and inadequate infrastructure",
+                "hi": "मजबूत घरेलू प्रतिस्पर्धा और अपर्याप्त बुनियादी ढांचा"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states, 'Import dependence, skills shortages, weak vendor networks and limited access to capital for MSMEs threaten the transition to higher-value manufacturing,' directly identifying skills shortages and limited access to capital for MSMEs as critical challenges.\nSource: https://www.thehindu.com/business/industry-flags-gaps-in-indias-electronics-manufacturing-push/article71780419.ece",
+            "hi": "अंश में कहा गया है, 'आयात पर निर्भरता, कौशल की कमी, कमजोर विक्रेता नेटवर्क और एमएसएमई के लिए पूंजी तक सीमित पहुंच उच्च मूल्य वाले विनिर्माण में संक्रमण को खतरे में डालती है,' सीधे कौशल की कमी और एमएसएमई के लिए पूंजी तक सीमित पहुंच को महत्वपूर्ण चुनौतियों के रूप में पहचानती है।\nस्रोत: https://www.thehindu.com/business/industry-flags-gaps-in-indias-electronics-manufacturing-push/article71780419.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/industry-flags-gaps-in-indias-electronics-manufacturing-push/article71780419.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-14"
+        },
+        {
+          "prompt": {
+            "en": "What is the ultimate goal of India's electronics manufacturing push that is being threatened by various gaps?",
+            "hi": "भारत के इलेक्ट्रॉनिक्स विनिर्माण प्रयास का अंतिम लक्ष्य क्या है जिसे विभिन्न कमियों के कारण ख़तरा हो रहा है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Transition to higher-value manufacturing",
+                "hi": "उच्च मूल्य वाले विनिर्माण की ओर संक्रमण"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Becoming a global leader in low-cost electronics assembly",
+                "hi": "कम लागत वाली इलेक्ट्रॉनिक्स असेंबली में वैश्विक नेता बनना"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Achieving self-sufficiency in raw material production",
+                "hi": "कच्चे माल के उत्पादन में आत्मनिर्भरता प्राप्त करना"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Establishing a monopoly in the regional electronics market",
+                "hi": "क्षेत्रीय इलेक्ट्रॉनिक्स बाजार में एकाधिकार स्थापित करना"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt mentions that the listed issues 'threaten the transition to higher-value manufacturing,' indicating this as the ultimate goal.\nSource: https://www.thehindu.com/business/industry-flags-gaps-in-indias-electronics-manufacturing-push/article71780419.ece",
+            "hi": "अंश में उल्लेख किया गया है कि सूचीबद्ध मुद्दे 'उच्च-मूल्य विनिर्माण में संक्रमण को खतरे में डालते हैं', जो इसे अंतिम लक्ष्य के रूप में दर्शाता है।\nस्रोत: https://www.thehindu.com/business/industry-flags-gaps-in-indias-electronics-manufacturing-push/article71780419.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/industry-flags-gaps-in-indias-electronics-manufacturing-push/article71780419.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-15"
+        },
+        {
+          "prompt": {
+            "en": "Which regulatory body imposed a ₹3 crore penalty on Cholamandalam MS General Insurance?",
+            "hi": "किस नियामक संस्था ने चोलामंडलम एमएस जनरल इंश्योरेंस पर ₹3 करोड़ का जुर्माना लगाया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Reserve Bank of India (RBI)",
+                "hi": "भारतीय रिजर्व बैंक (आरबीआई)"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Securities and Exchange Board of India (SEBI)",
+                "hi": "भारतीय प्रतिभूति एवं विनिमय बोर्ड (सेबी)"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Insurance Regulatory and Development Authority of India (IRDAI)",
+                "hi": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI)"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Competition Commission of India (CCI)",
+                "hi": "भारतीय प्रतिस्पर्धा आयोग (सीसीआई)"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title explicitly states, 'IRDAI imposes ₹3 crore penalty on Cholamandalam MS General Insurance,' identifying IRDAI as the regulatory body.\nSource: https://www.thehindu.com/business/irdai-imposes-3-crore-penalty-on-cholamandalam-ms-general-insurance/article71781738.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'आईआरडीएआई ने चोलामंडलम एमएस जनरल इंश्योरेंस पर ₹3 करोड़ का जुर्माना लगाया है,' आईआरडीएआई को नियामक संस्था के रूप में पहचाना गया है।\nस्रोत: https://www.thehindu.com/business/irdai-imposes-3-crore-penalty-on-cholamandalam-ms-general-insurance/article71781738.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/irdai-imposes-3-crore-penalty-on-cholamandalam-ms-general-insurance/article71781738.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-16"
+        },
+        {
+          "prompt": {
+            "en": "What is Reliance's strategic plan for the Brylcreem brand?",
+            "hi": "ब्रिलक्रीम ब्रांड के लिए रिलायंस की रणनीतिक योजना क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To discontinue the brand due to low sales",
+                "hi": "कम बिक्री के कारण ब्रांड को बंद करना"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To rebrand it under a new name",
+                "hi": "इसे एक नये नाम से पुनः ब्रांड करना"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To sell the brand to an international conglomerate",
+                "hi": "एक अंतरराष्ट्रीय समूह को ब्रांड बेचना"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To grow product lineup",
+                "hi": "उत्पाद लाइनअप बढ़ाने के लिए"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title states, 'Reliance to grow product lineup for Brylcreem, the hair-styling brand introduced in 1928,' clearly indicating the plan to expand its product range.\nSource: https://www.thehindu.com/business/reliance-to-grow-product-lineup-for-brylcreem-the-hair-styling-brand-introduced-in-1928/article71780930.ece",
+            "hi": "शीर्षक में कहा गया है, 'रिलायंस 1928 में पेश किए गए हेयर-स्टाइलिंग ब्रांड ब्रायलक्रीम के लिए उत्पाद लाइनअप बढ़ाएगा,' यह स्पष्ट रूप से अपने उत्पाद रेंज का विस्तार करने की योजना का संकेत देता है।\nस्रोत: https://www.thehindu.com/business/reliance-to-grow-product-lineup-for-brylcreem-the-hair-styling-brand-introduced-in-1928/article71780930.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/reliance-to-grow-product-lineup-for-brylcreem-the-hair-styling-brand-introduced-in-1928/article71780930.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-17"
+        },
+        {
+          "prompt": {
+            "en": "What significant approval has Dr. Reddy's recently received from the U.S. FDA?",
+            "hi": "डॉ. रेड्डीज़ को हाल ही में यू.एस. एफडीए से कौन सी महत्वपूर्ण मंजूरी मिली है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Approval for a new chemical entity",
+                "hi": "एक नई रासायनिक इकाई के लिए अनुमोदन"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Approval for two biosimilars",
+                "hi": "दो बायोसिमिलर को मंजूरी"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Approval for an over-the-counter drug",
+                "hi": "ओवर-द-काउंटर दवा के लिए अनुमोदन"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Approval for a medical device",
+                "hi": "चिकित्सा उपकरण के लिए स्वीकृति"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title explicitly states, 'Dr. Reddy’s gets U.S. FDA nod for two biosimilars,' which is the significant approval received.\nSource: https://www.thehindu.com/business/dr-reddys-gets-us-fda-nod-for-two-biosimilars/article71781112.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'डॉ. रेड्डीज को दो बायोसिमिलर के लिए यू.एस. एफडीए की मंजूरी मिल गई है, जो कि प्राप्त महत्वपूर्ण मंजूरी है।\nस्रोत: https://www.thehindu.com/business/dr-reddys-gets-us-fda-nod-for-two-biosimilars/article71781112.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/dr-reddys-gets-us-fda-nod-for-two-biosimilars/article71781112.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-18"
+        },
+        {
+          "prompt": {
+            "en": "What positive trend has been observed in the textile sector recently?",
+            "hi": "हाल ही में कपड़ा क्षेत्र में क्या सकारात्मक रुझान देखा गया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A revival of investments",
+                "hi": "निवेश का पुनरुद्धार"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A stagnation in production",
+                "hi": "उत्पादन में ठहराव"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A decline in exports",
+                "hi": "निर्यात में गिरावट"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A decrease in employment",
+                "hi": "रोजगार में कमी"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title 'Textile sector sees revival of investments' directly indicates the positive trend observed.\nSource: https://www.thehindu.com/business/textile-sector-sees-revival-of-investments/article71781677.ece",
+            "hi": "'कपड़ा क्षेत्र में निवेश का पुनरुद्धार' शीर्षक सीधे तौर पर देखी गई सकारात्मक प्रवृत्ति को इंगित करता है।\nस्रोत: https://www.thehindu.com/business/textile-sector-sees-revival-of-investments/article71781677.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/textile-sector-sees-revival-of-investments/article71781677.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-19"
+        },
+        {
+          "prompt": {
+            "en": "What was the unexpected trend observed in US jobs data for November, prior to the Fed rate decision?",
+            "hi": "फेड दर निर्णय से पहले, नवंबर के अमेरिकी नौकरियों के आंकड़ों में क्या अप्रत्याशित रुझान देखा गया था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A significant increase in job creation",
+                "hi": "रोजगार सृजन में उल्लेखनीय वृद्धि"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Stagnation in the unemployment rate",
+                "hi": "बेरोजगारी दर में स्थिरता"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A surprise 6,000 fall in US jobs",
+                "hi": "अमेरिकी नौकरियों में आश्चर्यजनक रूप से 6,000 की गिरावट"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A record high in labor force participation",
+                "hi": "श्रम बल भागीदारी में रिकॉर्ड ऊंचाई"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title explicitly states, 'Surprise 6,000 fall in US jobs in November ahead of Fed rate decision,' indicating the unexpected trend.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'फेड रेट निर्णय से पहले नवंबर में अमेरिकी नौकरियों में आश्चर्यजनक रूप से 6,000 की गिरावट', अप्रत्याशित प्रवृत्ति का संकेत देती है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-20"
+        },
+        {
+          "prompt": {
+            "en": "What was the general expectation of economists regarding job additions in the US economy for November?",
+            "hi": "नवंबर के लिए अमेरिकी अर्थव्यवस्था में नौकरियों की वृद्धि के संबंध में अर्थशास्त्रियों की सामान्य अपेक्षा क्या थी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A decline of 50,000 jobs",
+                "hi": "50,000 नौकरियों की गिरावट"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "An addition of 90,000 jobs",
+                "hi": "90,000 नौकरियाँ बढ़ीं"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "No significant change in job numbers",
+                "hi": "नौकरियों की संख्या में कोई खास बदलाव नहीं"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "An increase of 200,000 jobs",
+                "hi": "200,000 नौकरियों की वृद्धि"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states, 'Economists had expected the economy to add 90,000 in the month,' directly providing their expectation.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'अर्थशास्त्रियों को उम्मीद थी कि महीने में अर्थव्यवस्था में 90,000 का इजाफा होगा,' यह सीधे तौर पर उनकी उम्मीद को दर्शाता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-21"
+        },
+        {
+          "prompt": {
+            "en": "Which prominent tech-heavy US stock exchange is mentioned as participating in the upcoming round-the-clock trading?",
+            "hi": "आगामी राउंड-द-क्लॉक ट्रेडिंग में भाग लेने के लिए किस प्रमुख तकनीकी-भारी अमेरिकी स्टॉक एक्सचेंज का उल्लेख किया गया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Nasdaq",
+                "hi": "नैस्डैक"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Chicago Mercantile Exchange (CME)",
+                "hi": "शिकागो मर्केंटाइल एक्सचेंज (सीएमई)"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "New York Stock Exchange (NYSE)",
+                "hi": "न्यूयॉर्क स्टॉक एक्सचेंज (एनवाईएसई)"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Cboe Global Markets",
+                "hi": "कॉबो ग्लोबल मार्केट्स"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states, 'Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq,' directly naming Nasdaq.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में सीधे तौर पर नैस्डैक का नाम लेते हुए कहा गया है, 'टेक-हेवी नैस्डैक सहित पांच अमेरिकी स्टॉक एक्सचेंजों के लिए इस रविवार से चौबीसों घंटे कारोबार शुरू हो जाएगा।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-22"
+        },
+        {
+          "prompt": {
+            "en": "What is the OECD's updated outlook for UK growth, and what accompanying concern does it highlight?",
+            "hi": "यूके के विकास के लिए ओईसीडी का अद्यतन दृष्टिकोण क्या है, और यह किस चिंता को उजागर करता है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Downgrades growth outlook, but inflation risks are diminishing",
+                "hi": "विकास परिदृश्य को घटाया गया है, लेकिन मुद्रास्फीति का जोखिम कम हो रहा है"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Upgrades UK growth outlook but says inflation risks remain",
+                "hi": "ब्रिटेन के विकास परिदृश्य को उन्नत किया गया है लेकिन कहा गया है कि मुद्रास्फीति का जोखिम बना हुआ है"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Maintains growth outlook, with stable inflation",
+                "hi": "स्थिर मुद्रास्फीति के साथ विकास का दृष्टिकोण बनाए रखा गया है"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "No change in outlook, but warns of deflationary pressures",
+                "hi": "दृष्टिकोण में कोई बदलाव नहीं, लेकिन अपस्फीति दबाव की चेतावनी दी है"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title explicitly states, 'OECD upgrades UK growth outlook but says inflation risks remain,' directly answering the question.\nSource: BBC News · https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'ओईसीडी ने यूके के विकास के दृष्टिकोण को उन्नत किया है, लेकिन कहा है कि मुद्रास्फीति का जोखिम बना हुआ है,' सीधे सवाल का जवाब देते हुए।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-23"
+        },
+        {
+          "prompt": {
+            "en": "According to the OECD, what two specific factors could potentially undermine UK economic growth in the coming year?",
+            "hi": "ओईसीडी के अनुसार, कौन से दो विशिष्ट कारक आने वाले वर्ष में यूके की आर्थिक वृद्धि को संभावित रूप से कमजोर कर सकते हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Increased consumer spending and low interest rates",
+                "hi": "उपभोक्ता खर्च में वृद्धि और कम ब्याज दरें"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Strong export performance and stable global markets",
+                "hi": "मजबूत निर्यात प्रदर्शन और स्थिर वैश्विक बाजार"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Higher energy costs and weather volatility",
+                "hi": "उच्च ऊर्जा लागत और मौसम की अस्थिरता"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Reduced government spending and labor market flexibility",
+                "hi": "सरकारी खर्च में कमी और श्रम बाज़ार में लचीलापन"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states, 'The research organisation says higher energy costs and weather volatility could undermine growth next year,' directly listing these two factors.\nSource: BBC News · https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'अनुसंधान संगठन का कहना है कि उच्च ऊर्जा लागत और मौसम की अस्थिरता अगले साल विकास को कमजोर कर सकती है,' सीधे तौर पर इन दो कारकों को सूचीबद्ध किया गया है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-24"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 2,
+      "release_at": "2026-12-06T13:00:00+05:30"
+    },
+    {
+      "title": "Science, Environment & World Affairs",
+      "source_filename": "daily-2026-12-06.json",
+      "questions": [
+        {
+          "prompt": {
+            "en": "What is the key finding of an early study regarding older eggs and pregnancy?",
+            "hi": "पुराने अंडों और गर्भावस्था के संबंध में एक प्रारंभिक अध्ययन का मुख्य निष्कर्ष क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Older eggs are naturally more viable for pregnancy.",
+                "hi": "पुराने अंडे गर्भावस्था के लिए स्वाभाविक रूप से अधिक व्यवहार्य होते हैं।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The study disproved the viability of older eggs for pregnancy.",
+                "hi": "अध्ययन ने गर्भावस्था के लिए पुराने अंडों की व्यवहार्यता को खारिज कर दिया।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Older eggs require genetic modification for any viability.",
+                "hi": "पुराने अंडों को किसी भी व्यवहार्यता के लिए आनुवंशिक संशोधन की आवश्यकता होती है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It shows proof of concept for rendering older eggs viable for pregnancy.",
+                "hi": "यह पुराने अंडों को गर्भावस्था के लिए व्यवहार्य बनाने की अवधारणा का प्रमाण दिखाता है।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title explicitly states, 'Early study shows proof of concept for rendering older eggs viable for pregnancy,' which is the key finding.\nSource: https://www.thehindu.com/sci-tech/health/early-study-shows-proof-of-concept-for-rendering-older-eggs-viable-for-pregnancy/article71780174.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'प्रारंभिक अध्ययन गर्भावस्था के लिए पुराने अंडों को व्यवहार्य बनाने की अवधारणा का प्रमाण दिखाता है,' जो कि प्रमुख खोज है।\nस्रोत: https://www.thehindu.com/sci-tech/health/early-study-shows-proof-of-concept-for-rendering-older-eggs-viable-for-pregnancy/article71780174.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/health/early-study-shows-proof-of-concept-for-rendering-older-eggs-viable-for-pregnancy/article71780174.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-25"
+        },
+        {
+          "prompt": {
+            "en": "What specific substance or method has been shown to make older eggs viable for pregnancy in studies involving mice eggs and human cells?",
+            "hi": "चूहों के अंडों और मानव कोशिकाओं से जुड़े अध्ययनों में पुराने अंडों को गर्भावस्था के लिए व्यवहार्य बनाने के लिए कौन सा विशिष्ट पदार्थ या विधि दिखाई गई है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "CRISPR gene editing",
+                "hi": "सीआरआईएसपीआर जीन संपादन"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Mitochondrial transfer",
+                "hi": "माइटोकॉन्ड्रियल स्थानांतरण"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "TALhesin",
+                "hi": "तलहेसिन"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Stem cell therapy",
+                "hi": "स्टेम सेल थेरेपी"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states, 'Studies on mice eggs and human cells and donated egg cells show that it is possible with TALhesin,' directly identifying TALhesin.\nSource: https://www.thehindu.com/sci-tech/health/early-study-shows-proof-of-concept-for-rendering-older-eggs-viable-for-pregnancy/article71780174.ece",
+            "hi": "अंश में कहा गया है, 'चूहों के अंडों और मानव कोशिकाओं और दान की गई अंडा कोशिकाओं पर अध्ययन से पता चलता है कि टैल्हेसिन के साथ यह संभव है,' सीधे तौर पर टैलेसिन की पहचान की जाती है।\nस्रोत: https://www.thehindu.com/sci-tech/health/early-study-shows-proof-of-concept-for-rendering-older-eggs-viable-for-pregnancy/article71780174.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/health/early-study-shows-proof-of-concept-for-rendering-older-eggs-viable-for-pregnancy/article71780174.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-26"
+        },
+        {
+          "prompt": {
+            "en": "Who received a patent for the discovery of guncotton on December 5, 1846?",
+            "hi": "5 दिसंबर, 1846 को गनकॉटन की खोज का पेटेंट किसे प्राप्त हुआ?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A.S. Ganesh",
+                "hi": "ए.एस. गणेश"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Christian Freidrich Schonbein",
+                "hi": "क्रिश्चियन फ़्रीड्रिच शॉनबीन"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Alfred Nobel",
+                "hi": "अल्फ्रेड नोबेल"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Marie Curie",
+                "hi": "मैरी क्यूरी"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states, 'On December 5, 1846, German-Swiss chemist Christian Freidrich Schonbein received a patent... for his discovery of guncotton,' identifying Christian Freidrich Schonbein.\nSource: https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece",
+            "hi": "अंश में कहा गया है, '5 दिसंबर, 1846 को, जर्मन-स्विस रसायनज्ञ क्रिश्चियन फ्रीड्रिच शॉनबीन को गनकॉटन की खोज के लिए एक पेटेंट प्राप्त हुआ,' क्रिश्चियन फ्रीडरिक शॉनबीन की पहचान।\nस्रोत: https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-27"
+        },
+        {
+          "prompt": {
+            "en": "What was the title of the patent received by Christian Freidrich Schonbein for his discovery of guncotton?",
+            "hi": "गनकॉटन की खोज के लिए क्रिश्चियन फ्रीड्रिच शॉनबीन को प्राप्त पेटेंट का शीर्षक क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "“Novel Explosive Compounds for Industrial Use”",
+                "hi": "\"औद्योगिक उपयोग के लिए नवीन विस्फोटक यौगिक\""
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "“Advanced Techniques in Cellulose Nitration”",
+                "hi": "\"सेलूलोज़ नाइट्रेशन में उन्नत तकनीकें\""
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "“Method for Synthesizing High-Energy Propellants”",
+                "hi": "\"उच्च-ऊर्जा प्रणोदक को संश्लेषित करने की विधि\""
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "“Improvement in preparation of cotton-wool and other substances as substitutes for gunpowder”",
+                "hi": "\"बारूद के विकल्प के रूप में रूई और अन्य पदार्थों की तैयारी में सुधार\""
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states, 'Christian Freidrich Schonbein received a patent titled “Improvement in preparation of cotton-wool and other substances as substitutes for gunpowder” for his discovery of guncotton,' directly providing the patent title.\nSource: https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece",
+            "hi": "अंश में कहा गया है, 'क्रिश्चियन फ़्रीड्रिच शॉनबीन को गनकॉटन की खोज के लिए \"बारूद के विकल्प के रूप में कपास-ऊन और अन्य पदार्थों की तैयारी में सुधार\" शीर्षक से एक पेटेंट प्राप्त हुआ, जो सीधे पेटेंट शीर्षक प्रदान करता है।\nस्रोत: https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-28"
+        },
+        {
+          "prompt": {
+            "en": "Which US agency has advised the adoption of 'post quantum cryptography'?",
+            "hi": "किस अमेरिकी एजेंसी ने 'पोस्ट क्वांटम क्रिप्टोग्राफी' को अपनाने की सलाह दी है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "National Security Agency (NSA)",
+                "hi": "राष्ट्रीय सुरक्षा एजेंसी (एनएसए)"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Central Intelligence Agency (CIA)",
+                "hi": "केंद्रीय खुफिया एजेंसी (सीआईए)"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Department of Homeland Security (DHS)",
+                "hi": "होमलैंड सुरक्षा विभाग (डीएचएस)"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Federal Bureau of Investigation (FBI)",
+                "hi": "संघीय जांच ब्यूरो (एफबीआई)"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title explicitly asks, 'Why has the U.S.’ National Security Agency advised adoption of ‘post quantum cryptography?’' directly naming the NSA.\nSource: https://www.thehindu.com/sci-tech/why-has-the-us-national-security-agency-advised-adoption-of-post-quantum-cryptography/article71780061.ece",
+            "hi": "शीर्षक स्पष्ट रूप से पूछता है, 'अमेरिका की राष्ट्रीय सुरक्षा एजेंसी ने 'पोस्ट क्वांटम क्रिप्टोग्राफी' को अपनाने की सलाह क्यों दी है?'' सीधे एनएसए का नाम लेते हुए।\nस्रोत: https://www.thehindu.com/sci-tech/why-has-the-us-national-security-agency-advised-adoption-of-post-quantum-cryptography/article71780061.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/why-has-the-us-national-security-agency-advised-adoption-of-post-quantum-cryptography/article71780061.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-29"
+        },
+        {
+          "prompt": {
+            "en": "What specific services have been restored with the operationalisation of India's NVS-03 satellite?",
+            "hi": "भारत के NVS-03 उपग्रह के परिचालन से कौन सी विशिष्ट सेवाएँ बहाल हो गई हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Position, Navigation and Timing services",
+                "hi": "स्थिति, नेविगेशन और समय सेवाएँ"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "High-speed internet and telecommunication",
+                "hi": "हाई-स्पीड इंटरनेट और दूरसंचार"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Weather forecasting and climate monitoring",
+                "hi": "मौसम का पूर्वानुमान और जलवायु निगरानी"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Earth observation and remote sensing",
+                "hi": "पृथ्वी अवलोकन और सुदूर संवेदन"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title states, 'India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted,' directly identifying the restored services.\nSource: https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
+            "hi": "शीर्षक में कहा गया है, 'भारत का एनवीएस-03 उपग्रह चालू हो गया; स्थिति, नेविगेशन और समय सेवाओं का सहारा लिया गया,' सीधे बहाल सेवाओं की पहचान।\nस्रोत: https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-30"
+        },
+        {
+          "prompt": {
+            "en": "Which specific satellite's inability to be placed in its intended orbit contributed to the weakening of the NavIC constellation?",
+            "hi": "किस विशिष्ट उपग्रह की अपनी इच्छित कक्षा में स्थापित होने में असमर्थता ने NavIC समूह को कमजोर करने में योगदान दिया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "NVS-02",
+                "hi": "एनवीएस-02"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "NVS-01",
+                "hi": "एनवीएस-01"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "NVS-04",
+                "hi": "एनवीएस-04"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "NVS-05",
+                "hi": "एनवीएस-05"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt mentions, 'ISRO’s inability to place NVS-02 in its intended orbit' as a reason for the weakening of the NavIC constellation.\nSource: https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
+            "hi": "अंश में उल्लेख किया गया है, 'इसरो की NVS-02 को उसकी इच्छित कक्षा में स्थापित करने में असमर्थता' NavIC समूह के कमजोर होने का एक कारण है।\nस्रोत: https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-31"
+        },
+        {
+          "prompt": {
+            "en": "What is the legal implication for the families of approximately 4,000 victims previously listed as missing after the Nepal floods?",
+            "hi": "नेपाल में बाढ़ के बाद लापता बताए गए लगभग 4,000 पीड़ितों के परिवारों के लिए कानूनी निहितार्थ क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "They will face new legal challenges.",
+                "hi": "उन्हें नई कानूनी चुनौतियों का सामना करना पड़ेगा।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "They will be granted immediate financial compensation without further process.",
+                "hi": "उन्हें बिना किसी अतिरिक्त प्रक्रिया के तत्काल वित्तीय मुआवजा दिया जाएगा।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Their cases will be indefinitely postponed.",
+                "hi": "उनके मामले अनिश्चितकाल के लिए स्थगित कर दिये जायेंगे."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "They will no longer be stuck in legal limbo.",
+                "hi": "वे अब कानूनी पचड़े में नहीं फंसेंगे."
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states, 'Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo,' directly addressing the legal implication.\nSource: BBC News · https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'पहले लापता के रूप में सूचीबद्ध लगभग 4,000 पीड़ितों के दुखी परिवार अब कानूनी पचड़े में नहीं फंसेंगे,' सीधे तौर पर कानूनी निहितार्थ को संबोधित करते हुए।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-32"
+        },
+        {
+          "prompt": {
+            "en": "What is the current status of the El Niño phenomenon, and what is its impact on global weather?",
+            "hi": "अल नीनो घटना की वर्तमान स्थिति क्या है और इसका वैश्विक मौसम पर क्या प्रभाव है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It is weakening and leading to milder weather patterns.",
+                "hi": "यह कमजोर हो रहा है और मौसम का मिजाज हल्का हो रहा है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It is the strongest on record and is helping to drive extremes of weather.",
+                "hi": "यह रिकॉर्ड पर सबसे मजबूत है और चरम मौसम से निपटने में मदद कर रहा है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It is of average strength and has no significant global impact.",
+                "hi": "यह औसत ताकत का है और इसका कोई महत्वपूर्ण वैश्विक प्रभाव नहीं है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It has concluded, and weather patterns are returning to normal.",
+                "hi": "इसका समापन हो गया है और मौसम का मिजाज सामान्य हो रहा है।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states, 'The strongest El Niño on record is helping to drive extremes of weather around the world,' directly answering the question about its status and impact.\nSource: BBC News · https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'रिकॉर्ड पर सबसे मजबूत अल नीनो दुनिया भर में मौसम की चरम सीमा को बढ़ाने में मदद कर रहा है,' सीधे इसकी स्थिति और प्रभाव के बारे में सवाल का जवाब देता है।\nस्रोत: BBC News · https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-33"
+        },
+        {
+          "prompt": {
+            "en": "What are two examples of severe weather phenomena that El Niño is reportedly driving globally?",
+            "hi": "गंभीर मौसम परिघटनाओं के दो उदाहरण क्या हैं जिन्हें कथित तौर पर अल नीनो वैश्विक स्तर पर प्रेरित कर रहा है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Blizzards and heatwaves",
+                "hi": "बर्फ़ीला तूफ़ान और लू"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Floods to wildfires",
+                "hi": "बाढ़ से लेकर जंगल की आग तक"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Droughts and hailstorms",
+                "hi": "सूखा और ओलावृष्टि"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Tornadoes and sandstorms",
+                "hi": "बवंडर और रेतीले तूफ़ान"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title explicitly mentions, 'From floods to wildfires, how El Niño is driving severe weather around the world,' providing these two examples.\nSource: BBC News · https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से उल्लेख किया गया है, 'बाढ़ से लेकर जंगल की आग तक, कैसे अल नीनो दुनिया भर में गंभीर मौसम पैदा कर रहा है,' ये दो उदाहरण प्रदान करते हैं।\nस्रोत: BBC News · https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-34"
+        },
+        {
+          "prompt": {
+            "en": "What was Laxmi Pandey's belief as floodwaters swept around her family's home in Nepal?",
+            "hi": "जब नेपाल में उनके परिवार के घर के चारों ओर बाढ़ का पानी बह गया तो लक्ष्मी पांडे का क्या विश्वास था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "She believed she would die",
+                "hi": "उसे विश्वास था कि वह मर जायेगी"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "That the floodwaters would recede quickly",
+                "hi": "कि बाढ़ का पानी तेजी से घटेगा"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "That rescue would arrive swiftly",
+                "hi": "वह बचाव तेजी से पहुंचेगा"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "That her family would be safe on the roof",
+                "hi": "कि उसका परिवार छत पर सुरक्षित रहेगा"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states, 'Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home,' directly answering the question.\nSource: BBC News · https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'लक्ष्मी पांडे ने बीबीसी वेरिफाई को बताया कि उन्हें विश्वास था कि वह मर जाएंगी क्योंकि उनके परिवार के घर के चारों ओर बाढ़ का पानी बह गया है,' सीधे सवाल का जवाब देते हुए।\nस्रोत: BBC News · https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-35"
+        },
+        {
+          "prompt": {
+            "en": "What record has been observed regarding dolphin sightings off the west coast of Scotland?",
+            "hi": "स्कॉटलैंड के पश्चिमी तट पर डॉल्फ़िन देखे जाने के संबंध में क्या रिकॉर्ड देखा गया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A significant decrease in sightings",
+                "hi": "दर्शनों में उल्लेखनीय कमी"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The first-ever dolphin sightings in the area",
+                "hi": "क्षेत्र में पहली बार डॉल्फिन देखी गई"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Dolphin sightings hit record levels",
+                "hi": "डॉल्फ़िन को देखा जाना रिकॉर्ड स्तर पर पहुंच गया है"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A shift in dolphin migration patterns",
+                "hi": "डॉल्फ़िन प्रवासन पैटर्न में बदलाव"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title explicitly states, 'Dolphin sightings hit record levels off west coast of Scotland,' indicating the record observed.\nSource: BBC News · https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'डॉल्फ़िन को स्कॉटलैंड के पश्चिमी तट पर रिकॉर्ड स्तर पर देखा गया, जो देखे गए रिकॉर्ड को दर्शाता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-36"
+        },
+        {
+          "prompt": {
+            "en": "According to the new boss, what does the closing of a refinery in Scotland demonstrate a need for?",
+            "hi": "नए बॉस के अनुसार, स्कॉटलैंड में एक रिफाइनरी का बंद होना किस आवश्यकता को दर्शाता है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Increased oil exploration",
+                "hi": "तेल की खोज में वृद्धि"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Expansion of fossil fuel industries",
+                "hi": "जीवाश्म ईंधन उद्योगों का विस्तार"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Reliance on imported energy",
+                "hi": "आयातित ऊर्जा पर निर्भरता"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Carbon capture",
+                "hi": "कार्बन कैप्चर"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title states, 'Refinery closing 'proves' Scotland needs carbon capture, says new boss,' directly answering the question.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में कहा गया है, 'रिफाइनरी बंद होने से साबित होता है' स्कॉटलैंड को कार्बन कैप्चर की जरूरत है, नए बॉस का कहना है,' सीधे सवाल का जवाब देते हुए।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-37"
+        },
+        {
+          "prompt": {
+            "en": "Where were Laxmi Pandey and her family during the August flood that swept through the Nepal-Tibet border?",
+            "hi": "अगस्त में नेपाल-तिब्बत सीमा पर आई बाढ़ के दौरान लक्ष्मी पांडे और उनका परिवार कहाँ थे?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Inside a community shelter",
+                "hi": "एक सामुदायिक आश्रय के अंदर"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Evacuated to higher ground",
+                "hi": "ऊंचे स्थान पर ले जाया गया"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "On their balcony",
+                "hi": "उनकी बालकनी पर"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Awaiting rescue on their rooftop",
+                "hi": "अपनी छत पर बचाव का इंतजार कर रहे हैं"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states, 'Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August,' directly answering the question.\nSource: BBC News · https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'अगस्त में नेपाल-तिब्बत सीमा पर आई बाढ़ के दौरान लक्ष्मी पांडे और उनके परिवार को अपनी बालकनी में बैठे हुए फिल्माया गया था,' सीधे सवाल का जवाब देते हुए।\nस्रोत: BBC News · https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-38"
+        },
+        {
+          "prompt": {
+            "en": "What is notable about the recent execution carried out by the US military, in terms of its historical context?",
+            "hi": "ऐतिहासिक सन्दर्भ में अमेरिकी सेना द्वारा हाल ही में की गई फांसी के बारे में क्या उल्लेखनीय है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It was the first execution by the US military in the 21st century.",
+                "hi": "21वीं सदी में अमेरिकी सेना द्वारा यह पहली फांसी थी।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It was the first execution to use a new method of capital punishment.",
+                "hi": "यह मृत्युदंड की नई पद्धति का उपयोग करने वाला पहला निष्पादन था।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It was the first execution carried out by the US military since 1961.",
+                "hi": "1961 के बाद अमेरिकी सेना द्वारा दी गई यह पहली फांसी थी।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It was the first execution of a military officer in US history.",
+                "hi": "यह अमेरिकी इतिहास में किसी सैन्य अधिकारी की पहली फांसी थी।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states, 'The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle,' highlighting its historical significance.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'यह फांसी, 1961 के बाद अमेरिकी सेना द्वारा पहली बार दी गई, वर्षों तक चली कानूनी लड़ाई का विषय रही,' इसके ऐतिहासिक महत्व पर प्रकाश डाला गया।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-39"
+        },
+        {
+          "prompt": {
+            "en": "What method of execution was used by the US military for the Fort Hood attacker?",
+            "hi": "फोर्ट हूड हमलावर के लिए अमेरिकी सेना द्वारा फांसी की कौन सी विधि का उपयोग किया गया था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Lethal injection",
+                "hi": "घातक इंजेक्शन"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Electric chair",
+                "hi": "बिजली की कुर्सी"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Hanging",
+                "hi": "लटक रहा है"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Firing squad",
+                "hi": "फायरिंग दस्ता"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title explicitly states, 'US military executes Fort Hood attacker by firing squad,' identifying the method used.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'अमेरिकी सेना ने फायरिंग दस्ते द्वारा फोर्ट हूड हमलावर को मार डाला,' इस्तेमाल की गई विधि की पहचान की।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-40"
+        },
+        {
+          "prompt": {
+            "en": "How many foreigners were among those killed in the militant attack on a Pakistan mine?",
+            "hi": "पाकिस्तान खदान पर आतंकवादी हमले में मारे गए लोगों में कितने विदेशी थे?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "One",
+                "hi": "एक"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Two",
+                "hi": "दो"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Eight",
+                "hi": "आठ"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Three",
+                "hi": "तीन"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title explicitly states, 'Three foreigners among eight killed in militant attack on Pakistan mine,' indicating the number of foreigners.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'पाकिस्तानी खदान पर आतंकवादी हमले में मारे गए आठ में से तीन विदेशी,' विदेशियों की संख्या दर्शाता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-41"
+        },
+        {
+          "prompt": {
+            "en": "In which region of Pakistan did the militant attack on the Reko Diq mining project occur?",
+            "hi": "रेको दिक खनन परियोजना पर आतंकवादी हमला पाकिस्तान के किस क्षेत्र में हुआ?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Balochistan",
+                "hi": "बलूचिस्तान"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Punjab",
+                "hi": "पंजाब"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Khyber Pakhtunkhwa",
+                "hi": "खैबर पख्तूनख्वा"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Sindh",
+                "hi": "सिंध"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states, 'Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan,' identifying Balochistan as the region.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'बलूचिस्तान में रेको दिक खनन परियोजना पर हमले में दर्जनों लोगों को बंधक बना लिया गया,' बलूचिस्तान को क्षेत्र के रूप में पहचाना गया।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-42"
+        },
+        {
+          "prompt": {
+            "en": "What was the outcome for the pilot after a US fighter jet was downed in the Strait of Hormuz?",
+            "hi": "होर्मुज जलडमरूमध्य में एक अमेरिकी लड़ाकू विमान को गिराए जाने के बाद पायलट के लिए क्या परिणाम हुआ?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The pilot was captured by enemy forces.",
+                "hi": "पायलट को दुश्मन सेना ने पकड़ लिया था।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The pilot was rescued.",
+                "hi": "पायलट को बचा लिया गया."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The pilot was declared missing in action.",
+                "hi": "कार्रवाई में पायलट को लापता घोषित कर दिया गया।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The pilot sustained critical injuries and is in stable condition.",
+                "hi": "पायलट को गंभीर चोटें आईं और उसकी हालत स्थिर है।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title explicitly states, 'Pilot rescued after US fighter jet downed in Strait of Hormuz,' indicating the pilot's outcome.\nSource: BBC News · https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'हॉर्मुज जलडमरूमध्य में अमेरिकी लड़ाकू विमान को गिराए जाने के बाद पायलट को बचाया गया,' जो पायलट के परिणाम को दर्शाता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-43"
+        },
+        {
+          "prompt": {
+            "en": "What action has Hezbollah announced it is taking to defend its existence?",
+            "hi": "हिजबुल्लाह ने अपने अस्तित्व की रक्षा के लिए क्या कार्रवाई करने की घोषणा की है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Launching political movement",
+                "hi": "राजनीतिक आंदोलन शुरू करना"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Seeking international mediation",
+                "hi": "अंतरराष्ट्रीय मध्यस्थता की मांग"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Increasing its military capabilities",
+                "hi": "अपनी सैन्य क्षमताएं बढ़ा रहा है"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Forming new alliances with regional powers",
+                "hi": "क्षेत्रीय शक्तियों के साथ नए गठबंधन बनाना"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title explicitly states, 'Hezbollah says it is launching political movement to defend its existence,' directly answering the question.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'हिजबुल्लाह का कहना है कि वह अपने अस्तित्व की रक्षा के लिए राजनीतिक आंदोलन शुरू कर रहा है,' सीधे सवाल का जवाब देते हुए।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-44"
+        },
+        {
+          "prompt": {
+            "en": "What event preceded Hezbollah's announcement of launching a political movement, and what was its impact on Lebanon?",
+            "hi": "हिज़्बुल्लाह द्वारा राजनीतिक आंदोलन शुरू करने की घोषणा से पहले कौन सी घटना हुई और इसका लेबनान पर क्या प्रभाव पड़ा?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A period of economic stability, leading to reduced political activity.",
+                "hi": "आर्थिक स्थिरता का दौर, जिससे राजनीतिक गतिविधि कम हो गई।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A series of diplomatic negotiations, resulting in de-escalation.",
+                "hi": "राजनयिक वार्ताओं की एक श्रृंखला, जिसके परिणामस्वरूप तनाव कम हुआ।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+                "hi": "हिज़्बुल्लाह समर्थकों द्वारा कई दिनों से विरोध प्रदर्शन किया जा रहा है, जो लेबनान में राजनीतिक तनाव में उल्लेखनीय वृद्धि का प्रतीक है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A national election, leading to a new government formation.",
+                "hi": "एक राष्ट्रीय चुनाव, जो एक नई सरकार के गठन की ओर ले जाता है।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states, 'It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon,' directly answering the question about the preceding event and its impact.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'यह हिज़्बुल्लाह समर्थकों के कई दिनों के विरोध प्रदर्शन के बाद आया है, जो लेबनान में राजनीतिक तनाव में उल्लेखनीय वृद्धि को दर्शाता है,' पूर्ववर्ती घटना और उसके प्रभाव के बारे में सीधे सवाल का जवाब देता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-06-45"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 3,
+      "release_at": "2026-12-06T18:00:00+05:30"
+    }
+  ],
+  "sources": [
+    {
+      "title": "64 rescued from bonded labour like condition in Bengal over past six months",
+      "url": "https://www.thehindu.com/news/national/west-bengal/64-rescued-from-bonded-labour-like-condition-in-bengal-over-past-six-months/article71781476.ece",
+      "published": "2026-12-06T01:13:09+05:30"
+    },
+    {
+      "title": "Activists urge CM to opt for mechanical elephants in temples",
+      "url": "https://www.thehindu.com/news/cities/chennai/activists-urge-cm-to-opt-for-mechanical-elephants-in-temples/article71781650.ece",
+      "published": "2026-12-06T00:52:40+05:30"
+    },
+    {
+      "title": "Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporation tender irregularities case",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/two-ias-officers-move-madras-high-court-seeking-documents-in-9825-crore-corporation-tender-irregularities-case/article71780852.ece",
+      "published": "2026-12-06T00:49:18+05:30"
+    },
+    {
+      "title": "Anbumani objects to Congress’ remarks against MPs who backed delimitation Bills",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-objects-to-congress-remarks-against-mps-who-backed-delimitation-bills/article71781670.ece",
+      "published": "2026-12-06T00:45:32+05:30"
+    },
+    {
+      "title": "Chennai Mayor launches projects for children",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/chennai-mayor-launches-projects-for-children/article71781439.ece",
+      "published": "2026-12-06T00:35:15+05:30"
+    },
+    {
+      "title": "Chennai Corporation holds door-to-door drive to promote waste segregation",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/chennai-corporation-holds-door-to-door-drive-to-promote-waste-segregation/article71781679.ece",
+      "published": "2026-12-06T00:33:05+05:30"
+    },
+    {
+      "title": "Berkshire Hathaway | The power of compounding",
+      "url": "https://www.thehindu.com/business/berkshire-hathaway-the-power-of-compounding/article71781923.ece",
+      "published": "2026-12-05T23:23:42+05:30"
+    },
+    {
+      "title": "Industry flags gaps in India’s electronics manufacturing push",
+      "url": "https://www.thehindu.com/business/industry-flags-gaps-in-indias-electronics-manufacturing-push/article71780419.ece",
+      "published": "2026-12-05T22:32:00+05:30"
+    },
+    {
+      "title": "IRDAI imposes ₹3 crore penalty on Cholamandalam MS General Insurance",
+      "url": "https://www.thehindu.com/business/irdai-imposes-3-crore-penalty-on-cholamandalam-ms-general-insurance/article71781738.ece",
+      "published": "2026-12-05T22:00:53+05:30"
+    },
+    {
+      "title": "Reliance to grow product lineup for Brylcreem, the hair-styling brand introduced in 1928",
+      "url": "https://www.thehindu.com/business/reliance-to-grow-product-lineup-for-brylcreem-the-hair-styling-brand-introduced-in-1928/article71780930.ece",
+      "published": "2026-12-05T21:48:59+05:30"
+    },
+    {
+      "title": "Dr. Reddy’s gets U.S. FDA nod for two biosimilars",
+      "url": "https://www.thehindu.com/business/dr-reddys-gets-us-fda-nod-for-two-biosimilars/article71781112.ece",
+      "published": "2026-12-05T21:44:47+05:30"
+    },
+    {
+      "title": "Textile sector sees revival of investments",
+      "url": "https://www.thehindu.com/business/textile-sector-sees-revival-of-investments/article71781677.ece",
+      "published": "2026-12-05T21:38:09+05:30"
+    },
+    {
+      "title": "Early study shows proof of concept for rendering older eggs viable for pregnancy",
+      "url": "https://www.thehindu.com/sci-tech/health/early-study-shows-proof-of-concept-for-rendering-older-eggs-viable-for-pregnancy/article71780174.ece",
+      "published": "2026-12-06T01:08:59+05:30"
+    },
+    {
+      "title": "Sniffing ozone, sensing guncotton, the Schonbein way",
+      "url": "https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece",
+      "published": "2026-12-05T12:33:32+05:30"
+    },
+    {
+      "title": "Why has the U.S.’ National Security Agency advised adoption of ‘post quantum cryptography?’",
+      "url": "https://www.thehindu.com/sci-tech/why-has-the-us-national-security-agency-advised-adoption-of-post-quantum-cryptography/article71780061.ece",
+      "published": "2026-12-05T11:46:48+05:30"
+    },
+    {
+      "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
+      "url": "https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
+      "published": "2026-12-05T00:50:10+05:30"
+    },
+    {
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T00:11:33+00:00"
+    },
+    {
+      "title": "Starlink says it has cleared security requirements for India launch",
+      "url": "https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T06:38:31+00:00"
+    },
+    {
+      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T10:41:17+00:00"
+    },
+    {
+      "title": "Nepal confirms thousands more deaths from August floods",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T09:28:18+00:00"
+    },
+    {
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T14:59:42+00:00"
+    },
+    {
+      "title": "Wall Street to launch all-night share trading",
+      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T13:26:00+00:00"
+    },
+    {
+      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T12:17:21+00:00"
+    },
+    {
+      "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+      "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T10:09:33+00:00"
+    },
+    {
+      "title": "'I can't go home', Nepal flood survivor recalls",
+      "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T11:37:49+00:00"
+    },
+    {
+      "title": "Dolphin sightings hit record levels off west coast of Scotland",
+      "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T11:36:23+00:00"
+    },
+    {
+      "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+      "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T06:28:28+00:00"
+    },
+    {
+      "title": "The survivor who still can't go home 100 days after Nepal flood",
+      "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T06:01:06+00:00"
+    },
+    {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T20:41:14+00:00"
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T20:30:55+00:00"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T19:04:15+00:00"
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T18:55:01+00:00"
+    }
+  ]
+}
