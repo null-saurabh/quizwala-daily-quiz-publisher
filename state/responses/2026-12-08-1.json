@@ -1,0 +1,37 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "role": "model",
+        "parts": [
+          {
+            "text": "{\n  \"sets\": [\n    {\n      \"title\": \"National Affairs, Policy & Governance\",\n      \"questions\": [\n        {\n          \"source_id\": \"2\",\n          \"evidence\": \"the special financial audit would cover all 32 public universities in the State\",\n          \"prompt\": {\n            \"en\": \"The Karnataka government has formed a committee to review the financial and pension affairs of universities. What is the scope of the special financial audit mentioned by the Higher Education Minister?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"It would cover all 32 public universities in the State.\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"It would cover only private universities in the State.\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"It would cover only a select few public universities based on financial distress.\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"It would cover all educational institutions, including colleges and universities.\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"a\",\n          \"explanation\": {\n            \"en\": \"The excerpt explicitly states that \\\"the special financial audit would cover all 32 public universities in the State.\\\"\"\n          }\n        },\n        {\n          \"source_id\": \"3\",\n          \"evidence\": \"350 under surveillance after two suspected Nipah deaths in Telangana’s Jagtial district\",\n          \"prompt\": {\n            \"en\": \"In Telangana's Jagtial district, what immediate public health measure was taken following two suspected Nipah deaths?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"Mass vaccination drives were initiated for the entire population.\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"A complete lockdown of the district was imposed.\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"350 individuals were placed under surveillance.\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"All public gatherings were permanently banned.\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"c\",\n          \"explanation\": {\n            \"en\": \"The source states, \\\"350 under surveillance after two suspected Nipah deaths in Telangana’s Jagtial district,\\\" indicating the immediate measure taken.\"\n          }\n        },\n        {\n          \"source_id\": \"3\",\n          \"evidence\": \"Toddy collection, sale and consumption temporarily banned; special isolation facilities also arranged at government hospitals\",\n          \"prompt\": {\n            \"en\": \"Besides placing individuals under surveillance, what other measures were implemented in Telangana's Jagtial district to control the potential spread of Nipah?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"Permanent closure of all markets and shops.\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"Mandatory quarantine for all residents.\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"Distribution of free medical kits to all households.\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"Temporary ban on toddy collection, sale, and consumption, and arrangement of special isolation facilities.\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"d\",\n          \"explanation\": {\n            \"en\": \"The excerpt clearly mentions, \\\"Toddy collection, sale and consumption temporarily banned; special isolation facilities also arranged at government hospitals.\\\"\"\n          }\n        },\n        {\n          \"source_"
+          }
+        ]
+      },
+      "finishReason": "MAX_TOKENS"
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13271,
+    "candidatesTokenCount": 950,
+    "totalTokenCount": 37257,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13271
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 950
+      }
+    ],
+    "thoughtsTokenCount": 23036
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "createTime": "2026-12-08T02:34:24.254162Z",
+  "responseId": "sGwXa9LBD6KootQPj8HnsA0"
+}
