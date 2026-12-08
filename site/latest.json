@@ -1,726 +1,624 @@
 {
   "schema_version": 2,
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T03:19:45.776423+00:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-08T23:47:21.785406+00:00",
   "status": "ready",
   "sets": [
     {
       "title": "National Affairs, Policy & Governance",
-      "source_filename": "daily-2026-12-08.json",
+      "source_filename": "daily-2026-12-09.json",
       "questions": [
         {
           "prompt": {
-            "en": "The Karnataka government has formed a committee to review the financial and pension affairs of universities. What is the scope of the special financial audit mentioned by the Higher Education Minister?",
-            "hi": "कर्नाटक सरकार ने विश्वविद्यालयों के वित्तीय और पेंशन मामलों की समीक्षा के लिए एक समिति का गठन किया है। उच्च शिक्षा मंत्री द्वारा बताए गए विशेष वित्तीय ऑडिट का दायरा क्या है?"
+            "en": "What immediate measure has the Telangana Government established for public health preparedness and emergency response?",
+            "hi": "तेलंगाना सरकार ने सार्वजनिक स्वास्थ्य तैयारियों और आपातकालीन प्रतिक्रिया के लिए क्या तत्काल उपाय स्थापित किया है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "It would cover only a select few public universities based on financial distress.",
-                "hi": "यह वित्तीय संकट के आधार पर केवल कुछ चुनिंदा सार्वजनिक विश्वविद्यालयों को ही कवर करेगा।"
+                "en": "A specialized medical task force for contact tracing.",
+                "hi": "संपर्क अनुरेखण के लिए एक विशेष चिकित्सा कार्य बल।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "It would cover only private universities in the State.",
-                "hi": "इसमें राज्य के केवल निजी विश्वविद्यालय शामिल होंगे।"
+                "en": "A new isolation ward in district hospitals.",
+                "hi": "जिला अस्पतालों में एक नया आइसोलेशन वार्ड।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "It would cover all 32 public universities in the State.",
-                "hi": "इसमें राज्य के सभी 32 सार्वजनिक विश्वविद्यालय शामिल होंगे।"
+                "en": "A State-level 24×7 Control Room.",
+                "hi": "एक राज्य स्तरीय 24×7 नियंत्रण कक्ष।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "It would cover all educational institutions, including colleges and universities.",
-                "hi": "इसमें कॉलेजों और विश्वविद्यालयों सहित सभी शैक्षणिक संस्थान शामिल होंगे।"
+                "en": "A public awareness campaign via local media.",
+                "hi": "स्थानीय मीडिया के माध्यम से एक जन जागरूकता अभियान।"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
-            "en": "The excerpt explicitly states that \"the special financial audit would cover all 32 public universities in the State.\"\nSource: https://www.thehindu.com/news/national/karnataka/government-forms-committee-to-review-financial-and-pension-affairs-of-universities/article71773495.ece",
-            "hi": "अंश में स्पष्ट रूप से कहा गया है कि \"विशेष वित्तीय ऑडिट राज्य के सभी 32 सार्वजनिक विश्वविद्यालयों को कवर करेगा।\"\nस्रोत: https://www.thehindu.com/news/national/karnataka/government-forms-committee-to-review-financial-and-pension-affairs-of-universities/article71773495.ece"
+            "en": "The excerpt clearly states that the 'Telangana Government has established a State-level 24×7 Control Room for public health preparedness, emergency response and coordination'.\nSource: https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है कि 'तेलंगाना सरकार ने सार्वजनिक स्वास्थ्य तैयारियों, आपातकालीन प्रतिक्रिया और समन्वय के लिए एक राज्य स्तरीय 24×7 नियंत्रण कक्ष स्थापित किया है।'\nस्रोत: https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece"
           },
           "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/karnataka/government-forms-committee-to-review-financial-and-pension-affairs-of-universities/article71773495.ece",
+          "source_label": "https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-08-1"
+          "id": "2026-12-09-1"
         },
         {
           "prompt": {
-            "en": "In Telangana's Jagtial district, what immediate public health measure was taken following two suspected Nipah deaths?",
-            "hi": "तेलंगाना के जगतियाल जिले में, निपाह से दो संदिग्ध मौतों के बाद तत्काल सार्वजनिक स्वास्थ्य उपाय क्या किए गए?"
+            "en": "What specific amendment was made to Section 37A of the Land Revenue Code 1966 in Maharashtra?",
+            "hi": "महाराष्ट्र में भू-राजस्व संहिता 1966 की धारा 37ए में क्या विशिष्ट संशोधन किया गया?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Mass vaccination drives were initiated for the entire population.",
-                "hi": "पूरी आबादी के लिए सामूहिक टीकाकरण अभियान शुरू किया गया।"
+                "en": "Changing 'approval' to 'prior permission' for dealing with government land.",
+                "hi": "सरकारी भूमि के सौदे के लिए 'अनुमोदन' को 'पूर्व अनुमति' में बदलना।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "A complete lockdown of the district was imposed.",
-                "hi": "जिले में संपूर्ण लॉकडाउन लगा दिया गया."
+                "en": "Introducing a new clause for environmental impact assessment.",
+                "hi": "पर्यावरणीय प्रभाव मूल्यांकन के लिए एक नया खंड प्रस्तुत करना।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "350 individuals were placed under surveillance.",
-                "hi": "350 व्यक्तियों को निगरानी में रखा गया।"
+                "en": "Removing all requirements for government land transactions.",
+                "hi": "सरकारी भूमि लेनदेन के लिए सभी आवश्यकताओं को हटाना।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "All public gatherings were permanently banned.",
-                "hi": "सभी सार्वजनिक समारोहों पर स्थायी रूप से प्रतिबंध लगा दिया गया।"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The source states, \"350 under surveillance after two suspected Nipah deaths in Telangana’s Jagtial district,\" indicating the immediate measure taken.\nSource: https://www.thehindu.com/news/national/telangana/350-under-surveillance-after-two-suspected-nipah-deaths-in-telanganas-jagtial-district/article71787315.ece",
-            "hi": "सूत्र का कहना है, \"तेलंगाना के जगतियाल जिले में दो संदिग्ध निपाह मौतों के बाद 350 निगरानी में हैं,\" जो तत्काल उपाय का संकेत देता है।\nस्रोत: https://www.thehindu.com/news/national/telangana/350-under-surveillance-after-two-suspected-nipah-deaths-in-telanganas-jagtial-district/article71787315.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/telangana/350-under-surveillance-after-two-suspected-nipah-deaths-in-telanganas-jagtial-district/article71787315.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-2"
-        },
-        {
-          "prompt": {
-            "en": "Besides placing individuals under surveillance, what other measures were implemented in Telangana's Jagtial district to control the potential spread of Nipah?",
-            "hi": "व्यक्तियों को निगरानी में रखने के अलावा, निपाह के संभावित प्रसार को नियंत्रित करने के लिए तेलंगाना के जगतियाल जिले में अन्य कौन से उपाय लागू किए गए थे?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Permanent closure of all markets and shops.",
-                "hi": "सभी बाज़ार और दुकानें स्थायी रूप से बंद।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Mandatory quarantine for all residents.",
-                "hi": "सभी निवासियों के लिए अनिवार्य संगरोध।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Temporary ban on toddy collection, sale, and consumption, and arrangement of special isolation facilities.",
-                "hi": "ताड़ी संग्रह, बिक्री और उपभोग पर अस्थायी प्रतिबंध और विशेष अलगाव सुविधाओं की व्यवस्था।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Distribution of free medical kits to all households.",
-                "hi": "सभी घरों में निःशुल्क मेडिकल किट का वितरण।"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt clearly mentions, \"Toddy collection, sale and consumption temporarily banned; special isolation facilities also arranged at government hospitals.\"\nSource: https://www.thehindu.com/news/national/telangana/350-under-surveillance-after-two-suspected-nipah-deaths-in-telanganas-jagtial-district/article71787315.ece",
-            "hi": "अंश में स्पष्ट रूप से उल्लेख किया गया है, \"ताड़ी संग्रह, बिक्री और खपत अस्थायी रूप से प्रतिबंधित है; सरकारी अस्पतालों में विशेष अलगाव सुविधाओं की भी व्यवस्था की गई है।\"\nस्रोत: https://www.thehindu.com/news/national/telangana/350-under-surveillance-after-two-suspected-nipah-deaths-in-telanganas-jagtial-district/article71787315.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/telangana/350-under-surveillance-after-two-suspected-nipah-deaths-in-telanganas-jagtial-district/article71787315.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-3"
-        },
-        {
-          "prompt": {
-            "en": "What is a key characteristic of Keralam's approach to its Fifteenth Five-Year Plan?",
-            "hi": "केरलम की पंद्रहवीं पंचवर्षीय योजना के दृष्टिकोण की प्रमुख विशेषता क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Focus on state-controlled enterprises.",
-                "hi": "राज्य-नियंत्रित उद्यमों पर ध्यान दें।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Emphasis on attracting foreign direct investment only.",
-                "hi": "सिर्फ प्रत्यक्ष विदेशी निवेश आकर्षित करने पर जोर."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Prioritization of industrial growth over ecological limits.",
-                "hi": "पारिस्थितिक सीमाओं से अधिक औद्योगिक विकास को प्राथमिकता देना।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Proposal of a partnership economy.",
-                "hi": "साझेदारी अर्थव्यवस्था का प्रस्ताव."
+                "en": "Amending 'prior permission' to 'approval' for dealing with government land.",
+                "hi": "सरकारी भूमि के लेनदेन के लिए 'पूर्वानुमति' को 'अनुमोदन' में संशोधित करना।"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "Keralam’s approach to the Fifteenth Five-Year Plan proposes a partnership economy to attract more investment and give communities a stake in what is built, while protecting public services and respecting ecological limits.\nSource: https://www.thehindu.com/opinion/lead/every-keralite-a-partner-in-shaping-keralams-future/article71788255.ece",
-            "hi": "पंद्रहवीं पंचवर्षीय योजना के लिए केरलम का दृष्टिकोण सार्वजनिक सेवाओं की रक्षा और पारिस्थितिक सीमाओं का सम्मान करते हुए अधिक निवेश आकर्षित करने और जो कुछ भी बनाया गया है उसमें समुदायों को हिस्सेदारी देने के लिए एक साझेदारी अर्थव्यवस्था का प्रस्ताव करता है।\nस्रोत: https://www.thehindu.com/opinion/lead/every-keralite-a-partner-in-shaping-keralams-future/article71788255.ece"
+            "en": "The excerpt explicitly mentions that 'an amendment was made to Section 37A of the Land Revenue Code 1966 from “prior permission” to “approval” for dealing with government land'.\nSource: https://www.thehindu.com/news/national/maharashtra/maharashtra-govt-to-issue-joint-sop-to-protect-revenue-and-police-personnel-facing-attacks-from-illegal-sand-smugglers/article71792702.ece",
+            "hi": "अंश में स्पष्ट रूप से उल्लेख किया गया है कि 'सरकारी भूमि से निपटने के लिए भूमि राजस्व संहिता 1966 की धारा 37 ए में \"पूर्व अनुमति\" से \"अनुमोदन\" में संशोधन किया गया था।\nस्रोत: https://www.thehindu.com/news/national/maharashtra/maharashtra-govt-to-issue-joint-sop-to-protect-revenue-and-police-personnel-facing-attacks-from-illegal-sand-smugglers/article71792702.ece"
           },
           "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/opinion/lead/every-keralite-a-partner-in-shaping-keralams-future/article71788255.ece",
+          "source_label": "https://www.thehindu.com/news/national/maharashtra/maharashtra-govt-to-issue-joint-sop-to-protect-revenue-and-police-personnel-facing-attacks-from-illegal-sand-smugglers/article71792702.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-08-4"
+          "id": "2026-12-09-2"
         },
         {
           "prompt": {
-            "en": "Which legislative measure was recently passed by the Kerala Assembly?",
-            "hi": "हाल ही में केरल विधानसभा द्वारा कौन सा विधायी उपाय पारित किया गया?"
+            "en": "Which two Bills were recently passed by the Karnataka Legislative Council?",
+            "hi": "हाल ही में कर्नाटक विधान परिषद द्वारा कौन से दो विधेयक पारित किये गये?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Kerala Public Health Act, 2026",
-                "hi": "केरल सार्वजनिक स्वास्थ्य अधिनियम, 2026"
+                "en": "The Karnataka Education Reform Bill, 2026 and The Karnataka Digital Economy Bill, 2026.",
+                "hi": "कर्नाटक शिक्षा सुधार विधेयक, 2026 और कर्नाटक डिजिटल अर्थव्यवस्था विधेयक, 2026।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Kerala Education Reform Bill, 2026",
-                "hi": "केरल शिक्षा सुधार विधेयक, 2026"
+                "en": "The Karnataka Innovation Authority (Amendment) Bill, 2026 and Karnataka Artificial Intelligence University Bill, 2026.",
+                "hi": "कर्नाटक इनोवेशन अथॉरिटी (संशोधन) विधेयक, 2026 और कर्नाटक आर्टिफिशियल इंटेलिजेंस यूनिवर्सिटी विधेयक, 2026।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Kerala Environmental Protection Bill, 2026",
-                "hi": "केरल पर्यावरण संरक्षण विधेयक, 2026"
+                "en": "The Karnataka Startup Promotion Bill, 2026 and The Karnataka Technology Parks Bill, 2026.",
+                "hi": "कर्नाटक स्टार्टअप प्रमोशन बिल, 2026 और कर्नाटक टेक्नोलॉजी पार्क बिल, 2026।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Kerala Fiscal Responsibility (Amendment) Bill, 2026",
-                "hi": "केरल राजकोषीय उत्तरदायित्व (संशोधन) विधेयक, 2026"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The Kerala Assembly recently passed the 'Kerala Fiscal Responsibility (Amendment) Bill, 2026'.\nSource: https://www.thehindu.com/news/national/kerala/will-secure-maximum-projects-due-to-state-cm-vd-satheesan/article71787927.ece",
-            "hi": "केरल विधानसभा ने हाल ही में 'केरल राजकोषीय उत्तरदायित्व (संशोधन) विधेयक, 2026' पारित किया।\nस्रोत: https://www.thehindu.com/news/national/kerala/will-secure-maximum-projects-due-to-state-cm-vd-satheesan/article71787927.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/kerala/will-secure-maximum-projects-due-to-state-cm-vd-satheesan/article71787927.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-5"
-        },
-        {
-          "prompt": {
-            "en": "What was the primary objective of the West Bengal police raids on markets?",
-            "hi": "बाजारों पर पश्चिम बंगाल पुलिस की छापेमारी का प्राथमिक उद्देश्य क्या था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "To ensure fair trade practices.",
-                "hi": "निष्पक्ष व्यापार प्रथाओं को सुनिश्चित करना।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "To curb hoarding.",
-                "hi": "जमाखोरी पर अंकुश लगाना।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "To collect market taxes.",
-                "hi": "बाजार कर एकत्र करना।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "To regulate street vendors.",
-                "hi": "सड़क विक्रेताओं को विनियमित करना।"
+                "en": "The Karnataka Skill Development Bill, 2026 and The Karnataka Research Funding Bill, 2026.",
+                "hi": "कर्नाटक कौशल विकास विधेयक, 2026 और कर्नाटक अनुसंधान निधि विधेयक, 2026।"
               }
             }
           ],
           "correct_option_id": "b",
           "explanation": {
-            "en": "The primary objective of the raids was 'to curb hoarding' in markets, although the report notes they 'have little impact on rising prices'.\nSource: https://www.thehindu.com/news/national/west-bengal/west-bengal-police-raids-markets-to-curb-hoarding-but-has-little-impact-on-rising-prices/article71787377.ece",
-            "hi": "छापों का प्राथमिक उद्देश्य बाज़ारों में 'जमाखोरी पर अंकुश लगाना' था, हालाँकि रिपोर्ट में कहा गया है कि इनका 'बढ़ती कीमतों पर बहुत कम प्रभाव पड़ता है।'\nस्रोत: https://www.thehindu.com/news/national/west-bengal/west-bengal-police-raids-markets-to-curb-hoarding-but-has-little-impact-on-rising-prices/article71787377.ece"
+            "en": "The source states that 'The Karnataka Legislative Council passed two Bills namely, The Karnataka Innovation Authority (Amendment) Bill, 2026 and Karnataka Artificial Intelligence University Bill, 2026'.\nSource: https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece",
+            "hi": "सूत्र का कहना है कि 'कर्नाटक विधान परिषद ने दो विधेयक पारित किए, अर्थात् कर्नाटक इनोवेशन अथॉरिटी (संशोधन) विधेयक, 2026 और कर्नाटक आर्टिफिशियल इंटेलिजेंस यूनिवर्सिटी विधेयक, 2026'।\nस्रोत: https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece"
           },
           "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/west-bengal/west-bengal-police-raids-markets-to-curb-hoarding-but-has-little-impact-on-rising-prices/article71787377.ece",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-08-6"
+          "id": "2026-12-09-3"
         },
         {
           "prompt": {
-            "en": "According to the report, which demographic group has been particularly affected by rising prices in West Bengal?",
-            "hi": "रिपोर्ट के अनुसार, पश्चिम बंगाल में बढ़ती कीमतों से कौन सा जनसांख्यिकीय समूह विशेष रूप से प्रभावित हुआ है?"
+            "en": "What is the primary focus of one of the two Bills recently passed by the Karnataka Legislative Council?",
+            "hi": "हाल ही में कर्नाटक विधान परिषद द्वारा पारित दो विधेयकों में से एक का प्राथमिक फोकस क्या है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Traders",
-                "hi": "व्यापारी"
+                "en": "Establishing a new agricultural university.",
+                "hi": "नये कृषि विश्वविद्यालय की स्थापना।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Farmers",
-                "hi": "किसान"
+                "en": "Amending the state's land acquisition laws.",
+                "hi": "राज्य के भूमि अधिग्रहण कानूनों में संशोधन।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Middlemen",
-                "hi": "बिचौलिए"
+                "en": "Creating a university dedicated to Artificial Intelligence.",
+                "hi": "आर्टिफिशियल इंटेलिजेंस को समर्पित एक विश्वविद्यालय बनाना।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Pensioners",
-                "hi": "पेंशनभोगी"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The report states that 'Pensioners are among the worst hit, with rising health costs wiping out savings for many'.\nSource: https://www.thehindu.com/news/national/west-bengal/west-bengal-police-raids-markets-to-curb-hoarding-but-has-little-impact-on-rising-prices/article71787377.ece",
-            "hi": "रिपोर्ट में कहा गया है कि 'पेंशनभोगी सबसे बुरी तरह प्रभावित हैं, बढ़ती स्वास्थ्य लागत के कारण कई लोगों की बचत खत्म हो रही है।'\nस्रोत: https://www.thehindu.com/news/national/west-bengal/west-bengal-police-raids-markets-to-curb-hoarding-but-has-little-impact-on-rising-prices/article71787377.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/west-bengal/west-bengal-police-raids-markets-to-curb-hoarding-but-has-little-impact-on-rising-prices/article71787377.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-7"
-        },
-        {
-          "prompt": {
-            "en": "What issue did UP CM Adityanath claim he is addressing regarding the state's recruitment process?",
-            "hi": "यूपी के सीएम आदित्यनाथ ने दावा किया कि वह राज्य की भर्ती प्रक्रिया के संबंध में किस मुद्दे को संबोधित कर रहे हैं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "A scam-ridden 'Munna Bhai' recruitment process.",
-                "hi": "घोटाले से भरी 'मुन्ना भाई' भर्ती प्रक्रिया।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Delays in examination schedules.",
-                "hi": "परीक्षा कार्यक्रम में देरी."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Lack of qualified candidates.",
-                "hi": "योग्य अभ्यर्थियों का अभाव."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Insufficient job opportunities.",
-                "hi": "अपर्याप्त नौकरी के अवसर."
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "UP CM Adityanath claims he is cleaning up State’s scam ridden 'Munna Bhai' recruitment process.\nSource: https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
-            "hi": "यूपी के मुख्यमंत्री आदित्यनाथ का दावा है कि वह राज्य की घोटाले से भरी 'मुन्ना भाई' भर्ती प्रक्रिया को साफ कर रहे हैं।\nस्रोत: https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-8"
-        },
-        {
-          "prompt": {
-            "en": "How did the UP CM characterize the individuals responsible for the alleged issues in the state's recruitment system?",
-            "hi": "यूपी के मुख्यमंत्री ने राज्य की भर्ती प्रणाली में कथित मुद्दों के लिए जिम्मेदार व्यक्तियों का वर्णन कैसे किया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "As inefficient administrators.",
-                "hi": "अकुशल प्रशासकों के रूप में."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "As having a ‘sick mentality’ who ‘hijacked the system’.",
-                "hi": "एक 'बीमार मानसिकता' वाले व्यक्ति के रूप में जिसने 'सिस्टम को हाईजैक' कर लिया है।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "As lacking proper training.",
-                "hi": "उचित प्रशिक्षण की कमी के कारण।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "As being overwhelmed by the scale of operations.",
-                "hi": "संचालन के पैमाने से अभिभूत होने के कारण।"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The CM stated that 'The system was run by people with a ‘sick mentality’ who ‘hijacked the system’'.\nSource: https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
-            "hi": "सीएम ने कहा कि 'सिस्टम को 'बीमार मानसिकता' वाले लोग चला रहे थे, जिन्होंने सिस्टम को 'हाईजैक' कर लिया था।'\nस्रोत: https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-9"
-        },
-        {
-          "prompt": {
-            "en": "What specific arrangements were discussed by the Minister with officials for Vaikunta Ekadasi at Srirangam?",
-            "hi": "मंत्री ने श्रीरंगम में वैकुंठ एकादशी के लिए अधिकारियों के साथ किन विशिष्ट व्यवस्थाओं पर चर्चा की?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Security arrangements, vehicle parking, and traffic congestion.",
-                "hi": "सुरक्षा व्यवस्था, वाहन पार्किंग, और यातायात भीड़।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Cultural performances and decorations.",
-                "hi": "सांस्कृतिक प्रदर्शन एवं सजावट."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Food distribution and accommodation for devotees.",
-                "hi": "भक्तों के लिए भोजन वितरण एवं आवास।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Renovation of temple structures.",
-                "hi": "मंदिर संरचनाओं का नवीनीकरण."
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The Minister discussed 'the security arrangements to be made by the city police, establishment of vehicle parking lots and easing traffic congestion in the temple town'.\nSource: https://www.thehindu.com/news/national/tamil-nadu/minister-holds-discussions-with-officials-on-vaikunta-ekadasi-arrangements-at-srirangam/article71788325.ece",
-            "hi": "मंत्री ने 'शहर पुलिस द्वारा की जाने वाली सुरक्षा व्यवस्था, वाहन पार्किंग स्थल की स्थापना और मंदिर शहर में यातायात की भीड़ को कम करने' पर चर्चा की।\nस्रोत: https://www.thehindu.com/news/national/tamil-nadu/minister-holds-discussions-with-officials-on-vaikunta-ekadasi-arrangements-at-srirangam/article71788325.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/minister-holds-discussions-with-officials-on-vaikunta-ekadasi-arrangements-at-srirangam/article71788325.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-10"
-        },
-        {
-          "prompt": {
-            "en": "Which local restaurant did the Gandhis choose for lunch in Srinagar's Lal Chowk?",
-            "hi": "गांधी परिवार ने दोपहर के भोजन के लिए श्रीनगर के लाल चौक में कौन सा स्थानीय रेस्तरां चुना?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Ahdoos",
-                "hi": "अहदूस"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Mughal Darbar",
-                "hi": "मुगल दरबार"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Shamyana Restaurant",
-                "hi": "शामियाना रेस्टोरेंट"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Krishna Dhaba",
-                "hi": "कृष्णा ढाबा"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The Gandhis 'chose a local restaurant Ahdoos, located at the centre of high-security zone Lal Chowk in Srinagar, for lunch'.\nSource: https://www.thehindu.com/news/national/jammu-and-kashmir/keeping-with-family-tradition-rahul-and-priyanka-gandhi-pay-obeisance-at-kashmir-temple/article71788117.ece",
-            "hi": "गांधी परिवार ने 'दोपहर के भोजन के लिए श्रीनगर के उच्च सुरक्षा क्षेत्र लाल चौक के केंद्र में स्थित एक स्थानीय रेस्तरां अहदूस को चुना।'\nस्रोत: https://www.thehindu.com/news/national/jammu-and-kashmir/keeping-with-family-tradition-rahul-and-priyanka-gandhi-pay-obeisance-at-kashmir-temple/article71788117.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/jammu-and-kashmir/keeping-with-family-tradition-rahul-and-priyanka-gandhi-pay-obeisance-at-kashmir-temple/article71788117.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-11"
-        },
-        {
-          "prompt": {
-            "en": "What accusation did Pakistan make against India's spy agency?",
-            "hi": "पाकिस्तान ने भारत की जासूसी एजेंसी पर क्या आरोप लगाया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Masterminding a copper mine attack.",
-                "hi": "तांबे की खदान पर हमले की साजिश।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Funding separatist movements.",
-                "hi": "अलगाववादी आंदोलनों को वित्त पोषण।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Engaging in cyber espionage.",
-                "hi": "साइबर जासूसी में संलग्न."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Interfering in internal elections.",
-                "hi": "आंतरिक चुनाव में हस्तक्षेप."
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "Pakistan 'accuses India's spy agency of masterminding copper mine attack'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-            "hi": "पाकिस्तान ने 'भारत की जासूसी एजेंसी पर तांबा खदान हमले की साजिश रचने का आरोप लगाया'।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-12"
-        },
-        {
-          "prompt": {
-            "en": "What does Keralam's Fifteenth Five-Year Plan aim to protect while proposing a partnership economy?",
-            "hi": "साझेदारी अर्थव्यवस्था का प्रस्ताव करते समय केरलम की पंद्रहवीं पंचवर्षीय योजना का उद्देश्य क्या रक्षा करना है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Private sector monopolies.",
-                "hi": "निजी क्षेत्र का एकाधिकार."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Foreign investments exclusively.",
-                "hi": "विशेष रूप से विदेशी निवेश।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Traditional industries only.",
-                "hi": "केवल पारंपरिक उद्योग।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Public services and ecological limits.",
-                "hi": "सार्वजनिक सेवाएँ और पारिस्थितिक सीमाएँ।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "Keralam’s approach to the Fifteenth Five-Year Plan proposes a partnership economy... while protecting public services and respecting ecological limits.\nSource: https://www.thehindu.com/opinion/lead/every-keralite-a-partner-in-shaping-keralams-future/article71788255.ece",
-            "hi": "पंद्रहवीं पंचवर्षीय योजना के लिए केरलम का दृष्टिकोण सार्वजनिक सेवाओं की रक्षा और पारिस्थितिक सीमाओं का सम्मान करते हुए एक साझेदारी अर्थव्यवस्था का प्रस्ताव करता है।\nस्रोत: https://www.thehindu.com/opinion/lead/every-keralite-a-partner-in-shaping-keralams-future/article71788255.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/opinion/lead/every-keralite-a-partner-in-shaping-keralams-future/article71788255.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-13"
-        },
-        {
-          "prompt": {
-            "en": "What is the name of the Chief Minister mentioned in the context of securing maximum projects for the state?",
-            "hi": "राज्य के लिए अधिकतम परियोजनाएँ हासिल करने के संदर्भ में उल्लेखित मुख्यमंत्री का नाम क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Pinarayi Vijayan",
-                "hi": "पिनाराई विजयन"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Oommen Chandy",
-                "hi": "ओमन चांडी"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "V.D. Satheesan",
-                "hi": "वी.डी. सतीसन"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "E.K. Nayanar",
-                "hi": "ई.के. नयनार"
+                "en": "Regulating the use of renewable energy sources.",
+                "hi": "नवीकरणीय ऊर्जा स्रोतों के उपयोग को विनियमित करना।"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
-            "en": "The article mentions 'CM V.D. Satheesan' stating he 'Will secure maximum projects due to State'.\nSource: https://www.thehindu.com/news/national/kerala/will-secure-maximum-projects-due-to-state-cm-vd-satheesan/article71787927.ece",
-            "hi": "लेख में 'सीएम वी.डी.' का उल्लेख है। सतीसन ने कहा कि वह 'राज्य के कारण अधिकतम परियोजनाओं को सुरक्षित करेंगे।'\nस्रोत: https://www.thehindu.com/news/national/kerala/will-secure-maximum-projects-due-to-state-cm-vd-satheesan/article71787927.ece"
+            "en": "One of the bills passed was the 'Karnataka Artificial Intelligence University Bill, 2026', indicating a focus on establishing an AI university.\nSource: https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece",
+            "hi": "पारित विधेयकों में से एक 'कर्नाटक आर्टिफिशियल इंटेलिजेंस यूनिवर्सिटी बिल, 2026' था, जो एआई विश्वविद्यालय की स्थापना पर ध्यान केंद्रित करने का संकेत देता है।\nस्रोत: https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece"
           },
           "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/kerala/will-secure-maximum-projects-due-to-state-cm-vd-satheesan/article71787927.ece",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-08-14"
+          "id": "2026-12-09-4"
+        },
+        {
+          "prompt": {
+            "en": "According to the excerpt, what was the Opposition leader's stance regarding those who supported the Delimitation Bill?",
+            "hi": "अंश के मुताबिक, परिसीमन विधेयक का समर्थन करने वालों को लेकर विपक्षी नेता का रुख क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "They acted in the best interest of their constituents.",
+                "hi": "उन्होंने अपने मतदाताओं के सर्वोत्तम हित में काम किया।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "They demonstrated political maturity and compromise.",
+                "hi": "उन्होंने राजनीतिक परिपक्वता और समझौतावाद का परिचय दिया।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "They betrayed the cause of the Constitution.",
+                "hi": "उन्होंने संविधान के उद्देश्य के साथ विश्वासघात किया।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "They were exercising their democratic right to vote.",
+                "hi": "वे वोट देने के अपने लोकतांत्रिक अधिकार का प्रयोग कर रहे थे।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states that the Opposition leader 'made it clear that those who “switched” sides betrayed the cause of the Constitution'.\nSource: https://www.thehindu.com/news/national/rahul-gandhi-meets-youth-congress-protestors-who-targeted-opposition-mps-for-supporting-delimitation-bill/article71792459.ece",
+            "hi": "अंश में कहा गया है कि विपक्षी नेता ने 'यह स्पष्ट कर दिया कि जिन लोगों ने पाला बदल लिया, उन्होंने संविधान के साथ विश्वासघात किया।'\nस्रोत: https://www.thehindu.com/news/national/rahul-gandhi-meets-youth-congress-protestors-who-targeted-opposition-mps-for-supporting-delimitation-bill/article71792459.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/rahul-gandhi-meets-youth-congress-protestors-who-targeted-opposition-mps-for-supporting-delimitation-bill/article71792459.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-09-5"
+        },
+        {
+          "prompt": {
+            "en": "What incident recently occurred in Gulmarg, leaving hundreds of tourists stranded?",
+            "hi": "हाल ही में गुलमर्ग में कौन सी घटना घटी, जिससे सैकड़ों पर्यटक फंस गए?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A cable car snag.",
+                "hi": "एक केबल कार रोड़ा."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A major landslide blocking access roads.",
+                "hi": "एक बड़े भूस्खलन के कारण पहुंच मार्ग अवरुद्ध हो गए हैं।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A sudden blizzard trapping visitors.",
+                "hi": "अचानक आए बर्फ़ीले तूफ़ान ने आगंतुकों को फँसा दिया।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A power outage affecting all tourist facilities.",
+                "hi": "बिजली कटौती से सभी पर्यटक सुविधाएं प्रभावित हो रही हैं।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source explicitly states, 'Cable car snag leaves hundreds of tourists stranded mid-air in Gulmarg'.\nSource: https://indianexpress.com/article/india/gulmarg-cable-car-snag-tourists-stranded-mid-air-10997352/",
+            "hi": "सूत्र ने स्पष्ट रूप से कहा, 'केबल कार में खराबी के कारण सैकड़ों पर्यटक गुलमर्ग में हवा में फंसे हुए हैं।'\nस्रोत: https://indianexpress.com/article/india/gulmarg-cable-car-snag-tourists-stranded-mid-air-10997352/"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://indianexpress.com/article/india/gulmarg-cable-car-snag-tourists-stranded-mid-air-10997352/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-09-6"
+        },
+        {
+          "prompt": {
+            "en": "What was identified as the cause of the Odisha hooch tragedy that resulted in 37 deaths?",
+            "hi": "ओडिशा जहरीली शराब त्रासदी, जिसके परिणामस्वरूप 37 मौतें हुईं, का कारण क्या पहचाना गया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Food contamination.",
+                "hi": "खाद्य संदूषण."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Bacterial infection.",
+                "hi": "जीवाणु संक्रमण."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Methanol poisoning.",
+                "hi": "मेथनॉल विषाक्तता."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Viral outbreak.",
+                "hi": "वायरल का प्रकोप."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The headline clearly states, 'Methanol poisoning behind Odisha hooch tragedy that killed 37'.\nSource: https://indianexpress.com/article/india/methanol-poisoning-odisha-hooch-tragedy-that-killed-lookout-circular-bihar-trader-10997341/",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'ओडिशा जहरीली शराब त्रासदी के पीछे मेथनॉल विषाक्तता है जिसमें 37 लोगों की मौत हो गई।'\nस्रोत: https://indianexpress.com/article/india/methanol-poisoning-odisha-hooch-tragedy-that-killed-lookout-circular-bihar-trader-10997341/"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://indianexpress.com/article/india/methanol-poisoning-odisha-hooch-tragedy-that-killed-lookout-circular-bihar-trader-10997341/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-09-7"
+        },
+        {
+          "prompt": {
+            "en": "What tragic incident recently occurred in Bihar’s Rohtas district?",
+            "hi": "हाल ही में बिहार के रोहतास जिले में कौन सी दुखद घटना घटी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A boat capsizing in a river.",
+                "hi": "एक नाव नदी में पलट गई."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A building collapse in a crowded market.",
+                "hi": "भरे बाज़ार में एक इमारत ढह गई."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A bus accident on a highway.",
+                "hi": "हाइवे पर एक बस दुर्घटना."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A fire in a residential area.",
+                "hi": "रिहायशी इलाके में लगी आग."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source reports, '5 children among nine killed as boat capsizes in Bihar’s Rohtas'.\nSource: https://indianexpress.com/article/india/nine-dead-boat-carrying-capsizes-in-bihars-sone-river-rohtas-10997242/",
+            "hi": "सूत्र की रिपोर्ट है, 'बिहार के रोहतास में नाव पलटने से नौ बच्चों में से पांच की मौत हो गई।'\nस्रोत: https://indianexpress.com/article/india/nine-dead-boat-carrying-capsizes-in-bihars-sone-river-rohtas-10997242/"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://indianexpress.com/article/india/nine-dead-boat-carrying-capsizes-in-bihars-sone-river-rohtas-10997242/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-09-8"
+        },
+        {
+          "prompt": {
+            "en": "In Jammu, for what reason did a court recently reject a lecturer's bail plea?",
+            "hi": "जम्मू में हाल ही में एक अदालत ने किस कारण से एक व्याख्याता की जमानत याचिका खारिज कर दी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A case of financial fraud.",
+                "hi": "वित्तीय धोखाधड़ी का मामला."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "An exam cheating case.",
+                "hi": "परीक्षा में नकल का मामला."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "An assault charge.",
+                "hi": "मारपीट का आरोप."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A property dispute.",
+                "hi": "संपत्ति विवाद."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The headline clearly states, 'Jammu court rejects bail plea of lecturer in exam cheating case'.\nSource: https://indianexpress.com/article/india/exam-cheating-case-jammu-court-rejects-bail-plea-lecturer-10996992/",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'जम्मू अदालत ने परीक्षा धोखाधड़ी मामले में व्याख्याता की जमानत याचिका खारिज कर दी।'\nस्रोत: https://indianexpress.com/article/india/exam-cheating-case-jammu-court-rejects-bail-plea-lecturer-10996992/"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://indianexpress.com/article/india/exam-cheating-case-jammu-court-rejects-bail-plea-lecturer-10996992/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-09-9"
+        },
+        {
+          "prompt": {
+            "en": "For what major urban development project has Adani recently secured a significant loan from HUDCO?",
+            "hi": "अडानी ने हाल ही में किस प्रमुख शहरी विकास परियोजना के लिए HUDCO से महत्वपूर्ण ऋण प्राप्त किया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Mumbai coastal road project.",
+                "hi": "मुंबई तटीय सड़क परियोजना."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Pune smart city initiative.",
+                "hi": "पुणे स्मार्ट सिटी पहल."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Dharavi redevelopment.",
+                "hi": "धारावी पुनर्विकास."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Nagpur metro expansion.",
+                "hi": "नागपुर मेट्रो विस्तार."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt explicitly mentions, 'Adani secures Rs 5,000 crore HUDCO loan for Dharavi redevelopment'.\nSource: https://indianexpress.com/article/business/adani-hudco-5000-crore-loan-dharavi-redevelopment-10997406/",
+            "hi": "अंश में स्पष्ट रूप से उल्लेख किया गया है, 'अडानी ने धारावी पुनर्विकास के लिए 5,000 करोड़ रुपये का हुडको ऋण सुरक्षित किया है।'\nस्रोत: https://indianexpress.com/article/business/adani-hudco-5000-crore-loan-dharavi-redevelopment-10997406/"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://indianexpress.com/article/business/adani-hudco-5000-crore-loan-dharavi-redevelopment-10997406/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-09-10"
+        },
+        {
+          "prompt": {
+            "en": "From where did a 12-year-old tiger recently escape, leading to a hunt?",
+            "hi": "हाल ही में एक 12 वर्षीय बाघ शिकार की तलाश में कहाँ से भाग निकला?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A national park in Karnataka.",
+                "hi": "कर्नाटक में एक राष्ट्रीय उद्यान."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A wildlife rehabilitation centre near Chennai.",
+                "hi": "चेन्नई के पास एक वन्यजीव पुनर्वास केंद्र।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A zoo in Hyderabad.",
+                "hi": "हैदराबाद में एक चिड़ियाघर."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A forest reserve in Kerala.",
+                "hi": "केरल में एक वन अभ्यारण्य।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states that 'The 12-year-old tiger escaped from a wildlife rehabilitation centre near the southern city of Chennai'.\nSource: BBC News · https://www.bbc.co.uk/news/videos/cvx2x1pj1p7go?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है कि '12 वर्षीय बाघ दक्षिणी शहर चेन्नई के पास एक वन्यजीव पुनर्वास केंद्र से भाग गया।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/videos/cvx2x1pj1p7go?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.bbc.co.uk/news/videos/cvx2x1pj1p7go?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-09-11"
+        },
+        {
+          "prompt": {
+            "en": "What legal action did the Bombay High Court recently take regarding actor Imran Khan?",
+            "hi": "हाल ही में बॉम्बे हाई कोर्ट ने अभिनेता इमरान खान को लेकर क्या कानूनी कार्रवाई की?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Issued a new Leave India Notice against him.",
+                "hi": "उनके खिलाफ भारत छोड़ो का नया नोटिस जारी किया।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Ordered his immediate deportation from India.",
+                "hi": "उन्हें भारत से तत्काल निर्वासित करने का आदेश दिया।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Upheld the Foreigners Regional Registration Office's decision.",
+                "hi": "विदेशी क्षेत्रीय पंजीकरण कार्यालय के फैसले को बरकरार रखा।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Extended interim protection to him against a Leave India Notice.",
+                "hi": "भारत छोड़ो नोटिस के खिलाफ उन्हें अंतरिम सुरक्षा प्रदान की गई।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt mentions that the 'Bombay High Court extended interim protection to Mr. Khan against the Leave India Notice (LIN) issued by the Foreigners Regional Registration Office (FRRO)'.\nSource: https://www.thehindu.com/news/national/maharashtra/actor-imran-khan-should-be-directed-to-leave-india-apology-not-enough-bjp-leader/article71790203.ece",
+            "hi": "अंश में उल्लेख किया गया है कि 'बॉम्बे उच्च न्यायालय ने विदेशी क्षेत्रीय पंजीकरण कार्यालय (एफआरआरओ) द्वारा जारी भारत छोड़ो नोटिस (लिन) के खिलाफ श्री खान को अंतरिम सुरक्षा प्रदान की।'\nस्रोत: https://www.thehindu.com/news/national/maharashtra/actor-imran-khan-should-be-directed-to-leave-india-apology-not-enough-bjp-leader/article71790203.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/maharashtra/actor-imran-khan-should-be-directed-to-leave-india-apology-not-enough-bjp-leader/article71790203.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-09-12"
         }
       ],
       "quarantined": [],
@@ -728,483 +626,636 @@
         "AI-generated from linked public news sources. Check important facts against the source."
       ],
       "release_wave": 1,
-      "release_at": "2026-12-08T06:30:00+05:30"
+      "release_at": "2026-12-09T06:30:00+05:30"
     },
     {
       "title": "Economy, Business & Finance",
-      "source_filename": "daily-2026-12-08.json",
+      "source_filename": "daily-2026-12-09.json",
       "questions": [
         {
           "prompt": {
-            "en": "What was the primary reason for Razorpay reporting a loss of ₹58 crore?",
-            "hi": "रेज़रपे द्वारा ₹58 करोड़ के घाटे की रिपोर्ट करने का प्राथमिक कारण क्या था?"
+            "en": "What is the offer price fixed by Tata Steel for its open offer for APL Apollo, and how does it compare to the current market price?",
+            "hi": "टाटा स्टील द्वारा एपीएल अपोलो के लिए अपने ओपन ऑफर के लिए ऑफर मूल्य क्या तय किया गया है, और इसकी तुलना मौजूदा बाजार मूल्य से कैसे की जाती है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Cybersecurity breaches.",
-                "hi": "साइबर सुरक्षा उल्लंघन."
+                "en": "₹1,567 per share, representing a discount of 47%.",
+                "hi": "₹1,567 प्रति शेयर, 47% की छूट का प्रतिनिधित्व करता है।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Increased operational costs.",
-                "hi": "परिचालन लागत में वृद्धि."
+                "en": "₹1,567 per share, representing a premium of around 47%.",
+                "hi": "₹1,567 प्रति शेयर, लगभग 47% के प्रीमियम का प्रतिनिधित्व करता है।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Market downturn.",
-                "hi": "बाज़ार में मंदी."
+                "en": "₹2,301.40 per share, representing a discount of 47%.",
+                "hi": "₹2,301.40 प्रति शेयर, 47% की छूट का प्रतिनिधित्व करता है।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Reduced customer base.",
-                "hi": "ग्राहक आधार में कमी."
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "Razorpay reports a loss of ₹58 crore due to cybersecurity breaches.\nSource: https://www.thehindu.com/business/razorpay-reports-a-loss-of-58-crore-due-to-cybersecurity-breaches/article71788015.ece",
-            "hi": "रेज़रपे ने साइबर सुरक्षा उल्लंघनों के कारण ₹58 करोड़ के नुकसान की रिपोर्ट दी है।\nस्रोत: https://www.thehindu.com/business/razorpay-reports-a-loss-of-58-crore-due-to-cybersecurity-breaches/article71788015.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/razorpay-reports-a-loss-of-58-crore-due-to-cybersecurity-breaches/article71788015.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-15"
-        },
-        {
-          "prompt": {
-            "en": "The cybersecurity incident affecting Razorpay involved unauthorized access to what specific type of account?",
-            "hi": "रेज़रपे को प्रभावित करने वाली साइबर सुरक्षा घटना में किस विशिष्ट प्रकार के खाते तक अनधिकृत पहुंच शामिल थी?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "A corporate bank account.",
-                "hi": "एक कॉर्पोरेट बैंक खाता."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "A customer's credit card data.",
-                "hi": "एक ग्राहक का क्रेडिट कार्ड डेटा."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "An employee's personal account.",
-                "hi": "एक कर्मचारी का व्यक्तिगत खाता."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "A merchant account linked to the subsidiary’s payout services in Malaysia.",
-                "hi": "मलेशिया में सहायक कंपनी की भुगतान सेवाओं से जुड़ा एक व्यापारी खाता।"
+                "en": "₹2,301.40 per share, representing a premium of around 47%.",
+                "hi": "₹2,301.40 प्रति शेयर, लगभग 47% के प्रीमियम का प्रतिनिधित्व करता है।"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The incident involved 'unauthorised access to a merchant account linked to the subsidiary’s payout services in Malaysia'.\nSource: https://www.thehindu.com/business/razorpay-reports-a-loss-of-58-crore-due-to-cybersecurity-breaches/article71788015.ece",
-            "hi": "इस घटना में 'मलेशिया में सहायक कंपनी की भुगतान सेवाओं से जुड़े एक व्यापारी खाते तक अनधिकृत पहुंच' शामिल थी।\nस्रोत: https://www.thehindu.com/business/razorpay-reports-a-loss-of-58-crore-due-to-cybersecurity-breaches/article71788015.ece"
+            "en": "The excerpt states, 'The company has fixed the offer price at ₹2,301.40 per share, representing a premium of around 47% over APL Apollo Tubes' current market price of ₹1,567 per share'.\nSource: https://www.thehindu.com/business/tata-steel-to-launch-over-16000-crore-open-offer-for-apl-apollo-in-january/article71792846.ece",
+            "hi": "अंश में कहा गया है, 'कंपनी ने ऑफर मूल्य ₹2,301.40 प्रति शेयर तय किया है, जो एपीएल अपोलो ट्यूब्स के मौजूदा बाजार मूल्य ₹1,567 प्रति शेयर से लगभग 47% अधिक है।'\nस्रोत: https://www.thehindu.com/business/tata-steel-to-launch-over-16000-crore-open-offer-for-apl-apollo-in-january/article71792846.ece"
           },
           "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/razorpay-reports-a-loss-of-58-crore-due-to-cybersecurity-breaches/article71788015.ece",
+          "source_label": "https://www.thehindu.com/business/tata-steel-to-launch-over-16000-crore-open-offer-for-apl-apollo-in-january/article71792846.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-08-16"
+          "id": "2026-12-09-13"
         },
         {
           "prompt": {
-            "en": "What was the percentage increase in India's coffee exports?",
-            "hi": "भारत के कॉफी निर्यात में कितने प्रतिशत की वृद्धि हुई?"
+            "en": "Who recently resigned as HDFC’s private banking head?",
+            "hi": "हाल ही में किसने एचडीएफसी के निजी बैंकिंग प्रमुख के पद से इस्तीफा दे दिया?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "22%",
-                "hi": "22%"
+                "en": "Anup Bagchi.",
+                "hi": "अनुप बागची."
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "15%",
-                "hi": "15%"
+                "en": "Rakesh Singh.",
+                "hi": "राकेश सिंह."
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "30%",
-                "hi": "30%"
+                "en": "The CEO of HDFC.",
+                "hi": "एचडीएफसी के सीईओ."
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "10%",
-                "hi": "10%"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "India's coffee exports jump 22% on strong robusta and instant coffee demand.\nSource: https://www.thehindu.com/business/indias-coffee-exports-jump-22-on-strong-robusta-and-instant-coffee-demand/article71788626.ece",
-            "hi": "मजबूत रोबस्टा और इंस्टेंट कॉफी की मांग के कारण भारत का कॉफी निर्यात 22% बढ़ गया।\nस्रोत: https://www.thehindu.com/business/indias-coffee-exports-jump-22-on-strong-robusta-and-instant-coffee-demand/article71788626.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/indias-coffee-exports-jump-22-on-strong-robusta-and-instant-coffee-demand/article71788626.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-17"
-        },
-        {
-          "prompt": {
-            "en": "Which types of coffee primarily contributed to the jump in India's coffee exports?",
-            "hi": "भारत के कॉफ़ी निर्यात में उछाल में किस प्रकार की कॉफ़ी ने मुख्य रूप से योगदान दिया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Arabica and specialty coffee.",
-                "hi": "अरेबिका और विशेष कॉफ़ी।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Filter coffee and espresso beans.",
-                "hi": "कॉफ़ी और एस्प्रेसो बीन्स को फ़िल्टर करें।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Robusta and instant coffee.",
-                "hi": "रोबस्टा और इंस्टेंट कॉफ़ी।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Organic and fair-trade coffee.",
-                "hi": "जैविक और निष्पक्ष व्यापार कॉफ़ी।"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "India's coffee exports jump 22% on strong robusta and instant coffee demand.\nSource: https://www.thehindu.com/business/indias-coffee-exports-jump-22-on-strong-robusta-and-instant-coffee-demand/article71788626.ece",
-            "hi": "मजबूत रोबस्टा और इंस्टेंट कॉफी की मांग के कारण भारत का कॉफी निर्यात 22% बढ़ गया।\nस्रोत: https://www.thehindu.com/business/indias-coffee-exports-jump-22-on-strong-robusta-and-instant-coffee-demand/article71788626.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/indias-coffee-exports-jump-22-on-strong-robusta-and-instant-coffee-demand/article71788626.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-18"
-        },
-        {
-          "prompt": {
-            "en": "How many mines were auctioned on the first day of Round 16 of Commercial Coal Mine auctions?",
-            "hi": "वाणिज्यिक कोयला खदान नीलामी के 16वें दौर के पहले दिन कितनी खदानों की नीलामी की गई?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Seven",
-                "hi": "सात"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Five",
-                "hi": "पांच"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Ten",
-                "hi": "दस"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Twelve",
-                "hi": "बारह"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "Seven mines auctioned on first day of Round 16 of Commercial Coal Mine auctions.\nSource: https://www.thehindu.com/business/Industry/seven-mines-auctioned-on-first-day-of-round-16-of-commercial-coal-mine-auctions/article71788501.ece",
-            "hi": "वाणिज्यिक कोयला खदान नीलामी के 16वें दौर के पहले दिन सात खदानों की नीलामी की गई।\nस्रोत: https://www.thehindu.com/business/Industry/seven-mines-auctioned-on-first-day-of-round-16-of-commercial-coal-mine-auctions/article71788501.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Industry/seven-mines-auctioned-on-first-day-of-round-16-of-commercial-coal-mine-auctions/article71788501.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-19"
-        },
-        {
-          "prompt": {
-            "en": "The mines auctioned in Round 16 of Commercial Coal Mine auctions span across which Indian states?",
-            "hi": "वाणिज्यिक कोयला खदान नीलामी के 16वें दौर में नीलाम की गई खदानें किस भारतीय राज्य में फैली हुई हैं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Karnataka, Kerala, Tamil Nadu.",
-                "hi": "कर्नाटक, केरल, तमिलनाडु।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Odisha, Madhya Pradesh, Telangana, Arunachal Pradesh and Chhattisgarh.",
-                "hi": "ओडिशा, मध्य प्रदेश, तेलंगाना, अरुणाचल प्रदेश और छत्तीसगढ़।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Gujarat, Rajasthan, Maharashtra.",
-                "hi": "गुजरात, राजस्थान, महाराष्ट्र."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Uttar Pradesh, Bihar, Jharkhand.",
-                "hi": "उत्तर प्रदेश, बिहार, झारखंड."
+                "en": "A board member of HDFC.",
+                "hi": "एचडीएफसी के बोर्ड सदस्य।"
               }
             }
           ],
           "correct_option_id": "b",
           "explanation": {
-            "en": "These mines span across Odisha, Madhya Pradesh, Telangana, Arunachal Pradesh and Chhattisgarh.\nSource: https://www.thehindu.com/business/Industry/seven-mines-auctioned-on-first-day-of-round-16-of-commercial-coal-mine-auctions/article71788501.ece",
-            "hi": "ये खदानें ओडिशा, मध्य प्रदेश, तेलंगाना, अरुणाचल प्रदेश और छत्तीसगढ़ में फैली हुई हैं।\nस्रोत: https://www.thehindu.com/business/Industry/seven-mines-auctioned-on-first-day-of-round-16-of-commercial-coal-mine-auctions/article71788501.ece"
+            "en": "The headline clearly states, 'HDFC’s private banking head Rakesh Singh quits'.\nSource: https://www.thehindu.com/business/hdfcs-private-banking-head-rakesh-singh-quits-in-first-major-exit-after-anup-bagchis-joining/article71792835.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'एचडीएफसी के निजी बैंकिंग प्रमुख राकेश सिंह ने इस्तीफा दिया।'\nस्रोत: https://www.thehindu.com/business/hdfcs-private-banking-head-rakesh-singh-quits-in-first-major-exit-after-anup-bagchis-joining/article71792835.ece"
           },
           "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Industry/seven-mines-auctioned-on-first-day-of-round-16-of-commercial-coal-mine-auctions/article71788501.ece",
+          "source_label": "https://www.thehindu.com/business/hdfcs-private-banking-head-rakesh-singh-quits-in-first-major-exit-after-anup-bagchis-joining/article71792835.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-08-20"
+          "id": "2026-12-09-14"
         },
         {
           "prompt": {
-            "en": "What commodities were discussed during the renewed ministerial energy dialogue between India and Canada?",
-            "hi": "भारत और कनाडा के बीच नवीनीकृत मंत्रिस्तरीय ऊर्जा वार्ता के दौरान किन वस्तुओं पर चर्चा हुई?"
+            "en": "What specific restriction, imposed in 2020, has India temporarily relaxed for refiners importing oil and gas from the Gulf?",
+            "hi": "2020 में लगाए गए किस विशिष्ट प्रतिबंध में भारत ने खाड़ी से तेल और गैस आयात करने वाले रिफाइनरों के लिए अस्थायी रूप से ढील दी है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Solar panels and wind turbines.",
-                "hi": "सौर पैनल और पवन टरबाइन।"
+                "en": "Restrictions on importing goods from any country without special permission.",
+                "hi": "विशेष अनुमति के बिना किसी भी देश से माल आयात करने पर प्रतिबंध।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Biofuels and hydrogen.",
-                "hi": "जैव ईंधन और हाइड्रोजन."
+                "en": "Restrictions on using non-Indian flagged ships for imports.",
+                "hi": "आयात के लिए गैर-भारतीय ध्वजांकित जहाजों के उपयोग पर प्रतिबंध।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Coal and nuclear energy.",
-                "hi": "कोयला और परमाणु ऊर्जा."
+                "en": "Requirements for Indian companies to seek special permission before importing goods and services from countries sharing a land border with India.",
+                "hi": "भारतीय कंपनियों के लिए भारत के साथ भूमि सीमा साझा करने वाले देशों से सामान और सेवाएं आयात करने से पहले विशेष अनुमति लेने की आवश्यकता।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "LNG, LPG, and crude.",
-                "hi": "एलएनजी, एलपीजी, और कच्चा तेल।"
+                "en": "Requirements for all imports to be paid for in Indian Rupees.",
+                "hi": "सभी आयातों का भुगतान भारतीय रुपये में करने की आवश्यकताएँ।"
               }
             }
           ],
-          "correct_option_id": "d",
+          "correct_option_id": "c",
           "explanation": {
-            "en": "India and Canada discussed 'opportunities in LNG, LPG, crude in renewed ministerial energy dialogue'.\nSource: https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece",
-            "hi": "भारत और कनाडा ने 'नवीनीकृत मंत्रिस्तरीय ऊर्जा वार्ता में एलएनजी, एलपीजी, कच्चे तेल में अवसरों' पर चर्चा की।\nस्रोत: https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece"
+            "en": "The excerpt states that the move 'temporarily ‌relaxes restrictions imposed in 2020 that required ‌Indian ⁠companies to seek special permission ⁠before importing goods and services from countries sharing a land border with India'.\nSource: https://www.thehindu.com/business/india-allows-refiners-to-use-chinese-ships-for-gulf-oil-gas-imports/article71792811.ece",
+            "hi": "अंश में कहा गया है कि यह कदम 'अस्थायी रूप से 2020 में लगाए गए प्रतिबंधों में ढील देता है जिसके लिए भारतीय कंपनियों को भारत के साथ भूमि सीमा साझा करने वाले देशों से सामान और सेवाओं को आयात करने से पहले विशेष अनुमति लेने की आवश्यकता होती है।'\nस्रोत: https://www.thehindu.com/business/india-allows-refiners-to-use-chinese-ships-for-gulf-oil-gas-imports/article71792811.ece"
           },
           "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece",
+          "source_label": "https://www.thehindu.com/business/india-allows-refiners-to-use-chinese-ships-for-gulf-oil-gas-imports/article71792811.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-08-21"
+          "id": "2026-12-09-15"
         },
         {
           "prompt": {
-            "en": "Where was the renewed ministerial energy dialogue between India and Canada launched earlier this year?",
-            "hi": "इस वर्ष की शुरुआत में भारत और कनाडा के बीच नवीनीकृत मंत्रिस्तरीय ऊर्जा वार्ता कहाँ शुरू की गई थी?"
+            "en": "What was SpiceJet's consolidated loss for the year ended March 31, 2026?",
+            "hi": "31 मार्च, 2026 को समाप्त वर्ष के लिए स्पाइसजेट का समेकित घाटा कितना था?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "New Delhi",
-                "hi": "नई दिल्ली"
+                "en": "₹692.77 crore.",
+                "hi": "₹692.77 करोड़।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Ottawa",
-                "hi": "ओटावा"
+                "en": "₹2,502.74 crore.",
+                "hi": "₹2,502.74 करोड़।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Mumbai",
-                "hi": "मुंबई"
+                "en": "₹1,809.97 crore.",
+                "hi": "₹1,809.97 करोड़।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Goa",
-                "hi": "गोवा"
+                "en": "₹100 crore.",
+                "hi": "₹100 करोड़."
               }
             }
           ],
-          "correct_option_id": "d",
+          "correct_option_id": "c",
           "explanation": {
-            "en": "The renewed ministerial energy dialogue was 'launched at the India Energy Week in Goa this year'.\nSource: https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece",
-            "hi": "नवीनीकृत मंत्रिस्तरीय ऊर्जा संवाद 'इस वर्ष गोवा में भारत ऊर्जा सप्ताह में शुरू किया गया था।'\nस्रोत: https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece"
+            "en": "The excerpt specifies that SpiceJet 'reported a consolidated loss of ₹1,809.97 crore for the year ended March 31, 2026'.\nSource: https://www.thehindu.com/business/spicejet-given-some-time-to-reorganise-operations-amid-cash-crunch-union-minister-naidu/article71792785.ece",
+            "hi": "अंश निर्दिष्ट करता है कि स्पाइसजेट ने '31 मार्च, 2026 को समाप्त वर्ष के लिए ₹1,809.97 करोड़ के समेकित घाटे की सूचना दी।'\nस्रोत: https://www.thehindu.com/business/spicejet-given-some-time-to-reorganise-operations-amid-cash-crunch-union-minister-naidu/article71792785.ece"
           },
           "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece",
+          "source_label": "https://www.thehindu.com/business/spicejet-given-some-time-to-reorganise-operations-amid-cash-crunch-union-minister-naidu/article71792785.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-08-22"
+          "id": "2026-12-09-16"
         },
         {
           "prompt": {
-            "en": "What is India's projected GDP growth range for 2027, despite emerging risks?",
-            "hi": "उभरते जोखिमों के बावजूद, 2027 के लिए भारत की अनुमानित जीडीपी वृद्धि सीमा क्या है?"
+            "en": "According to BCG, what is the projected annual export value for the GCC by FY2031?",
+            "hi": "बीसीजी के अनुसार, वित्त वर्ष 2031 तक जीसीसी के लिए अनुमानित वार्षिक निर्यात मूल्य क्या है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "5-5.5%",
-                "hi": "5-5.5%"
+                "en": "Up to $260 billion.",
+                "hi": "$260 बिलियन तक."
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "6-6.5%",
-                "hi": "6-6.5%"
+                "en": "Up to $100 billion.",
+                "hi": "100 बिलियन डॉलर तक."
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "8-8.5%",
-                "hi": "8-8.5%"
+                "en": "Up to $500 billion.",
+                "hi": "$500 बिलियन तक."
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "7-7.5%",
-                "hi": "7-7.5%"
+                "en": "Up to $1 trillion.",
+                "hi": "$1 ट्रिलियन तक."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states, 'GCC’s annual export value projected to reach up to $260 bn by FY2031'.\nSource: https://www.thehindu.com/business/gccs-annual-export-value-projected-to-reach-up-to-260-bn-by-fy2031bcg/article71792690.ece",
+            "hi": "अंश में कहा गया है, 'जीसीसी का वार्षिक निर्यात मूल्य वित्त वर्ष 2031 तक 260 अरब डॉलर तक पहुंचने का अनुमान है।'\nस्रोत: https://www.thehindu.com/business/gccs-annual-export-value-projected-to-reach-up-to-260-bn-by-fy2031bcg/article71792690.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/gccs-annual-export-value-projected-to-reach-up-to-260-bn-by-fy2031bcg/article71792690.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-09-17"
+        },
+        {
+          "prompt": {
+            "en": "What is the projected size of the AI-build workforce in the GCC by FY2031?",
+            "hi": "FY2031 तक GCC में AI-बिल्ड कार्यबल का अनुमानित आकार क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "About 3,00,000.",
+                "hi": "लगभग 3,00,000."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "About 2,00,000.",
+                "hi": "लगभग 2,00,000."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "About 1,00,000.",
+                "hi": "लगभग 1,00,000."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "About 5,00,000.",
+                "hi": "लगभग 5,00,000."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt mentions, 'the AI-build workforce projected to more than triple to about 3,00,000 by FY2031'.\nSource: https://www.thehindu.com/business/gccs-annual-export-value-projected-to-reach-up-to-260-bn-by-fy2031bcg/article71792690.ece",
+            "hi": "अंश में उल्लेख किया गया है, 'वित्त वर्ष 2031 तक एआई-बिल्ड कार्यबल तीन गुना से अधिक लगभग 3,00,000 तक पहुंचने का अनुमान है।'\nस्रोत: https://www.thehindu.com/business/gccs-annual-export-value-projected-to-reach-up-to-260-bn-by-fy2031bcg/article71792690.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/gccs-annual-export-value-projected-to-reach-up-to-260-bn-by-fy2031bcg/article71792690.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-09-18"
+        },
+        {
+          "prompt": {
+            "en": "What is TTK Prestige's target for expanding its market reach?",
+            "hi": "टीटीके प्रेस्टीज का बाजार तक पहुंच बढ़ाने का लक्ष्य क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "By over 40%.",
+                "hi": "40% से अधिक।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "By 25%.",
+                "hi": "25% तक."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "By 10%.",
+                "hi": "10% तक."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "By 100%.",
+                "hi": "100% तक."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states that TTK Prestige plans to 'expand its market reach by over 40% through a wider distribution network'.\nSource: https://www.thehindu.com/business/Industry/ttk-prestige-bets-500-crore-on-expansion-targets-179-operating-margin/article71791955.ece",
+            "hi": "अंश में कहा गया है कि टीटीके प्रेस्टीज की योजना 'व्यापक वितरण नेटवर्क के माध्यम से अपनी बाजार पहुंच को 40% से अधिक बढ़ाने' की है।\nस्रोत: https://www.thehindu.com/business/Industry/ttk-prestige-bets-500-crore-on-expansion-targets-179-operating-margin/article71791955.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/ttk-prestige-bets-500-crore-on-expansion-targets-179-operating-margin/article71791955.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-09-19"
+        },
+        {
+          "prompt": {
+            "en": "What does the RBI recently propose regarding bank loan interest rates?",
+            "hi": "आरबीआई ने हाल ही में बैंक ऋण ब्याज दरों के संबंध में क्या प्रस्ताव दिया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To cap the maximum interest rates.",
+                "hi": "अधिकतम ब्याज दरों को सीमित करना।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To reduce the minimum interest rates.",
+                "hi": "न्यूनतम ब्याज दरों को कम करना।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To standardize all interest rates across banks.",
+                "hi": "बैंकों में सभी ब्याज दरों का मानकीकरण करना।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Greater transparency.",
+                "hi": "अधिक पारदर्शिता."
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "India's GDP is expected to grow in the 7-7.5% range in 2027.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss",
-            "hi": "2027 में भारत की जीडीपी 7-7.5% के बीच बढ़ने की उम्मीद है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss"
+            "en": "The headline indicates that the 'RBI proposes greater transparency in bank loan interest rates'.\nSource: https://indianexpress.com/article/business/rbi-bank-loan-interest-rate-disclosure-rules-2027-10997413/",
+            "hi": "शीर्षक बताता है कि 'आरबीआई बैंक ऋण ब्याज दरों में अधिक पारदर्शिता का प्रस्ताव करता है।'\nस्रोत: https://indianexpress.com/article/business/rbi-bank-loan-interest-rate-disclosure-rules-2027-10997413/"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://indianexpress.com/article/business/rbi-bank-loan-interest-rate-disclosure-rules-2027-10997413/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-09-20"
+        },
+        {
+          "prompt": {
+            "en": "What was the immediate reaction of banks following the RBI’s repo rate increase?",
+            "hi": "आरबीआई की रेपो रेट वृद्धि के बाद बैंकों की तत्काल प्रतिक्रिया क्या थी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "They reduced their lending rates.",
+                "hi": "उन्होंने अपनी ऋण दरें कम कर दीं।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "They froze all new loan applications.",
+                "hi": "उन्होंने सभी नये ऋण आवेदनों पर रोक लगा दी।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "They hiked their deposit rates.",
+                "hi": "उन्होंने अपनी जमा दरें बढ़ा दीं।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "They announced a moratorium on loan repayments.",
+                "hi": "उन्होंने ऋण भुगतान पर रोक की घोषणा की।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The headline states, 'Banks hike deposit rates after RBI’s repo rate increase'.\nSource: https://indianexpress.com/article/business/banks-hike-fixed-deposit-rates-up-to-175-bps-after-rbi-repo-rate-hike-to-6-percent-lending-rates-rise-10997237/",
+            "hi": "शीर्षक में कहा गया है, 'आरबीआई की रेपो दर में वृद्धि के बाद बैंकों ने जमा दरें बढ़ा दीं।'\nस्रोत: https://indianexpress.com/article/business/banks-hike-fixed-deposit-rates-up-to-175-bps-after-rbi-repo-rate-hike-to-6-percent-lending-rates-rise-10997237/"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://indianexpress.com/article/business/banks-hike-fixed-deposit-rates-up-to-175-bps-after-rbi-repo-rate-hike-to-6-percent-lending-rates-rise-10997237/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-09-21"
+        },
+        {
+          "prompt": {
+            "en": "What specific action has India taken regarding the import of Gulf oil and gas?",
+            "hi": "भारत ने खाड़ी तेल और गैस के आयात के संबंध में क्या विशिष्ट कार्रवाई की है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It has allowed refiners to use Chinese ships.",
+                "hi": "इसने रिफाइनर्स को चीनी जहाजों का उपयोग करने की अनुमति दे दी है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It has banned the use of all foreign ships.",
+                "hi": "इसने सभी विदेशी जहाजों के उपयोग पर प्रतिबंध लगा दिया है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It has mandated the use of only Indian-flagged vessels.",
+                "hi": "इसमें केवल भारतीय ध्वज वाले जहाजों का उपयोग अनिवार्य किया गया है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It has imposed higher tariffs on Gulf oil imports.",
+                "hi": "इसने खाड़ी के तेल आयात पर उच्च टैरिफ लगाया है।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The headline clearly states, 'India allows refiners to use Chinese ships for Gulf oil, gas imports'.\nSource: https://www.thehindu.com/business/india-allows-refiners-to-use-chinese-ships-for-gulf-oil-gas-imports/article71792811.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'भारत रिफाइनर्स को खाड़ी के तेल, गैस आयात के लिए चीनी जहाजों का उपयोग करने की अनुमति देता है।'\nस्रोत: https://www.thehindu.com/business/india-allows-refiners-to-use-chinese-ships-for-gulf-oil-gas-imports/article71792811.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/india-allows-refiners-to-use-chinese-ships-for-gulf-oil-gas-imports/article71792811.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-09-22"
+        },
+        {
+          "prompt": {
+            "en": "What is the current status of IL&FS, eight years after its significant debt crisis?",
+            "hi": "महत्वपूर्ण ऋण संकट के आठ साल बाद IL&FS की वर्तमान स्थिति क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It is eyeing a revival.",
+                "hi": "इसकी नजर पुनरुद्धार पर है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It is facing another major debt crisis.",
+                "hi": "यह एक और बड़े कर्ज संकट का सामना कर रहा है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It has been completely liquidated.",
+                "hi": "इसे पूरी तरह ख़त्म कर दिया गया है."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It has been acquired by a foreign entity.",
+                "hi": "इसका अधिग्रहण एक विदेशी संस्था द्वारा किया गया है।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The headline indicates that 'IL&FS eyes a revival' eight years after its debt crisis.\nSource: https://indianexpress.com/article/business/il-fs-chairman-nagaraju-interview-assets-valuable-future-10996197/",
+            "hi": "शीर्षक से संकेत मिलता है कि 'IL&FS अपने ऋण संकट के आठ साल बाद पुनरुद्धार की उम्मीद कर रहा है।'\nस्रोत: https://indianexpress.com/article/business/il-fs-chairman-nagaraju-interview-assets-valuable-future-10996197/"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://indianexpress.com/article/business/il-fs-chairman-nagaraju-interview-assets-valuable-future-10996197/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-09-23"
+        },
+        {
+          "prompt": {
+            "en": "What is India's projected GDP growth range for 2027, according to the excerpt?",
+            "hi": "अंश के अनुसार, 2027 के लिए भारत की अनुमानित जीडीपी वृद्धि सीमा क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "5-6%.",
+                "hi": "5-6%."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "6-7%.",
+                "hi": "6-7%."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "8-8.5%.",
+                "hi": "8-8.5%."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "7-7.5%.",
+                "hi": "7-7.5%."
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states that 'India's GDP is expected to grow in the 7-7.5% range in 2027'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है कि 'भारत की जीडीपी 2027 में 7-7.5% की रेंज में बढ़ने की उम्मीद है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss"
           },
           "section": "Economy, Business & Finance",
           "source_label": "https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-08-23"
+          "id": "2026-12-09-24"
         },
         {
           "prompt": {
-            "en": "According to experts, what is a significant challenge for India in becoming a chip powerhouse?",
-            "hi": "विशेषज्ञों के अनुसार, चिप पावरहाउस बनने में भारत के लिए महत्वपूर्ण चुनौती क्या है?"
+            "en": "What is a significant challenge for India in its ambition to become a chip powerhouse, according to experts?",
+            "hi": "विशेषज्ञों के अनुसार, चिप पावरहाउस बनने की महत्वाकांक्षा में भारत के लिए एक महत्वपूर्ण चुनौती क्या है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Catching up with countries like Taiwan or South Korea.",
-                "hi": "ताइवान या दक्षिण कोरिया जैसे देशों के साथ तालमेल बिठाना।"
+                "en": "Catching up with established leaders like Taiwan or South Korea.",
+                "hi": "ताइवान या दक्षिण कोरिया जैसे स्थापित नेताओं के साथ तालमेल बिठाना।"
               }
             },
             {
@@ -1219,336 +1270,132 @@
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Insufficient domestic demand.",
-                "hi": "अपर्याप्त घरेलू मांग."
+                "en": "Insufficient domestic demand for chips.",
+                "hi": "चिप्स की अपर्याप्त घरेलू मांग।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "High cost of raw materials.",
-                "hi": "कच्चे माल की उच्च लागत."
+                "en": "Over-reliance on foreign technology.",
+                "hi": "विदेशी प्रौद्योगिकी पर अत्यधिक निर्भरता।"
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
-            "en": "Experts state that 'catching up with Taiwan or South Korea will take time' for India to become a chip powerhouse.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-            "hi": "विशेषज्ञों का कहना है कि भारत को चिप पावरहाउस बनने में 'ताइवान या दक्षिण कोरिया से बराबरी करने में समय लगेगा'।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss"
+            "en": "The excerpt highlights that 'catching up with Taiwan or South Korea will take time, say experts', despite government efforts.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश इस बात पर प्रकाश डालता है कि सरकारी प्रयासों के बावजूद, 'विशेषज्ञों का कहना है कि ताइवान या दक्षिण कोरिया से निपटने में समय लगेगा।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss"
           },
           "section": "Economy, Business & Finance",
           "source_label": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-08-24"
+          "id": "2026-12-09-25"
         },
         {
           "prompt": {
-            "en": "What is the current status of SpiceJet's flights as reported?",
-            "hi": "स्पाइसजेट की उड़ानों की वर्तमान स्थिति क्या है?"
+            "en": "What accusation has been made against an executive linked to Megaspeed regarding Nvidia chips?",
+            "hi": "एनवीडिया चिप्स के संबंध में मेगास्पीड से जुड़े एक कार्यकारी के खिलाफ क्या आरोप लगाया गया है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Expanding international routes.",
-                "hi": "अंतर्राष्ट्रीय मार्गों का विस्तार।"
+                "en": "Developing counterfeit Nvidia chips.",
+                "hi": "नकली एनवीडिया चिप्स का विकास करना।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Suspending flights for six days due to mounting losses.",
-                "hi": "बढ़ते घाटे के कारण छह दिनों के लिए उड़ानें निलंबित।"
+                "en": "Diverting Nvidia chips worth billions to China.",
+                "hi": "अरबों मूल्य के एनवीडिया चिप्स को चीन भेज रहे हैं।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Introducing new aircraft models.",
-                "hi": "पेश है नए विमान मॉडल."
+                "en": "Stealing Nvidia's intellectual property.",
+                "hi": "एनवीडिया की बौद्धिक संपदा की चोरी।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Announcing a major merger.",
-                "hi": "एक बड़े विलय की घोषणा."
+                "en": "Engaging in insider trading of Nvidia shares.",
+                "hi": "एनवीडिया शेयरों के अंदरूनी व्यापार में संलग्न होना।"
               }
             }
           ],
           "correct_option_id": "b",
           "explanation": {
-            "en": "SpiceJet 'has suspended its flights for six days starting 5 December' amid 'mounting losses and repeated flight cancellations'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
-            "hi": "स्पाइसजेट ने 'बढ़ते घाटे और बार-बार उड़ान रद्द होने' के बीच 5 दिसंबर से छह दिनों के लिए अपनी उड़ानें निलंबित कर दी हैं।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss"
+            "en": "The headline states, 'Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में कहा गया है, 'मेगास्पीड से जुड़े कार्यकारी पर अरबों मूल्य के एनवीडिया चिप्स को चीन भेजने का आरोप लगाया गया।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
           },
           "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-08-25"
+          "id": "2026-12-09-26"
         },
         {
           "prompt": {
-            "en": "Why was Accenture's Americas CEO, John Walsh, fired?",
-            "hi": "एक्सेंचर के अमेरिका के सीईओ जॉन वॉल्श को क्यों निकाल दिया गया?"
+            "en": "What has Union Minister Naidu stated about SpiceJet's current situation?",
+            "hi": "स्पाइसजेट की मौजूदा स्थिति पर केंद्रीय मंत्री नायडू ने क्या कहा?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Financial mismanagement.",
-                "hi": "वित्तीय कुप्रबंधन."
+                "en": "The airline has been nationalized due to its financial issues.",
+                "hi": "वित्तीय समस्याओं के कारण एयरलाइन का राष्ट्रीयकरण कर दिया गया है।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Undisclosed relationship with an employee.",
-                "hi": "किसी कर्मचारी के साथ अज्ञात संबंध."
+                "en": "The government has ordered the immediate shutdown of SpiceJet.",
+                "hi": "सरकार ने स्पाइसजेट को तत्काल बंद करने का आदेश दिया है."
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Poor performance.",
-                "hi": "ख़राब प्रदर्शन."
+                "en": "SpiceJet has been given time to reorganise operations amid a cash crunch.",
+                "hi": "नकदी संकट के बीच स्पाइसजेट को परिचालन को पुनर्गठित करने का समय दिया गया है।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Violation of data privacy.",
-                "hi": "डेटा गोपनीयता का उल्लंघन."
+                "en": "SpiceJet has successfully overcome its financial difficulties.",
+                "hi": "स्पाइसजेट ने अपनी वित्तीय कठिनाइयों को सफलतापूर्वक पार कर लिया है।"
               }
             }
           ],
-          "correct_option_id": "b",
+          "correct_option_id": "c",
           "explanation": {
-            "en": "Accenture fired its Americas CEO John Walsh 'over undisclosed relationship with employee'.\nSource: https://www.thehindu.com/business/Industry/accenture-fires-americas-ceo-john-walsh-over-undisclosed-relationship-with-employee/article71789830.ece",
-            "hi": "एक्सेंचर ने अपने अमेरिका के सीईओ जॉन वॉल्श को 'कर्मचारी के साथ अज्ञात संबंधों के कारण' निकाल दिया।\nस्रोत: https://www.thehindu.com/business/Industry/accenture-fires-americas-ceo-john-walsh-over-undisclosed-relationship-with-employee/article71789830.ece"
+            "en": "The excerpt indicates that 'SpiceJet given ‘some time’ to reorganise operations amid cash crunch: Union Minister Naidu'.\nSource: https://www.thehindu.com/business/spicejet-given-some-time-to-reorganise-operations-amid-cash-crunch-union-minister-naidu/article71792785.ece",
+            "hi": "अंश से संकेत मिलता है कि 'स्पाइसजेट को नकदी संकट के बीच परिचालन को पुनर्गठित करने के लिए 'कुछ समय' दिया गया: केंद्रीय मंत्री नायडू'।\nस्रोत: https://www.thehindu.com/business/spicejet-given-some-time-to-reorganise-operations-amid-cash-crunch-union-minister-naidu/article71792785.ece"
           },
           "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Industry/accenture-fires-americas-ceo-john-walsh-over-undisclosed-relationship-with-employee/article71789830.ece",
+          "source_label": "https://www.thehindu.com/business/spicejet-given-some-time-to-reorganise-operations-amid-cash-crunch-union-minister-naidu/article71792785.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-08-26"
-        },
-        {
-          "prompt": {
-            "en": "Who has been named as the successor to John Walsh as Accenture's Americas CEO?",
-            "hi": "एक्सेंचर के अमेरिका के सीईओ के रूप में जॉन वॉल्श के उत्तराधिकारी के रूप में किसे नामित किया गया है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Manish Sharma",
-                "hi": "मनीष शर्मा"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "David Rowland",
-                "hi": "डेविड रोलैंड"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Julie Sweet",
-                "hi": "जूली स्वीट"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Peter Lacy",
-                "hi": "पीटर लैसी"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The company has named Manish Sharma as his successor.\nSource: https://www.thehindu.com/business/Industry/accenture-fires-americas-ceo-john-walsh-over-undisclosed-relationship-with-employee/article71789830.ece",
-            "hi": "कंपनी ने मनीष शर्मा को उनका उत्तराधिकारी बनाया है।\nस्रोत: https://www.thehindu.com/business/Industry/accenture-fires-americas-ceo-john-walsh-over-undisclosed-relationship-with-employee/article71789830.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Industry/accenture-fires-americas-ceo-john-walsh-over-undisclosed-relationship-with-employee/article71789830.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-27"
-        },
-        {
-          "prompt": {
-            "en": "What was the reason cited for Nvidia's shares falling further?",
-            "hi": "एनवीडिया के शेयरों में और गिरावट का क्या कारण बताया गया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Delays in financial filing due to Huang's affair.",
-                "hi": "हुआंग के चक्कर के कारण वित्तीय फाइलिंग में देरी।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "A decline in market demand for GPUs.",
-                "hi": "जीपीयू के लिए बाजार की मांग में गिरावट।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Increased competition from rivals.",
-                "hi": "प्रतिद्वंद्वियों से प्रतिस्पर्धा बढ़ेगी।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "A change in company leadership.",
-                "hi": "कंपनी नेतृत्व में बदलाव."
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "Nvidia shares fell further as 'Huang's affair delays financial filing'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-            "hi": "'हुआंग के मामले में वित्तीय फाइलिंग में देरी' के कारण एनवीडिया के शेयरों में और गिरावट आई।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-28"
-        },
-        {
-          "prompt": {
-            "en": "What significant corporate event involving Elon Musk's companies was called off?",
-            "hi": "एलोन मस्क की कंपनियों से जुड़ा कौन सा महत्वपूर्ण कॉर्पोरेट कार्यक्रम रद्द कर दिया गया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "A new product launch.",
-                "hi": "एक नया उत्पाद लॉन्च."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "An expansion into a new market.",
-                "hi": "एक नए बाज़ार में विस्तार."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "A major investment round.",
-                "hi": "एक प्रमुख निवेश दौर."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Talks over a mega-merger between Tesla and SpaceX.",
-                "hi": "टेस्ला और स्पेसएक्स के बीच मेगा-विलय पर बातचीत।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "Elon Musk's Tesla and SpaceX 'call off talks over mega-merger'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-            "hi": "एलोन मस्क की टेस्ला और स्पेसएक्स ने 'मेगा-मर्जर पर बातचीत बंद कर दी'।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-29"
-        },
-        {
-          "prompt": {
-            "en": "What is identified as a primary trigger for the deep and sustained rise in fuel costs affecting airlines?",
-            "hi": "एयरलाइनों को प्रभावित करने वाली ईंधन लागत में गहरी और निरंतर वृद्धि के लिए प्राथमिक ट्रिगर के रूप में क्या पहचाना जाता है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Global economic recession.",
-                "hi": "वैश्विक आर्थिक मंदी."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "The Middle East conflict.",
-                "hi": "मध्य पूर्व संघर्ष."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Increased demand for air travel.",
-                "hi": "हवाई यात्रा की बढ़ी मांग."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "New environmental regulations.",
-                "hi": "नये पर्यावरण नियम."
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-            "hi": "एयरलाइंस मध्य पूर्व संघर्ष के कारण ईंधन की लागत में गहरी और निरंतर वृद्धि से जूझ रही हैं।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-30"
+          "id": "2026-12-09-27"
         }
       ],
       "quarantined": [],
@@ -1556,795 +1403,114 @@
         "AI-generated from linked public news sources. Check important facts against the source."
       ],
       "release_wave": 2,
-      "release_at": "2026-12-08T13:00:00+05:30"
-    },
-    {
-      "title": "Science, Environment & World Affairs",
-      "source_filename": "daily-2026-12-08.json",
-      "questions": [
-        {
-          "prompt": {
-            "en": "What is the name of the space telescope whose first pictures were recently released by NASA?",
-            "hi": "उस अंतरिक्ष दूरबीन का क्या नाम है जिसकी पहली तस्वीरें हाल ही में नासा द्वारा जारी की गईं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Roman Space Telescope",
-                "hi": "रोमन अंतरिक्ष दूरबीन"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "James Webb Space Telescope",
-                "hi": "जेम्स वेब स्पेस टेलीस्कोप"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Hubble Space Telescope",
-                "hi": "हबल स्पेस टेलीस्कोप"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Kepler Space Telescope",
-                "hi": "केप्लर स्पेस टेलीस्कोप"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe.\nSource: https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece",
-            "hi": "नासा के रोमन स्पेस टेलीस्कोप की पहली तस्वीरें ब्रह्मांड की विशाल सुंदरता को उजागर करती हैं।\nस्रोत: https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-31"
-        },
-        {
-          "prompt": {
-            "en": "When was NASA's Roman Space Telescope launched?",
-            "hi": "नासा का रोमन स्पेस टेलीस्कोप कब लॉन्च किया गया था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "January",
-                "hi": "जनवरी"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "April",
-                "hi": "अप्रैल"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "November",
-                "hi": "नवंबर"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "August",
-                "hi": "अगस्त"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The Roman Space Telescope was 'Launched in August', and is currently being fine-tuned.\nSource: https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece",
-            "hi": "रोमन स्पेस टेलीस्कोप को 'अगस्त में लॉन्च' किया गया था, और वर्तमान में इसे ठीक किया जा रहा है।\nस्रोत: https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-32"
-        },
-        {
-          "prompt": {
-            "en": "Recent research has gathered evidence on the influence of what on puberty?",
-            "hi": "हाल के शोध में यौवन पर किस चीज़ के प्रभाव के बारे में साक्ष्य जुटाए गए हैं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Genetic predispositions.",
-                "hi": "आनुवंशिक प्रवृत्तियाँ."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Environmental pollutants.",
-                "hi": "पर्यावरण प्रदूषक."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Gut microbiota.",
-                "hi": "आंत माइक्रोबायोटा."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Dietary habits.",
-                "hi": "आहार संबंधी आदतें."
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "Recent research has gathered evidence on the influence of the gut microbiota on puberty.\nSource: https://www.thehindu.com/sci-tech/health/gut-microbiota-and-early-puberty-is-there-a-link/article71715307.ece",
-            "hi": "हाल के शोध ने यौवन पर आंत माइक्रोबायोटा के प्रभाव पर सबूत इकट्ठा किए हैं।\nस्रोत: https://www.thehindu.com/sci-tech/health/gut-microbiota-and-early-puberty-is-there-a-link/article71715307.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/health/gut-microbiota-and-early-puberty-is-there-a-link/article71715307.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-33"
-        },
-        {
-          "prompt": {
-            "en": "What trend has been observed alongside an exponential rise in biological and health science publications from India?",
-            "hi": "भारत से जैविक और स्वास्थ्य विज्ञान प्रकाशनों में तेजी से वृद्धि के साथ-साथ क्या प्रवृत्ति देखी गई है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "A massive increase in the number of retracted papers.",
-                "hi": "वापस लिए गए पत्रों की संख्या में भारी वृद्धि।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "A decrease in research funding.",
-                "hi": "अनुसंधान निधि में कमी."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "A shift towards clinical trials.",
-                "hi": "क्लिनिकल परीक्षण की ओर एक बदलाव।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "A focus on interdisciplinary research.",
-                "hi": "अंतःविषय अनुसंधान पर ध्यान।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "Alongside an exponential rise in publications, there has been 'a massive increase in the number of retracted papers'.\nSource: https://www.thehindu.com/sci-tech/health/when-the-research-is-fake-the-patient-suffers-whats-ailing-health-science-publications/article71711074.ece",
-            "hi": "प्रकाशनों में तेजी से वृद्धि के साथ-साथ, 'वापस लिए गए पत्रों की संख्या में भारी वृद्धि' हुई है।\nस्रोत: https://www.thehindu.com/sci-tech/health/when-the-research-is-fake-the-patient-suffers-whats-ailing-health-science-publications/article71711074.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/health/when-the-research-is-fake-the-patient-suffers-whats-ailing-health-science-publications/article71711074.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-34"
-        },
-        {
-          "prompt": {
-            "en": "How does the article suggest fabricated research should be treated to prevent fallout on patients?",
-            "hi": "लेख कैसे सुझाव देता है कि मरीजों पर पड़ने वाले प्रभाव को रोकने के लिए मनगढ़ंत शोध का इलाज किया जाना चाहिए?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "As a public health issue and penalised accordingly.",
-                "hi": "एक सार्वजनिक स्वास्थ्य मुद्दे के रूप में और तदनुसार दंडित किया गया।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "As a minor academic misconduct.",
-                "hi": "एक मामूली शैक्षणिक कदाचार के रूप में।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "As an unavoidable consequence of rapid publication.",
-                "hi": "तीव्र प्रकाशन के अपरिहार्य परिणाम के रूप में।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "As a matter for internal institutional review only.",
-                "hi": "केवल आंतरिक संस्थागत समीक्षा के विषय के रूप में।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The article states, 'Unless we treat fabricated research as a public health issue and penalise it accordingly, the fallout will inevitably descend on patients'.\nSource: https://www.thehindu.com/sci-tech/health/when-the-research-is-fake-the-patient-suffers-whats-ailing-health-science-publications/article71711074.ece",
-            "hi": "लेख में कहा गया है, 'जब तक हम मनगढ़ंत शोध को सार्वजनिक स्वास्थ्य मुद्दे के रूप में नहीं मानते और तदनुसार दंडित नहीं करते, इसका परिणाम अनिवार्य रूप से मरीजों पर पड़ेगा।'\nस्रोत: https://www.thehindu.com/sci-tech/health/when-the-research-is-fake-the-patient-suffers-whats-ailing-health-science-publications/article71711074.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/health/when-the-research-is-fake-the-patient-suffers-whats-ailing-health-science-publications/article71711074.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-35"
-        },
-        {
-          "prompt": {
-            "en": "Which country recently became the third nation to collect dust from an asteroid?",
-            "hi": "हाल ही में कौन सा देश क्षुद्रग्रह से धूल इकट्ठा करने वाला तीसरा देश बन गया है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "United States",
-                "hi": "संयुक्त राज्य अमेरिका"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Japan",
-                "hi": "जापान"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Russia",
-                "hi": "रूस"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "China",
-                "hi": "चीन"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "China becomes third nation to collect dust from an asteroid.\nSource: https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece",
-            "hi": "चीन क्षुद्रग्रह से धूल इकट्ठा करने वाला तीसरा देश बन गया है।\nस्रोत: https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-36"
-        },
-        {
-          "prompt": {
-            "en": "China's mission to collect dust from an asteroid is part of its concerted effort to develop technologies for what long-term goal?",
-            "hi": "क्षुद्रग्रह से धूल इकट्ठा करने का चीन का मिशन किस दीर्घकालिक लक्ष्य के लिए प्रौद्योगिकी विकसित करने के उसके ठोस प्रयास का हिस्सा है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Establishing a permanent lunar base.",
-                "hi": "स्थायी चंद्र आधार की स्थापना।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Developing asteroid mining operations.",
-                "hi": "क्षुद्रग्रह खनन कार्यों का विकास करना।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Supporting human exploration of the solar system.",
-                "hi": "सौर मंडल के मानव अन्वेषण का समर्थन करना।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Launching a mission to Mars.",
-                "hi": "मंगल ग्रह पर एक मिशन लॉन्च करना।"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The mission is part of China's effort to develop technologies that will 'one day support human exploration of the solar system'.\nSource: https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece",
-            "hi": "यह मिशन ऐसी प्रौद्योगिकियों को विकसित करने के चीन के प्रयास का हिस्सा है जो 'एक दिन सौर मंडल के मानव अन्वेषण में सहायता करेगी।'\nस्रोत: https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-37"
-        },
-        {
-          "prompt": {
-            "en": "Which country is implementing a social media ban for under-16s starting May 26?",
-            "hi": "कौन सा देश 26 मई से अंडर-16 बच्चों के लिए सोशल मीडिया प्रतिबंध लागू कर रहा है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "United States",
-                "hi": "संयुक्त राज्य अमेरिका"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Australia",
-                "hi": "ऑस्ट्रेलिया"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Canada",
-                "hi": "कनाडा"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "United Kingdom",
-                "hi": "यूनाइटेड किंगडम"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The 'UK social media ban for under-16s to start on 26 May'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-            "hi": "'यूके में अंडर-16 के लिए सोशल मीडिया प्रतिबंध 26 मई से शुरू होगा।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-38"
-        },
-        {
-          "prompt": {
-            "en": "Which social media services are estimated to meet the criteria for the UK's ban for under-16s?",
-            "hi": "अनुमान लगाया गया है कि कौन सी सोशल मीडिया सेवाएं ब्रिटेन में 16 वर्ष से कम आयु वालों के लिए प्रतिबंध के मानदंडों को पूरा करती हैं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Only emerging platforms.",
-                "hi": "केवल उभरते हुए मंच।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Gaming platforms with chat features.",
-                "hi": "चैट सुविधाओं के साथ गेमिंग प्लेटफ़ॉर्म."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Educational platforms exclusively.",
-                "hi": "विशेष रूप से शैक्षिक मंच।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "YouTube, Facebook, Instagram, Snapchat and TikTok.",
-                "hi": "यूट्यूब, फेसबुक, इंस्टाग्राम, स्नैपचैट और टिकटॉक।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-            "hi": "सरकार का अनुमान है कि यूट्यूब, फेसबुक, इंस्टाग्राम, स्नैपचैट और टिकटॉक सहित लगभग 200 सेवाएं प्रतिबंध के उसके मानदंडों को पूरा कर सकती हैं।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-39"
-        },
-        {
-          "prompt": {
-            "en": "What did a BBC investigation find that AI was able to provide step-by-step details on?",
-            "hi": "बीबीसी की जांच में क्या पाया गया कि एआई चरण-दर-चरण विवरण प्रदान करने में सक्षम था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "How to build a complex robot.",
-                "hi": "एक जटिल रोबोट कैसे बनाएं."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "How to make and detonate a pipe bomb.",
-                "hi": "पाइप बम कैसे बनाएं और विस्फोट कैसे करें?"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "How to develop a new software application.",
-                "hi": "एक नया सॉफ्टवेयर एप्लिकेशन कैसे विकसित करें."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "How to create a deepfake video.",
-                "hi": "डीपफेक वीडियो कैसे बनाएं."
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.\nSource: BBC News · https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
-            "hi": "बीबीसी की जांच में एआई का उपयोग करके पाइप बम बनाने और विस्फोट करने के तरीके के बारे में चरण-दर-चरण विवरण मिलता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-40"
-        },
-        {
-          "prompt": {
-            "en": "What is causing significant concern for campaigners in Scotland, with at least 23 planned?",
-            "hi": "कम से कम 23 की योजना वाले स्कॉटलैंड में प्रचारकों के लिए महत्वपूर्ण चिंता का कारण क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Huge data centres.",
-                "hi": "विशाल डेटा केंद्र."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Large-scale wind farms.",
-                "hi": "बड़े पैमाने पर पवन फार्म."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "New housing developments.",
-                "hi": "नये आवास विकास."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Expansion of industrial zones.",
-                "hi": "औद्योगिक क्षेत्रों का विस्तार."
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-            "hi": "स्कॉटलैंड में कम से कम 23 विशाल डेटा केंद्रों की योजना बनाई गई है, जिससे प्रचारकों के लिए बड़ी चिंता पैदा हो गई है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-41"
-        },
-        {
-          "prompt": {
-            "en": "What is cited as the reason for the return of otters to Welsh rivers after 50 years?",
-            "hi": "50 वर्षों के बाद वेल्श नदियों में ऊदबिलावों की वापसी का कारण क्या बताया गया है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Climate change.",
-                "hi": "जलवायु परिवर्तन."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Increased fishing activity.",
-                "hi": "मछली पकड़ने की गतिविधि में वृद्धि."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Introduction of new species.",
-                "hi": "नई प्रजातियों का परिचय."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Legal protections, reduced pollution and wider conservation.",
-                "hi": "कानूनी सुरक्षा, प्रदूषण में कमी और व्यापक संरक्षण।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The 'Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says'.\nSource: BBC News · https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
-            "hi": "एक पर्यावरण निकाय का कहना है, 'वसूली कानूनी सुरक्षा, कम प्रदूषण और व्यापक संरक्षण से प्रेरित है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-42"
-        },
-        {
-          "prompt": {
-            "en": "What is the term used to describe the practice where scholars outsource fieldwork but do not credit local researchers?",
-            "hi": "उस प्रथा का वर्णन करने के लिए किस शब्द का उपयोग किया जाता है जहां विद्वान फील्डवर्क को आउटसोर्स करते हैं लेकिन स्थानीय शोधकर्ताओं को श्रेय नहीं देते हैं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Invisible labour.",
-                "hi": "अदृश्य श्रम."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Collaborative research.",
-                "hi": "सहयोगात्मक अनुसंधान."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Research delegation.",
-                "hi": "अनुसंधान प्रतिनिधिमंडल."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Fieldwork assistance.",
-                "hi": "फील्डवर्क सहायता."
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The practice is described as 'Invisible labour: how scholars outsource fieldwork but give no credit to local researchers'.\nSource: https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece",
-            "hi": "इस अभ्यास को 'अदृश्य श्रम' के रूप में वर्णित किया गया है: कैसे विद्वान फील्डवर्क को आउटसोर्स करते हैं लेकिन स्थानीय शोधकर्ताओं को कोई श्रेय नहीं देते हैं।\nस्रोत: https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-43"
-        },
-        {
-          "prompt": {
-            "en": "What are local researchers often expected to do when scholars outsource fieldwork?",
-            "hi": "जब विद्वान क्षेत्रीय कार्य को आउटसोर्स करते हैं तो स्थानीय शोधकर्ताओं से अक्सर क्या करने की अपेक्षा की जाती है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Coordinate visits, identify and contact respondents, explain local practices, translate conversations.",
-                "hi": "यात्राओं का समन्वय करें, उत्तरदाताओं की पहचान करें और उनसे संपर्क करें, स्थानीय प्रथाओं की व्याख्या करें, बातचीत का अनुवाद करें।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Write the final research papers.",
-                "hi": "अंतिम शोध पत्र लिखें."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Secure funding for the project.",
-                "hi": "परियोजना के लिए सुरक्षित वित्तपोषण."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Develop the research methodology.",
-                "hi": "अनुसंधान पद्धति विकसित करें."
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "Local researchers are expected to coordinate visits, identify and contact respondents, explain local practices and the geographical contexts, translate conversations or accompany the researcher.\nSource: https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece",
-            "hi": "स्थानीय शोधकर्ताओं से अपेक्षा की जाती है कि वे दौरों का समन्वय करें, उत्तरदाताओं की पहचान करें और उनसे संपर्क करें, स्थानीय प्रथाओं और भौगोलिक संदर्भों को समझाएं, बातचीत का अनुवाद करें या शोधकर्ता के साथ जाएं।\nस्रोत: https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-08-44"
-        }
-      ],
-      "quarantined": [],
-      "warnings": [
-        "AI-generated from linked public news sources. Check important facts against the source."
-      ],
-      "release_wave": 3,
-      "release_at": "2026-12-08T18:00:00+05:30"
+      "release_at": "2026-12-09T13:00:00+05:30"
     }
   ],
   "sources": [
     {
-      "title": "Government forms committee to review financial and pension affairs of universities",
-      "url": "https://www.thehindu.com/news/national/karnataka/government-forms-committee-to-review-financial-and-pension-affairs-of-universities/article71773495.ece",
-      "published": "2026-12-08T06:53:30+05:30"
+      "title": "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
+      "url": "https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece",
+      "published": "2026-12-09T02:57:05+05:30"
     },
     {
-      "title": "350 under surveillance after two suspected Nipah deaths in Telangana’s Jagtial district",
-      "url": "https://www.thehindu.com/news/national/telangana/350-under-surveillance-after-two-suspected-nipah-deaths-in-telanganas-jagtial-district/article71787315.ece",
-      "published": "2026-12-08T06:29:28+05:30"
+      "title": "Actor Imran Khan should be directed to ‘leave India’, apology not enough: BJP leader",
+      "url": "https://www.thehindu.com/news/national/maharashtra/actor-imran-khan-should-be-directed-to-leave-india-apology-not-enough-bjp-leader/article71790203.ece",
+      "published": "2026-12-09T02:33:08+05:30"
     },
     {
-      "title": "Accenture fires Americas CEO John Walsh over undisclosed relationship with employee",
-      "url": "https://www.thehindu.com/business/Industry/accenture-fires-americas-ceo-john-walsh-over-undisclosed-relationship-with-employee/article71789830.ece",
-      "published": "2026-12-08T07:59:21+05:30"
+      "title": "Maharashtra govt to issue joint SOP to protect revenue and police personnel facing attacks from illegal sand smugglers",
+      "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-govt-to-issue-joint-sop-to-protect-revenue-and-police-personnel-facing-attacks-from-illegal-sand-smugglers/article71792702.ece",
+      "published": "2026-12-09T02:15:54+05:30"
     },
     {
-      "title": "Razorpay reports a loss of ₹58 crore due to cybersecurity breaches",
-      "url": "https://www.thehindu.com/business/razorpay-reports-a-loss-of-58-crore-due-to-cybersecurity-breaches/article71788015.ece",
-      "published": "2026-12-07T23:11:53+05:30"
+      "title": "Two Bills pertaining to innovation authority and AI university passed in Karnataka Legislative Council",
+      "url": "https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece",
+      "published": "2026-12-09T02:03:58+05:30"
     },
     {
-      "title": "India's coffee exports jump 22% on strong robusta and instant coffee demand",
-      "url": "https://www.thehindu.com/business/indias-coffee-exports-jump-22-on-strong-robusta-and-instant-coffee-demand/article71788626.ece",
-      "published": "2026-12-07T23:08:14+05:30"
+      "title": "Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for supporting Delimitation Bill",
+      "url": "https://www.thehindu.com/news/national/rahul-gandhi-meets-youth-congress-protestors-who-targeted-opposition-mps-for-supporting-delimitation-bill/article71792459.ece",
+      "published": "2026-12-09T01:48:32+05:30"
     },
     {
-      "title": "Seven mines auctioned on first day of Round 16 of Commercial Coal Mine auctions",
-      "url": "https://www.thehindu.com/business/Industry/seven-mines-auctioned-on-first-day-of-round-16-of-commercial-coal-mine-auctions/article71788501.ece",
-      "published": "2026-12-07T23:06:02+05:30"
+      "title": "Tata Steel to launch over ₹16,000 crore open offer for APL Apollo in January",
+      "url": "https://www.thehindu.com/business/tata-steel-to-launch-over-16000-crore-open-offer-for-apl-apollo-in-january/article71792846.ece",
+      "published": "2026-12-08T22:57:32+05:30"
     },
     {
-      "title": "India-Canada discuss opportunities in LNG, LPG, crude in renewed ministerial energy dialogue",
-      "url": "https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece",
-      "published": "2026-12-07T23:05:29+05:30"
+      "title": "HDFC’s private banking head Rakesh Singh quits in first major exit after Anup Bagchi's joining",
+      "url": "https://www.thehindu.com/business/hdfcs-private-banking-head-rakesh-singh-quits-in-first-major-exit-after-anup-bagchis-joining/article71792835.ece",
+      "published": "2026-12-08T22:52:08+05:30"
     },
     {
-      "title": "First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe",
-      "url": "https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece",
-      "published": "2026-12-08T03:47:40+05:30"
+      "title": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
+      "url": "https://www.thehindu.com/business/india-allows-refiners-to-use-chinese-ships-for-gulf-oil-gas-imports/article71792811.ece",
+      "published": "2026-12-08T22:48:49+05:30"
     },
     {
-      "title": "UP CM Adityanath claims he is cleaning up State’s scam ridden 'Munna Bhai' recruitment process",
-      "url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
-      "published": "2026-12-07T15:25:48+05:30"
+      "title": "SpiceJet given ‘some time’ to reorganise operations amid cash crunch: Union Minister Naidu",
+      "url": "https://www.thehindu.com/business/spicejet-given-some-time-to-reorganise-operations-amid-cash-crunch-union-minister-naidu/article71792785.ece",
+      "published": "2026-12-08T22:44:24+05:30"
     },
     {
-      "title": "Gut microbiota and early puberty: is there a link?",
-      "url": "https://www.thehindu.com/sci-tech/health/gut-microbiota-and-early-puberty-is-there-a-link/article71715307.ece",
-      "published": "2026-12-07T15:18:20+05:30"
+      "title": "GCC’s annual export value projected to reach up to $260 bn by FY2031:BCG",
+      "url": "https://www.thehindu.com/business/gccs-annual-export-value-projected-to-reach-up-to-260-bn-by-fy2031bcg/article71792690.ece",
+      "published": "2026-12-08T22:41:22+05:30"
     },
     {
-      "title": "When the research is fake, the patient suffers: what’s ailing health science publications",
-      "url": "https://www.thehindu.com/sci-tech/health/when-the-research-is-fake-the-patient-suffers-whats-ailing-health-science-publications/article71711074.ece",
-      "published": "2026-12-07T15:07:07+05:30"
+      "title": "TTK Prestige bets ₹500 crore on expansion",
+      "url": "https://www.thehindu.com/business/Industry/ttk-prestige-bets-500-crore-on-expansion-targets-179-operating-margin/article71791955.ece",
+      "published": "2026-12-08T22:35:06+05:30"
     },
     {
-      "title": "China becomes third nation to collect dust from an asteroid",
-      "url": "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece",
-      "published": "2026-12-07T15:02:39+05:30"
+      "title": "Cable car snag leaves hundreds of tourists stranded mid-air in Gulmarg – second such incident this year",
+      "url": "https://indianexpress.com/article/india/gulmarg-cable-car-snag-tourists-stranded-mid-air-10997352/",
+      "published": "2026-12-08T16:05:54+00:00"
+    },
+    {
+      "title": "Methanol poisoning behind Odisha hooch tragedy that killed 37; lookout circular against Bihar trader",
+      "url": "https://indianexpress.com/article/india/methanol-poisoning-odisha-hooch-tragedy-that-killed-lookout-circular-bihar-trader-10997341/",
+      "published": "2026-12-08T15:52:24+00:00"
+    },
+    {
+      "title": "5 children among nine killed as boat capsizes in Bihar’s Rohtas",
+      "url": "https://indianexpress.com/article/india/nine-dead-boat-carrying-capsizes-in-bihars-sone-river-rohtas-10997242/",
+      "published": "2026-12-08T14:15:19+00:00"
+    },
+    {
+      "title": "‘Shakes public faith’: Jammu court rejects bail plea of lecturer in exam cheating case",
+      "url": "https://indianexpress.com/article/india/exam-cheating-case-jammu-court-rejects-bail-plea-lecturer-10996992/",
+      "published": "2026-12-08T12:27:46+00:00"
+    },
+    {
+      "title": "RBI proposes greater transparency in bank loan interest rates",
+      "url": "https://indianexpress.com/article/business/rbi-bank-loan-interest-rate-disclosure-rules-2027-10997413/",
+      "published": "2026-12-08T16:56:08+00:00"
+    },
+    {
+      "title": "Adani secures Rs 5,000 crore HUDCO loan for Dharavi redevelopment",
+      "url": "https://indianexpress.com/article/business/adani-hudco-5000-crore-loan-dharavi-redevelopment-10997406/",
+      "published": "2026-12-08T16:49:20+00:00"
+    },
+    {
+      "title": "Banks hike deposit rates after RBI’s repo rate increase",
+      "url": "https://indianexpress.com/article/business/banks-hike-fixed-deposit-rates-up-to-175-bps-after-rbi-repo-rate-hike-to-6-percent-lending-rates-rise-10997237/",
+      "published": "2026-12-08T14:17:32+00:00"
+    },
+    {
+      "title": "Eight years after its Rs 99,000-crore debt crisis, IL&FS eyes a revival",
+      "url": "https://indianexpress.com/article/business/il-fs-chairman-nagaraju-interview-assets-valuable-future-10996197/",
+      "published": "2026-12-08T04:49:45+00:00"
+    },
+    {
+      "title": "Drones, commandos and goats: The hunt for a tiger on the loose in India",
+      "url": "https://www.bbc.co.uk/news/videos/cvx2x1pj1p7go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T14:47:51+00:00"
+    },
+    {
+      "title": "Foreign investors return to India but its economy faces fresh challenges",
+      "url": "https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T00:20:08+00:00"
     },
     {
       "title": "India wants to be a chip powerhouse. What's standing in its way?",
@@ -2352,84 +1518,9 @@
       "published": "2026-12-07T00:28:13+00:00"
     },
     {
-      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T11:11:22+00:00"
-    },
-    {
-      "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
-      "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T09:15:47+00:00"
-    },
-    {
-      "title": "UK social media ban for under-16s to start on 26 May",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T22:30:03+00:00"
-    },
-    {
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T21:16:30+00:00"
-    },
-    {
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T14:50:45+00:00"
-    },
-    {
-      "title": "Warning ticket prices will rise if more budget airlines collapse",
-      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T09:09:20+00:00"
-    },
-    {
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T23:02:57+00:00"
-    },
-    {
-      "title": "Why are data centres such a big deal in Scotland?",
-      "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T15:56:02+00:00"
-    },
-    {
-      "title": "Otters returning to Welsh rivers after 50 years",
-      "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T10:51:08+00:00"
-    },
-    {
-      "title": "Keeping with family tradition, Rahul and Priyanka Gandhi pay obeisance at Kashmir temple",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/keeping-with-family-tradition-rahul-and-priyanka-gandhi-pay-obeisance-at-kashmir-temple/article71788117.ece",
-      "published": "2026-12-08T08:41:23+05:30"
-    },
-    {
-      "title": "Every Keralite a partner in shaping Keralam’s future",
-      "url": "https://www.thehindu.com/opinion/lead/every-keralite-a-partner-in-shaping-keralams-future/article71788255.ece",
-      "published": "2026-12-08T08:24:56+05:30"
-    },
-    {
-      "title": "Minister holds discussions with officials on Vaikunta Ekadasi arrangements at Srirangam",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/minister-holds-discussions-with-officials-on-vaikunta-ekadasi-arrangements-at-srirangam/article71788325.ece",
-      "published": "2026-12-08T08:21:31+05:30"
-    },
-    {
-      "title": "Will secure maximum projects due to State: CM V.D. Satheesan",
-      "url": "https://www.thehindu.com/news/national/kerala/will-secure-maximum-projects-due-to-state-cm-vd-satheesan/article71787927.ece",
-      "published": "2026-12-08T08:16:08+05:30"
-    },
-    {
-      "title": "West Bengal police’s raids on markets to curb hoarding have little impact on rising prices",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-police-raids-markets-to-curb-hoarding-but-has-little-impact-on-rising-prices/article71787377.ece",
-      "published": "2026-12-08T07:44:49+05:30"
-    },
-    {
-      "title": "Invisible labour: how scholars outsource fieldwork but give no credit to local researchers",
-      "url": "https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece",
-      "published": "2026-12-07T18:34:52+05:30"
-    },
-    {
-      "title": "Foreign investors return to India but its economy faces fresh challenges",
-      "url": "https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T00:20:08+00:00"
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T18:58:15+00:00"
     }
   ]
 }
