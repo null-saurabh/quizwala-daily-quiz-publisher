@@ -1,0 +1,2357 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T06:55:00.804581+00:00",
+  "status": "ready",
+  "sets": [
+    {
+      "title": "National Affairs, Policy & Governance, Health",
+      "source_filename": "daily-2026-12-12.json",
+      "questions": [
+        {
+          "prompt": {
+            "en": "Which of the following states have reported Nipah infections this year, leading to increased surveillance by the Health Ministry?",
+            "hi": "निम्नलिखित में से किस राज्य ने इस वर्ष निपाह संक्रमण की सूचना दी है, जिसके कारण स्वास्थ्य मंत्रालय द्वारा निगरानी बढ़ा दी गई है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "West Bengal, Kerala, and Telangana",
+                "hi": "पश्चिम बंगाल, केरल और तेलंगाना"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Karnataka, Tamil Nadu, and Andhra Pradesh",
+                "hi": "कर्नाटक, तमिलनाडु और आंध्र प्रदेश"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Maharashtra, Gujarat, and Rajasthan",
+                "hi": "महाराष्ट्र, गुजरात और राजस्थान"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Uttar Pradesh, Bihar, and Jharkhand",
+                "hi": "उत्तर प्रदेश, बिहार और झारखंड"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states, \"Nipah infections have been reported in three States this year—West Bengal, Kerala, and Telangana.\"\nSource: https://www.thehindu.com/news/national/haryana/haryana-issues-advisory-on-nipah-virus-death-of-sirsa-residents-under-scrutiny/article71805746.ece",
+            "hi": "अंश में कहा गया है, \"इस साल तीन राज्यों-पश्चिम बंगाल, केरल और तेलंगाना में निपाह संक्रमण की सूचना मिली है।\"\nस्रोत: https://www.thehindu.com/news/national/haryana/haryana-issues-advisory-on-nipah-virus-death-of-sirsa-residents-under-scrutiny/article71805746.ece"
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.thehindu.com/news/national/haryana/haryana-issues-advisory-on-nipah-virus-death-of-sirsa-residents-under-scrutiny/article71805746.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-1"
+        },
+        {
+          "prompt": {
+            "en": "According to a recent study, what is the estimated number of new patients with end-stage renal disease entering Kerala's healthcare system annually?",
+            "hi": "एक हालिया अध्ययन के अनुसार, केरल की स्वास्थ्य सेवा प्रणाली में सालाना अंतिम चरण के गुर्दे की बीमारी वाले नए रोगियों की अनुमानित संख्या कितनी है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Approximately 5,000 - 6,000 patients",
+                "hi": "लगभग 5,000 - 6,000 मरीज़"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "At least 8,200 - 8,500 new patients",
+                "hi": "कम से कम 8,200 - 8,500 नये मरीज़"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Around 10,000 - 12,000 patients",
+                "hi": "लगभग 10,000 - 12,000 मरीज़"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Fewer than 3,000 patients",
+                "hi": "3,000 से भी कम मरीज़"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt explicitly states, \"At least 8,200 - 8,500 new patients with end-stage renal disease... are entering Kerala’s healthcare system.\"\nSource: https://www.thehindu.com/news/national/kerala/magnitude-of-renal-failure-burden-in-keralam-could-overwhelm-the-states-health-system-reports-study/article71806927.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है, \"अंतिम चरण की गुर्दे की बीमारी वाले कम से कम 8,200 - 8,500 नए मरीज...केरल की स्वास्थ्य सेवा प्रणाली में प्रवेश कर रहे हैं।\"\nस्रोत: https://www.thehindu.com/news/national/kerala/magnitude-of-renal-failure-burden-in-keralam-could-overwhelm-the-states-health-system-reports-study/article71806927.ece"
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.thehindu.com/news/national/kerala/magnitude-of-renal-failure-burden-in-keralam-could-overwhelm-the-states-health-system-reports-study/article71806927.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-2"
+        },
+        {
+          "prompt": {
+            "en": "What significant award was recently presented to the Bihar Police by Amit Shah?",
+            "hi": "हाल ही में अमित शाह द्वारा बिहार पुलिस को कौन सा महत्वपूर्ण पुरस्कार प्रदान किया गया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "President's Colour",
+                "hi": "राष्ट्रपति का रंग"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Gallantry Medal",
+                "hi": "वीरता पदक"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Chief Minister's Commendation",
+                "hi": "मुख्यमंत्री की सराहना"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Distinguished Service Award",
+                "hi": "विशिष्ट सेवा पुरस्कार"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title of the source explicitly states, 'Amit Shah presents President's Colour to Bihar Police', indicating that the President's Colour was the significant award presented.\nSource: https://www.thehindu.com/news/national/bihar/amit-shah-presents-presidents-colour-to-bihar-police/article71807075.ece",
+            "hi": "स्रोत के शीर्षक में स्पष्ट रूप से कहा गया है, 'अमित शाह ने बिहार पुलिस को प्रेसिडेंट्स कलर प्रदान किया', यह दर्शाता है कि प्रेसिडेंट्स कलर प्रदान किया गया महत्वपूर्ण पुरस्कार था।\nस्रोत: https://www.thehindu.com/news/national/bihar/amit-shah-presents-presidents-colour-to-bihar-police/article71807075.ece"
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.thehindu.com/news/national/bihar/amit-shah-presents-presidents-colour-to-bihar-police/article71807075.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-3"
+        },
+        {
+          "prompt": {
+            "en": "Where was the ceremony held for the presentation of the President's Colour to Bihar Police?",
+            "hi": "बिहार पुलिस को राष्ट्रपति ध्वज प्रदान करने के लिए समारोह कहाँ आयोजित किया गया था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "At the Chief Minister's residence",
+                "hi": "मुख्यमंत्री आवास पर"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "At the BSAP-5 premises on the outskirts of the state capital",
+                "hi": "राज्य की राजधानी के बाहरी इलाके में बीएसएपी-5 परिसर में"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "At the Police Headquarters",
+                "hi": "पुलिस मुख्यालय में"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "At the Governor's House",
+                "hi": "गवर्नर हाउस में"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The source states, 'The ceremony was held at the BSAP-5 premises on the outskirts of the state capital', directly identifying the location.\nSource: https://www.thehindu.com/news/national/bihar/amit-shah-presents-presidents-colour-to-bihar-police/article71807075.ece",
+            "hi": "सूत्र का कहना है, 'समारोह राज्य की राजधानी के बाहरी इलाके में बीएसएपी-5 परिसर में आयोजित किया गया था', जिससे सीधे तौर पर स्थान की पहचान की गई।\nस्रोत: https://www.thehindu.com/news/national/bihar/amit-shah-presents-presidents-colour-to-bihar-police/article71807075.ece"
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.thehindu.com/news/national/bihar/amit-shah-presents-presidents-colour-to-bihar-police/article71807075.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-4"
+        },
+        {
+          "prompt": {
+            "en": "Which Air Force course recently earned their wings at Dundigal’s Air Force Academy?",
+            "hi": "किस वायु सेना पाठ्यक्रम ने हाल ही में डंडीगल की वायु सेना अकादमी में अपनी पहचान बनाई है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The 215th course",
+                "hi": "215वां कोर्स"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The 218th course",
+                "hi": "218वां कोर्स"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The 217th course",
+                "hi": "217वां कोर्स"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The 216th course",
+                "hi": "216वां कोर्स"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title of the source clearly states, 'IAF cadets of 218th course earn wings at Dundigal’s Air Force Academy', identifying the specific course number.\nSource: https://www.thehindu.com/news/national/telangana/iaf-cadets-of-218th-course-earn-wings-at-dundigals-air-force-academy/article71806997.ece",
+            "hi": "स्रोत का शीर्षक स्पष्ट रूप से बताता है, '218वें कोर्स के IAF कैडेट डंडीगल की वायु सेना अकादमी में पंख अर्जित करते हैं', जो विशिष्ट पाठ्यक्रम संख्या की पहचान करता है।\nस्रोत: https://www.thehindu.com/news/national/telangana/iaf-cadets-of-218th-course-earn-wings-at-dundigals-air-force-academy/article71806997.ece"
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.thehindu.com/news/national/telangana/iaf-cadets-of-218th-course-earn-wings-at-dundigals-air-force-academy/article71806997.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-5"
+        },
+        {
+          "prompt": {
+            "en": "Who reviewed the Combined Graduation Parade at Dundigal’s Air Force Academy?",
+            "hi": "डंडीगल की वायु सेना अकादमी में संयुक्त स्नातक परेड की समीक्षा किसने की?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The Sri Lankan Air Force chief",
+                "hi": "श्रीलंकाई वायु सेना प्रमुख"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The Defence Minister of India",
+                "hi": "भारत के रक्षा मंत्री"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The Indian Air Force Chief",
+                "hi": "भारतीय वायु सेना प्रमुख"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The President of India",
+                "hi": "भारत के राष्ट्रपति"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source explicitly mentions, 'Sri Lankan Air Force chief reviewed the Combined Graduation Parade', indicating the reviewer.\nSource: https://www.thehindu.com/news/national/telangana/iaf-cadets-of-218th-course-earn-wings-at-dundigals-air-force-academy/article71806997.ece",
+            "hi": "सूत्र ने स्पष्ट रूप से उल्लेख किया है, 'श्रीलंकाई वायु सेना प्रमुख ने संयुक्त स्नातक परेड की समीक्षा की', जो समीक्षक की ओर इशारा करता है।\nस्रोत: https://www.thehindu.com/news/national/telangana/iaf-cadets-of-218th-course-earn-wings-at-dundigals-air-force-academy/article71806997.ece"
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.thehindu.com/news/national/telangana/iaf-cadets-of-218th-course-earn-wings-at-dundigals-air-force-academy/article71806997.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-6"
+        },
+        {
+          "prompt": {
+            "en": "Where is the Wayanad Literature Festival scheduled to be held?",
+            "hi": "वायनाड साहित्य महोत्सव कहाँ आयोजित होने वाला है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Kochi",
+                "hi": "कोच्चि"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Thiruvananthapuram",
+                "hi": "तिरुवनंतपुरम"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Palakkad",
+                "hi": "पलक्कड़"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Mananthavady in Wayanad",
+                "hi": "वायनाड में मनन्थावडी"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The source states, 'The festival is slated to be held from December 19 to 23 at Mananthavady in Wayanad', directly providing the location.\nSource: https://www.thehindu.com/news/national/kerala/wayanad-literature-festival-instagram-post-priyanka-gandhi-cjp-saurav-das-john-brittas-restricted/article71807042.ece",
+            "hi": "सूत्र ने सीधे स्थान की जानकारी देते हुए कहा, 'त्योहार 19 से 23 दिसंबर तक वायनाड के मननथावाडी में आयोजित होने वाला है।'\nस्रोत: https://www.thehindu.com/news/national/kerala/wayanad-literature-festival-instagram-post-priyanka-gandhi-cjp-saurav-das-john-brittas-restricted/article71807042.ece"
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.thehindu.com/news/national/kerala/wayanad-literature-festival-instagram-post-priyanka-gandhi-cjp-saurav-das-john-brittas-restricted/article71807042.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-7"
+        },
+        {
+          "prompt": {
+            "en": "What specific aspect of the Nagole accident involving a minor driver is being investigated by the police?",
+            "hi": "नाबालिग ड्राइवर से जुड़ी नागोले दुर्घटना के किस विशिष्ट पहलू की पुलिस जांच कर रही है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The type of SUV involved",
+                "hi": "शामिल एसयूवी का प्रकार"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The road conditions at the time of the crash",
+                "hi": "दुर्घटना के समय सड़क की स्थिति"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The identity of the injured individuals",
+                "hi": "घायल व्यक्तियों की पहचान"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The minor allegedly driving the car and the possibility of overspeeding",
+                "hi": "कथित तौर पर नाबालिग कार चला रहा था और ओवरस्पीडिंग की संभावना थी"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The source explicitly states, 'Nagole police were investigating the circumstances of the crash, including the minor allegedly driving the car and the possibility of overspeeding', detailing the focus of the investigation.\nSource: https://www.thehindu.com/news/national/telangana/two-women-killed-three-injured-as-suv-driven-by-minor-hits-group-in-nagole/article71807034.ece",
+            "hi": "सूत्र ने स्पष्ट रूप से बताया, 'नागोले पुलिस दुर्घटना की परिस्थितियों की जांच कर रही थी, जिसमें कथित तौर पर नाबालिग द्वारा कार चलाना और ओवरस्पीडिंग की संभावना भी शामिल थी', जांच के फोकस का विवरण देते हुए।\nस्रोत: https://www.thehindu.com/news/national/telangana/two-women-killed-three-injured-as-suv-driven-by-minor-hits-group-in-nagole/article71807034.ece"
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.thehindu.com/news/national/telangana/two-women-killed-three-injured-as-suv-driven-by-minor-hits-group-in-nagole/article71807034.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-8"
+        },
+        {
+          "prompt": {
+            "en": "At which company did the recent gas leak accident occur in Maharashtra, resulting in worker deaths?",
+            "hi": "हाल ही में महाराष्ट्र में किस कंपनी में गैस रिसाव दुर्घटना हुई, जिसके परिणामस्वरूप कर्मचारी की मृत्यु हो गई?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Harman Finochem Limited"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Maharashtra Chemical Industries"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "API Manufacturing Corp"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "State Pharmaceutical Unit"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source clearly states, 'The accident occurred at Harman Finochem Limited', identifying the company where the gas leak happened.\nSource: https://www.thehindu.com/news/national/maharashtra/maharashtra-chemical-unit-gas-leak-worker-death-toll-updates/article71807022.ece",
+            "hi": null
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.thehindu.com/news/national/maharashtra/maharashtra-chemical-unit-gas-leak-worker-death-toll-updates/article71807022.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-9"
+        },
+        {
+          "prompt": {
+            "en": "What type of products does Harman Finochem Limited manufacture?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Automotive parts"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Food additives"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Textile dyes"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Active pharmaceutical ingredients (APIs) and other chemical products"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The source describes Harman Finochem Limited as 'a company that manufactures active pharmaceutical ingredients (APIs) and other chemical products', directly answering the question.\nSource: https://www.thehindu.com/news/national/maharashtra/maharashtra-chemical-unit-gas-leak-worker-death-toll-updates/article71807022.ece",
+            "hi": null
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.thehindu.com/news/national/maharashtra/maharashtra-chemical-unit-gas-leak-worker-death-toll-updates/article71807022.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-10"
+        },
+        {
+          "prompt": {
+            "en": "What was the name of the operation suspended after a captured tusker died en route to Bandipur?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Operation Elephant Rescue"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Operation Tusker Capture"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Operation Wildlife Relocation"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Operation Gaja"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title and text state, 'Operation Gaja suspended', clearly identifying the name of the operation.\nSource: https://www.thehindu.com/news/national/karnataka/tusker-captured-in-belur-dies-on-the-way-to-bandipur-operation-gaja-suspended/article71807002.ece",
+            "hi": null
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/tusker-captured-in-belur-dies-on-the-way-to-bandipur-operation-gaja-suspended/article71807002.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-11"
+        },
+        {
+          "prompt": {
+            "en": "How many times did forest officials attempt to tranquillise the tusker before its final capture on December 11?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Once"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Twice"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Three times"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Four times"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The source mentions, 'The forest officials had shot the tranquilliser dart at the animal twice on December 1... They tracked it again and captured it after sedating it with tranquilliser dart on December 11.' This indicates two attempts on Dec 1 and at least one more on Dec 11, totaling at least three attempts.\nSource: https://www.thehindu.com/news/national/karnataka/tusker-captured-in-belur-dies-on-the-way-to-bandipur-operation-gaja-suspended/article71807002.ece",
+            "hi": null
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/tusker-captured-in-belur-dies-on-the-way-to-bandipur-operation-gaja-suspended/article71807002.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-12"
+        },
+        {
+          "prompt": {
+            "en": "According to the report, what is a significant consequence of inflation in Bihar, making it difficult for many?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Healthcare beyond the reach of many and family budgets spread too thin"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Improved public transport"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Increased access to education"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Growth in small businesses"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source states, 'inflation has put healthcare beyond the reach of many and family budgets have been spread too thin', highlighting the direct impact of inflation.\nSource: https://www.thehindu.com/news/national/bihar/in-bihar-everyone-feels-the-pinch-of-inflation/article71804574.ece",
+            "hi": null
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.thehindu.com/news/national/bihar/in-bihar-everyone-feels-the-pinch-of-inflation/article71804574.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-13"
+        },
+        {
+          "prompt": {
+            "en": "Under the draft RBI (NBFCs – Acquisition of Shareholding or Control) Amendment Directions, 2026, what percentage of holding will qualify as significant?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "25% or more"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "15% or more"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "20% or more"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "10% or more"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source explicitly states, 'any holding of 25% or more will qualify as significant' under the mentioned RBI draft directions.\nSource: https://www.thehindu.com/business/rbi-tightens-grip-on-nbfc-ownership-puts-trust-structures-under-scanner/article71804979.ece",
+            "hi": null
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.thehindu.com/business/rbi-tightens-grip-on-nbfc-ownership-puts-trust-structures-under-scanner/article71804979.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-14"
+        },
+        {
+          "prompt": {
+            "en": "What is the primary focus of the current visit by India's PM Modi to Canada, according to the article?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Resolving thorny bilateral issues"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Putting trade ties ahead of thorny bilateral issues"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Strengthening cultural exchange"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Discussing regional security"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The source states, 'The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.', indicating the primary focus.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-15"
+        },
+        {
+          "prompt": {
+            "en": "What is the current status of the India-Bangladesh water-sharing treaty?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It has been successfully renewed."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It is under review with a new deal expected soon."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It is set to expire with no deal in sight."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It has been unilaterally extended by India."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title of the source explicitly states, 'India-Bangladesh water treaty set to expire with no deal in sight', describing its current status.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-16"
+        },
+        {
+          "prompt": {
+            "en": "What animals have been deployed to assist in the search for a tiger that has been loose for six days in southern India?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Dogs"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Horses"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Drones"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Elephants"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title of the source explicitly states, 'Elephants join search for tiger on the loose for six days', indicating the animals deployed.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+            "hi": "स्रोत का शीर्षक स्पष्ट रूप से बताता है, 'हाथी छह दिनों के लिए खुले में बाघ की तलाश में शामिल हो गए हैं', जो तैनात किए गए जानवरों का संकेत देता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-17"
+        },
+        {
+          "prompt": {
+            "en": "What deadly virus is Telangana currently battling to control its spread?",
+            "hi": "तेलंगाना वर्तमान में किस घातक वायरस के प्रसार को नियंत्रित करने के लिए जूझ रहा है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Dengue virus",
+                "hi": "डेंगू वायरस"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Zika virus",
+                "hi": "जीका वायरस"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Nipah virus",
+                "hi": "निपाह वायरस"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Ebola virus",
+                "hi": "इबोला वायरस"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title of the source clearly states, 'Telangana races to fight spread of deadly Nipah virus', identifying the virus.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+            "hi": "स्रोत का शीर्षक स्पष्ट रूप से बताता है, 'तेलंगाना घातक निपाह वायरस के प्रसार से लड़ने के लिए दौड़ रहा है', वायरस की पहचान कर रहा है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-18"
+        },
+        {
+          "prompt": {
+            "en": "Approximately how many people have been quarantined in Telangana in response to the Nipah virus outbreak?",
+            "hi": "निपाह वायरस के प्रकोप के जवाब में तेलंगाना में लगभग कितने लोगों को अलग रखा गया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Around 100",
+                "hi": "लगभग 100"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Around 300",
+                "hi": "लगभग 300"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Over 1000",
+                "hi": "1000 से अधिक"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Nearly 700",
+                "hi": "लगभग 700"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The source states, 'nearly 700 have been quarantined in Telangana state.', providing the approximate number.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+            "hi": "सूत्र का कहना है, 'तेलंगाना राज्य में लगभग 700 लोगों को अलग रखा गया है।', अनुमानित संख्या प्रदान करते हुए।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-19"
+        },
+        {
+          "prompt": {
+            "en": "Which two countries have signaled support for Trump-backed Christmas and New Year ceasefires?",
+            "hi": "किन दो देशों ने ट्रम्प समर्थित क्रिसमस और नए साल के युद्धविराम के लिए समर्थन का संकेत दिया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "USA and China",
+                "hi": "अमेरिका और चीन"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "France and Germany",
+                "hi": "फ्रांस और जर्मनी"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Ukraine and Russia",
+                "hi": "यूक्रेन और रूस"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Israel and Palestine",
+                "hi": "इज़राइल और फ़िलिस्तीन"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title of the source explicitly states, 'Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires', identifying the two countries.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+            "hi": "स्रोत के शीर्षक में स्पष्ट रूप से कहा गया है, 'यूक्रेन और रूस ने ट्रम्प समर्थित क्रिसमस और नए साल के युद्धविराम के लिए समर्थन का संकेत दिया', जिससे दोनों देशों की पहचान होती है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-20"
+        },
+        {
+          "prompt": {
+            "en": "What action did the US Senate take to avert a government shutdown?",
+            "hi": "सरकारी शटडाउन को रोकने के लिए अमेरिकी सीनेट ने क्या कार्रवाई की?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Approved a new budget proposal",
+                "hi": "नये बजट प्रस्ताव को मंजूरी दी गयी"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Vetoed a presidential order",
+                "hi": "राष्ट्रपति के आदेश पर वीटो कर दिया"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Passed a funding bill",
+                "hi": "एक फंडिंग बिल पारित किया"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Initiated a debate on fiscal policy",
+                "hi": "राजकोषीय नीति पर बहस शुरू की"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title of the source clearly states, 'Senate passes funding bill to avert US government shutdown', indicating the action taken.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-21"
+        },
+        {
+          "prompt": {
+            "en": "Who is the new Israeli Prime Minister mentioned in the article?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Gadi Eisenkot"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Yair Lapid"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Naftali Bennett"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Benjamin Netanyahu"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source explicitly mentions, 'Trump congratulates new Israeli PM Eisenkot', identifying Gadi Eisenkot as the new Israeli Prime Minister.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "National Affairs, Policy & Governance, Health",
+          "source_label": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-22"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 1,
+      "release_at": "2026-12-12T06:30:00+05:30"
+    },
+    {
+      "title": "Economy, Business & Finance",
+      "source_filename": "daily-2026-12-12.json",
+      "questions": [
+        {
+          "prompt": {
+            "en": "According to Philip Green, what offers a bigger opportunity for India and Australia despite surging trade?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Investment ties"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Cultural exchange programs"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Technological collaboration"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Educational partnerships"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source states, 'investment ties offer bigger opportunity: Philip Green', directly answering the question.\nSource: https://www.thehindu.com/business/Economy/india-australia-trade-surges-but-investment-ties-offer-bigger-opportunity-philip-green/article71804707.ece",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Economy/india-australia-trade-surges-but-investment-ties-offer-bigger-opportunity-philip-green/article71804707.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-23"
+        },
+        {
+          "prompt": {
+            "en": "What fundamental shift are business priorities undergoing, according to the article?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Focusing solely on cost reduction"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Prioritizing local markets over global ones"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Shifting towards purely digital business models"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Looking beyond the cheapest and best products to building resilient supply chains and forging partnerships"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The source explains, 'Business priorities were undergoing a fundamental shift, with companies increasingly looking beyond the cheapest and best products to building resilient supply chains and forging partnerships between complementary economies.', detailing the nature of the shift.\nSource: https://www.thehindu.com/business/Economy/india-australia-trade-surges-but-investment-ties-offer-bigger-opportunity-philip-green/article71804707.ece",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Economy/india-australia-trade-surges-but-investment-ties-offer-bigger-opportunity-philip-green/article71804707.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-24"
+        },
+        {
+          "prompt": {
+            "en": "Which regulatory body is currently probing SpiceJet's accounts and financial results?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The Securities and Exchange Board of India (SEBI)"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Directorate General of Civil Aviation (DGCA)"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Ministry of Corporate Affairs (MCA)"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Reserve Bank of India (RBI)"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source explicitly states, 'The Securities and Exchange Board ⁠of India is examining the airline’s accounts and financial results', identifying SEBI as the probing body.\nSource: https://www.thehindu.com/business/sebi-probes-spicejet-as-airline-fights-for-survival/article71805557.ece",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/sebi-probes-spicejet-as-airline-fights-for-survival/article71805557.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-25"
+        },
+        {
+          "prompt": {
+            "en": "What was the total value of Sun Pharma's acquisition of Organon?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "$10.5 billion"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "$13.0 billion"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "$12.25 billion"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "$11.75 billion"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title of the source clearly states, 'Sun Pharma completes $11.75-bn Organon acquisition', indicating the total value.\nSource: https://www.thehindu.com/business/sun-pharma-completes-1175-bn-organon-acquisition-creates-a-top-25-global-pharma-entity/article71805546.ece",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/sun-pharma-completes-1175-bn-organon-acquisition-creates-a-top-25-global-pharma-entity/article71805546.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-26"
+        },
+        {
+          "prompt": {
+            "en": "What is the outcome of Sun Pharma's acquisition of Organon in terms of global ranking?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It becomes a top 5 global pharma entity."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It becomes a top 10 global pharma entity."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It creates a top 25 global pharma entity."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It becomes the largest pharma entity in Asia."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The source states that the acquisition 'creates a top 25 global pharma entity', indicating the new ranking.\nSource: https://www.thehindu.com/business/sun-pharma-completes-1175-bn-organon-acquisition-creates-a-top-25-global-pharma-entity/article71805546.ece",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/sun-pharma-completes-1175-bn-organon-acquisition-creates-a-top-25-global-pharma-entity/article71805546.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-27"
+        },
+        {
+          "prompt": {
+            "en": "What corporate action has the Vedanta Iron and Steel board approved involving ESL, Sesa Resources, and Sesa Mining Corp?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A joint venture"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A strategic partnership"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "An amalgamation"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A divestment"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title of the source clearly states, 'Vedanta Iron and Steel board approves amalgamation of ESL, Sesa Resources, Sesa Mining Corp', identifying the corporate action.\nSource: https://www.thehindu.com/business/vedanta-iron-and-steel-board-approves-amalgamation-of-esl-sesa-resources-sesa-mining-corp/article71805524.ece",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/vedanta-iron-and-steel-board-approves-amalgamation-of-esl-sesa-resources-sesa-mining-corp/article71805524.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-28"
+        },
+        {
+          "prompt": {
+            "en": "Under the proposed scheme, how many equity shares of VISL will shareholders of ESL receive for every 196 equity shares held in ESL?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "50 equity shares"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "214 equity shares"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "196 equity shares"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "107 equity shares"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The source states, 'shareholders of ESL will receive 107 equity shares of VISL for every 196 equity shares held in ESL', providing the exact ratio.\nSource: https://www.thehindu.com/business/vedanta-iron-and-steel-board-approves-amalgamation-of-esl-sesa-resources-sesa-mining-corp/article71805524.ece",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/vedanta-iron-and-steel-board-approves-amalgamation-of-esl-sesa-resources-sesa-mining-corp/article71805524.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-29"
+        },
+        {
+          "prompt": {
+            "en": "What type of incident did Ryanair recently report, affecting a large number of passengers?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A data breach"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A flight cancellation crisis"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "An operational delay"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A system upgrade failure"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title of the source clearly states, 'Ryanair reports data breach affecting 500,000 passengers', identifying the incident.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-30"
+        },
+        {
+          "prompt": {
+            "en": "What was the performance of the UK economy in October, according to the report?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It failed to grow."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It experienced robust growth."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It grew faster than expected."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It entered a recession."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source states, 'The economy failed to grow in October, which was weaker than analysts had expected.', describing its performance.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-31"
+        },
+        {
+          "prompt": {
+            "en": "What did the competition regulator state as the reason for higher petrol prices in certain 'blackspots'?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Increased transportation costs"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Higher local taxes"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Fluctuations in global oil prices"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Fewer retailers competing"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The source states, 'The competition regulator said garages charged more in areas where there were fewer retailers competing.', directly providing the reason.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-32"
+        },
+        {
+          "prompt": {
+            "en": "What is the current status of the UK's second largest port, Holyhead, regarding its second terminal?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It has been permanently closed."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It is set to reopen in the new year."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It is undergoing major expansion."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It is operating at reduced capacity."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title of the source explicitly states, 'Second terminal to reopen at Holyhead Port in the new year', indicating its status.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-33"
+        },
+        {
+          "prompt": {
+            "en": "What measure is being introduced to assist councils in clearing up illegal waste sites?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Increased funding for waste management"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "New environmental regulations"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Public awareness campaigns"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Tax rebates"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title of the source clearly states, 'Tax rebates to help councils clear up illegal waste sites', identifying the measure.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-34"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 2,
+      "release_at": "2026-12-12T13:00:00+05:30"
+    },
+    {
+      "title": "Science, Environment & World Affairs",
+      "source_filename": "daily-2026-12-12.json",
+      "questions": [
+        {
+          "prompt": {
+            "en": "On what date did Apollo 17 land in the Taurus-Littrow valley?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "December 10, 1971"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "December 11, 1972"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "December 12, 1973"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "December 13, 1974"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The source states, 'On December 11, 1972, Apollo 17 landed in the Taurus-Littrow valley', providing the specific date.\nSource: https://www.thehindu.com/sci-tech/science/daily-quiz-on-apollo-17-mission/article71802884.ece",
+            "hi": null
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/daily-quiz-on-apollo-17-mission/article71802884.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-35"
+        },
+        {
+          "prompt": {
+            "en": "What significant event did the Apollo 17 mission mark in the history of space exploration?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The final crewed lunar landing of the Apollo programme"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The first successful lunar orbit"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The first crewed mission to Mars"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The deployment of the first lunar rover"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source states that Apollo 17 was 'marking the final crewed lunar landing of the Apollo programme.', highlighting its historical significance.\nSource: https://www.thehindu.com/sci-tech/science/daily-quiz-on-apollo-17-mission/article71802884.ece",
+            "hi": null
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/daily-quiz-on-apollo-17-mission/article71802884.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-36"
+        },
+        {
+          "prompt": {
+            "en": "Which form of malaria is identified as the most deadly affecting people today?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "P. falciparum"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "P. ovale"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "P. malariae"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "P. vivax"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source explicitly states, 'The scientist says that the most deadly form of malaria affecting people today, P. falciparum', identifying the specific type.\nSource: https://www.thehindu.com/sci-tech/science/malaria-changed-us-more-profoundly-than-we-thought-impact-of-malaria-on-early-human-populations/article71798538.ece",
+            "hi": null
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/malaria-changed-us-more-profoundly-than-we-thought-impact-of-malaria-on-early-human-populations/article71798538.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-37"
+        },
+        {
+          "prompt": {
+            "en": "What Indian epic is depicted on the 72-meter scroll mentioned in the article?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Mahabharata"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Ramayana"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Bhagavata Purana"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Panchatantra"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source states, 'A 72m Mahabharata scroll, with 68 miniature paintings...', clearly identifying the epic.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmkgk9901074o?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cmkgk9901074o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-38"
+        },
+        {
+          "prompt": {
+            "en": "What is a reason cited for packaging becoming more elaborate and collectable?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To reduce waste"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "As shoppers look for something to keep or to show off online"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To make products more affordable"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To simplify product identification"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The source states, 'Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.', providing the reason.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-39"
+        },
+        {
+          "prompt": {
+            "en": "What type of animals are receiving a £260k home renovation to protect their species?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Rare birds"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Rare insects"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Rare bats"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Rare reptiles"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title of the source explicitly states, 'Rare bats get £260k home renovation to protect species', identifying the animals.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-40"
+        },
+        {
+          "prompt": {
+            "en": "What celestial event is mentioned as peaking soon, for which clear skies are desired?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A solar eclipse"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A lunar eclipse"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A planetary alignment"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The Geminids"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The source states, 'The Geminids are set to peak soon', referring to the Geminid meteor shower.\nSource: BBC News · https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-41"
+        },
+        {
+          "prompt": {
+            "en": "What historical site is the location for the recent unearthing of skeletons that scientists are trying to solve the mystery of?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Westminster Abbey"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Tower of London"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Stonehenge"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Buckingham Palace"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The source mentions 'skeletons unearthed at Tower of London', identifying the historical site.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-42"
+        },
+        {
+          "prompt": {
+            "en": "What event did Zelensky condemn as an 'insane' Russian strike?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A missile attack on a power plant"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A drone attack on a military base"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "An explosion in Kyiv"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A strike on a bus"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The source states, 'Zelensky condemns 'insane' Russian strike on bus', directly identifying the event.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-43"
+        },
+        {
+          "prompt": {
+            "en": "What symbol was found on the body armour of the suspect in the Milwaukee mosque attack?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A swastika"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A star"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A cross"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A crescent moon"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source states that the suspect 'wore body armour with a swastika on it.', identifying the symbol.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-44"
+        },
+        {
+          "prompt": {
+            "en": "What type of personal documents belonging to public figures like Harry, Meghan, and ex-PMs were reportedly exposed in a recent data breach?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Bank statements"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Passports"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Medical records"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Driving licenses"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The source states, 'passports appear to have been exposed in breach', indicating the type of documents.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-12-45"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 3,
+      "release_at": "2026-12-12T18:00:00+05:30"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magnitude of renal failure burden in Keralam could overwhelm the State’s health system, reports study",
+      "url": "https://www.thehindu.com/news/national/kerala/magnitude-of-renal-failure-burden-in-keralam-could-overwhelm-the-states-health-system-reports-study/article71806927.ece",
+      "published": "2026-12-12T11:24:59+05:30"
+    },
+    {
+      "title": "Haryana steps up surveillance after three deaths among people returning from Telangana",
+      "url": "https://www.thehindu.com/news/national/haryana/haryana-issues-advisory-on-nipah-virus-death-of-sirsa-residents-under-scrutiny/article71805746.ece",
+      "published": "2026-12-12T11:24:47+05:30"
+    },
+    {
+      "title": "India-Australia trade surges, but investment ties offer bigger opportunity: Philip Green",
+      "url": "https://www.thehindu.com/business/Economy/india-australia-trade-surges-but-investment-ties-offer-bigger-opportunity-philip-green/article71804707.ece",
+      "published": "2026-12-12T08:47:33+05:30"
+    },
+    {
+      "title": "In Bihar, everyone feels the pinch of inflation",
+      "url": "https://www.thehindu.com/news/national/bihar/in-bihar-everyone-feels-the-pinch-of-inflation/article71804574.ece",
+      "published": "2026-12-12T07:59:10+05:30"
+    },
+    {
+      "title": "SEBI probes SpiceJet as airline fights for survival",
+      "url": "https://www.thehindu.com/business/sebi-probes-spicejet-as-airline-fights-for-survival/article71805557.ece",
+      "published": "2026-12-11T23:08:08+05:30"
+    },
+    {
+      "title": "Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity",
+      "url": "https://www.thehindu.com/business/sun-pharma-completes-1175-bn-organon-acquisition-creates-a-top-25-global-pharma-entity/article71805546.ece",
+      "published": "2026-12-11T23:05:30+05:30"
+    },
+    {
+      "title": "Vedanta Iron and Steel board approves amalgamation of ESL, Sesa Resources, Sesa Mining Corp",
+      "url": "https://www.thehindu.com/business/vedanta-iron-and-steel-board-approves-amalgamation-of-esl-sesa-resources-sesa-mining-corp/article71805524.ece",
+      "published": "2026-12-11T23:01:14+05:30"
+    },
+    {
+      "title": "RBI tightens grip on NBFC ownership, puts Trust structures under scanner",
+      "url": "https://www.thehindu.com/business/rbi-tightens-grip-on-nbfc-ownership-puts-trust-structures-under-scanner/article71804979.ece",
+      "published": "2026-12-11T22:59:08+05:30"
+    },
+    {
+      "title": "Daily Quiz: On Apollo 17 mission",
+      "url": "https://www.thehindu.com/sci-tech/science/daily-quiz-on-apollo-17-mission/article71802884.ece",
+      "published": "2026-12-11T11:19:45+05:30"
+    },
+    {
+      "title": "Malaria changed us more profoundly than we thought: impact of malaria on early human populations",
+      "url": "https://www.thehindu.com/sci-tech/science/malaria-changed-us-more-profoundly-than-we-thought-impact-of-malaria-on-early-human-populations/article71798538.ece",
+      "published": "2026-12-10T17:12:49+05:30"
+    },
+    {
+      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T23:37:14+00:00"
+    },
+    {
+      "title": "The 72-metre scroll that tells the story of an entire Indian epic",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk9901074o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T00:27:21+00:00"
+    },
+    {
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T00:42:04+00:00"
+    },
+    {
+      "title": "Elephants join search for tiger on the loose for six days",
+      "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T09:53:36+00:00"
+    },
+    {
+      "title": "Telangana races to fight spread of deadly Nipah virus",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T07:08:53+00:00"
+    },
+    {
+      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T00:28:04+00:00"
+    },
+    {
+      "title": "UK economy stalls in October but overall growth robust",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T10:07:51+00:00"
+    },
+    {
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T13:47:05+00:00"
+    },
+    {
+      "title": "Why packaging is becoming collectable",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T00:02:31+00:00"
+    },
+    {
+      "title": "Rare bats get £260k home renovation to protect species",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T23:01:13+00:00"
+    },
+    {
+      "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
+      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T17:06:23+00:00"
+    },
+    {
+      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+      "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T06:02:24+00:00"
+    },
+    {
+      "title": "Second terminal to reopen at Holyhead Port in the new year",
+      "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T12:09:06+00:00"
+    },
+    {
+      "title": "Tax rebates to help councils clear up illegal waste sites",
+      "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T11:10:54+00:00"
+    },
+    {
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T06:02:14+00:00"
+    },
+    {
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T22:21:56+00:00"
+    },
+    {
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T01:25:30+00:00"
+    },
+    {
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T03:54:14+00:00"
+    },
+    {
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T20:56:01+00:00"
+    },
+    {
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T11:40:39+00:00"
+    },
+    {
+      "title": "Amit Shah presents President's Colour to Bihar Police",
+      "url": "https://www.thehindu.com/news/national/bihar/amit-shah-presents-presidents-colour-to-bihar-police/article71807075.ece",
+      "published": "2026-12-12T12:19:27+05:30"
+    },
+    {
+      "title": "IAF cadets of 218th course earn wings at Dundigal’s Air Force Academy",
+      "url": "https://www.thehindu.com/news/national/telangana/iaf-cadets-of-218th-course-earn-wings-at-dundigals-air-force-academy/article71806997.ece",
+      "published": "2026-12-12T12:19:25+05:30"
+    },
+    {
+      "title": "Wayanad Literature Festival: Instagram restricts post on sessions featuring Priyanka Gandhi, John Brittas and Sourav Das, say organisers",
+      "url": "https://www.thehindu.com/news/national/kerala/wayanad-literature-festival-instagram-post-priyanka-gandhi-cjp-saurav-das-john-brittas-restricted/article71807042.ece",
+      "published": "2026-12-12T12:19:05+05:30"
+    },
+    {
+      "title": "Two women killed, three injured as SUV driven by minor hits group in Nagole",
+      "url": "https://www.thehindu.com/news/national/telangana/two-women-killed-three-injured-as-suv-driven-by-minor-hits-group-in-nagole/article71807034.ece",
+      "published": "2026-12-12T12:15:52+05:30"
+    },
+    {
+      "title": "Five workers dead after gas leak at Maharashtra chemical unit",
+      "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-chemical-unit-gas-leak-worker-death-toll-updates/article71807022.ece",
+      "published": "2026-12-12T12:13:12+05:30"
+    },
+    {
+      "title": "Tusker captured in Belur dies on the way to Bandipur; Operation Gaja suspended",
+      "url": "https://www.thehindu.com/news/national/karnataka/tusker-captured-in-belur-dies-on-the-way-to-bandipur-operation-gaja-suspended/article71807002.ece",
+      "published": "2026-12-12T12:10:41+05:30"
+    }
+  ]
+}
