@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T04:00:34.435540+00:00",
+  "generated_at": "2026-12-14T04:48:30.533156+00:00",
   "status": "ready",
   "sets": [
     {
@@ -317,7 +317,7 @@
         {
           "prompt": {
             "en": "What is a direct consequence for individuals when routine healthcare remains unaffordable, as described in the text?",
-            "hi": "जैसा कि पाठ में बताया गया है, जब नियमित स्वास्थ्य देखभाल वहनीय नहीं रहती है तो व्यक्तियों के लिए इसका सीधा परिणाम क्या होता है?"
+            "hi": "जैसा कि पाठ में बताया गया है, जब नियमित स्वास्थ्य देखभाल पहुंच से बाहर हो जाती है तो व्यक्तियों के लिए इसका सीधा परिणाम क्या होता है?"
           },
           "options": [
             {
@@ -458,7 +458,7 @@
           "correct_option_id": "b",
           "explanation": {
             "en": "The search for the tiger involved 'thermal drones' among other methods.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-            "hi": "बाघ की तलाश में अन्य तरीकों के अलावा 'थर्मल ड्रोन' भी शामिल था।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+            "hi": "बाघ की खोज में अन्य तरीकों के अलावा 'थर्मल ड्रोन' भी शामिल था।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
@@ -1353,6 +1353,579 @@
       ],
       "release_wave": 2,
       "release_at": "2026-12-14T13:00:00+05:30"
+    },
+    {
+      "title": "Science, Environment & Technology",
+      "source_filename": "daily-2026-12-14.json",
+      "questions": [
+        {
+          "prompt": {
+            "en": "What was a significant immediate impact of the Microsoft Azure disruption on IndiGo flights?",
+            "hi": "इंडिगो उड़ानों पर Microsoft Azure व्यवधान का तत्काल महत्वपूर्ण प्रभाव क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Minor delays across all domestic routes.",
+                "hi": "सभी घरेलू मार्गों पर मामूली देरी।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "All international IndiGo flights were grounded.",
+                "hi": "इंडिगो की सभी अंतरराष्ट्रीय उड़ानें रोक दी गईं।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Only cargo flights were affected.",
+                "hi": "केवल मालवाहक उड़ानें प्रभावित हुईं।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Over 250 IndiGo flights cancelled; Delhi most affected.",
+                "hi": "इंडिगो की 250 से अधिक उड़ानें रद्द; दिल्ली सबसे ज्यादा प्रभावित."
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title of the article states 'Over 250 IndiGo flights cancelled; Delhi most affected' due to the disruption.\nSource: https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece",
+            "hi": "लेख के शीर्षक में कहा गया है, '250 से अधिक इंडिगो उड़ानें रद्द; व्यवधान के कारण दिल्ली सबसे अधिक प्रभावित हुई।\nस्रोत: https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece"
+          },
+          "section": "Science, Environment & Technology",
+          "source_label": "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-14-27"
+        },
+        {
+          "prompt": {
+            "en": "Which Indian government body is monitoring the situation and coordinating with airports and IndiGo following the Azure disruption?",
+            "hi": "एज़्योर व्यवधान के बाद कौन सी भारतीय सरकारी संस्था स्थिति की निगरानी कर रही है और हवाई अड्डों और इंडिगो के साथ समन्वय कर रही है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The Ministry of Home Affairs",
+                "hi": "गृह मंत्रालय"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The Directorate General of Civil Aviation (DGCA)",
+                "hi": "नागरिक उड्डयन महानिदेशालय (DGCA)"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The Ministry of Information Technology",
+                "hi": "सूचना प्रौद्योगिकी मंत्रालय"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The Ministry of Civil Aviation",
+                "hi": "नागरिक उड्डयन मंत्रालय"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states that 'The Ministry of Civil Aviation is monitoring the situation round the clock and is coordinating with the airports and IndiGo'.\nSource: https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece",
+            "hi": "अंश में कहा गया है कि 'नागरिक उड्डयन मंत्रालय चौबीसों घंटे स्थिति की निगरानी कर रहा है और हवाई अड्डों और इंडिगो के साथ समन्वय कर रहा है।'\nस्रोत: https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece"
+          },
+          "section": "Science, Environment & Technology",
+          "source_label": "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-14-28"
+        },
+        {
+          "prompt": {
+            "en": "What are spicules, as described in the IIA study?",
+            "hi": "जैसा कि आईआईए अध्ययन में वर्णित है, स्पाइक्यूल्स क्या हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Large solar flares causing geomagnetic storms",
+                "hi": "भू-चुंबकीय तूफान पैदा करने वाली बड़ी सौर ज्वालाएँ"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Dark spots on the sun's surface indicating cooler regions",
+                "hi": "सूर्य की सतह पर काले धब्बे ठंडे क्षेत्रों का संकेत देते हैं"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Narrow jets of magnetised plasma ejected from the chromosphere, a layer above the sun’s visible surface",
+                "hi": "सूर्य की दृश्य सतह के ऊपर की परत, क्रोमोस्फीयर से चुंबकीय प्लाज्मा के संकीर्ण जेट बाहर निकलते हैं"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Regions of intense magnetic activity in the sun's core",
+                "hi": "सूर्य के कोर में तीव्र चुंबकीय गतिविधि के क्षेत्र"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt defines spicules as 'narrow jets of magnetised plasma ejected from the chromosphere, a layer above the sun’s visible surface'.\nSource: https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece",
+            "hi": "अंश स्पाइक्यूल्स को 'क्रोमोस्फीयर, सूर्य की दृश्य सतह के ऊपर एक परत, से निकाले गए चुंबकीय प्लाज्मा के संकीर्ण जेट' के रूप में परिभाषित करता है।\nस्रोत: https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece"
+          },
+          "section": "Science, Environment & Technology",
+          "source_label": "https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-14-29"
+        },
+        {
+          "prompt": {
+            "en": "From which layer of the sun are spicules ejected?",
+            "hi": "सूर्य की किस परत से कणिकाएँ उत्सर्जित होती हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The sun's core",
+                "hi": "सूर्य का कोर"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The photosphere",
+                "hi": "फोटोस्फेयर"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The chromosphere, a layer above the sun’s visible surface",
+                "hi": "क्रोमोस्फीयर, सूर्य की दृश्य सतह के ऊपर की एक परत"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The corona",
+                "hi": "कोरोना"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The text states that spicules are 'ejected from the chromosphere, a layer above the sun’s visible surface'.\nSource: https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece",
+            "hi": "पाठ में कहा गया है कि स्पिक्यूल्स को 'क्रोमोस्फीयर, सूर्य की दृश्य सतह के ऊपर की एक परत' से बाहर निकाला जाता है।\nस्रोत: https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece"
+          },
+          "section": "Science, Environment & Technology",
+          "source_label": "https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-14-30"
+        },
+        {
+          "prompt": {
+            "en": "In which Indian state was a turtle fossil discovered that predates India's connection to Asia?",
+            "hi": "भारत के किस राज्य में कछुए का जीवाश्म खोजा गया जो भारत के एशिया से संबंध से भी पहले का है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Rajasthan",
+                "hi": "राजस्थान"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Gujarat",
+                "hi": "गुजरात"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Karnataka",
+                "hi": "कर्नाटक"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Madhya Pradesh",
+                "hi": "मध्य प्रदेश"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title of the article specifies 'Turtle fossil found in Karnataka'.\nSource: https://www.thehindu.com/sci-tech/science/turtle-fossil-found-in-karnataka-is-from-before-india-was-part-of-asia/article71810417.ece",
+            "hi": "लेख का शीर्षक 'कर्नाटक में पाया गया कछुए का जीवाश्म' निर्दिष्ट करता है।\nस्रोत: https://www.thehindu.com/sci-tech/science/turtle-fossil-found-in-karnataka-is-from-before-india-was-part-of-asia/article71810417.ece"
+          },
+          "section": "Science, Environment & Technology",
+          "source_label": "https://www.thehindu.com/sci-tech/science/turtle-fossil-found-in-karnataka-is-from-before-india-was-part-of-asia/article71810417.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-14-31"
+        },
+        {
+          "prompt": {
+            "en": "The newly discovered turtle fossil belongs to which extinct group of turtles?",
+            "hi": "नया खोजा गया कछुआ जीवाश्म कछुओं के किस विलुप्त समूह से संबंधित है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Kurmademydini",
+                "hi": "कुर्मादेमीदिनी"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Cheloniidae",
+                "hi": "चेलोनीडे"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Testudinidae",
+                "hi": "टेस्टुडिनिडे"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Trionychidae",
+                "hi": "ट्रियोनीचिडे"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states that the species is a member of 'an extinct group of turtles called Kurmademydini'.\nSource: https://www.thehindu.com/sci-tech/science/turtle-fossil-found-in-karnataka-is-from-before-india-was-part-of-asia/article71810417.ece",
+            "hi": "अंश में कहा गया है कि यह प्रजाति 'कुरमाडेमेडिनी नामक कछुओं के एक विलुप्त समूह' की सदस्य है।\nस्रोत: https://www.thehindu.com/sci-tech/science/turtle-fossil-found-in-karnataka-is-from-before-india-was-part-of-asia/article71810417.ece"
+          },
+          "section": "Science, Environment & Technology",
+          "source_label": "https://www.thehindu.com/sci-tech/science/turtle-fossil-found-in-karnataka-is-from-before-india-was-part-of-asia/article71810417.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-14-32"
+        },
+        {
+          "prompt": {
+            "en": "According to new research, what factor may have contributed to humans having larger, more complex, and cognitively more capable brains compared to chimpanzees, despite significant DNA similarity?",
+            "hi": "नए शोध के अनुसार, महत्वपूर्ण डीएनए समानता के बावजूद, चिंपांज़ी की तुलना में मनुष्यों के बड़े, अधिक जटिल और संज्ञानात्मक रूप से अधिक सक्षम मस्तिष्क होने में किस कारक का योगदान हो सकता है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "An ancient virus may have made a difference, new research suggests",
+                "hi": "नए शोध से पता चलता है कि एक प्राचीन वायरस ने फर्क पैदा किया होगा"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Environmental pressures leading to adaptation",
+                "hi": "अनुकूलन की ओर ले जाने वाला पर्यावरणीय दबाव"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Dietary changes over millennia",
+                "hi": "सहस्राब्दियों से आहार में परिवर्तन"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Increased social interaction and tool use",
+                "hi": "सामाजिक संपर्क और उपकरण के उपयोग में वृद्धि"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt suggests that 'An ancient virus may have made a difference, new research suggests' regarding human brain evolution.\nSource: https://www.thehindu.com/sci-tech/science/our-ancestors-dodged-an-ape-retrovirus-leaving-a-neural-gene-switched-on/article71810311.ece",
+            "hi": "अंश से पता चलता है कि मानव मस्तिष्क के विकास के संबंध में 'एक प्राचीन वायरस ने एक अंतर पैदा किया होगा, नए शोध से पता चलता है'।\nस्रोत: https://www.thehindu.com/sci-tech/science/our-ancestors-dodged-an-ape-retrovirus-leaving-a-neural-gene-switched-on/article71810311.ece"
+          },
+          "section": "Science, Environment & Technology",
+          "source_label": "https://www.thehindu.com/sci-tech/science/our-ancestors-dodged-an-ape-retrovirus-leaving-a-neural-gene-switched-on/article71810311.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-14-33"
+        },
+        {
+          "prompt": {
+            "en": "What percentage of DNA that codes for proteins do humans share with chimpanzees?",
+            "hi": "मनुष्य प्रोटीन के लिए कोड करने वाले डीएनए का कितना प्रतिशत चिंपैंजी के साथ साझा करते हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Approximately 80%",
+                "hi": "लगभग 80%"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Exactly 90%",
+                "hi": "बिल्कुल 90%"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Less than 75%",
+                "hi": "75% से कम"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Over 96%",
+                "hi": "96% से अधिक"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The text states 'When we share over 96% of our DNA that codes for proteins with chimpanzees'.\nSource: https://www.thehindu.com/sci-tech/science/our-ancestors-dodged-an-ape-retrovirus-leaving-a-neural-gene-switched-on/article71810311.ece",
+            "hi": "पाठ में कहा गया है, 'जब हम प्रोटीन के लिए कोड करने वाले अपने डीएनए का 96% से अधिक हिस्सा चिंपैंजी के साथ साझा करते हैं।'\nस्रोत: https://www.thehindu.com/sci-tech/science/our-ancestors-dodged-an-ape-retrovirus-leaving-a-neural-gene-switched-on/article71810311.ece"
+          },
+          "section": "Science, Environment & Technology",
+          "source_label": "https://www.thehindu.com/sci-tech/science/our-ancestors-dodged-an-ape-retrovirus-leaving-a-neural-gene-switched-on/article71810311.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-14-34"
+        },
+        {
+          "prompt": {
+            "en": "According to a KSPCB officer, what ethical responsibility should scientific exploration uphold?",
+            "hi": "केएसपीसीबी अधिकारी के अनुसार, वैज्ञानिक अन्वेषण को किस नैतिक जिम्मेदारी का पालन करना चाहिए?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Prioritizing economic development over environmental concerns",
+                "hi": "पर्यावरण संबंधी चिंताओं पर आर्थिक विकास को प्राथमिकता देना"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Scientific exploration should contribute to protection of nature",
+                "hi": "वैज्ञानिक अन्वेषण को प्रकृति की सुरक्षा में योगदान देना चाहिए"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Focusing solely on technological advancement",
+                "hi": "केवल तकनीकी उन्नति पर ध्यान केंद्रित करना"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Minimizing public engagement in research",
+                "hi": "अनुसंधान में सार्वजनिक भागीदारी को कम करना"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title quotes the KSPCB officer stating 'Scientific exploration should contribute to protection of nature'.\nSource: https://www.thehindu.com/news/cities/Mangalore/scientific-exploration-should-contribute-to-protection-of-nature-says-kspcb-officer/article71807881.ece",
+            "hi": "शीर्षक में केएसपीसीबी अधिकारी को यह कहते हुए उद्धृत किया गया है कि 'वैज्ञानिक अन्वेषण को प्रकृति की सुरक्षा में योगदान देना चाहिए।'\nस्रोत: https://www.thehindu.com/news/cities/Mangalore/scientific-exploration-should-contribute-to-protection-of-nature-says-kspcb-officer/article71807881.ece"
+          },
+          "section": "Science, Environment & Technology",
+          "source_label": "https://www.thehindu.com/news/cities/Mangalore/scientific-exploration-should-contribute-to-protection-of-nature-says-kspcb-officer/article71807881.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-14-35"
+        },
+        {
+          "prompt": {
+            "en": "What was explicitly stated by a Microsoft spokesperson regarding the nature of the Azure disruption?",
+            "hi": "Azure व्यवधान की प्रकृति के संबंध में Microsoft प्रवक्ता द्वारा स्पष्ट रूप से क्या कहा गया था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It was a cyberattack targeting customer data.",
+                "hi": "यह ग्राहकों के डेटा को निशाना बनाकर किया गया साइबर हमला था।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It was not a cyberattack and customer data is not at risk of being lost.",
+                "hi": "यह कोई साइबर हमला नहीं था और ग्राहकों का डेटा खोने का ख़तरा नहीं है."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It was an internal system breach.",
+                "hi": "यह एक आंतरिक सिस्टम उल्लंघन था."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Customer data was at risk of being compromised.",
+                "hi": "ग्राहक डेटा से छेड़छाड़ का ख़तरा था."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "A Microsoft spokesperson explicitly stated that the disruption was \"not a cyberattack and customer data is not at risk of being lost.\"\nSource: https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece",
+            "hi": "माइक्रोसॉफ्ट के एक प्रवक्ता ने स्पष्ट रूप से कहा कि व्यवधान \"साइबर हमला नहीं था और ग्राहक डेटा खोने का खतरा नहीं है।\"\nस्रोत: https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece"
+          },
+          "section": "Science, Environment & Technology",
+          "source_label": "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-14-36"
+        },
+        {
+          "prompt": {
+            "en": "The male tiger GFD-22, recaptured after an eight-day operation, was how old?",
+            "hi": "आठ दिन के ऑपरेशन के बाद पुनः पकड़ा गया नर बाघ GFD-22, कितनी उम्र का था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "10 years old.",
+                "hi": "10 साल का."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "11 years old.",
+                "hi": "11 साल का."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "15 years old.",
+                "hi": "15 साल का."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "12 years old.",
+                "hi": "12 साल का."
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states the tiger was \"A 12-year-old male tiger, GFD-22\".\nSource: https://www.thehindu.com/news/cities/chennai/vandalur-tiger-escaped-key-day-wise-updates-massive-search-gfd-22-chennai/article71794899.ece",
+            "hi": "अंश में कहा गया है कि बाघ \"एक 12 वर्षीय नर बाघ, जीएफडी-22\" था।\nस्रोत: https://www.thehindu.com/news/cities/chennai/vandalur-tiger-escaped-key-day-wise-updates-massive-search-gfd-22-chennai/article71794899.ece"
+          },
+          "section": "Science, Environment & Technology",
+          "source_label": "https://www.thehindu.com/news/cities/chennai/vandalur-tiger-escaped-key-day-wise-updates-massive-search-gfd-22-chennai/article71794899.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-14-37"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 3,
+      "release_at": "2026-12-14T18:00:00+05:30"
     }
   ],
   "sources": [
@@ -1360,6 +1933,11 @@
       "title": "Suvendu takes stock of rescue operation at Bengal coal mine, directs round-the-clock efforts",
       "url": "https://www.thehindu.com/news/national/west-bengal/suvendu-takes-stock-of-rescue-operation-at-bengal-coal-mine-directs-round-the-clock-efforts/article71811818.ece",
       "published": "2026-12-14T09:05:47+05:30"
+    },
+    {
+      "title": "Microsoft Azure disruption LIVE: Over 250 IndiGo flights cancelled; Delhi most affected",
+      "url": "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece",
+      "published": "2026-12-14T09:03:57+05:30"
     },
     {
       "title": "‘Price of Modi’s Canadian welcome’: Congress raises questions over PM’s diaspora event",
@@ -1402,6 +1980,26 @@
       "published": "2026-12-13T14:37:43+05:30"
     },
     {
+      "title": "IIA study finds why jet-like structures in the sun’s atmosphere often appear to spin rapidly",
+      "url": "https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece",
+      "published": "2026-12-13T21:35:14+05:30"
+    },
+    {
+      "title": "Turtle fossil found in Karnataka is from before India was part of Asia",
+      "url": "https://www.thehindu.com/sci-tech/science/turtle-fossil-found-in-karnataka-is-from-before-india-was-part-of-asia/article71810417.ece",
+      "published": "2026-12-13T15:45:35+05:30"
+    },
+    {
+      "title": "Our ancestors dodged an ape retrovirus, leaving a neural gene switched on",
+      "url": "https://www.thehindu.com/sci-tech/science/our-ancestors-dodged-an-ape-retrovirus-leaving-a-neural-gene-switched-on/article71810311.ece",
+      "published": "2026-12-13T14:58:49+05:30"
+    },
+    {
+      "title": "Scientific exploration should contribute to protection of nature, says KSPCB officer",
+      "url": "https://www.thehindu.com/news/cities/Mangalore/scientific-exploration-should-contribute-to-protection-of-nature-says-kspcb-officer/article71807881.ece",
+      "published": "2026-12-13T06:37:56+05:30"
+    },
+    {
       "title": "Should India's bank customers be worried about their money?",
       "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-13T23:34:11+00:00"
@@ -1415,6 +2013,11 @@
       "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
       "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-14T03:42:45+00:00"
+    },
+    {
+      "title": "Vandalur tiger captured alive after massive 8-day search near Chennai | Timeline",
+      "url": "https://www.thehindu.com/news/cities/chennai/vandalur-tiger-escaped-key-day-wise-updates-massive-search-gfd-22-chennai/article71794899.ece",
+      "published": "2026-12-14T09:40:55+05:30"
     }
   ]
 }
