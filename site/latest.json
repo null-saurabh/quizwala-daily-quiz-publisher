@@ -1,1083 +1,777 @@
 {
   "schema_version": 2,
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T11:07:56.347542+00:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T14:45:37.352768+00:00",
   "status": "ready",
   "sets": [
     {
-      "title": "Economy, Business & Trade (India & Global)",
-      "source_filename": "daily-2026-12-15.json",
+      "title": "National Affairs & Governance",
+      "source_filename": "daily-2026-12-16.json",
       "questions": [
         {
           "prompt": {
-            "en": "What was the approximate value of India's pharmaceutical exports to the U.S. in FY26?",
-            "hi": "FY26 में अमेरिका को भारत के फार्मास्युटिकल निर्यात का अनुमानित मूल्य क्या था?"
+            "en": "What is the primary benefit for tenant farmers registering online in Telangana?",
+            "hi": "तेलंगाना में ऑनलाइन पंजीकरण कराने वाले किरायेदार किसानों के लिए प्राथमिक लाभ क्या है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "$9.46 billion",
-                "hi": "$9.46 बिलियन"
+                "en": "Availing crop loan, fertilisers and other services",
+                "hi": "फसल ऋण, उर्वरक और अन्य सेवाओं का लाभ उठाना"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "$30 billion",
-                "hi": "$30 बिलियन"
+                "en": "Receiving direct cash transfers",
+                "hi": "प्रत्यक्ष नकद हस्तांतरण प्राप्त करना"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "$500 billion",
-                "hi": "$500 बिलियन"
+                "en": "Obtaining land titles",
+                "hi": "भूमि स्वामित्व प्राप्त करना"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "$946 million",
-                "hi": "$946 मिलियन"
+                "en": "Gaining voting rights in local elections",
+                "hi": "स्थानीय चुनावों में मतदान का अधिकार प्राप्त करना"
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
-            "en": "The source explicitly states that \"India’s pharma exports to the U.S. stood at $9.46 billion in FY26\".\nSource: https://www.thehindu.com/business/us-interim-deal-extension-of-tariff-free-access-a-positive-for-indian-pharma/article71817306.ece",
-            "hi": "सूत्र स्पष्ट रूप से बताता है कि \"भारत का अमेरिका को फार्मा निर्यात FY26 में 9.46 बिलियन डॉलर था\"।\nस्रोत: https://www.thehindu.com/business/us-interim-deal-extension-of-tariff-free-access-a-positive-for-indian-pharma/article71817306.ece"
+            "en": "The source states, 'The process will enable farmers avail crop loan, fertilisers and other services, it will not affect the land titles', indicating that availing crop loans and fertilisers is a primary benefit.\nSource: https://www.thehindu.com/news/national/telangana/telangana-announces-online-registration-for-tenant-farmers-to-get-farmers-id/article71817969.ece",
+            "hi": "सूत्र का कहना है, 'यह प्रक्रिया किसानों को फसल ऋण, उर्वरक और अन्य सेवाओं का लाभ उठाने में सक्षम बनाएगी, यह भूमि के स्वामित्व को प्रभावित नहीं करेगी', यह दर्शाता है कि फसल ऋण और उर्वरक प्राप्त करना प्राथमिक लाभ है।\nस्रोत: https://www.thehindu.com/news/national/telangana/telangana-announces-online-registration-for-tenant-farmers-to-get-farmers-id/article71817969.ece"
           },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.thehindu.com/business/us-interim-deal-extension-of-tariff-free-access-a-positive-for-indian-pharma/article71817306.ece",
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/telangana/telangana-announces-online-registration-for-tenant-farmers-to-get-farmers-id/article71817969.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-15-1"
+          "id": "2026-12-16-1"
         },
         {
           "prompt": {
-            "en": "The U.S. market constituted what proportion of India's total pharmaceutical exports in FY26?",
-            "hi": "FY26 में भारत के कुल फार्मास्युटिकल निर्यात में अमेरिकी बाज़ार का कितना हिस्सा था?"
+            "en": "What impact will the online registration process for tenant farmers in Telangana have on land titles?",
+            "hi": "तेलंगाना में किरायेदार किसानों के लिए ऑनलाइन पंजीकरण प्रक्रिया का भूमि स्वामित्व पर क्या प्रभाव पड़ेगा?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Less than 20%.",
-                "hi": "20% से कम."
+                "en": "It will transfer land titles to tenant farmers",
+                "hi": "यह किरायेदार किसानों को भूमि का स्वामित्व हस्तांतरित करेगा"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "More than 30%.",
-                "hi": "30% से अधिक."
+                "en": "It will temporarily suspend land titles",
+                "hi": "यह भूमि स्वामित्व को अस्थायी रूप से निलंबित कर देगा"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Exactly 30%.",
-                "hi": "बिल्कुल 30%।"
+                "en": "It will not affect the land titles",
+                "hi": "इसका भूमि स्वामित्व पर कोई प्रभाव नहीं पड़ेगा"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Approximately 10%.",
-                "hi": "लगभग 10%."
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt mentions that U.S. exports were \"accounting for more than 30% of the total pharma exports\".\nSource: https://www.thehindu.com/business/us-interim-deal-extension-of-tariff-free-access-a-positive-for-indian-pharma/article71817306.ece",
-            "hi": "अंश में उल्लेख किया गया है कि अमेरिकी निर्यात \"कुल फार्मा निर्यात का 30% से अधिक के लिए जिम्मेदार था\"।\nस्रोत: https://www.thehindu.com/business/us-interim-deal-extension-of-tariff-free-access-a-positive-for-indian-pharma/article71817306.ece"
-          },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.thehindu.com/business/us-interim-deal-extension-of-tariff-free-access-a-positive-for-indian-pharma/article71817306.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-2"
-        },
-        {
-          "prompt": {
-            "en": "The bilateral trade agreement (BTA) between India and the U.S. aims to achieve a trade volume of $500 billion by which year?",
-            "hi": "भारत और अमेरिका के बीच द्विपक्षीय व्यापार समझौते (बीटीए) का लक्ष्य किस वर्ष तक 500 अरब डॉलर का व्यापार हासिल करना है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "2025",
-                "hi": "2025"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "2035",
-                "hi": "2035"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "2030",
-                "hi": "2030"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "2040",
-                "hi": "2040"
+                "en": "It will require re-registration of land titles",
+                "hi": "इसके लिए भूमि स्वामित्व के पुन: पंजीकरण की आवश्यकता होगी"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
-            "en": "The source states the BTA is \"aimed at doubling bilateral trade to $500 billion by 2030\".\nSource: https://www.thehindu.com/news/national/congress-reaction-india-us-trade-deal-pm-modi-donald-trump/article71816449.ece",
-            "hi": "सूत्र का कहना है कि बीटीए का लक्ष्य \"2030 तक द्विपक्षीय व्यापार को दोगुना कर 500 अरब डॉलर तक पहुंचाना है\"।\nस्रोत: https://www.thehindu.com/news/national/congress-reaction-india-us-trade-deal-pm-modi-donald-trump/article71816449.ece"
+            "en": "The official explicitly states that the online registration process 'will not affect the land titles'.\nSource: https://www.thehindu.com/news/national/telangana/telangana-announces-online-registration-for-tenant-farmers-to-get-farmers-id/article71817969.ece",
+            "hi": "अधिकारी ने स्पष्ट रूप से कहा कि ऑनलाइन पंजीकरण प्रक्रिया 'भूमि स्वामित्व को प्रभावित नहीं करेगी।'\nस्रोत: https://www.thehindu.com/news/national/telangana/telangana-announces-online-registration-for-tenant-farmers-to-get-farmers-id/article71817969.ece"
           },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.thehindu.com/news/national/congress-reaction-india-us-trade-deal-pm-modi-donald-trump/article71816449.ece",
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/telangana/telangana-announces-online-registration-for-tenant-farmers-to-get-farmers-id/article71817969.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-15-3"
+          "id": "2026-12-16-2"
         },
         {
           "prompt": {
-            "en": "What is a key expected benefit of the India-U.S. trade deal once it is finalized?",
-            "hi": "भारत-अमेरिका संबंधों का प्रमुख अपेक्षित लाभ क्या है? व्यापार समझौता एक बार अंतिम रूप ले लेने के बाद?"
+            "en": "What was the reported status of miners following the coal mine explosion in West Bengal?",
+            "hi": "पश्चिम बंगाल में कोयला खदान विस्फोट के बाद खनिकों की स्थिति क्या बताई गई?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Elimination of all tariffs on agricultural products",
-                "hi": "कृषि उत्पादों पर सभी शुल्कों का उन्मूलन"
+                "en": "All miners were accounted for",
+                "hi": "सभी खनिकों का हिसाब-किताब किया गया"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Exclusive access to critical technologies for India",
-                "hi": "भारत के लिए महत्वपूर्ण प्रौद्योगिकियों तक विशेष पहुंच"
+                "en": "Rescue operations were completed",
+                "hi": "बचाव कार्य पूरा हो गया"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Greater certainty, market access, and reduction of non-tariff barriers",
-                "hi": "अधिक निश्चितता, बाज़ार पहुंच और गैर-टैरिफ बाधाओं में कमी"
+                "en": "57 miners were rescued",
+                "hi": "57 खनिकों को बचाया गया"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "A fixed exchange rate between the Indian Rupee and the US Dollar",
-                "hi": "भारतीय रुपए और अमेरिकी डॉलर के बीच एक निश्चित विनिमय दर"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt states that the India-U.S. trade deal, once finalised, is expected to \"benefit businesses on both sides through tariff advantages, greater certainty, market access, and the reduction of non-tariff barriers\".\nSource: https://www.thehindu.com/business/Industry/indian-and-us-industry-bodies-hail-trade-deal-point-to-sectoral-state-wise-benefits/article71817548.ece",
-            "hi": "अंश में कहा गया है कि भारत-यू.एस. एक बार व्यापार समझौते को अंतिम रूप दिए जाने पर, \"टैरिफ लाभ, अधिक निश्चितता, बाजार पहुंच और गैर-टैरिफ बाधाओं में कमी के माध्यम से दोनों पक्षों के व्यवसायों को लाभ होने की उम्मीद है\"।\nस्रोत: https://www.thehindu.com/business/Industry/indian-and-us-industry-bodies-hail-trade-deal-point-to-sectoral-state-wise-benefits/article71817548.ece"
-          },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.thehindu.com/business/Industry/indian-and-us-industry-bodies-hail-trade-deal-point-to-sectoral-state-wise-benefits/article71817548.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-4"
-        },
-        {
-          "prompt": {
-            "en": "What percentage of India's total pharmaceutical exports did the U.S. market account for in FY26?",
-            "hi": "FY26 में भारत के कुल फार्मास्युटिकल निर्यात का कितना प्रतिशत अमेरिकी बाजार में था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Less than 10%",
-                "hi": "10% से कम"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Between 10% and 20%",
-                "hi": "10% से 20% के बीच"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Exactly 25%",
-                "hi": "बिल्कुल 25%"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "More than 30%",
-                "hi": "30% से अधिक"
+                "en": "More than 50 miners are trapped underground",
+                "hi": "50 से अधिक खनिक भूमिगत फंसे हुए हैं"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The excerpt mentions that India's pharma exports to the U.S. were \"accounting for more than 30% of the total pharma exports\".\nSource: https://www.thehindu.com/business/us-interim-deal-extension-of-tariff-free-access-a-positive-for-indian-pharma/article71817306.ece",
-            "hi": "अंश में उल्लेख किया गया है कि अमेरिका को भारत का फार्मा निर्यात \"कुल फार्मा निर्यात का 30% से अधिक था\"।\nस्रोत: https://www.thehindu.com/business/us-interim-deal-extension-of-tariff-free-access-a-positive-for-indian-pharma/article71817306.ece"
+            "en": "Source 4 states, 'Almost 57 miners are feared to be trapped', and Source 21 confirms, 'More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.' indicating that more than 50 miners were trapped.\nSource: https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
+            "hi": "स्रोत 4 बताता है, 'लगभग 57 खनिकों के फंसे होने की आशंका है', और स्रोत 21 पुष्टि करता है, 'रविवार को पश्चिम बंगाल राज्य में कोयला खदान में विस्फोट के बाद 50 से अधिक खनिक भूमिगत फंस गए हैं।' यह दर्शाता है कि 50 से अधिक खनिक फंसे हुए थे।\nस्रोत: https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece"
           },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.thehindu.com/business/us-interim-deal-extension-of-tariff-free-access-a-positive-for-indian-pharma/article71817306.ece",
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-15-5"
+          "id": "2026-12-16-3"
         },
         {
           "prompt": {
-            "en": "According to the Commerce Ministry, how does the latest version of the interim India-U.S. trade deal compare to what was agreed in February 2026?",
-            "hi": "वाणिज्य मंत्रालय के अनुसार, अंतरिम भारत-यू.एस. का नवीनतम संस्करण कैसा दिखता है? व्यापार समझौते की तुलना फरवरी 2026 में हुई सहमति से करें?"
+            "en": "Who has been appointed as the Director of the Karnataka State Higher Education Academy?",
+            "hi": "कर्नाटक राज्य उच्च शिक्षा अकादमी के निदेशक के रूप में किसे नियुक्त किया गया है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "It includes significant new tariff reductions.",
-                "hi": "इसमें महत्वपूर्ण नई टैरिफ कटौती शामिल है।"
+                "en": "Renuka Meti",
+                "hi": "रेणुका मेटी"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "It introduces new clauses for intellectual property rights.",
-                "hi": "यह बौद्धिक संपदा अधिकारों के लिए नए खंड पेश करता है।"
+                "en": "Akkamahadevi",
+                "hi": "अक्कमहादेवी"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "It focuses on a different set of goods and services.",
-                "hi": "यह वस्तुओं और सेवाओं के एक अलग सेट पर केंद्रित है।"
+                "en": "Karnataka State",
+                "hi": "कर्नाटक राज्य"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "It does not differ in substance from what was agreed in February 2026.",
-                "hi": "यह फरवरी 2026 में जो सहमति बनी थी उससे सार में भिन्न नहीं है।"
+                "en": "Higher Education",
+                "hi": "उच्च शिक्षा"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source explicitly states, \"Renuka Meti is director of Karnataka State Higher Education Academy,\" indicating her appointment to this position.\nSource: https://www.thehindu.com/news/national/karnataka/renuka-meti-is-director-of-karnataka-state-higher-education-academy/article71817605.ece",
+            "hi": "सूत्र ने स्पष्ट रूप से कहा, \"रेणुका मेती कर्नाटक राज्य उच्च शिक्षा अकादमी की निदेशक हैं,\" इस पद पर उनकी नियुक्ति का संकेत मिलता है।\nस्रोत: https://www.thehindu.com/news/national/karnataka/renuka-meti-is-director-of-karnataka-state-higher-education-academy/article71817605.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/renuka-meti-is-director-of-karnataka-state-higher-education-academy/article71817605.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-4"
+        },
+        {
+          "prompt": {
+            "en": "What is the professional background of Renuka Meti, the newly appointed Director of the Karnataka State Higher Education Academy?",
+            "hi": "कर्नाटक राज्य उच्च शिक्षा अकादमी की नवनियुक्त निदेशक रेणुका मेती की व्यावसायिक पृष्ठभूमि क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A professor with 33 years of teaching and administrative experience",
+                "hi": "33 वर्षों के शिक्षण और प्रशासनिक अनुभव वाले प्रोफेसर"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A researcher with 20 years of experience",
+                "hi": "20 वर्षों के अनुभव वाला एक शोधकर्ता"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A former administrator of a private university",
+                "hi": "एक निजी विश्वविद्यालय का पूर्व प्रशासक"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A government official with a background in policy making",
+                "hi": "नीति निर्माण की पृष्ठभूमि वाला एक सरकारी अधिकारी"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source states, \"A professor at Karnataka State Akkamahadevi Women’s University, she has 33 years of teaching and administrative experience,\" detailing her professional background.\nSource: https://www.thehindu.com/news/national/karnataka/renuka-meti-is-director-of-karnataka-state-higher-education-academy/article71817605.ece",
+            "hi": "सूत्र में कहा गया है, \"कर्नाटक राज्य अक्कमहादेवी महिला विश्वविद्यालय में प्रोफेसर, उनके पास 33 साल का शिक्षण और प्रशासनिक अनुभव है,\" उनकी पेशेवर पृष्ठभूमि का विवरण देते हुए।\nस्रोत: https://www.thehindu.com/news/national/karnataka/renuka-meti-is-director-of-karnataka-state-higher-education-academy/article71817605.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/renuka-meti-is-director-of-karnataka-state-higher-education-academy/article71817605.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-5"
+        },
+        {
+          "prompt": {
+            "en": "What specific issue are activists urging the Karnataka government to address permanently?",
+            "hi": "कार्यकर्ता कर्नाटक सरकार से किस विशिष्ट मुद्दे को स्थायी रूप से संबोधित करने का आग्रह कर रहे हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Water scarcity in elephant habitats",
+                "hi": "हाथियों के आवासों में पानी की कमी"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Illegal mining activities",
+                "hi": "अवैध खनन गतिविधियाँ"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Human-elephant conflict",
+                "hi": "मानव-हाथी संघर्ष"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Deforestation in protected areas",
+                "hi": "संरक्षित क्षेत्रों में वनों की कटाई"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title of the article clearly states, \"Activists urge Karnataka government to take measures to end human-elephant conflict permanently,\" identifying the core issue.\nSource: https://www.thehindu.com/news/national/karnataka/activists-urge-karnataka-government-to-take-measures-to-end-human-elephant-conflict-permanently/article71818034.ece",
+            "hi": "लेख का शीर्षक स्पष्ट रूप से बताता है, \"कार्यकर्ता कर्नाटक सरकार से मुख्य मुद्दे की पहचान करते हुए मानव-हाथी संघर्ष को स्थायी रूप से समाप्त करने के लिए उपाय करने का आग्रह करते हैं।\"\nस्रोत: https://www.thehindu.com/news/national/karnataka/activists-urge-karnataka-government-to-take-measures-to-end-human-elephant-conflict-permanently/article71818034.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/activists-urge-karnataka-government-to-take-measures-to-end-human-elephant-conflict-permanently/article71818034.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-6"
+        },
+        {
+          "prompt": {
+            "en": "What specific type of facility do environmentalists suggest establishing in Karnataka to help mitigate human-elephant conflict?",
+            "hi": "पर्यावरणविद् मानव-हाथी संघर्ष को कम करने में मदद के लिए कर्नाटक में किस विशिष्ट प्रकार की सुविधा स्थापित करने का सुझाव देते हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Elephant rehabilitation centers",
+                "hi": "हाथी पुनर्वास केंद्र"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Aane Dhama",
+                "hi": "आने धमा"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Wildlife corridors",
+                "hi": "वन्यजीव गलियारे"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Protected forest zones",
+                "hi": "संरक्षित वन क्षेत्र"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The source states, \"Environmentalists say Karnataka should consider establishing elephant reserves (Aane Dhama) spread over vast tracts of land,\" directly naming 'Aane Dhama' as the suggested facility.\nSource: https://www.thehindu.com/news/national/karnataka/activists-urge-karnataka-government-to-take-measures-to-end-human-elephant-conflict-permanently/article71818034.ece",
+            "hi": "सूत्र का कहना है, \"पर्यावरणविदों का कहना है कि कर्नाटक को विशाल भूमि पर फैले हाथी रिजर्व (आने धामा) स्थापित करने पर विचार करना चाहिए,\" सीधे तौर पर सुझाई गई सुविधा के रूप में 'आने धाम' का नाम दिया गया है।\nस्रोत: https://www.thehindu.com/news/national/karnataka/activists-urge-karnataka-government-to-take-measures-to-end-human-elephant-conflict-permanently/article71818034.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/activists-urge-karnataka-government-to-take-measures-to-end-human-elephant-conflict-permanently/article71818034.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-7"
+        },
+        {
+          "prompt": {
+            "en": "What action did the NSU management take against four students following an incident at the V-C’s residence?",
+            "hi": "वीसी के आवास पर हुई घटना के बाद एनएसयू प्रबंधन ने चार छात्रों के खिलाफ क्या कार्रवाई की?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Suspended them",
+                "hi": "उन्हें सस्पेंड कर दिया"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Expelled them permanently",
+                "hi": "उन्हें स्थायी रूप से निष्कासित कर दिया"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Issued a warning",
+                "hi": "चेतावनी जारी की"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Imposed a fine",
+                "hi": "जुर्माना लगाया"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title clearly states, \"NSU management suspends four students for ‘attack’ on V-C’s residence,\" indicating suspension as the action taken.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/nsu-management-suspends-four-students-for-attack-on-v-cs-residence/article71818754.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, \"एनएसयू प्रबंधन ने वी-सी के आवास पर 'हमले' के लिए चार छात्रों को निलंबित कर दिया है,\" कार्रवाई के रूप में निलंबन का संकेत मिलता है।\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/nsu-management-suspends-four-students-for-attack-on-v-cs-residence/article71818754.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/nsu-management-suspends-four-students-for-attack-on-v-cs-residence/article71818754.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-8"
+        },
+        {
+          "prompt": {
+            "en": "What was the primary reason for the student protest at NSU that led to the suspension of four students?",
+            "hi": "एनएसयू में छात्रों के विरोध का मुख्य कारण क्या था जिसके कारण चार छात्रों को निलंबित कर दिया गया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Increase in tuition fees",
+                "hi": "ट्यूशन फीस में बढ़ोतरी"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Lack of hostel facilities",
+                "hi": "छात्रावास सुविधाओं का अभाव"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Poor quality of education",
+                "hi": "शिक्षा की खराब गुणवत्ता"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Alleged indifference to the death of a student",
+                "hi": "छात्र की मौत पर उदासीनता का आरोप लगाया"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The excerpt clearly states that the latest version of the interim trade deal \"does not differ in substance from what was agreed in February 2026\".\nSource: https://www.thehindu.com/business/Economy/india-us-deal-moves-forward-but-tariffs-not-set-and-other-terms-largely-the-same-as-in-february/article71816993.ece",
-            "hi": "अंश में स्पष्ट रूप से कहा गया है कि अंतरिम व्यापार सौदे का नवीनतम संस्करण \"फरवरी 2026 में हुई सहमति से अलग नहीं है\"।\nस्रोत: https://www.thehindu.com/business/Economy/india-us-deal-moves-forward-but-tariffs-not-set-and-other-terms-largely-the-same-as-in-february/article71816993.ece"
+            "en": "The source states, \"students were protesting against the management’s alleged indifference to the death of a student from Odisha,\" identifying the reason for the protest.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/nsu-management-suspends-four-students-for-attack-on-v-cs-residence/article71818754.ece",
+            "hi": "सूत्र ने विरोध के कारण की पहचान करते हुए कहा, \"छात्र ओडिशा के एक छात्र की मौत पर प्रबंधन की कथित उदासीनता के खिलाफ विरोध प्रदर्शन कर रहे थे।\"\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/nsu-management-suspends-four-students-for-attack-on-v-cs-residence/article71818754.ece"
           },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.thehindu.com/business/Economy/india-us-deal-moves-forward-but-tariffs-not-set-and-other-terms-largely-the-same-as-in-february/article71816993.ece",
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/nsu-management-suspends-four-students-for-attack-on-v-cs-residence/article71818754.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-15-6"
+          "id": "2026-12-16-9"
         },
         {
           "prompt": {
-            "en": "What is the next step expected for the U.S. and India regarding the trade agreement?",
-            "hi": "व्यापार समझौते के संबंध में अमेरिका और भारत के लिए अगला कदम क्या अपेक्षित है?"
+            "en": "What public declaration did KTR make regarding his conduct?",
+            "hi": "केटीआर ने अपने आचरण के संबंध में क्या सार्वजनिक घोषणा की?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "To renegotiate the terms of the agreement due to new developments.",
-                "hi": "नए विकास के कारण समझौते की शर्तों पर फिर से बातचीत करना।"
+                "en": "He will always support his party's decisions.",
+                "hi": "वह हमेशा अपनी पार्टी के फैसलों का समर्थन करेंगे।'"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "To undertake their respective domestic processes to prepare the agreement for signature and entry into force.",
-                "hi": "हस्ताक्षर और लागू होने के लिए समझौते को तैयार करने के लिए अपनी-अपनी घरेलू प्रक्रियाएं शुरू करना।"
+                "en": "He will never indulge in any illegal, immoral act.",
+                "hi": "वह कभी भी कोई अवैध, अनैतिक कार्य नहीं करेगा।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "To seek approval from the United Nations Security Council.",
-                "hi": "संयुक्त राष्ट्र सुरक्षा परिषद से अनुमोदन प्राप्त करना।"
+                "en": "He will prioritize public service above all else.",
+                "hi": "वह सार्वजनिक सेवा को सर्वोपरि प्राथमिकता देंगे।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "To immediately implement the agreement without further review.",
-                "hi": "बिना किसी समीक्षा के समझौते को तुरंत लागू करना।"
+                "en": "He will work towards the development of the state.",
+                "hi": "वह राज्य के विकास के लिए काम करेंगे."
               }
             }
           ],
           "correct_option_id": "b",
           "explanation": {
-            "en": "The U.S. Embassy in India stated that \"In the coming months, the U.S. and India expect to undertake their respective domestic processes to prepare the agreement for signature and entry into force\".\nSource: https://www.thehindu.com/news/national/major-step-towards-realising-full-potential-of-india-us-partnership-us-envoy-on-trade-deal-announcement/article71817703.ece",
-            "hi": "भारत में अमेरिकी दूतावास ने कहा कि \"आने वाले महीनों में, अमेरिका और भारत हस्ताक्षर और लागू होने के लिए समझौते को तैयार करने के लिए अपनी-अपनी घरेलू प्रक्रियाएं शुरू करने की उम्मीद करते हैं\"।\nस्रोत: https://www.thehindu.com/news/national/major-step-towards-realising-full-potential-of-india-us-partnership-us-envoy-on-trade-deal-announcement/article71817703.ece"
+            "en": "The title explicitly quotes KTR saying, \"I will never indulge in any illegal, immoral act: KTR,\" which is his public declaration.\nSource: https://www.thehindu.com/news/national/telangana/i-will-never-indulge-in-any-illegal-immoral-act-ktr/article71818357.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से केटीआर को यह कहते हुए उद्धृत किया गया है, \"मैं कभी भी किसी भी अवैध, अनैतिक कार्य में शामिल नहीं होऊंगा: केटीआर,\" जो कि उनकी सार्वजनिक घोषणा है।\nस्रोत: https://www.thehindu.com/news/national/telangana/i-will-never-indulge-in-any-illegal-immoral-act-ktr/article71818357.ece"
           },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.thehindu.com/news/national/major-step-towards-realising-full-potential-of-india-us-partnership-us-envoy-on-trade-deal-announcement/article71817703.ece",
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/telangana/i-will-never-indulge-in-any-illegal-immoral-act-ktr/article71818357.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-15-7"
+          "id": "2026-12-16-10"
         },
         {
           "prompt": {
-            "en": "According to Trump, what sectors in the US are expected to be boosted by the trade agreements with India and Vietnam?",
-            "hi": "ट्रम्प के अनुसार, भारत और वियतनाम के साथ व्यापार समझौतों से अमेरिका में किन क्षेत्रों को बढ़ावा मिलने की उम्मीद है?"
+            "en": "What status does the World Gold Council (WGC) recommend India accord to gold to unlock its mining potential?",
+            "hi": "विश्व स्वर्ण परिषद (डब्ल्यूजीसी) भारत को अपनी खनन क्षमता को अनलॉक करने के लिए सोने को कौन सा दर्जा देने की सिफारिश करती है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Automotive, electronics, and textiles",
-                "hi": "ऑटोमोटिव, इलेक्ट्रॉनिक्स और कपड़ा"
+                "en": "Strategic mineral status",
+                "hi": "सामरिक खनिज स्थिति"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Financial services, entertainment, and tourism",
-                "hi": "वित्तीय सेवाएँ, मनोरंजन और पर्यटन"
+                "en": "Export-oriented commodity status",
+                "hi": "निर्यातोन्मुख वस्तु की स्थिति"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Information technology, pharmaceuticals, and renewable energy",
-                "hi": "सूचना प्रौद्योगिकी, फार्मास्यूटिकल्स, और नवीकरणीय ऊर्जा"
+                "en": "Precious metal status",
+                "hi": "कीमती धातु की स्थिति"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "American agriculture, defence and aerospace",
-                "hi": "अमेरिकी कृषि, रक्षा और एयरोस्पेस"
+                "en": "Industrial raw material status",
+                "hi": "औद्योगिक कच्चे माल की स्थिति"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source states, \"India must accord gold strategic mineral status to unlock mining potential: WGC,\" directly indicating the recommended status.\nSource: https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece",
+            "hi": "स्रोत में कहा गया है, \"भारत को खनन क्षमता को अनलॉक करने के लिए सोने को रणनीतिक खनिज का दर्जा देना चाहिए: डब्ल्यूजीसी,\" सीधे अनुशंसित स्थिति का संकेत देता है।\nस्रोत: https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-11"
+        },
+        {
+          "prompt": {
+            "en": "What is India's estimated annual gold import volume?",
+            "hi": "भारत की अनुमानित वार्षिक सोने की आयात मात्रा क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Less than 100 tonnes",
+                "hi": "100 टन से कम"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "1.6 tonnes",
+                "hi": "1.6 टन"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "650-800 tonnes",
+                "hi": "650-800 टन"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Over 1000 tonnes",
+                "hi": "1000 टन से अधिक"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The source explicitly states, \"India imports about 650-800 tonnes of gold annually,\" providing the estimated annual import volume.\nSource: https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece",
+            "hi": "स्रोत स्पष्ट रूप से बताता है, \"भारत सालाना लगभग 650-800 टन सोने का आयात करता है,\" अनुमानित वार्षिक आयात मात्रा प्रदान करता है।\nस्रोत: https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-12"
+        },
+        {
+          "prompt": {
+            "en": "What was the Supreme Court's directive regarding the Air India crash report?",
+            "hi": "एयर इंडिया क्रैश रिपोर्ट पर सुप्रीम कोर्ट का क्या निर्देश था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To make it public immediately",
+                "hi": "इसे तुरंत सार्वजनिक करें"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To delay its submission",
+                "hi": "इसे जमा करने में देरी करना"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To submit it confidentially",
+                "hi": "इसे गोपनीय रूप से प्रस्तुत करना"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To revise it before submission",
+                "hi": "सबमिट करने से पहले इसे संशोधित करना"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title of the article states, \"Top court asks for Air India crash report to be submitted confidentially,\" indicating the Supreme Court's directive.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+            "hi": "लेख के शीर्षक में कहा गया है, \"शीर्ष अदालत ने एयर इंडिया दुर्घटना रिपोर्ट को गोपनीय रूप से प्रस्तुत करने के लिए कहा,\" सुप्रीम कोर्ट के निर्देश की ओर इशारा करता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-13"
+        },
+        {
+          "prompt": {
+            "en": "What do global standards on aircraft accident investigations typically require regarding reports?",
+            "hi": "विमान दुर्घटना जांच पर वैश्विक मानकों को आम तौर पर रिपोर्ट के संबंध में क्या आवश्यकता होती है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Reports to be submitted to international bodies only",
+                "hi": "रिपोर्टें केवल अंतर्राष्ट्रीय निकायों को प्रस्तुत की जाएंगी"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Reports to be kept confidential for a specified period",
+                "hi": "रिपोर्ट को एक निश्चित अवधि तक गोपनीय रखा जाना चाहिए"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Reports to be shared only with affected families",
+                "hi": "रिपोर्ट केवल प्रभावित परिवारों के साथ साझा की जाएंगी"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Countries to make reports public",
+                "hi": "रिपोर्ट सार्वजनिक करने वाले देश"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The excerpt directly quotes Trump stating the agreements would \"boost American agriculture, defence and aerospace\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में सीधे तौर पर ट्रम्प को यह कहते हुए उद्धृत किया गया है कि समझौते \"अमेरिकी कृषि, रक्षा और एयरोस्पेस को बढ़ावा देंगे\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+            "en": "The source explicitly states, \"Global standards on aircraft accident investigations require countries to make reports public,\" outlining the general requirement.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+            "hi": "सूत्र में स्पष्ट रूप से कहा गया है, \"विमान दुर्घटना जांच पर वैश्विक मानकों के लिए देशों को रिपोर्ट सार्वजनिक करने की आवश्यकता होती है,\" सामान्य आवश्यकता को रेखांकित करते हुए।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss"
           },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-15-8"
+          "id": "2026-12-16-14"
         },
         {
           "prompt": {
-            "en": "What is the approximate investment amount TVS Motor plans to make in RCB?",
-            "hi": "टीवीएस मोटर आरसीबी में कितना निवेश करने की योजना बना रही है?"
+            "en": "In which Indian state did a coal mine explosion trap over 50 miners?",
+            "hi": "भारत के किस राज्य में कोयला खदान में विस्फोट से 50 से अधिक खनिक फंस गए?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "₹500 crore",
-                "hi": "₹500 करोड़"
+                "en": "Jharkhand",
+                "hi": "झारखंड"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "₹250 crore",
-                "hi": "₹250 करोड़"
+                "en": "Odisha",
+                "hi": "ओडिशा"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "₹100 crore",
-                "hi": "₹100 करोड़"
+                "en": "West Bengal",
+                "hi": "पश्चिम बंगाल"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "₹1000 crore",
-                "hi": "₹1000 करोड़"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The title of the source explicitly states, \"TVS Motor to invest ₹500 crore in RCB\".\nSource: https://www.thehindu.com/business/Industry/tvs-motor-to-invest-500-crore-in-rcb/article71817708.ece",
-            "hi": "स्रोत के शीर्षक में स्पष्ट रूप से कहा गया है, \"टीवीएस मोटर आरसीबी में ₹500 करोड़ का निवेश करेगी\"।\nस्रोत: https://www.thehindu.com/business/Industry/tvs-motor-to-invest-500-crore-in-rcb/article71817708.ece"
-          },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.thehindu.com/business/Industry/tvs-motor-to-invest-500-crore-in-rcb/article71817708.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-9"
-        },
-        {
-          "prompt": {
-            "en": "What is TVS Motor's broader strategy that this investment aligns with?",
-            "hi": "टीवीएस मोटर की व्यापक रणनीति क्या है जिसके साथ यह निवेश संरेखित है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Building and scaling businesses in sectors with strong consumer affinity, long-term growth prospects and opportunities for value creation.",
-                "hi": "मजबूत उपभोक्ता आकर्षण, दीर्घकालिक विकास संभावनाओं और मूल्य सृजन के अवसरों वाले क्षेत्रों में व्यवसायों का निर्माण और विस्तार।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Focusing solely on international market expansion.",
-                "hi": "केवल अंतर्राष्ट्रीय बाज़ार विस्तार पर ध्यान केंद्रित करना।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Acquiring struggling businesses for quick turnaround.",
-                "hi": "त्वरित बदलाव के लिए संघर्षरत व्यवसायों का अधिग्रहण करना।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Diversifying into real estate and infrastructure projects.",
-                "hi": "रियल एस्टेट और बुनियादी ढांचा परियोजनाओं में विविधता लाना।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt states, \"The investment aligns with TVS Motor’s broader strategy of building and scaling businesses in sectors with strong consumer affinity, long-term growth prospects and opportunities for value creation.\".\nSource: https://www.thehindu.com/business/Industry/tvs-motor-to-invest-500-crore-in-rcb/article71817708.ece",
-            "hi": "अंश में कहा गया है, \"यह निवेश टीवीएस मोटर की मजबूत उपभोक्ता समानता, दीर्घकालिक विकास संभावनाओं और मूल्य निर्माण के अवसरों वाले क्षेत्रों में व्यवसायों के निर्माण और विस्तार की व्यापक रणनीति के अनुरूप है।\"\nस्रोत: https://www.thehindu.com/business/Industry/tvs-motor-to-invest-500-crore-in-rcb/article71817708.ece"
-          },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.thehindu.com/business/Industry/tvs-motor-to-invest-500-crore-in-rcb/article71817708.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-10"
-        },
-        {
-          "prompt": {
-            "en": "What is the primary purpose of the proposed Battery Pack Aadhaar System?",
-            "hi": "प्रस्तावित बैटरी पैक आधार प्रणाली का प्राथमिक उद्देश्य क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "To provide financial subsidies for EV battery production.",
-                "hi": "ईवी बैटरी उत्पादन के लिए वित्तीय सब्सिडी प्रदान करना।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "To help track electric and hybrid vehicle batteries from manufacturing to recycling, while building a record of their materials and carbon footprint.",
-                "hi": "विनिर्माण से लेकर पुनर्चक्रण तक इलेक्ट्रिक और हाइब्रिड वाहन बैटरियों को ट्रैक करने में मदद करना, साथ ही उनकी सामग्री और कार्बन पदचिह्न का रिकॉर्ड बनाना।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "To regulate the pricing of EV batteries in the market.",
-                "hi": "बाजार में ईवी बैटरियों की कीमत को विनियमित करना।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "To standardize the physical dimensions of all EV batteries.",
-                "hi": "सभी ईवी बैटरियों के भौतिक आयामों को मानकीकृत करना।"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt explains that \"The proposed Battery Pack Aadhaar System will help track electric and hybrid vehicle batteries from manufacturing to recycling, while building a record of their materials and carbon footprint\".\nSource: https://www.thehindu.com/business/Industry/why-does-the-government-want-to-give-every-ev-battery-a-digital-identity-explained/article71817084.ece",
-            "hi": "अंश बताता है कि \"प्रस्तावित बैटरी पैक आधार प्रणाली इलेक्ट्रिक और हाइब्रिड वाहन बैटरियों को विनिर्माण से लेकर रीसाइक्लिंग तक ट्रैक करने में मदद करेगी, साथ ही उनकी सामग्री और कार्बन फुटप्रिंट का रिकॉर्ड भी बनाएगी।\"\nस्रोत: https://www.thehindu.com/business/Industry/why-does-the-government-want-to-give-every-ev-battery-a-digital-identity-explained/article71817084.ece"
-          },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.thehindu.com/business/Industry/why-does-the-government-want-to-give-every-ev-battery-a-digital-identity-explained/article71817084.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-11"
-        },
-        {
-          "prompt": {
-            "en": "What is a key feature of the trade deal signed between the U.S. and Vietnam?",
-            "hi": "अमेरिका और वियतनाम के बीच हस्ताक्षरित व्यापार समझौते की प्रमुख विशेषता क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "A joint space exploration program",
-                "hi": "एक संयुक्त अंतरिक्ष अन्वेषण कार्यक्रम"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Exclusive rights for Vietnam to export seafood to the U.S.",
-                "hi": "वियतनाम को अमेरिका को समुद्री भोजन निर्यात करने का विशेष अधिकार।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Includes Boeing planes and end to nearly all tariffs on U.S. goods",
-                "hi": "इसमें बोइंग विमान शामिल हैं और अमेरिकी वस्तुओं पर लगभग सभी टैरिफ समाप्त हो गए हैं"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "A military alliance for regional security",
-                "hi": "क्षेत्रीय सुरक्षा के लिए एक सैन्य गठबंधन"
+                "en": "Chhattisgarh",
+                "hi": "छत्तीसगढ़"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
-            "en": "The source states that the trade deal \"includes Boeing planes and end to nearly all tariffs on U.S. goods\".\nSource: https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece",
-            "hi": "सूत्र का कहना है कि व्यापार समझौते में \"बोइंग विमान और अमेरिकी वस्तुओं पर लगभग सभी शुल्कों को समाप्त करना शामिल है\"।\nस्रोत: https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece"
+            "en": "The source clearly states, \"More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday,\" identifying West Bengal as the location.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+            "hi": "सूत्र ने स्पष्ट रूप से कहा, \"रविवार को पश्चिम बंगाल राज्य में कोयला खदान में विस्फोट के बाद 50 से अधिक खनिक भूमिगत फंस गए हैं,\" स्थान के रूप में पश्चिम बंगाल की पहचान की गई है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss"
           },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece",
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-15-12"
-        },
-        {
-          "prompt": {
-            "en": "How has Vietnam's role as a trading partner for the U.S. evolved in the past decade?",
-            "hi": "पिछले दशक में अमेरिका के लिए एक व्यापारिक भागीदार के रूप में वियतनाम की भूमिका कैसे विकसित हुई है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "It has emerged in the past decade as a major trading partner for the U.S.",
-                "hi": "यह पिछले दशक में अमेरिका के लिए एक प्रमुख व्यापारिक भागीदार के रूप में उभरा है।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "It has remained stagnant with no significant changes.",
-                "hi": "यह बिना किसी महत्वपूर्ण परिवर्तन के स्थिर बना हुआ है।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "It has significantly decreased due to trade disputes.",
-                "hi": "व्यापार विवादों के कारण इसमें काफी कमी आई है।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "It has shifted primarily to agricultural exports.",
-                "hi": "यह मुख्य रूप से कृषि निर्यात की ओर स्थानांतरित हो गया है।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt notes that \"Vietnam has emerged in the past decade as a major trading partner for the U.S.\".\nSource: https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece",
-            "hi": "अंश में कहा गया है कि \"वियतनाम पिछले दशक में अमेरिका के लिए एक प्रमुख व्यापारिक भागीदार के रूप में उभरा है\"।\nस्रोत: https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece"
-          },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-13"
-        },
-        {
-          "prompt": {
-            "en": "What is currently fueling customer fears regarding their money in banks?",
-            "hi": "वर्तमान में बैंकों में अपने पैसे को लेकर ग्राहकों के मन में डर किस वजह से बढ़ रहा है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Global attacks are fuelling customer fears",
-                "hi": "वैश्विक हमले ग्राहकों के डर को बढ़ा रहे हैं"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "A global economic recession",
-                "hi": "एक वैश्विक आर्थिक मंदी"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Increased interest rates on savings accounts",
-                "hi": "बचत खातों पर बढ़ी ब्याज दरें"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "New government regulations on banking",
-                "hi": "बैंकिंग पर नए सरकारी नियम"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The source explicitly states, \"Global attacks are fuelling customer fears, even as lenders strengthen safeguards.\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-            "hi": "सूत्र ने स्पष्ट रूप से कहा, \"वैश्विक हमले ग्राहकों के डर को बढ़ा रहे हैं, भले ही ऋणदाता सुरक्षा उपायों को मजबूत कर रहे हों।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-14"
-        },
-        {
-          "prompt": {
-            "en": "What is a key outcome of the concluded trade deal negotiations between Canada and India?",
-            "hi": "कनाडा और भारत के बीच संपन्न व्यापार समझौते पर बातचीत का मुख्य परिणाम क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Canada and India will cut or eliminate most bilateral tariffs",
-                "hi": "कनाडा और भारत अधिकांश द्विपक्षीय शुल्कों में कटौती करेंगे या समाप्त कर देंगे"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "India will exclusively import oil from Canada",
-                "hi": "भारत विशेष रूप से कनाडा से तेल आयात करेगा"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Canada will invest heavily in India's infrastructure",
-                "hi": "कनाडा भारत के बुनियादी ढांचे में भारी निवेश करेगा"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Both countries will adopt a common currency",
-                "hi": "दोनों देश साझा मुद्रा अपनाएंगे"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt states that \"Canada and India will cut or eliminate most bilateral tariffs\" as a result of the trade deal.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है कि व्यापार समझौते के परिणामस्वरूप \"कनाडा और भारत अधिकांश द्विपक्षीय शुल्कों में कटौती करेंगे या समाप्त कर देंगे\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-15"
-        },
-        {
-          "prompt": {
-            "en": "What is the estimated average payout to drivers per mis-sold car finance agreement?",
-            "hi": "गलत तरीके से बेची गई कार वित्त समझौते के अनुसार ड्राइवरों को अनुमानित औसत भुगतान क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Around £500",
-                "hi": "लगभग £500"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Around £829 per mis-sold agreement",
-                "hi": "प्रति ग़लत बिक्री अनुबंध लगभग £829"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Around £1,200",
-                "hi": "लगभग £1,200"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Around £2,000",
-                "hi": "लगभग £2,000"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The source specifies that the \"average payout to drivers expected to be around £829 per mis-sold agreement\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-            "hi": "स्रोत निर्दिष्ट करता है कि \"ड्राइवरों को औसत भुगतान लगभग £829 प्रति गलत-बेची अनुबंध के आसपास होने की उम्मीद है\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-16"
-        },
-        {
-          "prompt": {
-            "en": "What was the growth rate in regular earnings in the three months to October, according to the source?",
-            "hi": "सूत्र के अनुसार, अक्टूबर तक तीन महीनों में नियमित आय में वृद्धि दर क्या थी?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "2.1%",
-                "hi": "2.1%"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "3.4% in the three months to October",
-                "hi": "अक्टूबर तक तीन महीनों में 3.4%"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "4.5%",
-                "hi": "4.5%"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "5.0%",
-                "hi": "5.0%"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt states that \"Growth in regular earnings slowed to 3.4% in the three months to October\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है कि \"अक्टूबर तक तीन महीनों में नियमित आय में वृद्धि धीमी होकर 3.4% हो गई\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-17"
-        },
-        {
-          "prompt": {
-            "en": "What significant economic trend has been observed for the first time in over three years regarding pay growth?",
-            "hi": "वेतन वृद्धि के संबंध में तीन वर्षों में पहली बार कौन सी महत्वपूर्ण आर्थिक प्रवृत्ति देखी गई है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Pay growth has significantly accelerated.",
-                "hi": "वेतन वृद्धि में काफी तेजी आई है।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Pay growth fails to outstrip price rises for first time in more than three years",
-                "hi": "तीन साल से अधिक समय में पहली बार वेतन वृद्धि मूल्य वृद्धि से आगे रहने में विफल रही"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Pay growth has outstripped price rises by a large margin.",
-                "hi": "वेतन वृद्धि ने मूल्य वृद्धि को बड़े अंतर से पीछे छोड़ दिया है।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Pay growth has exactly matched price rises.",
-                "hi": "वेतन वृद्धि बिल्कुल मूल्य वृद्धि से मेल खाती है।"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The title of the source clearly states, \"Pay growth fails to outstrip price rises for first time in more than three years\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-            "hi": "स्रोत के शीर्षक में स्पष्ट रूप से कहा गया है, \"तीन साल से अधिक समय में पहली बार वेतन वृद्धि मूल्य वृद्धि को मात देने में विफल रही\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-18"
-        },
-        {
-          "prompt": {
-            "en": "What is the UK government's target for all new cars to be zero emission?",
-            "hi": "यूके सरकार का सभी नई कारों का शून्य उत्सर्जन लक्ष्य क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "By 2040 all new cars must be zero emission.",
-                "hi": "2040 तक सभी नई कारें शून्य उत्सर्जन वाली होनी चाहिए।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "By 2030 all new cars must be zero emission.",
-                "hi": "2030 तक सभी नई कारें शून्य उत्सर्जन वाली होनी चाहिए।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "By 2035 all new cars must be zero emission.",
-                "hi": "2035 तक सभी नई कारें शून्य उत्सर्जन वाली होनी चाहिए।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "By 2025 all new cars must be zero emission.",
-                "hi": "2025 तक सभी नई कारें शून्य उत्सर्जन वाली होनी चाहिए।"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt states that \"by 2035 all new cars must be zero emission.\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है कि \"2035 तक सभी नई कारें शून्य उत्सर्जन वाली होनी चाहिए।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-19"
-        },
-        {
-          "prompt": {
-            "en": "What is the UK government's plan regarding new petrol or diesel cars by 2030?",
-            "hi": "2030 तक नई पेट्रोल या डीजल कारों के संबंध में यूके सरकार की क्या योजना है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "To increase their production.",
-                "hi": "ताकि उनका उत्पादन बढ़ाया जा सके."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "To introduce new subsidies for their purchase.",
-                "hi": "उनकी खरीद के लिए नई सब्सिडी शुरू करना।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "New petrol or diesel cars are due to be phased out by 2030.",
-                "hi": "नई पेट्रोल या डीजल कारों को 2030 तक चरणबद्ध तरीके से बंद कर दिया जाएगा।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "To convert them to hybrid vehicles.",
-                "hi": "उन्हें हाइब्रिड वाहनों में परिवर्तित करना।"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The source indicates that \"New petrol or diesel cars are due to be phased out by 2030\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-            "hi": "सूत्र बताते हैं कि \"नई पेट्रोल या डीजल कारें 2030 तक चरणबद्ध तरीके से बंद हो जाएंगी\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-20"
-        },
-        {
-          "prompt": {
-            "en": "What is the current situation involving Nvidia's CEO?",
-            "hi": "एनवीडिया के सीईओ से जुड़ी वर्तमान स्थिति क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "He has announced his retirement.",
-                "hi": "उन्होंने अपने संन्यास की घोषणा कर दी है."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Caught in a scandal",
-                "hi": "एक घोटाले में फंस गए"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "He is leading a new product launch.",
-                "hi": "वह एक नए उत्पाद लॉन्च का नेतृत्व कर रहे हैं।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "He received a major industry award.",
-                "hi": "उन्हें एक प्रमुख उद्योग पुरस्कार मिला।"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt mentions, \"With Nvidia's CEO caught in a scandal\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में उल्लेख है, \"एनवीडिया के सीईओ एक घोटाले में फंस गए\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Trade (India & Global)",
-          "source_label": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-21"
+          "id": "2026-12-16-15"
         }
       ],
       "quarantined": [],
@@ -1085,1312 +779,24 @@
         "AI-generated from linked public news sources. Check important facts against the source."
       ],
       "release_wave": 1,
-      "release_at": "2026-12-15T06:30:00+05:30"
-    },
-    {
-      "title": "Science & Environment",
-      "source_filename": "daily-2026-12-15.json",
-      "questions": [
-        {
-          "prompt": {
-            "en": "What is the typical size of mineral grains and rock fragments that make up sand?",
-            "hi": "रेत बनाने वाले खनिज कणों और चट्टान के टुकड़ों का विशिष्ट आकार क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "More than five millimetres",
-                "hi": "पाँच मिलीमीटर से अधिक"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Exactly two millimetres",
-                "hi": "बिल्कुल दो मिलीमीटर"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Between three and four millimetres",
-                "hi": "तीन से चार मिलीमीटर के बीच"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Typically less than two millimetres in size",
-                "hi": "आमतौर पर आकार दो मिलीमीटर से कम होता है"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt defines sand as being made of fragments \"typically less than two millimetres in size\".\nSource: https://www.thehindu.com/sci-tech/science/where-does-sand-come-from-every-grain-has-a-detailed-travel-history/article71816506.ece",
-            "hi": "अंश में रेत को \"आम तौर पर दो मिलीमीटर से कम आकार के\" टुकड़ों से बना बताया गया है।\nस्रोत: https://www.thehindu.com/sci-tech/science/where-does-sand-come-from-every-grain-has-a-detailed-travel-history/article71816506.ece"
-          },
-          "section": "Science & Environment",
-          "source_label": "https://www.thehindu.com/sci-tech/science/where-does-sand-come-from-every-grain-has-a-detailed-travel-history/article71816506.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-22"
-        },
-        {
-          "prompt": {
-            "en": "What is notable about the life history of a single sand grain?",
-            "hi": "रेत के एक कण के जीवन इतिहास के बारे में क्या उल्लेखनीय है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Unfolds over timescales that far exceed a human lifetime",
-                "hi": "यह मानव जीवनकाल से कहीं अधिक समय के पैमाने पर प्रकट होता है"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "It is identical for all sand grains globally.",
-                "hi": "यह वैश्विक स्तर पर सभी रेत कणों के लिए समान है।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "It can be accurately predicted for any given grain.",
-                "hi": "किसी भी अनाज के लिए इसकी सटीक भविष्यवाणी की जा सकती है।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "It is usually formed within a few days.",
-                "hi": "यह आमतौर पर कुछ ही दिनों में बन जाता है।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The source highlights that \"the life history of a single sand grain unfolds over timescales that far exceed a human lifetime\".\nSource: https://www.thehindu.com/sci-tech/science/where-does-sand-come-from-every-grain-has-a-detailed-travel-history/article71816506.ece",
-            "hi": "स्रोत इस बात पर प्रकाश डालता है कि \"एक रेत के कण का जीवन इतिहास मानव जीवनकाल से कहीं अधिक समय के पैमाने पर सामने आता है\"।\nस्रोत: https://www.thehindu.com/sci-tech/science/where-does-sand-come-from-every-grain-has-a-detailed-travel-history/article71816506.ece"
-          },
-          "section": "Science & Environment",
-          "source_label": "https://www.thehindu.com/sci-tech/science/where-does-sand-come-from-every-grain-has-a-detailed-travel-history/article71816506.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-23"
-        },
-        {
-          "prompt": {
-            "en": "What is the core disagreement regarding the IPCC's publishing schedule?",
-            "hi": "आईपीसीसी के प्रकाशन कार्यक्रम के संबंध में मुख्य असहमति क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Whether the IPCC should publish its reports in time for a global review of climate action due in 2028.",
-                "hi": "क्या आईपीसीसी को 2028 में होने वाली जलवायु कार्रवाई की वैश्विक समीक्षा के लिए समय पर अपनी रिपोर्ट प्रकाशित करनी चाहिए।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "The methodology used for climate data collection.",
-                "hi": "जलवायु डेटा संग्रह के लिए उपयोग की जाने वाली पद्धति।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "The number of scientists involved in report preparation.",
-                "hi": "रिपोर्ट तैयार करने में शामिल वैज्ञानिकों की संख्या."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "The language in which the reports are primarily published.",
-                "hi": "वह भाषा जिसमें रिपोर्टें मुख्य रूप से प्रकाशित की जाती हैं।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt states, \"At the heart of their disagreement is whether the IPCC should publish its reports in time for a global review of climate action due in 2028.\".\nSource: https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece",
-            "hi": "अंश में कहा गया है, \"उनकी असहमति के मूल में यह है कि क्या आईपीसीसी को 2028 में होने वाली जलवायु कार्रवाई की वैश्विक समीक्षा के लिए समय पर अपनी रिपोर्ट प्रकाशित करनी चाहिए।\"\nस्रोत: https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece"
-          },
-          "section": "Science & Environment",
-          "source_label": "https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-24"
-        },
-        {
-          "prompt": {
-            "en": "What concern have India and other developing countries raised about the IPCC publishing reports in time for the 2028 climate action review?",
-            "hi": "2028 की जलवायु कार्रवाई समीक्षा के लिए आईपीसीसी द्वारा समय पर रिपोर्ट प्रकाशित करने को लेकर भारत और अन्य विकासशील देशों ने क्या चिंता जताई है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "It would lead to an increase in global temperatures.",
-                "hi": "इससे वैश्विक तापमान में वृद्धि होगी।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "It would shift the focus away from developed nations.",
-                "hi": "इससे ध्यान विकसित देशों से हट जाएगा।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "It would require them to reduce emissions too quickly.",
-                "hi": "इसके लिए उन्हें उत्सर्जन को बहुत तेज़ी से कम करने की आवश्यकता होगी।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "It would compromise their ability to participate on equitable terms.",
-                "hi": "यह न्यायसंगत शर्तों पर भाग लेने की उनकी क्षमता से समझौता करेगा।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The source indicates that \"India and some other developing countries have argued that doing so would compromise their ability to participate on equitable terms\".\nSource: https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece",
-            "hi": "सूत्र बताता है कि \"भारत और कुछ अन्य विकासशील देशों ने तर्क दिया है कि ऐसा करने से न्यायसंगत शर्तों पर भाग लेने की उनकी क्षमता से समझौता होगा\"।\nस्रोत: https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece"
-          },
-          "section": "Science & Environment",
-          "source_label": "https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-25"
-        },
-        {
-          "prompt": {
-            "en": "According to scientists, what is the consequence of keeping conflict carnivores like tiger GFD-22 in dank enclosures?",
-            "hi": "वैज्ञानिकों के अनुसार बाघ जीएफडी-22 जैसे संघर्षरत मांसाहारी जीवों को सीलन भरे बाड़ों में रखने का क्या परिणाम होता है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "It significantly aids in their rehabilitation.",
-                "hi": "यह उनके पुनर्वास में महत्वपूर्ण रूप से सहायता करता है।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "It is both cruel and is of no conservation value.",
-                "hi": "यह क्रूर है और इसका कोई संरक्षण मूल्य नहीं है।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "It helps in studying their behavior in captivity.",
-                "hi": "यह कैद में उनके व्यवहार का अध्ययन करने में मदद करता है।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "It prepares them for reintroduction into the wild.",
-                "hi": "यह उन्हें जंगल में पुनः प्रवेश के लिए तैयार करता है।"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "Scientists argue that \"keeping them alive in dank enclosures is both cruel and is of no conservation value\".\nSource: https://www.thehindu.com/sci-tech/energy-and-environment/vandalur-tiger-do-conflict-carnivores-belong-in-rescue-facilities/article71813332.ece",
-            "hi": "वैज्ञानिकों का तर्क है कि \"उन्हें सीलन भरे बाड़ों में जीवित रखना क्रूर है और इसका कोई संरक्षण मूल्य नहीं है\"।\nस्रोत: https://www.thehindu.com/sci-tech/energy-and-environment/vandalur-tiger-do-conflict-carnivores-belong-in-rescue-facilities/article71813332.ece"
-          },
-          "section": "Science & Environment",
-          "source_label": "https://www.thehindu.com/sci-tech/energy-and-environment/vandalur-tiger-do-conflict-carnivores-belong-in-rescue-facilities/article71813332.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-26"
-        },
-        {
-          "prompt": {
-            "en": "When is the Geminid meteor shower expected to have its predicted maximum in India?",
-            "hi": "भारत में जेमिनीड उल्कापात की अधिकतम तीव्रता कब होने की संभावना है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Early morning of December 13",
-                "hi": "13 दिसंबर की सुबह"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Approximately 7.30 p.m. Indian Standard Time on December 14",
-                "hi": "लगभग शाम 7.30 बजे भारतीय मानक समय 14 दिसम्बर"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Late night of December 15",
-                "hi": "15 दिसंबर की देर रात"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "No specific time is mentioned, only the dates.",
-                "hi": "कोई विशेष समय नहीं बताया गया है, केवल तारीखें बताई गई हैं।"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt specifies that \"the predicted maximum occurs at approximately 7.30 p.m. Indian Standard Time on December 14\".\nSource: https://www.thehindu.com/news/national/tamil-nadu/geminid-meteor-shower-to-light-up-the-night-sky-today-tomorrow/article71808130.ece",
-            "hi": "अंश निर्दिष्ट करता है कि \"अनुमानित अधिकतम 14 दिसंबर को भारतीय मानक समय लगभग 7.30 बजे होगा\"।\nस्रोत: https://www.thehindu.com/news/national/tamil-nadu/geminid-meteor-shower-to-light-up-the-night-sky-today-tomorrow/article71808130.ece"
-          },
-          "section": "Science & Environment",
-          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/geminid-meteor-shower-to-light-up-the-night-sky-today-tomorrow/article71808130.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-27"
-        },
-        {
-          "prompt": {
-            "en": "Which nights in India are highlighted for observing the Geminid meteor shower?",
-            "hi": "जेमिनीड उल्कापात देखने के लिए भारत में कौन सी रातें विशेष रूप से चिन्हित की गई हैं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "The night of December 13-14 and the night of December 14-15",
-                "hi": "13-14 दिसंबर की रात और 14-15 दिसंबर की रात"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "December 12-13",
-                "hi": "12-13 दिसंबर"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "December 10-11",
-                "hi": "10-11 दिसंबर"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "December 15-16",
-                "hi": "15-16 दिसंबर"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The source states, \"the night of December 13-14 will offer an opportunity to watch the increasing activity while the night of December 14-15 will be particularly important\".\nSource: https://www.thehindu.com/news/national/tamil-nadu/geminid-meteor-shower-to-light-up-the-night-sky-today-tomorrow/article71808130.ece",
-            "hi": "सूत्र का कहना है, '13-14 दिसंबर की रात बढ़ती गतिविधि को देखने का मौका देगी जबकि 14-15 दिसंबर की रात विशेष रूप से महत्वपूर्ण होगी।'\nस्रोत: https://www.thehindu.com/news/national/tamil-nadu/geminid-meteor-shower-to-light-up-the-night-sky-today-tomorrow/article71808130.ece"
-          },
-          "section": "Science & Environment",
-          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/geminid-meteor-shower-to-light-up-the-night-sky-today-tomorrow/article71808130.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-28"
-        },
-        {
-          "prompt": {
-            "en": "According to the First Minister, what is necessary for Wales to deliver net zero emissions?",
-            "hi": "प्रथम मंत्री के अनुसार, वेल्स को शुद्ध शून्य उत्सर्जन प्रदान करने के लिए क्या आवश्यक है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Urgent, co-ordinated action and funding.",
-                "hi": "तत्काल, समन्वित कार्रवाई और वित्त पोषण।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Immediate cessation of all international trade.",
-                "hi": "समस्त अंतर्राष्ट्रीय व्यापार तत्काल बंद किया जाए।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "A complete ban on all industrial activities.",
-                "hi": "सभी औद्योगिक गतिविधियों पर पूर्ण प्रतिबंध।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Exclusive reliance on renewable energy sources by next year.",
-                "hi": "अगले वर्ष तक नवीकरणीय ऊर्जा स्रोतों पर विशेष निर्भरता।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The First Minister states that Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
-            "hi": "प्रथम मंत्री का कहना है कि वेल्स \"तत्काल, समन्वित कार्रवाई\" और फंडिंग के बिना \"शुद्ध शून्य उत्सर्जन नहीं कर सकता\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science & Environment",
-          "source_label": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-29"
-        },
-        {
-          "prompt": {
-            "en": "What title is associated with Chief Raoni Metuktire?",
-            "hi": "चीफ राओनी मेटुकटायर का संबंध किस उपाधि से है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Chief of the Andes",
-                "hi": "एंडीज़ के प्रमुख"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "'Guardian of the Amazon'",
-                "hi": "'अमेज़ॅन के संरक्षक'"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Leader of the Wetlands",
-                "hi": "वेटलैंड्स के नेता"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Elder of the Savannah",
-                "hi": "सवाना के बुजुर्ग"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The title of the source identifies him as \"'Guardian of the Amazon' - Chief Raoni Metuktire\".\nSource: BBC News · https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-            "hi": "स्रोत का शीर्षक उनकी पहचान \"'अमेज़ॅन के संरक्षक' - चीफ राओनी मेटुकटायर\" के रूप में करता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science & Environment",
-          "source_label": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-30"
-        },
-        {
-          "prompt": {
-            "en": "When did Chief Raoni Metuktire first bring his Amazon advocacy to a global audience?",
-            "hi": "चीफ राओनी मेटुकटायर ने पहली बार अपनी अमेज़ॅन वकालत को वैश्विक दर्शकों के सामने कब लाया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "When he toured with Sting in the 1980s",
-                "hi": "जब उन्होंने 1980 के दशक में स्टिंग के साथ दौरा किया था"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "In the 1960s",
-                "hi": "1960 के दशक में"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "In the early 2000s",
-                "hi": "2000 के दशक की शुरुआत में"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "During the 1992 Earth Summit",
-                "hi": "1992 के पृथ्वी शिखर सम्मेलन के दौरान"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt states that he \"first took his Amazon advocacy to the world when he toured with Sting in the 1980s\".\nSource: BBC News · https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है कि उन्होंने \"1980 के दशक में स्टिंग के साथ दौरा करके अपनी अमेज़ॅन वकालत को पहली बार दुनिया के सामने रखा\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science & Environment",
-          "source_label": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-31"
-        },
-        {
-          "prompt": {
-            "en": "Who has been appointed to lead the work in adapting to climate change?",
-            "hi": "जलवायु परिवर्तन के अनुकूल कार्य का नेतृत्व करने के लिए किसे नियुक्त किया गया है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "A leading climate scientist from a university.",
-                "hi": "एक विश्वविद्यालय के एक प्रमुख जलवायु वैज्ञानिक।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "The previous environment minister.",
-                "hi": "पिछले पर्यावरण मंत्री."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "A representative from a non-governmental organization.",
-                "hi": "एक गैर-सरकारी संगठन का एक प्रतिनिधि।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda",
-                "hi": "सेरा इवांस, अफान ओग्वर रोंडा के लिए सेनेड की सदस्य"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The source identifies \"Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
-            "hi": "स्रोत की पहचान है \"सेरा इवांस, अफान ओग्वर रोंडा के लिए सेनेड के सदस्य, जलवायु परिवर्तन के अनुकूल काम का नेतृत्व करेंगे।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science & Environment",
-          "source_label": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-32"
-        },
-        {
-          "prompt": {
-            "en": "What rare species of spider was recently found for the first time in Wales?",
-            "hi": "हाल ही में वेल्स में पहली बार मकड़ी की कौन सी दुर्लभ प्रजाति पाई गई?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "A Black Widow spider",
-                "hi": "एक काली विधवा मकड़ी"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "A Rosser's Sac spider",
-                "hi": "एक रोसेर्स सैक मकड़ी"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "A Tarantula species",
-                "hi": "एक टारेंटयुला प्रजाति"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "A Funnel-web spider",
-                "hi": "एक फ़नल-वेब मकड़ी"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt states, \"A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, \"वेल्स में पहली बार क्रिमलिन बोग वेटलैंड्स में एक रोसर्स सैक मकड़ी पाई गई है।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science & Environment",
-          "source_label": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-33"
-        }
-      ],
-      "quarantined": [],
-      "warnings": [
-        "AI-generated from linked public news sources. Check important facts against the source."
-      ],
-      "release_wave": 2,
-      "release_at": "2026-12-15T13:00:00+05:30"
-    },
-    {
-      "title": "National Affairs & Governance (India)",
-      "source_filename": "daily-2026-12-15.json",
-      "questions": [
-        {
-          "prompt": {
-            "en": "Which project did CM Vijay recently drop in Tamil Nadu?",
-            "hi": "सीएम विजय ने हाल ही में तमिलनाडु में कौन सा प्रोजेक्ट छोड़ा?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "A new seaport development",
-                "hi": "एक नया बंदरगाह विकास"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Chennai Metro expansion",
-                "hi": "चेन्नई मेट्रो विस्तार"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Parandur airport project",
-                "hi": "पारंदूर हवाई अड्डा परियोजना"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "A major highway construction",
-                "hi": "एक प्रमुख राजमार्ग निर्माण"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The title of the source clearly states, \"CM Vijay drops Parandur airport project\".\nSource: https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-today-newsletter-cm-vijay-drops-parandur-airport-project-august-24-2026/article71384510.ece",
-            "hi": "स्रोत के शीर्षक में स्पष्ट रूप से कहा गया है, \"सीएम विजय ने परंदूर हवाईअड्डा परियोजना को छोड़ दिया\"।\nस्रोत: https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-today-newsletter-cm-vijay-drops-parandur-airport-project-august-24-2026/article71384510.ece"
-          },
-          "section": "National Affairs & Governance (India)",
-          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-today-newsletter-cm-vijay-drops-parandur-airport-project-august-24-2026/article71384510.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-34"
-        },
-        {
-          "prompt": {
-            "en": "How many workers are reported to be trapped in the Bengal mine explosion?",
-            "hi": "बंगाल खदान विस्फोट में कितने मजदूरों के फंसे होने की खबर है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "30 trapped workers",
-                "hi": "30 मजदूर फंसे"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "75 trapped workers",
-                "hi": "75 मजदूर फंसे"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "57 trapped workers",
-                "hi": "57 मजदूर फंसे"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "100 trapped workers",
-                "hi": "100 मजदूर फंसे"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt states that rescuers are trying to reach \"57 trapped workers\".\nSource: https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
-            "hi": "अंश में कहा गया है कि बचावकर्मी \"फंसे हुए 57 श्रमिकों\" तक पहुंचने की कोशिश कर रहे हैं।\nस्रोत: https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece"
-          },
-          "section": "National Affairs & Governance (India)",
-          "source_label": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-35"
-        },
-        {
-          "prompt": {
-            "en": "What was restored up to Level 27 of 32 in the Bengal mine rescue operation?",
-            "hi": "बंगाल खदान बचाव अभियान में 32 के स्तर 27 तक क्या बहाल किया गया था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Power supply",
-                "hi": "बिजली की आपूर्ति"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Ventilation restored up to Level 27 of 32",
-                "hi": "32 के स्तर 27 तक वेंटिलेशन बहाल किया गया"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Communication lines",
-                "hi": "संचार लाइनें"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Water drainage systems",
-                "hi": "जल निकासी व्यवस्था"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The source mentions that \"ventilation restored up to Level 27 of 32\" during the rescue efforts.\nSource: https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
-            "hi": "सूत्र का उल्लेख है कि बचाव प्रयासों के दौरान \"वेंटिलेशन 32 के स्तर 27 तक बहाल हो गया\"।\nस्रोत: https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece"
-          },
-          "section": "National Affairs & Governance (India)",
-          "source_label": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-36"
-        },
-        {
-          "prompt": {
-            "en": "What type of incident led to miners being trapped underground in West Bengal?",
-            "hi": "किस प्रकार की घटना के कारण पश्चिम बंगाल में खनिक भूमिगत फंस गए?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "A sudden flood",
-                "hi": "अचानक बाढ़"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "A structural collapse",
-                "hi": "एक संरचनात्मक पतन"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "A coal mine explosion in West Bengal state on Sunday",
-                "hi": "पश्चिम बंगाल राज्य में रविवार को कोयला खदान में विस्फोट हो गया"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "A gas leak",
-                "hi": "एक गैस रिसाव"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt clearly states that miners are trapped \"after a coal mine explosion in West Bengal state on Sunday\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में स्पष्ट रूप से कहा गया है कि \"रविवार को पश्चिम बंगाल राज्य में कोयला खदान में विस्फोट के बाद\" खनिक फंस गए हैं।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "National Affairs & Governance (India)",
-          "source_label": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-37"
-        },
-        {
-          "prompt": {
-            "en": "What did the Supreme Court rule regarding the non-compliance with its order to light the Karthigai Deepam at Thirupparankundram Hill?",
-            "hi": "थिरुप्पारनकुंड्रम पहाड़ी पर कार्तिगई दीपम को जलाने के अपने आदेश का पालन न करने के संबंध में सुप्रीम कोर्ट ने क्या फैसला सुनाया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Amounted to “flagrant and wilful disobedience” born of a “pre-meditated conspiracy” between the State and the temple trustees",
-                "hi": "यह राज्य और मंदिर के ट्रस्टियों के बीच \"पूर्व-सोची साजिश\" से पैदा हुई \"घोर और जानबूझकर की गई अवज्ञा\" है"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "It was due to technical difficulties beyond control.",
-                "hi": "यह नियंत्रण से परे तकनीकी कठिनाइयों के कारण था।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "It was a minor oversight with no legal implications.",
-                "hi": "यह एक छोटी सी भूल थी जिसका कोई कानूनी प्रभाव नहीं था।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "It was a misunderstanding of the court's directives.",
-                "hi": "यह अदालत के निर्देशों की गलतफहमी थी।'"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The Supreme Court held that non-compliance \"amounted to “flagrant and wilful disobedience” born of a “pre-meditated conspiracy” between the State and the temple trustees\".\nSource: https://www.thehindu.com/news/national/thirupparankundram-temple-lamp-lighting-supreme-court-contempt-case-live-updates-madurai-december-15-2026/article71816645.ece",
-            "hi": "सुप्रीम कोर्ट ने माना कि गैर-अनुपालन \"राज्य और मंदिर के ट्रस्टियों के बीच एक \"पूर्व-सोची साजिश\" से पैदा हुई \"घोर और जानबूझकर अवज्ञा\" है।\nस्रोत: https://www.thehindu.com/news/national/thirupparankundram-temple-lamp-lighting-supreme-court-contempt-case-live-updates-madurai-december-15-2026/article71816645.ece"
-          },
-          "section": "National Affairs & Governance (India)",
-          "source_label": "https://www.thehindu.com/news/national/thirupparankundram-temple-lamp-lighting-supreme-court-contempt-case-live-updates-madurai-december-15-2026/article71816645.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-38"
-        },
-        {
-          "prompt": {
-            "en": "Which organization sought a case against two IUML leaders?",
-            "hi": "किस संगठन ने दो IUML नेताओं के खिलाफ मामला दर्ज करने की मांग की?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Indian National Congress",
-                "hi": "भारतीय राष्ट्रीय कांग्रेस"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Bharatiya Janata Party",
-                "hi": "भारतीय जनता पार्टी"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Students' Federation of India",
-                "hi": "स्टूडेंट्स फेडरेशन ऑफ इंडिया"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "DYFI",
-                "hi": "डीवाईएफआई"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The source title clearly states, \"DYFI seeks case against two IUML leaders\".\nSource: https://www.thehindu.com/news/national/kerala/dyfi-seeks-case-against-two-iuml-leaders-over-alleged-threat-to-keralam-cpim-leader-p-jayarajan/article71817431.ece",
-            "hi": "स्रोत शीर्षक में स्पष्ट रूप से कहा गया है, \"DYFI दो IUML नेताओं के खिलाफ मामला चाहता है\"।\nस्रोत: https://www.thehindu.com/news/national/kerala/dyfi-seeks-case-against-two-iuml-leaders-over-alleged-threat-to-keralam-cpim-leader-p-jayarajan/article71817431.ece"
-          },
-          "section": "National Affairs & Governance (India)",
-          "source_label": "https://www.thehindu.com/news/national/kerala/dyfi-seeks-case-against-two-iuml-leaders-over-alleged-threat-to-keralam-cpim-leader-p-jayarajan/article71817431.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-39"
-        },
-        {
-          "prompt": {
-            "en": "Against whom did DYFI petition the DySP for registering a case?",
-            "hi": "डीवाईएफआई ने किसके खिलाफ मामला दर्ज करने के लिए डीएसपी को याचिका दी?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "IUML Kannur district secretary Ansari Thilankeri and IUML panchayat secretary K. Nasser",
-                "hi": "आईयूएमएल कन्नूर जिला सचिव अंसारी थिलानकेरी और आईयूएमएल पंचायत सचिव के. नासिर"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "The District Collector of Kannur",
-                "hi": "कन्नूर के जिला कलेक्टर"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "The Chief Minister of Kerala",
-                "hi": "केरल के मुख्यमंत्री"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "A local police officer",
-                "hi": "एक स्थानीय पुलिस अधिकारी"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt states that DYFI demanded a case be registered \"against IUML Kannur district secretary Ansari Thilankeri and IUML panchayat secretary K. Nasser\".\nSource: https://www.thehindu.com/news/national/kerala/dyfi-seeks-case-against-two-iuml-leaders-over-alleged-threat-to-keralam-cpim-leader-p-jayarajan/article71817431.ece",
-            "hi": "अंश में कहा गया है कि डीवाईएफआई ने \"आईयूएमएल कन्नूर जिला सचिव अंसारी थिलानकेरी और आईयूएमएल पंचायत सचिव के. नासिर के खिलाफ\" मामला दर्ज करने की मांग की।\nस्रोत: https://www.thehindu.com/news/national/kerala/dyfi-seeks-case-against-two-iuml-leaders-over-alleged-threat-to-keralam-cpim-leader-p-jayarajan/article71817431.ece"
-          },
-          "section": "National Affairs & Governance (India)",
-          "source_label": "https://www.thehindu.com/news/national/kerala/dyfi-seeks-case-against-two-iuml-leaders-over-alleged-threat-to-keralam-cpim-leader-p-jayarajan/article71817431.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-40"
-        },
-        {
-          "prompt": {
-            "en": "What is the alleged reason for DYFI seeking a case against the IUML leaders?",
-            "hi": "डीवाईएफआई द्वारा आईयूएमएल नेताओं के खिलाफ मामला दर्ज करने की मांग करने का कथित कारण क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Financial fraud",
-                "hi": "वित्तीय धोखाधड़ी"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Land encroachment",
-                "hi": "भूमि अतिक्रमण"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Over alleged threat to Keralam CPI(M) leader P. Jayarajan",
-                "hi": "केरलम सीपीआई (एम) नेता पी. जयराजन को कथित धमकी पर"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Public nuisance",
-                "hi": "सार्वजनिक उपद्रव"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "DYFI sought a case \"over alleged threat to Keralam CPI(M) leader P. Jayarajan\".\nSource: https://www.thehindu.com/news/national/kerala/dyfi-seeks-case-against-two-iuml-leaders-over-alleged-threat-to-keralam-cpim-leader-p-jayarajan/article71817431.ece",
-            "hi": "डीवाईएफआई ने \"केरल सीपीआई (एम) नेता पी. जयराजन को कथित धमकी पर\" मामला दर्ज करने की मांग की।\nस्रोत: https://www.thehindu.com/news/national/kerala/dyfi-seeks-case-against-two-iuml-leaders-over-alleged-threat-to-keralam-cpim-leader-p-jayarajan/article71817431.ece"
-          },
-          "section": "National Affairs & Governance (India)",
-          "source_label": "https://www.thehindu.com/news/national/kerala/dyfi-seeks-case-against-two-iuml-leaders-over-alleged-threat-to-keralam-cpim-leader-p-jayarajan/article71817431.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-41"
-        },
-        {
-          "prompt": {
-            "en": "How did Rahul Gandhi describe the delimitation Bill?",
-            "hi": "राहुल गांधी ने परिसीमन विधेयक का वर्णन कैसे किया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "A necessary reform for electoral fairness.",
-                "hi": "चुनावी निष्पक्षता के लिए एक आवश्यक सुधार।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "A law to redraw India’s political map.",
-                "hi": "भारत के राजनीतिक मानचित्र को फिर से बनाने के लिए एक कानून।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "A measure to increase voter participation.",
-                "hi": "मतदाता भागीदारी बढ़ाने का एक उपाय."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "A step towards greater regional autonomy.",
-                "hi": "अधिक क्षेत्रीय स्वायत्तता की ओर एक कदम।"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "Rahul Gandhi \"called the delimitation Bill a law to redraw India’s political map\".\nSource: https://www.thehindu.com/news/national/rahul-gandhi-on-india-us-trade-deal/article71817698.ece",
-            "hi": "राहुल गांधी ने \"परिसीमन विधेयक को भारत के राजनीतिक मानचित्र को फिर से बनाने का कानून बताया\"।\nस्रोत: https://www.thehindu.com/news/national/rahul-gandhi-on-india-us-trade-deal/article71817698.ece"
-          },
-          "section": "National Affairs & Governance (India)",
-          "source_label": "https://www.thehindu.com/news/national/rahul-gandhi-on-india-us-trade-deal/article71817698.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-42"
-        },
-        {
-          "prompt": {
-            "en": "What distinction did India achieve in 2026 regarding protests?",
-            "hi": "विरोध प्रदर्शन के मामले में भारत ने 2026 में क्या उपलब्धि हासिल की?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "It had the fewest protests globally.",
-                "hi": "इसका वैश्विक स्तर पर सबसे कम विरोध प्रदर्शन हुआ।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "It was the only country without any protests.",
-                "hi": "यह एकमात्र ऐसा देश था जहां कोई विरोध प्रदर्शन नहीं हुआ।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "It saw a significant decrease in protest activity.",
-                "hi": "इसमें विरोध गतिविधि में उल्लेखनीय कमी देखी गई।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "It recorded more protests than any country in 2026.",
-                "hi": "इसने 2026 में किसी भी देश की तुलना में अधिक विरोध दर्ज किया।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The source states, \"India recorded more protests than any country in 2026\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-            "hi": "सूत्र का कहना है, \"भारत में 2026 में किसी भी देश की तुलना में अधिक विरोध दर्ज किया गया।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "National Affairs & Governance (India)",
-          "source_label": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-43"
-        },
-        {
-          "prompt": {
-            "en": "What factors are cited as driving the high number of protests in India in 2026?",
-            "hi": "2026 में भारत में बड़ी संख्या में विरोध प्रदर्शनों के पीछे कौन से कारक बताए गए हैं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Religious festivals and cultural events.",
-                "hi": "धार्मिक त्यौहार एवं सांस्कृतिक कार्यक्रम।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "International conflicts and global pandemics.",
-                "hi": "अंतर्राष्ट्रीय संघर्ष और वैश्विक महामारी।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Environmental disasters and natural calamities.",
-                "hi": "पर्यावरणीय आपदाएँ और प्राकृतिक आपदाएँ।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Economic woes, political grievances and a new generation of activists.",
-                "hi": "आर्थिक संकट, राजनीतिक शिकायतें और कार्यकर्ताओं की एक नई पीढ़ी।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt attributes the protests to being \"driven by economic woes, political grievances and a new generation of activists\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में विरोध प्रदर्शनों को \"आर्थिक संकट, राजनीतिक शिकायतों और कार्यकर्ताओं की नई पीढ़ी द्वारा प्रेरित\" बताया गया है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "National Affairs & Governance (India)",
-          "source_label": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-44"
-        },
-        {
-          "prompt": {
-            "en": "Which airline cancelled more than 200 flights due to a Microsoft outage?",
-            "hi": "माइक्रोसॉफ्ट आउटेज के कारण किस एयरलाइन ने 200 से अधिक उड़ानें रद्द कर दीं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Air India",
-                "hi": "एयर इंडिया"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "SpiceJet",
-                "hi": "स्पाइसजेट"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "India's biggest airline (IndiGo)",
-                "hi": "भारत की सबसे बड़ी एयरलाइन (इंडिगो)"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Vistara",
-                "hi": "विस्तारा"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The source states, \"India's biggest airline cancels more than 200 flights after Microsoft outage.\" The title of the article also mentions 'IndiGo'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-            "hi": "सूत्र का कहना है, \"भारत की सबसे बड़ी एयरलाइन ने माइक्रोसॉफ्ट के आउटेज के बाद 200 से अधिक उड़ानें रद्द कर दीं।\" लेख के शीर्षक में 'इंडिगो' का भी उल्लेख है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "National Affairs & Governance (India)",
-          "source_label": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-15-45"
-        }
-      ],
-      "quarantined": [],
-      "warnings": [
-        "AI-generated from linked public news sources. Check important facts against the source."
-      ],
-      "release_wave": 3,
-      "release_at": "2026-12-15T18:00:00+05:30"
+      "release_at": "2026-12-16T06:30:00+05:30"
     }
   ],
   "sources": [
     {
-      "title": "U.S. interim deal: extension of tariff free access a positive for Indian pharma",
-      "url": "https://www.thehindu.com/business/us-interim-deal-extension-of-tariff-free-access-a-positive-for-indian-pharma/article71817306.ece",
-      "published": "2026-12-15T15:37:09+05:30"
+      "title": "Telangana announces online registration for tenant farmers to get farmers ID",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-announces-online-registration-for-tenant-farmers-to-get-farmers-id/article71817969.ece",
+      "published": "2026-12-15T18:15:23+05:30"
     },
     {
-      "title": "India-U.S. trade deal: High on intent, opaque in content, heavily in favour of U.S. on extent, says Congress",
-      "url": "https://www.thehindu.com/news/national/congress-reaction-india-us-trade-deal-pm-modi-donald-trump/article71816449.ece",
-      "published": "2026-12-15T15:35:53+05:30"
+      "title": "Bengal mine explosion LIVE: Workers' union claims it warned of 'grave danger' days before blast",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
+      "published": "2026-12-15T18:07:05+05:30"
     },
     {
-      "title": "HR&CE Commissioner and Collector trying to shield Executive Officer, says J. Kumar | LIVE",
-      "url": "https://www.thehindu.com/news/national/thirupparankundram-temple-lamp-lighting-supreme-court-contempt-case-live-updates-madurai-december-15-2026/article71816645.ece",
-      "published": "2026-12-15T15:32:23+05:30"
-    },
-    {
-      "title": "India-U.S. deal moves forward, but tariffs not set and other terms largely the same as in February",
-      "url": "https://www.thehindu.com/business/Economy/india-us-deal-moves-forward-but-tariffs-not-set-and-other-terms-largely-the-same-as-in-february/article71816993.ece",
-      "published": "2026-12-15T14:18:03+05:30"
-    },
-    {
-      "title": "Why does the government want to give every EV battery a digital identity? | Explained",
-      "url": "https://www.thehindu.com/business/Industry/why-does-the-government-want-to-give-every-ev-battery-a-digital-identity-explained/article71817084.ece",
-      "published": "2026-12-15T14:04:00+05:30"
-    },
-    {
-      "title": "U.S., Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on U.S. goods",
-      "url": "https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece",
-      "published": "2026-12-15T13:11:25+05:30"
-    },
-    {
-      "title": "Where does sand come from? Every grain has a detailed travel history",
-      "url": "https://www.thehindu.com/sci-tech/science/where-does-sand-come-from-every-grain-has-a-detailed-travel-history/article71816506.ece",
-      "published": "2026-12-15T10:04:59+05:30"
-    },
-    {
-      "title": "While IPCC scientists wait, nations spend years squabbling over a calendar",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece",
-      "published": "2026-12-15T09:18:07+05:30"
-    },
-    {
-      "title": "Vandalur tiger: Do conflict carnivores belong in rescue facilities?",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/vandalur-tiger-do-conflict-carnivores-belong-in-rescue-facilities/article71813332.ece",
-      "published": "2026-12-14T17:12:08+05:30"
-    },
-    {
-      "title": "Geminid meteor shower to light up night sky on December 13, 14 in India",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/geminid-meteor-shower-to-light-up-the-night-sky-today-tomorrow/article71808130.ece",
-      "published": "2026-12-14T16:32:59+05:30"
-    },
-    {
-      "title": "US signs trade deals with Vietnam and India at G20",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T04:05:57+00:00"
+      "title": "Top court asks for Air India crash report to be submitted confidentially",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T11:29:12+00:00"
     },
     {
       "title": "Hope and anguish as Indian miners remain trapped since Sunday",
@@ -2398,99 +804,29 @@
       "published": "2026-12-15T07:53:41+00:00"
     },
     {
-      "title": "How India became the world's 'protest capital'",
-      "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T00:31:52+00:00"
+      "title": "Renuka Meti is director of Karnataka State Higher Education Academy",
+      "url": "https://www.thehindu.com/news/national/karnataka/renuka-meti-is-director-of-karnataka-state-higher-education-academy/article71817605.ece",
+      "published": "2026-12-15T20:09:22+05:30"
     },
     {
-      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T07:54:07+00:00"
+      "title": "Activists urge Karnataka government to take measures to end human-elephant conflict permanently",
+      "url": "https://www.thehindu.com/news/national/karnataka/activists-urge-karnataka-government-to-take-measures-to-end-human-elephant-conflict-permanently/article71818034.ece",
+      "published": "2026-12-15T20:07:54+05:30"
     },
     {
-      "title": "Should India's bank customers be worried about their money?",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T23:34:11+00:00"
+      "title": "NSU management suspends four students for ‘attack’ on V-C’s residence",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/nsu-management-suspends-four-students-for-attack-on-v-cs-residence/article71818754.ece",
+      "published": "2026-12-15T20:05:06+05:30"
     },
     {
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T03:36:30+00:00"
+      "title": "I will never indulge in any illegal, immoral act: KTR",
+      "url": "https://www.thehindu.com/news/national/telangana/i-will-never-indulge-in-any-illegal-immoral-act-ktr/article71818357.ece",
+      "published": "2026-12-15T20:03:58+05:30"
     },
     {
-      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T10:07:21+00:00"
-    },
-    {
-      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T08:44:20+00:00"
-    },
-    {
-      "title": "UK electric vehicle sales target to be cut by government",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T09:31:02+00:00"
-    },
-    {
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T00:03:13+00:00"
-    },
-    {
-      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T04:14:31+00:00"
-    },
-    {
-      "title": "New environment minister appointed to tackle climate change challenge",
-      "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T19:30:30+00:00"
-    },
-    {
-      "title": "Rare species of spider found in Wales for the first time",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T12:50:20+00:00"
-    },
-    {
-      "title": "Major step towards realising full potential of India-U.S. partnership: U.S. envoy on trade deal announcement",
-      "url": "https://www.thehindu.com/news/national/major-step-towards-realising-full-potential-of-india-us-partnership-us-envoy-on-trade-deal-announcement/article71817703.ece",
-      "published": "2026-12-15T16:28:43+05:30"
-    },
-    {
-      "title": "Tamil Nadu Today: CM Vijay drops Parandur airport project",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-today-newsletter-cm-vijay-drops-parandur-airport-project-august-24-2026/article71384510.ece",
-      "published": "2026-12-15T16:25:32+05:30"
-    },
-    {
-      "title": "Bengal mine explosion LIVE updates: Rescuers cover nearly half distance to reach 57 trapped workers",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
-      "published": "2026-12-15T16:19:28+05:30"
-    },
-    {
-      "title": "DYFI seeks case against two IUML leaders over alleged threat to Keralam CPI(M) leader P. Jayarajan",
-      "url": "https://www.thehindu.com/news/national/kerala/dyfi-seeks-case-against-two-iuml-leaders-over-alleged-threat-to-keralam-cpim-leader-p-jayarajan/article71817431.ece",
-      "published": "2026-12-15T16:16:18+05:30"
-    },
-    {
-      "title": "PM Modi going to open doors for American farmers: Rahul Gandhi on India-U.S. trade deal",
-      "url": "https://www.thehindu.com/news/national/rahul-gandhi-on-india-us-trade-deal/article71817698.ece",
-      "published": "2026-12-15T16:14:29+05:30"
-    },
-    {
-      "title": "Indian and U.S. industry bodies hail trade deal, point to sectoral, State-wise benefits",
-      "url": "https://www.thehindu.com/business/Industry/indian-and-us-industry-bodies-hail-trade-deal-point-to-sectoral-state-wise-benefits/article71817548.ece",
-      "published": "2026-12-15T16:21:23+05:30"
-    },
-    {
-      "title": "TVS Motor to invest ₹500 crore in RCB",
-      "url": "https://www.thehindu.com/business/Industry/tvs-motor-to-invest-500-crore-in-rcb/article71817708.ece",
-      "published": "2026-12-15T16:07:33+05:30"
-    },
-    {
-      "title": "Net zero plan will show 'scale of the challenge' for Wales, says first minister",
-      "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T11:02:07+00:00"
+      "title": "India must accord gold strategic mineral status to unlock mining potential: WGC",
+      "url": "https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece",
+      "published": "2026-12-15T18:39:08+05:30"
     }
   ]
 }
