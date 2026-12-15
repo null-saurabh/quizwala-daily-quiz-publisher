@@ -1,0 +1,37 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "role": "model",
+        "parts": [
+          {
+            "text": "{\n  \"sets\": [\n    {\n      \"title\": \"National Affairs & Governance\",\n      \"questions\": [\n        {\n          \"source_id\": \"1\",\n          \"evidence\": \"‘We had given applications to the Collector’s and SP’s offices even then that we were being threatened, but no action was taken,’ said Harigopal Ahirwar\",\n          \"prompt\": {\n            \"en\": \"What was the primary complaint made by Harigopal Ahirwar regarding the response to threats?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"The authorities actively supported the perpetrators.\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"The applications were not properly filed.\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"No action was taken despite applications to Collector’s and SP’s offices.\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"The threats were not considered serious enough.\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"c\",\n          \"explanation\": {\n            \"en\": \"Harigopal Ahirwar stated, “‘We had given applications to the Collector’s and SP’s offices even then that we were being threatened, but no action was taken,’”, indicating a lack of action.\"\n          }\n        },\n        {\n          \"source_id\": \"2\",\n          \"evidence\": \"The Data Lake project in particular could serve as a model for other governance systems, observes team head Ang Wee Seng\",\n          \"prompt\": {\n            \"en\": \"According to Ang Wee Seng, what potential role could the Data Lake project play in governance?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"It could replace existing governance systems entirely.\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"It could serve as a model for other governance systems.\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"It is a unique system with no applicability elsewhere.\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"en\": \"It requires significant modifications before wider adoption.\"\n            }\n          ],\n          \"correct_option_id\": \"b\",\n          \"explanation\": {\n            \"en\": \"Ang Wee Seng \\\"observes team head Ang Wee Seng\\\" that \\\"The Data Lake project in particular could serve as a model for other governance systems\\\".\"\n          }\n        },\n        {\n          \"source_id\": \"3\",\n          \"evidence\": \"Those who supported the Bill and stood with the BJP are enemies of Dalits, the backward classes, the extremely backward classes, minorities, and the poor, says Rajya Sabha MP Randeep Singh Surjewala\",\n          \"prompt\": {\n            \"en\": \"According to Rajya Sabha MP Randeep Singh Surjewala, who are considered adversaries of Dalits, backward classes, and minorities?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"Those who opposed the Bill.\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"Foreign entities interfering in Indian politics.\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"Those who supported the Bill and stood with the BJP.\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"Independent political leaders.\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"c\",\n          \"explanation\": {\n            \"en\": \"Rajya Sabha MP Randeep Singh Surjewala stated, \\\"Those who supported the Bill and stood with the BJP are enemies of Dal"
+          }
+        ]
+      },
+      "finishReason": "MAX_TOKENS"
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13719,
+    "candidatesTokenCount": 948,
+    "totalTokenCount": 37704,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13719
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 948
+      }
+    ],
+    "thoughtsTokenCount": 23037
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "createTime": "2026-12-15T16:10:11.438359Z",
+  "responseId": "Y2Yha9fgGtzdsbwPg8D0sQo"
+}
