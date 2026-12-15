@@ -1,0 +1,37 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "role": "model",
+        "parts": [
+          {
+            "text": "{\n  \"sets\": [\n    {\n      \"title\": \"Economy, Business & Trade (India & Global)\",\n      \"questions\": [\n        {\n          \"source_id\": \"1\",\n          \"evidence\": \"India’s pharma exports to the U.S. stood at $9.46 billion in FY26\",\n          \"prompt\": {\n            \"en\": \"What was the approximate value of India's pharmaceutical exports to the U.S. in FY26?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"$9.46 billion\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"$30 billion\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"$500 billion\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"$946 million\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"a\",\n          \"explanation\": {\n            \"en\": \"The source explicitly states that \\\"India’s pharma exports to the U.S. stood at $9.46 billion in FY26\\\".\"\n          }\n        },\n        {\n          \"source_id\": \"1\",\n          \"evidence\": \"accounting for more than 30% of the total pharma exports\",\n          \"prompt\": {\n            \"en\": \"The U.S. market constituted what proportion of India's total pharmaceutical exports in FY26?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"Less than 20%.\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"Exactly 30%.\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"More than 30%.\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"Approximately 10%.\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"c\",\n          \"explanation\": {\n            \"en\": \"The excerpt mentions that U.S. exports were \\\"accounting for more than 30% of the total pharma exports\\\".\"\n          }\n        },\n        {\n          \"source_id\": \"4\",\n          \"evidence\": \"aimed at doubling bilateral trade to $500 billion by 2030\",\n          \"prompt\": {\n            \"en\": \"The bilateral trade agreement (BTA) between India and the U.S. aims to achieve a trade volume of $500 billion by which year?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"2025\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"2030\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"2035\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"2040\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"b\",\n          \"explanation\": {\n            \"en\": \"The source states the BTA is \\\"aimed at doubling bilateral trade to $500 billion by 2030\\\".\"\n          }\n        },\n        {\n          \"source_id\": \"7\",\n          \"evidence\": \"does not differ in substance from what was agreed in February 2026\",\n          \"prompt\": {\n            \"en\": \"According to the Commerce Ministry, how does the latest version of the India-U.S. interim"
+          }
+        ]
+      },
+      "finishReason": "MAX_TOKENS"
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13430,
+    "candidatesTokenCount": 950,
+    "totalTokenCount": 37416,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13430
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 950
+      }
+    ],
+    "thoughtsTokenCount": 23036
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "createTime": "2026-12-15T10:18:50.289076Z",
+  "responseId": "ChQha7TSEfaJ6tkPppKD8Aw"
+}
