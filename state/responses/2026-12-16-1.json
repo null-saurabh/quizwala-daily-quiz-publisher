@@ -1,0 +1,37 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "role": "model",
+        "parts": [
+          {
+            "text": "{\n  \"sets\": [\n    {\n      \"title\": \"National Affairs & Governance\",\n      \"questions\": [\n        {\n          \"source_id\": \"1\",\n          \"evidence\": \"The process will enable farmers avail crop loan, fertilisers and other services, it will not affect the land titles, says official\",\n          \"prompt\": {\n            \"en\": \"What is the primary benefit for tenant farmers registering online in Telangana?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"Obtaining land titles\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"Receiving direct cash transfers\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"Availing crop loan, fertilisers and other services\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"Gaining voting rights in local elections\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"c\",\n          \"explanation\": {\n            \"en\": \"The source states, 'The process will enable farmers avail crop loan, fertilisers and other services, it will not affect the land titles', indicating that availing crop loans and fertilisers is a primary benefit.\"\n          }\n        },\n        {\n          \"source_id\": \"1\",\n          \"evidence\": \"The process will enable farmers avail crop loan, fertilisers and other services, it will not affect the land titles, says official\",\n          \"prompt\": {\n            \"en\": \"What impact will the online registration process for tenant farmers in Telangana have on land titles?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"It will transfer land titles to tenant farmers\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"It will temporarily suspend land titles\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"It will require re-registration of land titles\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"It will not affect the land titles\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"d\",\n          \"explanation\": {\n            \"en\": \"The official explicitly states that the online registration process 'will not affect the land titles'.\"\n          }\n        },\n        {\n          \"source_id\": \"4\",\n          \"evidence\": \"Almost 57 miners are feared to be trapped and one person is reported to be dead\",\n          \"prompt\": {\n            \"en\": \"What was the reported status of miners following the coal mine explosion in West Bengal?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"All miners were accounted for\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"More than 50 miners are trapped underground\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"57 miners were rescued\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"Rescue operations were completed\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"b\",\n          \"explanation\": {\n            \"en\": \"Source 4 states, 'Almost 57 miners are feared to be trapped', and Source 21 confirms, 'More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.' indicating that more than 50 miners were trapped.\"\n          }\n        },\n        {\n          \"source_id\": \"4\",\n          \"evidence\": \"Workers' union claims it warned of 'grave danger' days before blast\",\n"
+          }
+        ]
+      },
+      "finishReason": "MAX_TOKENS"
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13402,
+    "candidatesTokenCount": 948,
+    "totalTokenCount": 37388,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13402
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 948
+      }
+    ],
+    "thoughtsTokenCount": 23038
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "createTime": "2026-12-15T12:55:37.338415Z",
+  "responseId": "yTgha-_TFKqUzvgP8-WI6As"
+}
