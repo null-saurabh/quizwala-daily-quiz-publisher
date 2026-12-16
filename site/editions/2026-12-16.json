@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T06:08:06.491184+00:00",
+  "generated_at": "2026-12-16T06:53:42.420754+00:00",
   "status": "ready",
   "sets": [
     {
@@ -10,42 +10,47 @@
       "questions": [
         {
           "prompt": {
-            "en": "What is the primary benefit for tenant farmers registering online in Telangana?"
+            "en": "What is the primary benefit for tenant farmers registering online in Telangana?",
+            "hi": "तेलंगाना में ऑनलाइन पंजीकरण कराने वाले किरायेदार किसानों के लिए प्राथमिक लाभ क्या है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Availing crop loan, fertilisers and other services"
+                "en": "Availing crop loan, fertilisers and other services",
+                "hi": "फसल ऋण, उर्वरक और अन्य सेवाओं का लाभ उठाना"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Receiving direct cash transfers"
+                "en": "Receiving direct cash transfers",
+                "hi": "प्रत्यक्ष नकद हस्तांतरण प्राप्त करना"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Obtaining land titles"
+                "en": "Obtaining land titles",
+                "hi": "भूमि स्वामित्व प्राप्त करना"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Gaining voting rights in local elections"
+                "en": "Gaining voting rights in local elections",
+                "hi": "स्थानीय चुनावों में मतदान का अधिकार प्राप्त करना"
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
             "en": "The source states, 'The process will enable farmers avail crop loan, fertilisers and other services, it will not affect the land titles', indicating that availing crop loans and fertilisers is a primary benefit.\nSource: https://www.thehindu.com/news/national/telangana/telangana-announces-online-registration-for-tenant-farmers-to-get-farmers-id/article71817969.ece",
-            "hi": null
+            "hi": "सूत्र का कहना है, 'यह प्रक्रिया किसानों को फसल ऋण, उर्वरक और अन्य सेवाओं का लाभ उठाने में सक्षम बनाएगी, यह भूमि के स्वामित्व को प्रभावित नहीं करेगी', यह दर्शाता है कि फसल ऋण और उर्वरक प्राप्त करना प्राथमिक लाभ है।\nस्रोत: https://www.thehindu.com/news/national/telangana/telangana-announces-online-registration-for-tenant-farmers-to-get-farmers-id/article71817969.ece"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.thehindu.com/news/national/telangana/telangana-announces-online-registration-for-tenant-farmers-to-get-farmers-id/article71817969.ece",
@@ -56,42 +61,47 @@
         },
         {
           "prompt": {
-            "en": "What impact will the online registration process for tenant farmers in Telangana have on land titles?"
+            "en": "What impact will the online registration process for tenant farmers in Telangana have on land titles?",
+            "hi": "तेलंगाना में किरायेदार किसानों के लिए ऑनलाइन पंजीकरण प्रक्रिया का भूमि स्वामित्व पर क्या प्रभाव पड़ेगा?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "It will transfer land titles to tenant farmers"
+                "en": "It will transfer land titles to tenant farmers",
+                "hi": "यह किरायेदार किसानों को भूमि का स्वामित्व हस्तांतरित करेगा"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "It will temporarily suspend land titles"
+                "en": "It will temporarily suspend land titles",
+                "hi": "यह भूमि स्वामित्व को अस्थायी रूप से निलंबित कर देगा"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "It will not affect the land titles"
+                "en": "It will not affect the land titles",
+                "hi": "इसका भूमि स्वामित्व पर कोई प्रभाव नहीं पड़ेगा"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "It will require re-registration of land titles"
+                "en": "It will require re-registration of land titles",
+                "hi": "इसके लिए भूमि स्वामित्व के पुन: पंजीकरण की आवश्यकता होगी"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
             "en": "The official explicitly states that the online registration process 'will not affect the land titles'.\nSource: https://www.thehindu.com/news/national/telangana/telangana-announces-online-registration-for-tenant-farmers-to-get-farmers-id/article71817969.ece",
-            "hi": null
+            "hi": "अधिकारी ने स्पष्ट रूप से कहा कि ऑनलाइन पंजीकरण प्रक्रिया 'भूमि स्वामित्व को प्रभावित नहीं करेगी।'\nस्रोत: https://www.thehindu.com/news/national/telangana/telangana-announces-online-registration-for-tenant-farmers-to-get-farmers-id/article71817969.ece"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.thehindu.com/news/national/telangana/telangana-announces-online-registration-for-tenant-farmers-to-get-farmers-id/article71817969.ece",
@@ -102,42 +112,47 @@
         },
         {
           "prompt": {
-            "en": "What was the reported status of miners following the coal mine explosion in West Bengal?"
+            "en": "What was the reported status of miners following the coal mine explosion in West Bengal?",
+            "hi": "पश्चिम बंगाल में कोयला खदान विस्फोट के बाद खनिकों की स्थिति क्या बताई गई?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "All miners were accounted for"
+                "en": "All miners were accounted for",
+                "hi": "सभी खनिकों का हिसाब-किताब किया गया"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Rescue operations were completed"
+                "en": "Rescue operations were completed",
+                "hi": "बचाव कार्य पूरा हो गया"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "57 miners were rescued"
+                "en": "57 miners were rescued",
+                "hi": "57 खनिकों को बचाया गया"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "More than 50 miners are trapped underground"
+                "en": "More than 50 miners are trapped underground",
+                "hi": "50 से अधिक खनिक भूमिगत फंसे हुए हैं"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
             "en": "Source 4 states, 'Almost 57 miners are feared to be trapped', and Source 21 confirms, 'More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.' indicating that more than 50 miners were trapped.\nSource: https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
-            "hi": null
+            "hi": "स्रोत 4 बताता है, 'लगभग 57 खनिकों के फंसे होने की आशंका है', और स्रोत 21 पुष्टि करता है, 'रविवार को पश्चिम बंगाल राज्य में कोयला खदान में विस्फोट के बाद 50 से अधिक खनिक भूमिगत फंस गए हैं।' यह दर्शाता है कि 50 से अधिक खनिक फंसे हुए थे।\nस्रोत: https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
@@ -148,42 +163,47 @@
         },
         {
           "prompt": {
-            "en": "Who has been appointed as the Director of the Karnataka State Higher Education Academy?"
+            "en": "Who has been appointed as the Director of the Karnataka State Higher Education Academy?",
+            "hi": "कर्नाटक राज्य उच्च शिक्षा अकादमी के निदेशक के रूप में किसे नियुक्त किया गया है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Renuka Meti"
+                "en": "Renuka Meti",
+                "hi": "रेणुका मेटी"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Akkamahadevi"
+                "en": "Akkamahadevi",
+                "hi": "अक्कमहादेवी"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Karnataka State"
+                "en": "Karnataka State",
+                "hi": "कर्नाटक राज्य"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Higher Education"
+                "en": "Higher Education",
+                "hi": "उच्च शिक्षा"
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
             "en": "The source explicitly states, \"Renuka Meti is director of Karnataka State Higher Education Academy,\" indicating her appointment to this position.\nSource: https://www.thehindu.com/news/national/karnataka/renuka-meti-is-director-of-karnataka-state-higher-education-academy/article71817605.ece",
-            "hi": null
+            "hi": "सूत्र ने स्पष्ट रूप से कहा, \"रेणुका मेती कर्नाटक राज्य उच्च शिक्षा अकादमी की निदेशक हैं,\" इस पद पर उनकी नियुक्ति का संकेत मिलता है।\nस्रोत: https://www.thehindu.com/news/national/karnataka/renuka-meti-is-director-of-karnataka-state-higher-education-academy/article71817605.ece"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.thehindu.com/news/national/karnataka/renuka-meti-is-director-of-karnataka-state-higher-education-academy/article71817605.ece",
@@ -194,42 +214,47 @@
         },
         {
           "prompt": {
-            "en": "What is the professional background of Renuka Meti, the newly appointed Director of the Karnataka State Higher Education Academy?"
+            "en": "What is the professional background of Renuka Meti, the newly appointed Director of the Karnataka State Higher Education Academy?",
+            "hi": "कर्नाटक राज्य उच्च शिक्षा अकादमी की नवनियुक्त निदेशक रेणुका मेती की व्यावसायिक पृष्ठभूमि क्या है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "A professor with 33 years of teaching and administrative experience"
+                "en": "A professor with 33 years of teaching and administrative experience",
+                "hi": "33 वर्षों के शिक्षण और प्रशासनिक अनुभव वाले प्रोफेसर"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "A researcher with 20 years of experience"
+                "en": "A researcher with 20 years of experience",
+                "hi": "20 वर्षों के अनुभव वाला एक शोधकर्ता"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "A former administrator of a private university"
+                "en": "A former administrator of a private university",
+                "hi": "एक निजी विश्वविद्यालय का पूर्व प्रशासक"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "A government official with a background in policy making"
+                "en": "A government official with a background in policy making",
+                "hi": "नीति निर्माण की पृष्ठभूमि वाला एक सरकारी अधिकारी"
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
             "en": "The source states, \"A professor at Karnataka State Akkamahadevi Women’s University, she has 33 years of teaching and administrative experience,\" detailing her professional background.\nSource: https://www.thehindu.com/news/national/karnataka/renuka-meti-is-director-of-karnataka-state-higher-education-academy/article71817605.ece",
-            "hi": null
+            "hi": "स्रोत में कहा गया है, \"कर्नाटक राज्य अक्कमहादेवी महिला विश्वविद्यालय में प्रोफेसर, उनके पास 33 साल का शिक्षण और प्रशासनिक अनुभव है,\" उनकी पेशेवर पृष्ठभूमि का विवरण देते हुए।\nस्रोत: https://www.thehindu.com/news/national/karnataka/renuka-meti-is-director-of-karnataka-state-higher-education-academy/article71817605.ece"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.thehindu.com/news/national/karnataka/renuka-meti-is-director-of-karnataka-state-higher-education-academy/article71817605.ece",
@@ -240,42 +265,47 @@
         },
         {
           "prompt": {
-            "en": "What specific issue are activists urging the Karnataka government to address permanently?"
+            "en": "What specific issue are activists urging the Karnataka government to address permanently?",
+            "hi": "कार्यकर्ता कर्नाटक सरकार से किस विशिष्ट मुद्दे को स्थायी रूप से संबोधित करने का आग्रह कर रहे हैं?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Water scarcity in elephant habitats"
+                "en": "Water scarcity in elephant habitats",
+                "hi": "हाथियों के आवासों में पानी की कमी"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Illegal mining activities"
+                "en": "Illegal mining activities",
+                "hi": "अवैध खनन गतिविधियाँ"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Human-elephant conflict"
+                "en": "Human-elephant conflict",
+                "hi": "मानव-हाथी संघर्ष"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Deforestation in protected areas"
+                "en": "Deforestation in protected areas",
+                "hi": "संरक्षित क्षेत्रों में वनों की कटाई"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
             "en": "The title of the article clearly states, \"Activists urge Karnataka government to take measures to end human-elephant conflict permanently,\" identifying the core issue.\nSource: https://www.thehindu.com/news/national/karnataka/activists-urge-karnataka-government-to-take-measures-to-end-human-elephant-conflict-permanently/article71818034.ece",
-            "hi": null
+            "hi": "लेख का शीर्षक स्पष्ट रूप से बताता है, \"कार्यकर्ता कर्नाटक सरकार से मुख्य मुद्दे की पहचान करते हुए मानव-हाथी संघर्ष को स्थायी रूप से समाप्त करने के लिए उपाय करने का आग्रह करते हैं।\"\nस्रोत: https://www.thehindu.com/news/national/karnataka/activists-urge-karnataka-government-to-take-measures-to-end-human-elephant-conflict-permanently/article71818034.ece"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.thehindu.com/news/national/karnataka/activists-urge-karnataka-government-to-take-measures-to-end-human-elephant-conflict-permanently/article71818034.ece",
@@ -286,42 +316,47 @@
         },
         {
           "prompt": {
-            "en": "What specific type of facility do environmentalists suggest establishing in Karnataka to help mitigate human-elephant conflict?"
+            "en": "What specific type of facility do environmentalists suggest establishing in Karnataka to help mitigate human-elephant conflict?",
+            "hi": "पर्यावरणविद् मानव-हाथी संघर्ष को कम करने में मदद के लिए कर्नाटक में किस विशिष्ट प्रकार की सुविधा स्थापित करने का सुझाव देते हैं?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Elephant rehabilitation centers"
+                "en": "Elephant rehabilitation centers",
+                "hi": "हाथी पुनर्वास केंद्र"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Aane Dhama"
+                "en": "Aane Dhama",
+                "hi": "आने धमा"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Wildlife corridors"
+                "en": "Wildlife corridors",
+                "hi": "वन्यजीव गलियारे"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Protected forest zones"
+                "en": "Protected forest zones",
+                "hi": "संरक्षित वन क्षेत्र"
               }
             }
           ],
           "correct_option_id": "b",
           "explanation": {
             "en": "The source states, \"Environmentalists say Karnataka should consider establishing elephant reserves (Aane Dhama) spread over vast tracts of land,\" directly naming 'Aane Dhama' as the suggested facility.\nSource: https://www.thehindu.com/news/national/karnataka/activists-urge-karnataka-government-to-take-measures-to-end-human-elephant-conflict-permanently/article71818034.ece",
-            "hi": null
+            "hi": "सूत्र का कहना है, \"पर्यावरणविदों का कहना है कि कर्नाटक को भूमि के विशाल भूभाग में फैले हाथी रिजर्व (आने धामा) स्थापित करने पर विचार करना चाहिए,\" सीधे तौर पर सुझाई गई सुविधा के रूप में 'आने धाम' का नाम दिया गया है।\nस्रोत: https://www.thehindu.com/news/national/karnataka/activists-urge-karnataka-government-to-take-measures-to-end-human-elephant-conflict-permanently/article71818034.ece"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.thehindu.com/news/national/karnataka/activists-urge-karnataka-government-to-take-measures-to-end-human-elephant-conflict-permanently/article71818034.ece",
@@ -332,42 +367,47 @@
         },
         {
           "prompt": {
-            "en": "What action did the NSU management take against four students following an incident at the V-C’s residence?"
+            "en": "What action did the NSU management take against four students following an incident at the V-C’s residence?",
+            "hi": "वीसी के आवास पर हुई घटना के बाद एनएसयू प्रबंधन ने चार छात्रों के खिलाफ क्या कार्रवाई की?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Suspended them"
+                "en": "Suspended them",
+                "hi": "उन्हें सस्पेंड कर दिया"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Expelled them permanently"
+                "en": "Expelled them permanently",
+                "hi": "उन्हें स्थायी रूप से निष्कासित कर दिया"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Issued a warning"
+                "en": "Issued a warning",
+                "hi": "चेतावनी जारी की"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Imposed a fine"
+                "en": "Imposed a fine",
+                "hi": "जुर्माना लगाया"
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
             "en": "The title clearly states, \"NSU management suspends four students for ‘attack’ on V-C’s residence,\" indicating suspension as the action taken.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/nsu-management-suspends-four-students-for-attack-on-v-cs-residence/article71818754.ece",
-            "hi": null
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, \"एनएसयू प्रबंधन ने वी-सी के आवास पर 'हमले' के लिए चार छात्रों को निलंबित कर दिया है,\" कार्रवाई के रूप में निलंबन का संकेत मिलता है।\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/nsu-management-suspends-four-students-for-attack-on-v-cs-residence/article71818754.ece"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/nsu-management-suspends-four-students-for-attack-on-v-cs-residence/article71818754.ece",
@@ -378,42 +418,47 @@
         },
         {
           "prompt": {
-            "en": "What was the primary reason for the student protest at NSU that led to the suspension of four students?"
+            "en": "What was the primary reason for the student protest at NSU that led to the suspension of four students?",
+            "hi": "एनएसयू में छात्रों के विरोध का मुख्य कारण क्या था जिसके कारण चार छात्रों को निलंबित कर दिया गया?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Increase in tuition fees"
+                "en": "Increase in tuition fees",
+                "hi": "ट्यूशन फीस में बढ़ोतरी"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Lack of hostel facilities"
+                "en": "Lack of hostel facilities",
+                "hi": "छात्रावास सुविधाओं का अभाव"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Poor quality of education"
+                "en": "Poor quality of education",
+                "hi": "शिक्षा की खराब गुणवत्ता"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Alleged indifference to the death of a student"
+                "en": "Alleged indifference to the death of a student",
+                "hi": "छात्र की मौत पर उदासीनता का आरोप लगाया"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
             "en": "The source states, \"students were protesting against the management’s alleged indifference to the death of a student from Odisha,\" identifying the reason for the protest.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/nsu-management-suspends-four-students-for-attack-on-v-cs-residence/article71818754.ece",
-            "hi": null
+            "hi": "सूत्र ने विरोध के कारण की पहचान करते हुए कहा, \"छात्र ओडिशा के एक छात्र की मौत पर प्रबंधन की कथित उदासीनता के खिलाफ विरोध प्रदर्शन कर रहे थे।\"\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/nsu-management-suspends-four-students-for-attack-on-v-cs-residence/article71818754.ece"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/nsu-management-suspends-four-students-for-attack-on-v-cs-residence/article71818754.ece",
@@ -424,42 +469,47 @@
         },
         {
           "prompt": {
-            "en": "What public declaration did KTR make regarding his conduct?"
+            "en": "What public declaration did KTR make regarding his conduct?",
+            "hi": "केटीआर ने अपने आचरण के संबंध में क्या सार्वजनिक घोषणा की?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "He will always support his party's decisions."
+                "en": "He will always support his party's decisions.",
+                "hi": "वह हमेशा अपनी पार्टी के फैसलों का समर्थन करेंगे।'"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "He will never indulge in any illegal, immoral act."
+                "en": "He will never indulge in any illegal, immoral act.",
+                "hi": "वह कभी भी कोई अवैध, अनैतिक कार्य नहीं करेगा।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "He will prioritize public service above all else."
+                "en": "He will prioritize public service above all else.",
+                "hi": "वह सार्वजनिक सेवा को सर्वोपरि प्राथमिकता देंगे।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "He will work towards the development of the state."
+                "en": "He will work towards the development of the state.",
+                "hi": "वह राज्य के विकास के लिए काम करेंगे."
               }
             }
           ],
           "correct_option_id": "b",
           "explanation": {
             "en": "The title explicitly quotes KTR saying, \"I will never indulge in any illegal, immoral act: KTR,\" which is his public declaration.\nSource: https://www.thehindu.com/news/national/telangana/i-will-never-indulge-in-any-illegal-immoral-act-ktr/article71818357.ece",
-            "hi": null
+            "hi": "शीर्षक में स्पष्ट रूप से केटीआर को यह कहते हुए उद्धृत किया गया है, \"मैं कभी भी किसी भी अवैध, अनैतिक कार्य में शामिल नहीं होऊंगा: केटीआर,\" जो कि उनकी सार्वजनिक घोषणा है।\nस्रोत: https://www.thehindu.com/news/national/telangana/i-will-never-indulge-in-any-illegal-immoral-act-ktr/article71818357.ece"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.thehindu.com/news/national/telangana/i-will-never-indulge-in-any-illegal-immoral-act-ktr/article71818357.ece",
@@ -470,42 +520,47 @@
         },
         {
           "prompt": {
-            "en": "What status does the World Gold Council (WGC) recommend India accord to gold to unlock its mining potential?"
+            "en": "What status does the World Gold Council (WGC) recommend India accord to gold to unlock its mining potential?",
+            "hi": "विश्व स्वर्ण परिषद (डब्ल्यूजीसी) भारत को अपनी खनन क्षमता को अनलॉक करने के लिए सोने को कौन सा दर्जा देने की सिफारिश करती है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Strategic mineral status"
+                "en": "Strategic mineral status",
+                "hi": "सामरिक खनिज स्थिति"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Export-oriented commodity status"
+                "en": "Export-oriented commodity status",
+                "hi": "निर्यातोन्मुख वस्तु की स्थिति"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Precious metal status"
+                "en": "Precious metal status",
+                "hi": "कीमती धातु की स्थिति"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Industrial raw material status"
+                "en": "Industrial raw material status",
+                "hi": "औद्योगिक कच्चे माल की स्थिति"
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
             "en": "The source states, \"India must accord gold strategic mineral status to unlock mining potential: WGC,\" directly indicating the recommended status.\nSource: https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece",
-            "hi": null
+            "hi": "स्रोत में कहा गया है, \"भारत को खनन क्षमता को अनलॉक करने के लिए सोने को रणनीतिक खनिज का दर्जा देना चाहिए: डब्ल्यूजीसी,\" सीधे अनुशंसित स्थिति का संकेत देता है।\nस्रोत: https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece",
@@ -516,42 +571,47 @@
         },
         {
           "prompt": {
-            "en": "What is India's estimated annual gold import volume?"
+            "en": "What is India's estimated annual gold import volume?",
+            "hi": "भारत की अनुमानित वार्षिक सोने की आयात मात्रा क्या है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Less than 100 tonnes"
+                "en": "Less than 100 tonnes",
+                "hi": "100 टन से कम"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "1.6 tonnes"
+                "en": "1.6 tonnes",
+                "hi": "1.6 टन"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "650-800 tonnes"
+                "en": "650-800 tonnes",
+                "hi": "650-800 टन"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Over 1000 tonnes"
+                "en": "Over 1000 tonnes",
+                "hi": "1000 टन से अधिक"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
             "en": "The source explicitly states, \"India imports about 650-800 tonnes of gold annually,\" providing the estimated annual import volume.\nSource: https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece",
-            "hi": null
+            "hi": "स्रोत स्पष्ट रूप से बताता है, \"भारत सालाना लगभग 650-800 टन सोने का आयात करता है,\" अनुमानित वार्षिक आयात मात्रा प्रदान करता है।\nस्रोत: https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece",
@@ -562,42 +622,47 @@
         },
         {
           "prompt": {
-            "en": "What was the Supreme Court's directive regarding the Air India crash report?"
+            "en": "What was the Supreme Court's directive regarding the Air India crash report?",
+            "hi": "एयर इंडिया क्रैश रिपोर्ट पर सुप्रीम कोर्ट का क्या निर्देश था?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "To make it public immediately"
+                "en": "To make it public immediately",
+                "hi": "इसे तुरंत सार्वजनिक करें"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "To delay its submission"
+                "en": "To delay its submission",
+                "hi": "इसे जमा करने में देरी करना"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "To submit it confidentially"
+                "en": "To submit it confidentially",
+                "hi": "इसे गोपनीय रूप से प्रस्तुत करना"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "To revise it before submission"
+                "en": "To revise it before submission",
+                "hi": "सबमिट करने से पहले इसे संशोधित करें"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
             "en": "The title of the article states, \"Top court asks for Air India crash report to be submitted confidentially,\" indicating the Supreme Court's directive.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-            "hi": null
+            "hi": "लेख के शीर्षक में कहा गया है, \"शीर्ष अदालत ने एयर इंडिया दुर्घटना रिपोर्ट को गोपनीय रूप से प्रस्तुत करने के लिए कहा,\" सुप्रीम कोर्ट के निर्देश की ओर इशारा करता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
@@ -608,42 +673,47 @@
         },
         {
           "prompt": {
-            "en": "What do global standards on aircraft accident investigations typically require regarding reports?"
+            "en": "What do global standards on aircraft accident investigations typically require regarding reports?",
+            "hi": "विमान दुर्घटना जांच पर वैश्विक मानकों को आम तौर पर रिपोर्ट के संबंध में क्या आवश्यकता होती है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Reports to be submitted to international bodies only"
+                "en": "Reports to be submitted to international bodies only",
+                "hi": "रिपोर्टें केवल अंतर्राष्ट्रीय निकायों को प्रस्तुत की जाएंगी"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Reports to be kept confidential for a specified period"
+                "en": "Reports to be kept confidential for a specified period",
+                "hi": "रिपोर्ट को एक निश्चित अवधि तक गोपनीय रखा जाना चाहिए"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Reports to be shared only with affected families"
+                "en": "Reports to be shared only with affected families",
+                "hi": "रिपोर्ट केवल प्रभावित परिवारों के साथ साझा की जाएंगी"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Countries to make reports public"
+                "en": "Countries to make reports public",
+                "hi": "रिपोर्ट सार्वजनिक करने वाले देश"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
             "en": "The source explicitly states, \"Global standards on aircraft accident investigations require countries to make reports public,\" outlining the general requirement.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-            "hi": null
+            "hi": "सूत्र में स्पष्ट रूप से कहा गया है, \"विमान दुर्घटना जांच पर वैश्विक मानकों के लिए देशों को रिपोर्ट सार्वजनिक करने की आवश्यकता होती है,\" सामान्य आवश्यकता को रेखांकित करते हुए।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
@@ -654,42 +724,47 @@
         },
         {
           "prompt": {
-            "en": "In which Indian state did a coal mine explosion trap over 50 miners?"
+            "en": "In which Indian state did a coal mine explosion trap over 50 miners?",
+            "hi": "भारत के किस राज्य में कोयला खदान में विस्फोट से 50 से अधिक खनिक फंस गए?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Jharkhand"
+                "en": "Jharkhand",
+                "hi": "झारखंड"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Odisha"
+                "en": "Odisha",
+                "hi": "ओडिशा"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "West Bengal"
+                "en": "West Bengal",
+                "hi": "पश्चिम बंगाल"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Chhattisgarh"
+                "en": "Chhattisgarh",
+                "hi": "छत्तीसगढ़"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
             "en": "The source clearly states, \"More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday,\" identifying West Bengal as the location.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-            "hi": null
+            "hi": "सूत्र ने स्पष्ट रूप से कहा, \"रविवार को पश्चिम बंगाल राज्य में कोयला खदान में विस्फोट के बाद 50 से अधिक खनिक भूमिगत फंस गए हैं,\" स्थान के रूप में पश्चिम बंगाल की पहचान की गई है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
@@ -700,42 +775,47 @@
         },
         {
           "prompt": {
-            "en": "What was the primary complaint made by Harigopal Ahirwar regarding the response to threats?"
+            "en": "What was the primary complaint made by Harigopal Ahirwar regarding the response to threats?",
+            "hi": "धमकियों की प्रतिक्रिया के संबंध में हरिगोपाल अहिरवार द्वारा की गई प्राथमिक शिकायत क्या थी?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "The authorities actively supported the perpetrators."
+                "en": "The authorities actively supported the perpetrators.",
+                "hi": "अधिकारियों ने सक्रिय रूप से अपराधियों का समर्थन किया।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "The applications were not properly filed."
+                "en": "The applications were not properly filed.",
+                "hi": "आवेदन ठीक से दाखिल नहीं किये गये थे."
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "No action was taken despite applications to Collector’s and SP’s offices."
+                "en": "No action was taken despite applications to Collector’s and SP’s offices.",
+                "hi": "कलेक्टर और एसपी कार्यालय में आवेदन देने के बावजूद कोई कार्रवाई नहीं हुई।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "The threats were not considered serious enough."
+                "en": "The threats were not considered serious enough.",
+                "hi": "धमकियों को पर्याप्त गंभीर नहीं माना गया।"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
             "en": "Harigopal Ahirwar stated, “‘We had given applications to the Collector’s and SP’s offices even then that we were being threatened, but no action was taken,’”, indicating a lack of action.\nSource: https://www.thehindu.com/news/national/madhya-pradesh/dalit-school-employee-thrashed-urinated-on-in-mps-chhatarpur-police-deny-charges/article71818905.ece",
-            "hi": null
+            "hi": "हरिगोपाल अहिरवार ने कहा, ''हमने तब भी कलेक्टर और एसपी कार्यालय में आवेदन दिया था कि हमें धमकी दी जा रही है, लेकिन कोई कार्रवाई नहीं की गई,'' यह कार्रवाई की कमी का संकेत देता है।\nस्रोत: https://www.thehindu.com/news/national/madhya-pradesh/dalit-school-employee-thrashed-urinated-on-in-mps-chhatarpur-police-deny-charges/article71818905.ece"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.thehindu.com/news/national/madhya-pradesh/dalit-school-employee-thrashed-urinated-on-in-mps-chhatarpur-police-deny-charges/article71818905.ece",
@@ -746,42 +826,47 @@
         },
         {
           "prompt": {
-            "en": "What specific condition did the Madras High Court impose on TVK MLA Arul Vignesh while granting bail in the Kallakurichi sexual harassment case?"
+            "en": "What specific condition did the Madras High Court impose on TVK MLA Arul Vignesh while granting bail in the Kallakurichi sexual harassment case?",
+            "hi": "कल्लाकुरिची यौन उत्पीड़न मामले में जमानत देते समय मद्रास उच्च न्यायालय ने टीवीके विधायक अरुल विग्नेश पर कौन सी विशिष्ट शर्त लगाई?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "To report daily to the local police station in Kallakurichi."
+                "en": "To report daily to the local police station in Kallakurichi.",
+                "hi": "कल्लाकुरिची में स्थानीय पुलिस स्टेशन को प्रतिदिन रिपोर्ट करना।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "To surrender his passport and remain within Tamil Nadu."
+                "en": "To surrender his passport and remain within Tamil Nadu.",
+                "hi": "अपना पासपोर्ट सरेंडर करें और तमिलनाडु के भीतर ही रहें।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "To pay a hefty fine and perform community service in Kallakurichi."
+                "en": "To pay a hefty fine and perform community service in Kallakurichi.",
+                "hi": "कल्लाकुरिची में भारी जुर्माना भरना और सामुदायिक सेवा करना।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "To stay in Tiruppur town for a period of eight weeks and not enter Kallakurichi."
+                "en": "To stay in Tiruppur town for a period of eight weeks and not enter Kallakurichi.",
+                "hi": "आठ सप्ताह की अवधि के लिए तिरुपुर शहर में रहना और कल्लाकुरिची में प्रवेश नहीं करना।"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
             "en": "The Madras High Court 'directs the accused to stay in Tiruppur town for a period of eight weeks and not enter Kallakurichi during the period' as a condition for bail.\nSource: https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-sexual-harassment-case-madras-high-court-grants-bail-to-tvk-mla-arul-vignesh/article71820990.ece",
-            "hi": null
+            "hi": "मद्रास उच्च न्यायालय ने जमानत की शर्त के रूप में 'आरोपी को आठ सप्ताह की अवधि के लिए तिरुपुर शहर में रहने और इस अवधि के दौरान कल्लाकुरिची में प्रवेश नहीं करने का निर्देश दिया।'\nस्रोत: https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-sexual-harassment-case-madras-high-court-grants-bail-to-tvk-mla-arul-vignesh/article71820990.ece"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-sexual-harassment-case-madras-high-court-grants-bail-to-tvk-mla-arul-vignesh/article71820990.ece",
@@ -792,42 +877,47 @@
         },
         {
           "prompt": {
-            "en": "Where were the recovered bodies from the West Bengal coal mine explosion sent for further procedures?"
+            "en": "Where were the recovered bodies from the West Bengal coal mine explosion sent for further procedures?",
+            "hi": "पश्चिम बंगाल कोयला खदान विस्फोट से बरामद शवों को आगे की प्रक्रियाओं के लिए कहाँ भेजा गया था?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "To a temporary morgue set up at the mine site."
+                "en": "To a temporary morgue set up at the mine site.",
+                "hi": "खदान स्थल पर स्थापित एक अस्थायी मुर्दाघर के लिए।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "To a specialized forensic lab in Kolkata."
+                "en": "To a specialized forensic lab in Kolkata.",
+                "hi": "कोलकाता में एक विशेष फोरेंसिक लैब में।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "To the nearest district hospital for immediate identification."
+                "en": "To the nearest district hospital for immediate identification.",
+                "hi": "तत्काल पहचान के लिए नजदीकी जिला अस्पताल में ले जाएं।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "To the Burdwan Medical College and Hospital."
+                "en": "To the Burdwan Medical College and Hospital.",
+                "hi": "बर्दवान मेडिकल कॉलेज और अस्पताल के लिए."
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
             "en": "Officials stated that 'seven recovered bodies sent to the Burdwan Medical College and Hospital' after the explosion.\nSource: https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
-            "hi": null
+            "hi": "अधिकारियों ने बताया कि 'विस्फोट के बाद बरामद सात शवों को बर्दवान मेडिकल कॉलेज और अस्पताल भेजा गया।'\nस्रोत: https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece"
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
@@ -835,6 +925,567 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-16-18"
+        },
+        {
+          "prompt": {
+            "en": "What is the BJP's stance regarding the indefinite bandh called by a Gorkhaland activist in Darjeeling?",
+            "hi": "दार्जिलिंग में गोरखालैंड कार्यकर्ता द्वारा बुलाए गए अनिश्चितकालीन बंद को लेकर बीजेपी का रुख क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The party supports the demand for Gorkhaland.",
+                "hi": "पार्टी गोरखालैंड की मांग का समर्थन करती है."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The party remains neutral on the issue.",
+                "hi": "पार्टी इस मुद्दे पर तटस्थ बनी हुई है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The party advocates for dialogue with the activist.",
+                "hi": "पार्टी कार्यकर्ता से संवाद की वकालत करती है."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The party opposes the very form of agitation.",
+                "hi": "पार्टी आंदोलन के स्वरूप का ही विरोध करती है."
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states that the BJP is 'opposing the very form of agitation' called by the Gorkhaland activist in Darjeeling.\nSource: https://www.thehindu.com/news/national/gorkhaland-activist-on-15-day-hunger-strike-calls-indefinite-bandh-in-darjeeling-bjp-opposes/article71821324.ece",
+            "hi": "अंश में कहा गया है कि भाजपा दार्जिलिंग में गोरखालैंड कार्यकर्ता द्वारा बुलाए गए 'आंदोलन के उसी स्वरूप का विरोध' कर रही है।\nस्रोत: https://www.thehindu.com/news/national/gorkhaland-activist-on-15-day-hunger-strike-calls-indefinite-bandh-in-darjeeling-bjp-opposes/article71821324.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/gorkhaland-activist-on-15-day-hunger-strike-calls-indefinite-bandh-in-darjeeling-bjp-opposes/article71821324.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-19"
+        },
+        {
+          "prompt": {
+            "en": "According to Sambit Patra, what does the tariff rate secured by India in the India-U.S. deal signify about India's global standing?",
+            "hi": "संबित पात्रा के अनुसार, भारत-अमेरिका में भारत द्वारा सुरक्षित टैरिफ दर क्या है? सौदा भारत की वैश्विक स्थिति के बारे में बताता है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It shows India has presented itself on the world stage today as an \"emerging leader\".",
+                "hi": "यह दर्शाता है कि भारत ने आज खुद को विश्व मंच पर एक \"उभरते नेता\" के रूप में प्रस्तुत किया है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It indicates India's economic vulnerability.",
+                "hi": "यह भारत की आर्थिक कमजोरी को दर्शाता है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It suggests India is struggling to compete globally.",
+                "hi": "इससे पता चलता है कि भारत वैश्विक स्तर पर प्रतिस्पर्धा करने के लिए संघर्ष कर रहा है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It highlights India's reliance on other nations for trade.",
+                "hi": "यह व्यापार के लिए अन्य देशों पर भारत की निर्भरता को उजागर करता है।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "Sambit Patra asserted that the favorable tariff rate 'shows India has presented itself on the world stage today as an \"emerging leader\"'.\nSource: https://www.thehindu.com/news/national/rahul-gandhi-perpetual-rudali-of-indian-politics-spreading-misinformation-on-india-us-deal-bjp/article71821339.ece",
+            "hi": "संबित पात्रा ने जोर देकर कहा कि अनुकूल टैरिफ दर 'दिखाती है कि भारत ने आज विश्व मंच पर खुद को एक 'उभरते नेता' के रूप में प्रस्तुत किया है।'\nस्रोत: https://www.thehindu.com/news/national/rahul-gandhi-perpetual-rudali-of-indian-politics-spreading-misinformation-on-india-us-deal-bjp/article71821339.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/rahul-gandhi-perpetual-rudali-of-indian-politics-spreading-misinformation-on-india-us-deal-bjp/article71821339.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-20"
+        },
+        {
+          "prompt": {
+            "en": "According to Foreign Secretary Vikram Misri, what two key Indian positions are reflected in the G-20 Doral Declaration?",
+            "hi": "विदेश सचिव विक्रम मिस्री के अनुसार, G-20 डोरल घोषणा में कौन से दो प्रमुख भारतीय पद परिलक्षित होते हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Advocated for a global carbon tax and supported multilateral trade agreements.",
+                "hi": "वैश्विक कार्बन टैक्स की वकालत की और बहुपक्षीय व्यापार समझौतों का समर्थन किया।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Emphasized digital currency regulation and space exploration cooperation.",
+                "hi": "डिजिटल मुद्रा विनियमन और अंतरिक्ष अन्वेषण सहयोग पर जोर दिया गया।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The Declaration condemned terrorism in all its forms and underlined the sovereign right of member countries to choose their suitable energy mix.",
+                "hi": "घोषणापत्र में आतंकवाद के सभी रूपों की निंदा की गई और सदस्य देशों के अपने उपयुक्त ऊर्जा मिश्रण को चुनने के संप्रभु अधिकार को रेखांकित किया गया।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Promoted universal healthcare access and international migration policies.",
+                "hi": "सार्वभौमिक स्वास्थ्य देखभाल पहुंच और अंतर्राष्ट्रीय प्रवासन नीतियों को बढ़ावा दिया।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "Foreign Secretary Vikram Misri pointed out that the Declaration 'condemned terrorism in all its forms and underlined the sovereign right of member countries to choose their suitable energy mix', which aligns with India's approach.\nSource: https://www.thehindu.com/news/national/doral-declaration-reflects-indian-positions-foreign-secretary/article71821022.ece",
+            "hi": "विदेश सचिव विक्रम मिस्री ने बताया कि घोषणापत्र में 'आतंकवाद के सभी रूपों की निंदा की गई है और सदस्य देशों के अपने उपयुक्त ऊर्जा मिश्रण को चुनने के संप्रभु अधिकार को रेखांकित किया गया है', जो भारत के दृष्टिकोण के अनुरूप है।\nस्रोत: https://www.thehindu.com/news/national/doral-declaration-reflects-indian-positions-foreign-secretary/article71821022.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/doral-declaration-reflects-indian-positions-foreign-secretary/article71821022.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-21"
+        },
+        {
+          "prompt": {
+            "en": "What specific measures are farmers' organizations and industry players seeking from the Union Budget to address farm stress caused by weather-related losses?",
+            "hi": "किसान संगठन और उद्योग के खिलाड़ी मौसम से संबंधित नुकसान के कारण कृषि तनाव को दूर करने के लिए केंद्रीय बजट से कौन से विशिष्ट उपाय मांग रहे हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Implementation of new crop insurance schemes only.",
+                "hi": "केवल नई फसल बीमा योजनाओं का क्रियान्वयन।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Increased export subsidies and reduced import duties.",
+                "hi": "निर्यात सब्सिडी बढ़ाई गई और आयात शुल्क कम किया गया।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Direct cash transfers to all rural households.",
+                "hi": "सभी ग्रामीण परिवारों को सीधे नकद हस्तांतरण।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "higher agricultural allocations and targeted relief to cushion the impact of weather-related losses.",
+                "hi": "मौसम संबंधी नुकसान के प्रभाव को कम करने के लिए उच्च कृषि आवंटन और लक्षित राहत।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states that 'farmers’ organisations and industry players are looking to the Union Budget for higher agricultural allocations and targeted relief to cushion the impact of weather-related losses'.\nSource: https://www.thehindu.com/business/Economy//article71818525.ece",
+            "hi": "अंश में कहा गया है कि 'किसान संगठन और उद्योग के खिलाड़ी उच्च कृषि आवंटन और मौसम संबंधी नुकसान के प्रभाव को कम करने के लिए लक्षित राहत के लिए केंद्रीय बजट की ओर देख रहे हैं।'\nस्रोत: https://www.thehindu.com/business/Economy//article71818525.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/business/Economy//article71818525.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-22"
+        },
+        {
+          "prompt": {
+            "en": "What factors are identified as the primary drivers behind India recording more protests than any other country in 2026?",
+            "hi": "2026 में भारत में किसी भी अन्य देश की तुलना में अधिक विरोध प्रदर्शन दर्ज करने के पीछे प्राथमिक चालकों के रूप में किन कारकों की पहचान की गई है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "economic woes, political grievances and a new generation of activists.",
+                "hi": "आर्थिक संकट, राजनीतिक शिकायतें और कार्यकर्ताओं की एक नई पीढ़ी।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Technological advancements, cultural shifts, and foreign interference.",
+                "hi": "तकनीकी प्रगति, सांस्कृतिक बदलाव और विदेशी हस्तक्षेप।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Rapid urbanization, educational reforms, and global pandemics.",
+                "hi": "तेजी से शहरीकरण, शैक्षिक सुधार और वैश्विक महामारी।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Religious conflicts, international sanctions, and natural disasters.",
+                "hi": "धार्मिक संघर्ष, अंतर्राष्ट्रीय प्रतिबंध और प्राकृतिक आपदाएँ।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "India recorded more protests than any country in 2026, 'driven by economic woes, political grievances and a new generation of activists'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+            "hi": "भारत ने 2026 में किसी भी देश की तुलना में अधिक विरोध दर्ज किया, 'आर्थिक संकट, राजनीतिक शिकायतों और कार्यकर्ताओं की एक नई पीढ़ी द्वारा प्रेरित'।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-23"
+        },
+        {
+          "prompt": {
+            "en": "What specific promise of the BJP has been brought to the forefront of political debate in the Darjeeling hills due to the recent shutdown?",
+            "hi": "हाल के बंद के कारण दार्जिलिंग पहाड़ियों में राजनीतिक बहस में भाजपा का कौन सा विशिष्ट वादा सामने आया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A promise for increased tourism development in the region.",
+                "hi": "क्षेत्र में पर्यटन विकास को बढ़ाने का वादा।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "the BJP's long-standing promise of a permanent political solution.",
+                "hi": "स्थायी राजनीतिक समाधान का भाजपा का पुराना वादा।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A promise to establish new educational institutions.",
+                "hi": "नए शिक्षण संस्थान स्थापित करने का वादा."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A promise to improve road infrastructure and connectivity.",
+                "hi": "सड़क बुनियादी ढांचे और कनेक्टिविटी में सुधार का वादा।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The shutdown 'has brought the BJP's long-standing promise of a permanent political solution to the centre of the political debate in the hills'.\nSource: https://www.thehindu.com/news/national/gorkhaland-activist-on-15-day-hunger-strike-calls-indefinite-bandh-in-darjeeling-bjp-opposes/article71821324.ece",
+            "hi": "बंद ने 'स्थायी राजनीतिक समाधान के भाजपा के लंबे समय के वादे को पहाड़ियों में राजनीतिक बहस के केंद्र में ला दिया है।'\nस्रोत: https://www.thehindu.com/news/national/gorkhaland-activist-on-15-day-hunger-strike-calls-indefinite-bandh-in-darjeeling-bjp-opposes/article71821324.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/gorkhaland-activist-on-15-day-hunger-strike-calls-indefinite-bandh-in-darjeeling-bjp-opposes/article71821324.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-24"
+        },
+        {
+          "prompt": {
+            "en": "What was a key characteristic of the tariff rate India secured in the India-U.S. deal, according to Sambit Patra?",
+            "hi": "भारत-अमेरिका समझौते में भारत द्वारा सुरक्षित टैरिफ दर की एक प्रमुख विशेषता क्या थी? संबित पात्रा के मुताबिक डील?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It was higher than the rates offered to other developing nations.",
+                "hi": "यह अन्य विकासशील देशों को दी जाने वाली दरों से अधिक थी।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It was a standard rate applied globally to all trade partners.",
+                "hi": "यह वैश्विक स्तर पर सभी व्यापार भागीदारों के लिए लागू एक मानक दर थी।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It was subject to annual renegotiation based on market conditions.",
+                "hi": "यह बाज़ार स्थितियों के आधार पर वार्षिक पुन: बातचीत के अधीन था।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "India secured the deal at a tariff rate lower than those of its neighbouring countries.",
+                "hi": "भारत ने अपने पड़ोसी देशों की तुलना में कम टैरिफ दर पर सौदा हासिल किया।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "Sambit Patra asserted that 'India secured the deal at a tariff rate lower than those of its neighbouring countries'.\nSource: https://www.thehindu.com/news/national/rahul-gandhi-perpetual-rudali-of-indian-politics-spreading-misinformation-on-india-us-deal-bjp/article71821339.ece",
+            "hi": "संबित पात्रा ने जोर देकर कहा कि 'भारत ने अपने पड़ोसी देशों की तुलना में कम टैरिफ दर पर सौदा हासिल किया।'\nस्रोत: https://www.thehindu.com/news/national/rahul-gandhi-perpetual-rudali-of-indian-politics-spreading-misinformation-on-india-us-deal-bjp/article71821339.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/rahul-gandhi-perpetual-rudali-of-indian-politics-spreading-misinformation-on-india-us-deal-bjp/article71821339.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-25"
+        },
+        {
+          "prompt": {
+            "en": "How does the G-20 Doral Declaration's stance on energy mix align with India's approach, as highlighted by Foreign Secretary Vikram Misri?",
+            "hi": "जैसा कि विदेश सचिव विक्रम मिस्री ने रेखांकित किया, ऊर्जा मिश्रण पर जी-20 डोरल घोषणा का रुख भारत के दृष्टिकोण से कैसे मेल खाता है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It mandates a specific renewable energy target for all nations.",
+                "hi": "यह सभी देशों के लिए एक विशिष्ट नवीकरणीय ऊर्जा लक्ष्य अनिवार्य करता है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It promotes a uniform energy policy across all G-20 members.",
+                "hi": "यह सभी G-20 सदस्यों के बीच एक समान ऊर्जा नीति को बढ़ावा देता है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "underlined the sovereign right of member countries to choose their suitable energy mix, which is in line with India’s approach.",
+                "hi": "सदस्य देशों के अपने उपयुक्त ऊर्जा मिश्रण को चुनने के संप्रभु अधिकार को रेखांकित किया गया, जो भारत के दृष्टिकोण के अनुरूप है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It restricts the use of fossil fuels for developing nations.",
+                "hi": "यह विकासशील देशों के लिए जीवाश्म ईंधन के उपयोग को प्रतिबंधित करता है।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "Foreign Secretary Vikram Misri pointed out that the Declaration 'underlined the sovereign right of member countries to choose their suitable energy mix, which is in line with India’s approach'.\nSource: https://www.thehindu.com/news/national/doral-declaration-reflects-indian-positions-foreign-secretary/article71821022.ece",
+            "hi": "विदेश सचिव विक्रम मिस्री ने बताया कि घोषणापत्र 'अपने उपयुक्त ऊर्जा मिश्रण को चुनने के लिए सदस्य देशों के संप्रभु अधिकार को रेखांकित करता है, जो भारत के दृष्टिकोण के अनुरूप है।'\nस्रोत: https://www.thehindu.com/news/national/doral-declaration-reflects-indian-positions-foreign-secretary/article71821022.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/doral-declaration-reflects-indian-positions-foreign-secretary/article71821022.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-26"
+        },
+        {
+          "prompt": {
+            "en": "What are the primary risks currently facing farm incomes and rural consumption in India?",
+            "hi": "वर्तमान में भारत में कृषि आय और ग्रामीण उपभोग के सामने कौन से प्राथमिक जोखिम हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Increased industrialization and urban migration.",
+                "hi": "औद्योगीकरण और शहरी प्रवास में वृद्धि।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "farm incomes and rural consumption facing mounting risks.",
+                "hi": "कृषि आय और ग्रामीण उपभोग को बढ़ते जोखिम का सामना करना पड़ रहा है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Lack of access to international markets for agricultural products.",
+                "hi": "कृषि उत्पादों के लिए अंतर्राष्ट्रीय बाज़ारों तक पहुँच का अभाव।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Overproduction leading to significant price drops.",
+                "hi": "अधिक उत्पादन के कारण कीमतों में भारी गिरावट आई।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt explicitly states that 'With farm incomes and rural consumption facing mounting risks', farmers and industry players are looking for relief.\nSource: https://www.thehindu.com/business/Economy//article71818525.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है कि 'कृषि आय और ग्रामीण खपत बढ़ते जोखिमों का सामना कर रही है', किसान और उद्योग के खिलाड़ी राहत की तलाश में हैं।\nस्रोत: https://www.thehindu.com/business/Economy//article71818525.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/business/Economy//article71818525.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-27"
+        },
+        {
+          "prompt": {
+            "en": "What were the immediate demands of the family members following the Bengal mine explosion?",
+            "hi": "बंगाल खदान विस्फोट के बाद परिवार के सदस्यों की तात्कालिक माँगें क्या थीं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Family members demand to see bodies and seek a list of those deceased.",
+                "hi": "परिवार के सदस्य शवों को देखने और मृतकों की सूची मांगने की मांग कर रहे हैं।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "They requested an independent inquiry into the incident.",
+                "hi": "उन्होंने घटना की स्वतंत्र जांच का अनुरोध किया।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "They asked for improved safety regulations in mines.",
+                "hi": "उन्होंने खदानों में सुरक्षा नियमों में सुधार की मांग की।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "They demanded financial compensation and government jobs.",
+                "hi": "उन्होंने आर्थिक मुआवजा और सरकारी नौकरी की मांग की."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states that 'Family members demand to see bodies and seek a list of those deceased' after the mine explosion.\nSource: https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
+            "hi": "अंश में कहा गया है कि 'खान विस्फोट के बाद परिवार के सदस्य शवों को देखने और मृतकों की सूची मांगने की मांग करते हैं।'\nस्रोत: https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-28"
+        },
+        {
+          "prompt": {
+            "en": "What was the immediate consequence of the blast inside a coal mine in West Bengal on Sunday evening?",
+            "hi": "रविवार शाम पश्चिम बंगाल में कोयला खदान के अंदर हुए विस्फोट का तात्कालिक परिणाम क्या हुआ?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The mine was immediately shut down permanently.",
+                "hi": "खदान को तुरंत स्थायी रूप से बंद कर दिया गया।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A fire broke out on the surface, causing widespread damage.",
+                "hi": "सतह पर आग लग गई, जिससे व्यापक क्षति हुई।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Local residents were evacuated from the surrounding area.",
+                "hi": "स्थानीय निवासियों को आसपास के क्षेत्र से हटा दिया गया।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "More than 50 miners became trapped after a blast inside a coal mine.",
+                "hi": "कोयला खदान के अंदर विस्फोट के बाद 50 से अधिक खनिक फंस गए."
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The source explicitly states that 'More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening'.\nSource: BBC News · https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+            "hi": "सूत्र ने स्पष्ट रूप से बताया कि 'रविवार शाम को भारत के पश्चिम बंगाल राज्य में एक कोयला खदान के अंदर विस्फोट के बाद 50 से अधिक खनिक फंस गए।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-29"
         }
       ],
       "quarantined": [],
@@ -843,6 +1494,1254 @@
       ],
       "release_wave": 1,
       "release_at": "2026-12-16T06:30:00+05:30"
+    },
+    {
+      "title": "Economy, Business & Finance",
+      "source_filename": "daily-2026-12-16.json",
+      "questions": [
+        {
+          "prompt": {
+            "en": "What significant economic agreement is PM Modi scheduled to sign in Belgium?",
+            "hi": "पीएम मोदी बेल्जियम में किस महत्वपूर्ण आर्थिक समझौते पर हस्ताक्षर करने वाले हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A defense cooperation agreement with the EU.",
+                "hi": "यूरोपीय संघ के साथ एक रक्षा सहयोग समझौता।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A bilateral investment treaty with Belgium.",
+                "hi": "बेल्जियम के साथ द्विपक्षीय निवेश संधि।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "sign a landmark trade deal with the European Union.",
+                "hi": "यूरोपीय संघ के साथ एक ऐतिहासिक व्यापार समझौते पर हस्ताक्षर करें।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A cultural exchange program with the EU.",
+                "hi": "यूरोपीय संघ के साथ एक सांस्कृतिक आदान-प्रदान कार्यक्रम।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states that 'In Belgium, Mr. Modi is scheduled to sign a landmark trade deal with the European Union'.\nSource: https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
+            "hi": "अंश में कहा गया है कि 'बेल्जियम में, श्री मोदी यूरोपीय संघ के साथ एक ऐतिहासिक व्यापार समझौते पर हस्ताक्षर करने वाले हैं।'\nस्रोत: https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-30"
+        },
+        {
+          "prompt": {
+            "en": "According to EU Ambassador Jean-Eric Paquet, what is the significance of the Free Trade Agreement (FTA) between the EU and India in terms of global economic scale?",
+            "hi": "यूरोपीय संघ के राजदूत जीन-एरिक पैक्वेट के अनुसार, वैश्विक आर्थिक पैमाने के संदर्भ में यूरोपीय संघ और भारत के बीच मुक्त व्यापार समझौते (एफटीए) का क्या महत्व है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe.",
+                "hi": "एफटीए दुनिया की 20% से अधिक जीडीपी, दो अरब लोगों का प्रतिनिधित्व करता है, जो भारत या यूरोप में अब तक का सबसे बड़ा एफटीए है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It primarily focuses on agricultural trade and food security.",
+                "hi": "यह मुख्य रूप से कृषि व्यापार और खाद्य सुरक्षा पर केंद्रित है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It is a small regional agreement with limited global impact.",
+                "hi": "यह सीमित वैश्विक प्रभाव वाला एक छोटा क्षेत्रीय समझौता है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It aims to reduce tariffs on less than 5% of goods traded.",
+                "hi": "इसका लक्ष्य व्यापारित वस्तुओं के 5% से कम पर टैरिफ को कम करना है।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "EU Ambassador Jean-Eric Paquet stated that 'The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe'.\nSource: https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+            "hi": "यूरोपीय संघ के राजदूत जीन-एरिक पैक्वेट ने कहा कि 'एफटीए दुनिया के सकल घरेलू उत्पाद के 20% से अधिक, दो अरब लोगों का प्रतिनिधित्व करता है, यह भारत या यूरोप में अब तक का सबसे बड़ा एफटीए है।'\nस्रोत: https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-31"
+        },
+        {
+          "prompt": {
+            "en": "What was the performance of Brent crude, the global oil benchmark, during the early trade when stock markets tumbled?",
+            "hi": "शुरुआती कारोबार के दौरान जब शेयर बाजार गिरे तो वैश्विक तेल बेंचमार्क ब्रेंट क्रूड का प्रदर्शन क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Brent crude, the global oil benchmark, traded 1.02% higher at $83.98 per barrel.",
+                "hi": "वैश्विक तेल बेंचमार्क ब्रेंट क्रूड 1.02% बढ़कर 83.98 डॉलर प्रति बैरल पर कारोबार कर रहा था।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It remained unchanged.",
+                "hi": "यह अपरिवर्तित रहा."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It experienced a significant drop of over 5%.",
+                "hi": "इसमें 5% से अधिक की महत्वपूर्ण गिरावट देखी गई।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It traded 1.02% lower.",
+                "hi": "इसने 1.02% कम कारोबार किया।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt explicitly states that 'Brent crude, the global oil benchmark, traded 1.02% higher at $83.98 per barrel' during the early trade.\nSource: https://www.thehindu.com/business/markets/stock-markets-tumble-in-early-trade-sensex-drops-689-points/article71821166.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है कि 'शुरुआती कारोबार के दौरान वैश्विक तेल बेंचमार्क ब्रेंट क्रूड 1.02% बढ़कर 83.98 डॉलर प्रति बैरल पर कारोबार कर रहा था।'\nस्रोत: https://www.thehindu.com/business/markets/stock-markets-tumble-in-early-trade-sensex-drops-689-points/article71821166.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/markets/stock-markets-tumble-in-early-trade-sensex-drops-689-points/article71821166.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-32"
+        },
+        {
+          "prompt": {
+            "en": "What factors, according to forex traders, helped mitigate the fall of the Indian Rupee against the U.S. dollar in early trade?",
+            "hi": "विदेशी मुद्रा व्यापारियों के अनुसार, किन कारकों ने शुरुआती कारोबार में अमेरिकी डॉलर के मुकाबले भारतीय रुपये की गिरावट को कम करने में मदद की?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Foreign Institutional Investor (FII) inflows and optimism surrounding the trade deal talks cushioned the rupee’s fall.",
+                "hi": "विदेशी संस्थागत निवेशकों (एफआईआई) के प्रवाह और व्यापार समझौते पर बातचीत को लेकर आशावाद ने रुपये की गिरावट को कम किया।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A significant increase in crude oil prices.",
+                "hi": "कच्चे तेल की कीमतों में भारी बढ़ोतरी."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Increased domestic demand for the dollar and rising inflation.",
+                "hi": "डॉलर की बढ़ती घरेलू मांग और बढ़ती मुद्रास्फीति।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Government intervention through currency devaluation.",
+                "hi": "मुद्रा अवमूल्यन के माध्यम से सरकारी हस्तक्षेप।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "Forex traders indicated that 'Foreign Institutional Investor (FII) inflows and optimism surrounding the trade deal talks cushioned the rupee’s fall'.\nSource: https://www.thehindu.com/business/markets/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821025.ece",
+            "hi": "विदेशी मुद्रा व्यापारियों ने संकेत दिया कि 'विदेशी संस्थागत निवेशक (एफआईआई) के प्रवाह और व्यापार सौदे की बातचीत को लेकर आशावाद ने रुपये की गिरावट को कम कर दिया।'\nस्रोत: https://www.thehindu.com/business/markets/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821025.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/markets/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821025.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-33"
+        },
+        {
+          "prompt": {
+            "en": "By what percentage did Nvidia's shares fall to reach $119.18, which is less than half its peak level?",
+            "hi": "एनवीडिया के शेयर कितने प्रतिशत गिरकर $119.18 पर पहुंच गए, जो कि इसके उच्चतम स्तर के आधे से भी कम है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Shares of the chip company fell 3.6% to $119.18.",
+                "hi": "चिप कंपनी के शेयर 3.6% गिरकर 119.18 डॉलर पर आ गए।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "50%.",
+                "hi": "50%."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "2.9%.",
+                "hi": "2.9%।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "1.02%.",
+                "hi": "1.02%."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states that 'Shares of the chip company fell 3.6% to $119.18'.\nSource: https://www.thehindu.com/business/nvidia-shares-down-50-or-almost-29-tn-from-peak/article71820037.ece",
+            "hi": "अंश में कहा गया है कि 'चिप कंपनी के शेयर 3.6% गिरकर 119.18 डॉलर पर आ गए।'\nस्रोत: https://www.thehindu.com/business/nvidia-shares-down-50-or-almost-29-tn-from-peak/article71820037.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/nvidia-shares-down-50-or-almost-29-tn-from-peak/article71820037.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-34"
+        },
+        {
+          "prompt": {
+            "en": "Which committee of HDFC Bank recommended the appointment of the new independent directors?",
+            "hi": "एचडीएफसी बैंक की किस समिति ने नए स्वतंत्र निदेशकों की नियुक्ति की सिफारिश की?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The bank's Governance, Nomination and Remuneration Committee (GNRC).",
+                "hi": "बैंक की शासन व्यवस्था, नामांकन और पारिश्रमिक समिति (जीएनआरसी)।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The Audit Committee.",
+                "hi": "लेखापरीक्षा समिति."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The Risk Management Committee.",
+                "hi": "जोखिम प्रबंधन समिति."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The Stakeholder Relationship Committee.",
+                "hi": "हितधारक संबंध समिति."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "HDFC Bank stated in a regulatory filing that 'The bank's Governance, Nomination and Remuneration Committee (GNRC), at its meeting on December 14, recommended the appointment of Bharat Anand, Anshula Kant and Shanti Lal Jain as independent directors'.\nSource: https://www.thehindu.com/business/hdfc-bank-appoints-three-new-independent-directors-to-its-board/article71819690.ece",
+            "hi": "एचडीएफसी बैंक ने एक नियामक फाइलिंग में कहा कि 'बैंक की गवर्नेंस, नामांकन और पारिश्रमिक समिति (जीएनआरसी) ने 14 दिसंबर को अपनी बैठक में स्वतंत्र निदेशक के रूप में भरत आनंद, अंशुला कांत और शांति लाल जैन की नियुक्ति की सिफारिश की।'\nस्रोत: https://www.thehindu.com/business/hdfc-bank-appoints-three-new-independent-directors-to-its-board/article71819690.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/hdfc-bank-appoints-three-new-independent-directors-to-its-board/article71819690.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-35"
+        },
+        {
+          "prompt": {
+            "en": "What are the primary objectives of SEBI's proposed uniform dormancy rules for demat and trading accounts?",
+            "hi": "डीमैट और ट्रेडिंग खातों के लिए सेबी के प्रस्तावित समान निष्क्रियता नियमों के प्राथमिक उद्देश्य क्या हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "bringing uniformity in the classification of dormant demat and trading accounts, simplifying compliance for intermediaries and strengthening safeguards against fraud and misuse.",
+                "hi": "निष्क्रिय डीमैट और ट्रेडिंग खातों के वर्गीकरण में एकरूपता लाना, मध्यस्थों के लिए अनुपालन को सरल बनाना और धोखाधड़ी और दुरुपयोग के खिलाफ सुरक्षा उपायों को मजबूत करना।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Encouraging active trading among all account holders.",
+                "hi": "सभी खाताधारकों के बीच सक्रिय व्यापार को प्रोत्साहित करना।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Restricting access to online trading platforms for new users.",
+                "hi": "नए उपयोगकर्ताओं के लिए ऑनलाइन ट्रेडिंग प्लेटफॉर्म तक पहुंच प्रतिबंधित करना।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Increasing transaction fees for dormant accounts.",
+                "hi": "निष्क्रिय खातों के लिए लेनदेन शुल्क बढ़ाना।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states that 'The proposals are aimed at bringing uniformity in the classification of dormant demat and trading accounts, simplifying compliance for intermediaries and strengthening safeguards against fraud and misuse'.\nSource: https://www.thehindu.com/business/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/article71819678.ece",
+            "hi": "अंश में कहा गया है कि 'प्रस्तावों का उद्देश्य निष्क्रिय डीमैट और ट्रेडिंग खातों के वर्गीकरण में एकरूपता लाना, मध्यस्थों के लिए अनुपालन को सरल बनाना और धोखाधड़ी और दुरुपयोग के खिलाफ सुरक्षा उपायों को मजबूत करना है।'\nस्रोत: https://www.thehindu.com/business/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/article71819678.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/article71819678.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-36"
+        },
+        {
+          "prompt": {
+            "en": "What is the announced value of the trade deal between India and the US?",
+            "hi": "भारत और अमेरिका के बीच व्यापार समझौते का घोषित मूल्य क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "$200 billion.",
+                "hi": "$200 बिलियन."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "$1 trillion.",
+                "hi": "$1 ट्रिलियन."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "India and the US announce a $500bn trade deal.",
+                "hi": "भारत और अमेरिका ने 500 अरब डॉलर के व्यापार समझौते की घोषणा की।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "$50 billion.",
+                "hi": "$50 बिलियन."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The headline and text explicitly state that 'India and the US announce a $500bn trade deal'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक और पाठ में स्पष्ट रूप से कहा गया है कि 'भारत और अमेरिका ने $500 बिलियन के व्यापार समझौते की घोषणा की है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-37"
+        },
+        {
+          "prompt": {
+            "en": "Where is PM Modi scheduled to sign a landmark trade deal with the European Union?",
+            "hi": "यूरोपीय संघ के साथ एक ऐतिहासिक व्यापार समझौते पर हस्ताक्षर करने के लिए पीएम मोदी कहाँ जाने वाले हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "In France.",
+                "hi": "फ़्रांस में."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "In the United States.",
+                "hi": "संयुक्त राज्य अमेरिका में."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "In India.",
+                "hi": "भारत में."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "In Belgium, Mr. Modi is scheduled to sign a landmark trade deal with the European Union.",
+                "hi": "बेल्जियम में, श्री मोदी यूरोपीय संघ के साथ एक ऐतिहासिक व्यापार समझौते पर हस्ताक्षर करने वाले हैं।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt clearly states that 'In Belgium, Mr. Modi is scheduled to sign a landmark trade deal with the European Union'.\nSource: https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है कि 'बेल्जियम में, श्री मोदी यूरोपीय संघ के साथ एक ऐतिहासिक व्यापार समझौते पर हस्ताक्षर करने वाले हैं।'\nस्रोत: https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-38"
+        },
+        {
+          "prompt": {
+            "en": "What is the estimated population covered by the Free Trade Agreement (FTA) between the EU and India, according to EU Ambassador Jean-Eric Paquet?",
+            "hi": "यूरोपीय संघ के राजदूत जीन-एरिक पैक्वेट के अनुसार, यूरोपीय संघ और भारत के बीच मुक्त व्यापार समझौते (एफटीए) के तहत अनुमानित जनसंख्या कितनी है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "One billion people.",
+                "hi": "एक अरब लोग."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "two billion people.",
+                "hi": "दो अरब लोग."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Five hundred million people.",
+                "hi": "पांच सौ करोड़ लोग."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Three billion people.",
+                "hi": "तीन अरब लोग."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "EU Ambassador Jean-Eric Paquet stated that the FTA represents 'two billion people'.\nSource: https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+            "hi": "यूरोपीय संघ के राजदूत जीन-एरिक पैक्वेट ने कहा कि एफटीए 'दो अरब लोगों' का प्रतिनिधित्व करता है।\nस्रोत: https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-39"
+        },
+        {
+          "prompt": {
+            "en": "What was the value of the Indian Rupee against the U.S. dollar in early trade?",
+            "hi": "शुरुआती कारोबार में अमेरिकी डॉलर के मुकाबले भारतीय रुपये का मूल्य क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "82.10.",
+                "hi": "82.10."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "91.99.",
+                "hi": "91.99."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Rupee falls by 11 paise to 92.10 against U.S. dollar in early trade.",
+                "hi": "शुरुआती कारोबार में अमेरिकी डॉलर के मुकाबले रुपया 11 पैसे गिरकर 92.10 पर आ गया।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "92.21.",
+                "hi": "92.21."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The headline explicitly states that the 'Rupee falls by 11 paise to 92.10 against U.S. dollar in early trade'.\nSource: https://www.thehindu.com/business/markets/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821025.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है कि 'शुरुआती कारोबार में अमेरिकी डॉलर के मुकाबले रुपया 11 पैसे गिरकर 92.10 पर आ गया।'\nस्रोत: https://www.thehindu.com/business/markets/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821025.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/markets/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821025.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-40"
+        },
+        {
+          "prompt": {
+            "en": "What specific types of accounts are targeted by SEBI's proposed uniform dormancy rules?",
+            "hi": "सेबी के प्रस्तावित एकसमान निष्क्रियता नियमों द्वारा किस विशिष्ट प्रकार के खातों को लक्षित किया गया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Savings bank accounts and current accounts.",
+                "hi": "बचत बैंक खाते और चालू खाते."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Fixed deposit accounts and recurring deposit accounts.",
+                "hi": "सावधि जमा खाते और आवर्ती जमा खाते।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "dormant demat and trading accounts.",
+                "hi": "निष्क्रिय डीमैट और ट्रेडिंग खाते।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Loan accounts and credit card accounts.",
+                "hi": "ऋण खाते और क्रेडिट कार्ड खाते."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The proposals are aimed at bringing uniformity in the classification of 'dormant demat and trading accounts'.\nSource: https://www.thehindu.com/business/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/article71819678.ece",
+            "hi": "प्रस्तावों का उद्देश्य 'निष्क्रिय डीमैट और ट्रेडिंग खातों' के वर्गीकरण में एकरूपता लाना है।\nस्रोत: https://www.thehindu.com/business/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/article71819678.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/article71819678.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-41"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 2,
+      "release_at": "2026-12-16T13:00:00+05:30"
+    },
+    {
+      "title": "Science, Environment & World Affairs",
+      "source_filename": "daily-2026-12-16.json",
+      "questions": [
+        {
+          "prompt": {
+            "en": "What significant innovation was introduced for the first time in a parachute system in India during ISRO's recent Gaganyaan test?",
+            "hi": "इसरो के हालिया गगनयान परीक्षण के दौरान भारत में पैराशूट प्रणाली में पहली बार कौन सा महत्वपूर्ण नवाचार पेश किया गया था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "a two-stage reefing configuration was introduced in a parachute system in India.",
+                "hi": "भारत में पैराशूट प्रणाली में दो-चरणीय रीफ़िंग कॉन्फ़िगरेशन पेश किया गया था।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A fully autonomous deployment system.",
+                "hi": "एक पूर्णतः स्वायत्त परिनियोजन प्रणाली."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A new material for parachute fabrication.",
+                "hi": "पैराशूट निर्माण के लिए एक नई सामग्री।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A single-stage reefing configuration.",
+                "hi": "एकल-चरण रीफ़िंग कॉन्फ़िगरेशन।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "ISRO stated that the test 'was the first time that a two-stage reefing configuration was introduced in a parachute system in India'.\nSource: https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
+            "hi": "इसरो ने कहा कि यह परीक्षण 'पहली बार था कि भारत में पैराशूट प्रणाली में दो-चरणीय रीफिंग कॉन्फ़िगरेशन पेश किया गया था।'\nस्रोत: https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-42"
+        },
+        {
+          "prompt": {
+            "en": "According to scientists, what complex behaviors had bacteria mastered long before the emergence of humans or complex life?",
+            "hi": "वैज्ञानिकों के अनुसार, मनुष्य या जटिल जीवन के उद्भव से बहुत पहले बैक्टीरिया ने किन जटिल व्यवहारों पर महारत हासिल कर ली थी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Advanced tool use and language development.",
+                "hi": "उन्नत उपकरण उपयोग और भाषा विकास।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Photosynthesis and cellular respiration.",
+                "hi": "प्रकाश संश्लेषण और सेलुलर श्वसन।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Genetic engineering and space travel.",
+                "hi": "जेनेटिक इंजीनियरिंग और अंतरिक्ष यात्रा।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "bacteria had mastered social networking and collective action.",
+                "hi": "बैक्टीरिया ने सोशल नेटवर्किंग और सामूहिक कार्रवाई में महारत हासिल कर ली थी।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states that 'Long before humans or even complex life emerged on the earth, bacteria had mastered social networking and collective action'.\nSource: https://www.thehindu.com/sci-tech/science/quorum-sensing-scientists-are-snooping-on-bacteria-to-clean-water-fight-disease/article71820765.ece",
+            "hi": "अंश में कहा गया है कि 'मानव या यहां तक कि जटिल जीवन के पृथ्वी पर उभरने से बहुत पहले, बैक्टीरिया ने सामाजिक नेटवर्किंग और सामूहिक कार्रवाई में महारत हासिल कर ली थी।'\nस्रोत: https://www.thehindu.com/sci-tech/science/quorum-sensing-scientists-are-snooping-on-bacteria-to-clean-water-fight-disease/article71820765.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/quorum-sensing-scientists-are-snooping-on-bacteria-to-clean-water-fight-disease/article71820765.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-43"
+        },
+        {
+          "prompt": {
+            "en": "According to the award-winning scientist, how can understanding bacterial behavior be beneficial?",
+            "hi": "पुरस्कार विजेता वैज्ञानिक के अनुसार, बैक्टीरिया के व्यवहार को समझना कैसे फायदेमंद हो सकता है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It can help in developing new forms of communication.",
+                "hi": "यह संचार के नए रूपों को विकसित करने में मदद कर सकता है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "our understanding of bacterial behaviour can help in creating new therapies.",
+                "hi": "जीवाणु व्यवहार के बारे में हमारी समझ नई चिकित्साएँ बनाने में मदद कर सकती है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It can assist in predicting weather patterns.",
+                "hi": "यह मौसम के मिजाज की भविष्यवाणी करने में सहायता कर सकता है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It can lead to the discovery of new planets.",
+                "hi": "इससे नए ग्रहों की खोज हो सकती है।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The scientist believes that 'our understanding of bacterial behaviour can help in creating new therapies'.\nSource: https://www.thehindu.com/sci-tech/science/bacteria-can-talk-to-each-other-and-are-multilingual-says-biologist/article70621029.ece",
+            "hi": "वैज्ञानिक का मानना है कि 'बैक्टीरियल व्यवहार के बारे में हमारी समझ नई थेरेपी बनाने में मदद कर सकती है।'\nस्रोत: https://www.thehindu.com/sci-tech/science/bacteria-can-talk-to-each-other-and-are-multilingual-says-biologist/article70621029.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/bacteria-can-talk-to-each-other-and-are-multilingual-says-biologist/article70621029.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-44"
+        },
+        {
+          "prompt": {
+            "en": "What are spicules, as described in the IIA study on the sun's atmosphere?",
+            "hi": "सूर्य के वायुमंडल पर आईआईए अध्ययन में वर्णित स्पाइक्यूल्स क्या हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Large solar flares that cause geomagnetic storms.",
+                "hi": "बड़ी सौर ज्वालाएँ जो भू-चुंबकीय तूफान का कारण बनती हैं।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Dark spots on the sun's surface indicating cooler regions.",
+                "hi": "सूर्य की सतह पर काले धब्बे ठंडे क्षेत्रों का संकेत देते हैं।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Spicules are narrow jets of magnetised plasma ejected from the chromosphere, a layer above the sun’s visible surface.",
+                "hi": "स्पाइक्यूल्स क्रोमोस्फीयर से निकले चुंबकीय प्लाज्मा के संकीर्ण जेट हैं, जो सूर्य की दृश्य सतह के ऊपर एक परत है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Regions of intense magnetic activity in the sun's core.",
+                "hi": "सूर्य के कोर में तीव्र चुंबकीय गतिविधि के क्षेत्र।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The IIA study describes spicules as 'narrow jets of magnetised plasma ejected from the chromosphere, a layer above the sun’s visible surface'.\nSource: https://www.thehindu.com/sci-tech/science/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece",
+            "hi": "आईआईए अध्ययन में स्पाइक्यूल्स का वर्णन 'सूर्य की दृश्य सतह के ऊपर एक परत, क्रोमोस्फीयर से निकाले गए चुंबकीय प्लाज्मा के संकीर्ण जेट' के रूप में किया गया है।\nस्रोत: https://www.thehindu.com/sci-tech/science/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-45"
+        },
+        {
+          "prompt": {
+            "en": "What is the typical size range for the mineral grains and rock fragments that constitute sand?",
+            "hi": "रेत बनाने वाले खनिज कणों और चट्टान के टुकड़ों के लिए विशिष्ट आकार सीमा क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Greater than five millimetres.",
+                "hi": "पाँच मिलीमीटर से अधिक."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "typically less than two millimetres in size.",
+                "hi": "आम तौर पर आकार में दो मिलीमीटर से कम।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Between two and five millimetres.",
+                "hi": "दो से पांच मिलीमीटर के बीच."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Exactly one millimetre.",
+                "hi": "बिल्कुल एक मिलीमीटर."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The definition of sand states it is 'made up of tiny mineral grains and rock fragments, typically less than two millimetres in size'.\nSource: https://www.thehindu.com/sci-tech/science/where-does-sand-come-from-every-grain-has-a-detailed-travel-history/article71816506.ece",
+            "hi": "रेत की परिभाषा में कहा गया है कि यह 'छोटे खनिज कणों और चट्टान के टुकड़ों से बना है, आमतौर पर आकार में दो मिलीमीटर से कम।'\nस्रोत: https://www.thehindu.com/sci-tech/science/where-does-sand-come-from-every-grain-has-a-detailed-travel-history/article71816506.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/where-does-sand-come-from-every-grain-has-a-detailed-travel-history/article71816506.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-46"
+        },
+        {
+          "prompt": {
+            "en": "What is the recent decision by European ministers regarding their space exploration efforts?",
+            "hi": "यूरोपीय मंत्रियों द्वारा अपने अंतरिक्ष अन्वेषण प्रयासों के संबंध में हालिया निर्णय क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To collaborate more closely with Nasa and SpaceX.",
+                "hi": "नासा और स्पेसएक्स के साथ अधिक निकटता से सहयोग करना।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To cease all independent space exploration initiatives.",
+                "hi": "सभी स्वतंत्र अंतरिक्ष अन्वेषण पहलों को बंद करना।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+                "hi": "नासा और स्पेसएक्स की मदद के बिना एक क्षेत्रीय अंतरिक्ष कार्यक्रम की योजना विकसित करने के लिए मतदान किया।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To focus solely on satellite technology development.",
+                "hi": "केवल उपग्रह प्रौद्योगिकी विकास पर ध्यान केंद्रित करना।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "European ministers 'have voted to develop plans for a regional space programme without the help of Nasa and SpaceX'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+            "hi": "यूरोपीय मंत्रियों ने 'नासा और स्पेसएक्स की मदद के बिना एक क्षेत्रीय अंतरिक्ष कार्यक्रम की योजना विकसित करने के लिए मतदान किया है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-47"
+        },
+        {
+          "prompt": {
+            "en": "What were the two primary topics that dominated discussions at the G20 summit hosted by Trump?",
+            "hi": "ट्रम्प द्वारा आयोजित जी20 शिखर सम्मेलन में चर्चा में प्रमुख दो प्राथमिक विषय क्या थे?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Global economic recovery and climate change initiatives.",
+                "hi": "वैश्विक आर्थिक सुधार और जलवायु परिवर्तन पहल।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "International trade agreements and space exploration policies.",
+                "hi": "अंतर्राष्ट्रीय व्यापार समझौते और अंतरिक्ष अन्वेषण नीतियां।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Public health crises and cultural exchange programs.",
+                "hi": "सार्वजनिक स्वास्थ्य संकट और सांस्कृतिक आदान-प्रदान कार्यक्रम।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+                "hi": "यूक्रेन में युद्ध चर्चा पर हावी रहा, जबकि एआई विनियमन पर बहुत कम प्रगति हुई।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The G20 summit ended 'with the war in Ukraine dominating discussions, while yielding little progress on AI regulation'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+            "hi": "जी20 शिखर सम्मेलन 'यूक्रेन में युद्ध पर हावी चर्चा के साथ समाप्त हुआ, जबकि एआई विनियमन पर बहुत कम प्रगति हुई।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-48"
+        },
+        {
+          "prompt": {
+            "en": "Where did the first part of the largest prisoner exchange between Russia and Ukraine take place?",
+            "hi": "रूस और यूक्रेन के बीच सबसे बड़े कैदी विनिमय का पहला भाग कहाँ हुआ था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "In Ukraine.",
+                "hi": "यूक्रेन में."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The first part of the exchange has taken place in Belarus on Tuesday.",
+                "hi": "आदान-प्रदान का पहला भाग मंगलवार को बेलारूस में हुआ है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "In Russia.",
+                "hi": "रूस में."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "In Abu Dhabi.",
+                "hi": "अबू धाबी में."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states that 'The first part of the exchange has taken place in Belarus on Tuesday'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है कि 'विनिमय का पहला भाग मंगलवार को बेलारूस में हुआ है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-49"
+        },
+        {
+          "prompt": {
+            "en": "According to Anthropic co-founder Jack Clark, what significant point in AI development is currently underway?",
+            "hi": "एंथ्रोपिक के सह-संस्थापक जैक क्लार्क के अनुसार, वर्तमान में AI विकास में कौन सा महत्वपूर्ण बिंदु चल रहा है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The development of sentient AI.",
+                "hi": "संवेदनशील एआई का विकास।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+                "hi": "तथाकथित \"विलक्षणता\" - जिसकी एआई में अग्रणी हस्तियों द्वारा लंबे समय से भविष्यवाणी की गई है - चल रही है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The complete integration of AI into human biology.",
+                "hi": "मानव जीव विज्ञान में एआई का पूर्ण एकीकरण।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The widespread adoption of AI in all households.",
+                "hi": "सभी घरों में एआई को व्यापक रूप से अपनाना।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "Anthropic co-founder Jack Clark states that 'the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+            "hi": "एंथ्रोपिक के सह-संस्थापक जैक क्लार्क का कहना है कि 'तथाकथित \"विलक्षणता\" - जिसकी एआई में अग्रणी हस्तियों द्वारा लंबे समय से भविष्यवाणी की गई है - चल रही है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-50"
+        },
+        {
+          "prompt": {
+            "en": "In which Indian state was ISRO's recent test for the Gaganyaan main parachute conducted?",
+            "hi": "गगनयान मुख्य पैराशूट के लिए इसरो का हालिया परीक्षण किस भारतीय राज्य में आयोजित किया गया था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "the test conducted in Sheopur, Madhya Pradesh.",
+                "hi": "यह परीक्षण मध्य प्रदेश के श्योपुर में आयोजित किया गया।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Kerala.",
+                "hi": "केरल."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Odisha.",
+                "hi": "ओडिशा."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Karnataka.",
+                "hi": "कर्नाटक."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The space agency said that 'the test conducted in Sheopur, Madhya Pradesh' was for the Gaganyaan main parachute.\nSource: https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
+            "hi": "अंतरिक्ष एजेंसी ने कहा कि 'मध्य प्रदेश के श्योपुर में किया गया परीक्षण' गगनयान के मुख्य पैराशूट के लिए था।\nस्रोत: https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-51"
+        },
+        {
+          "prompt": {
+            "en": "From which layer of the sun are spicules ejected, according to the IIA study?",
+            "hi": "IIA अध्ययन के अनुसार, सूर्य की किस परत से स्पिक्यूल्स निकलते हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The photosphere.",
+                "hi": "फोटोस्फेयर."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "ejected from the chromosphere, a layer above the sun’s visible surface.",
+                "hi": "क्रोमोस्फीयर से बाहर निकाला गया, जो सूर्य की दृश्य सतह के ऊपर एक परत है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The corona.",
+                "hi": "कोरोना."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The core.",
+                "hi": "कोर."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The IIA study states that spicules are 'ejected from the chromosphere, a layer above the sun’s visible surface'.\nSource: https://www.thehindu.com/sci-tech/science/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece",
+            "hi": "आईआईए अध्ययन में कहा गया है कि स्पाइक्यूल्स को 'क्रोमोस्फीयर, सूर्य की दृश्य सतह के ऊपर की एक परत' से बाहर निकाला जाता है।\nस्रोत: https://www.thehindu.com/sci-tech/science/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-52"
+        },
+        {
+          "prompt": {
+            "en": "What was a significant outcome highlighted by the BBC's Sarah Smith regarding the G20 summit?",
+            "hi": "जी20 शिखर सम्मेलन के संबंध में बीबीसी संवाददाता सारा स्मिथ ने किस महत्वपूर्ण परिणाम पर प्रकाश डाला?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A new alliance formed between the US and Russia.",
+                "hi": "अमेरिका और रूस के बीच एक नया गठबंधन बना."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A unanimous agreement on global trade policies.",
+                "hi": "वैश्विक व्यापार नीतियों पर एक सर्वसम्मत समझौता।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "the disagreements that surfaced between the US and its closest partners.",
+                "hi": "अमेरिका और उसके निकटतम साझेदारों के बीच उभरे मतभेद।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A complete resolution of the war in Ukraine.",
+                "hi": "यूक्रेन में युद्ध का पूर्ण समाधान।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The BBC's Sarah Smith highlighted 'the disagreements that surfaced between the US and its closest partners' at the summit.\nSource: BBC News · https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+            "hi": "बीबीसी की सारा स्मिथ ने शिखर सम्मेलन में 'अमेरिका और उसके निकटतम साझेदारों के बीच उभरी असहमतियों' पर प्रकाश डाला।\nस्रोत: BBC News · https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-16-53"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 3,
+      "release_at": "2026-12-16T18:00:00+05:30"
     }
   ],
   "sources": [
@@ -857,6 +2756,16 @@
       "published": "2026-12-15T18:07:05+05:30"
     },
     {
+      "title": "IIA study finds why jet-like structures in the sun’s atmosphere often appear to spin rapidly",
+      "url": "https://www.thehindu.com/sci-tech/science/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece",
+      "published": "2026-12-15T10:37:56+05:30"
+    },
+    {
+      "title": "Where does sand come from? Every grain has a detailed travel history",
+      "url": "https://www.thehindu.com/sci-tech/science/where-does-sand-come-from-every-grain-has-a-detailed-travel-history/article71816506.ece",
+      "published": "2026-12-15T10:04:59+05:30"
+    },
+    {
       "title": "Top court asks for Air India crash report to be submitted confidentially",
       "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T11:29:12+00:00"
@@ -865,6 +2774,11 @@
       "title": "Hope and anguish as Indian miners remain trapped since Sunday",
       "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T07:53:41+00:00"
+    },
+    {
+      "title": "How India became the world's 'protest capital'",
+      "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T00:31:52+00:00"
     },
     {
       "title": "Renuka Meti is director of Karnataka State Higher Education Academy",
@@ -892,9 +2806,19 @@
       "published": "2026-12-15T18:39:08+05:30"
     },
     {
+      "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T13:18:32+00:00"
+    },
+    {
       "title": "Dalit school employee thrashed, urinated on in M.P.’s Chhatarpur; police deny charges",
       "url": "https://www.thehindu.com/news/national/madhya-pradesh/dalit-school-employee-thrashed-urinated-on-in-mps-chhatarpur-police-deny-charges/article71818905.ece",
       "published": "2026-12-15T21:30:05+05:30"
+    },
+    {
+      "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
+      "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+      "published": "2026-12-15T20:56:56+05:30"
     },
     {
       "title": "Kallakurichi sexual harassment case: Madras High Court grants bail to TVK MLA Arul Vignesh",
@@ -905,6 +2829,101 @@
       "title": "Bengal mine explosion LIVE updates: Death toll rises to 18 as rescue efforts continue; unease grows among families",
       "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
       "published": "2026-12-16T11:19:27+05:30"
+    },
+    {
+      "title": "Stock markets tumble in early trade; Sensex drops 689 points",
+      "url": "https://www.thehindu.com/business/markets/stock-markets-tumble-in-early-trade-sensex-drops-689-points/article71821166.ece",
+      "published": "2026-12-16T11:17:28+05:30"
+    },
+    {
+      "title": "Rupee falls by 11 paise to 92.10 against U.S. dollar in early trade",
+      "url": "https://www.thehindu.com/business/markets/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821025.ece",
+      "published": "2026-12-16T10:38:53+05:30"
+    },
+    {
+      "title": "Nvidia shares down 50%, or almost $2.9 tn, from peak",
+      "url": "https://www.thehindu.com/business/nvidia-shares-down-50-or-almost-29-tn-from-peak/article71820037.ece",
+      "published": "2026-12-16T04:27:14+05:30"
+    },
+    {
+      "title": "Rabi crops face bigger El Niño threat as farm stress deepens",
+      "url": "https://www.thehindu.com/business/Economy//article71818525.ece",
+      "published": "2026-12-16T01:36:27+05:30"
+    },
+    {
+      "title": "HDFC Bank appoints three new independent directors to its board",
+      "url": "https://www.thehindu.com/business/hdfc-bank-appoints-three-new-independent-directors-to-its-board/article71819690.ece",
+      "published": "2026-12-15T23:03:37+05:30"
+    },
+    {
+      "title": "Gaganyaan: ISRO conducts new test to validate design of main parachute",
+      "url": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
+      "published": "2026-12-16T09:29:50+05:30"
+    },
+    {
+      "title": "Quorum sensing: Scientists are snooping on bacteria to clean water, fight disease",
+      "url": "https://www.thehindu.com/sci-tech/science/quorum-sensing-scientists-are-snooping-on-bacteria-to-clean-water-fight-disease/article71820765.ece",
+      "published": "2026-12-16T09:11:35+05:30"
+    },
+    {
+      "title": "Bacteria can talk to each other and are multilingual, says biologist",
+      "url": "https://www.thehindu.com/sci-tech/science/bacteria-can-talk-to-each-other-and-are-multilingual-says-biologist/article70621029.ece",
+      "published": "2026-12-16T07:31:44+05:30"
+    },
+    {
+      "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
+      "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T00:42:39+00:00"
+    },
+    {
+      "title": "Watch: Massive search operation after mine explosion in West Bengal",
+      "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T11:15:07+00:00"
+    },
+    {
+      "title": "Europe votes to develop independent astronaut programme",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T16:49:01+00:00"
+    },
+    {
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T05:53:15+00:00"
+    },
+    {
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T01:44:27+00:00"
+    },
+    {
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T18:02:43+00:00"
+    },
+    {
+      "title": "PM Modi four-nation tour LIVE: PM heads to Brussels after concluding U.S. visit",
+      "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
+      "published": "2026-12-16T12:15:56+05:30"
+    },
+    {
+      "title": "Gorkhaland activist on 15-day hunger strike calls indefinite bandh in Darjeeling; BJP opposes",
+      "url": "https://www.thehindu.com/news/national/gorkhaland-activist-on-15-day-hunger-strike-calls-indefinite-bandh-in-darjeeling-bjp-opposes/article71821324.ece",
+      "published": "2026-12-16T12:13:11+05:30"
+    },
+    {
+      "title": "Rahul Gandhi 'perpetual rudali' of Indian politics, spreading misinformation on India-U.S. deal: BJP",
+      "url": "https://www.thehindu.com/news/national/rahul-gandhi-perpetual-rudali-of-indian-politics-spreading-misinformation-on-india-us-deal-bjp/article71821339.ece",
+      "published": "2026-12-16T12:10:23+05:30"
+    },
+    {
+      "title": "G-20 Doral Declaration reflects Indian positions: Foreign Secretary",
+      "url": "https://www.thehindu.com/news/national/doral-declaration-reflects-indian-positions-foreign-secretary/article71821022.ece",
+      "published": "2026-12-16T12:06:22+05:30"
+    },
+    {
+      "title": "SEBI proposes uniform dormancy rules for demat, trading accounts",
+      "url": "https://www.thehindu.com/business/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/article71819678.ece",
+      "published": "2026-12-15T22:51:28+05:30"
     }
   ]
 }
