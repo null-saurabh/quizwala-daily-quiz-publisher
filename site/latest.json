@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-17",
-  "generated_at": "2026-12-16T21:24:14.819683+00:00",
+  "generated_at": "2026-12-16T22:01:25.219279+00:00",
   "status": "ready",
   "sets": [
     {
@@ -517,6 +517,516 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-17-10"
+        },
+        {
+          "prompt": {
+            "en": "What is the primary objective of the online portal launched by the NMC?",
+            "hi": "एनएमसी द्वारा शुरू किए गए ऑनलाइन पोर्टल का प्राथमिक उद्देश्य क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To manage domestic medical college admissions.",
+                "hi": "घरेलू मेडिकल कॉलेज प्रवेश का प्रबंधन करना।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To provide an accessible reference to verify the recognition status of institutions.",
+                "hi": "संस्थानों की मान्यता स्थिति को सत्यापित करने के लिए एक सुलभ संदर्भ प्रदान करना।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To streamline recognition of foreign medical qualifications and enlistment of foreign medical institutions.",
+                "hi": "विदेशी चिकित्सा योग्यताओं की मान्यता और विदेशी चिकित्सा संस्थानों की भर्ती को सुव्यवस्थित करना।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To facilitate student exchange programs with foreign universities.",
+                "hi": "विदेशी विश्वविद्यालयों के साथ छात्र विनिमय कार्यक्रमों को सुविधाजनक बनाना।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states that the NMC launched an online portal 'to streamline recognition of foreign medical qualifications and enlistment of foreign medical institutions', which is its primary objective.\nSource: https://www.thehindu.com/sci-tech/health/nmc-launches-online-portal-to-streamline-recognition-of-foreign-medical-qualifications-and-enlistment-of-foreign-medical-institutions/article71823277.ece",
+            "hi": "अंश में कहा गया है कि एनएमसी ने 'विदेशी चिकित्सा योग्यताओं की मान्यता और विदेशी चिकित्सा संस्थानों की भर्ती को सुव्यवस्थित करने के लिए' एक ऑनलाइन पोर्टल लॉन्च किया, जो इसका प्राथमिक उद्देश्य है।\nस्रोत: https://www.thehindu.com/sci-tech/health/nmc-launches-online-portal-to-streamline-recognition-of-foreign-medical-qualifications-and-enlistment-of-foreign-medical-institutions/article71823277.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/sci-tech/health/nmc-launches-online-portal-to-streamline-recognition-of-foreign-medical-qualifications-and-enlistment-of-foreign-medical-institutions/article71823277.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-27"
+        },
+        {
+          "prompt": {
+            "en": "Which Ladakhi film recently made it to the Oscars shortlist?",
+            "hi": "हाल ही में किस लद्दाखी फिल्म ने ऑस्कर की शॉर्टलिस्ट में जगह बनाई?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Echoes of Ladakh",
+                "hi": "लद्दाख की गूँज"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The Himalayan Journey",
+                "hi": "हिमालय यात्रा"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The Dragon Letter",
+                "hi": "ड्रैगन पत्र"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Mountain Spirits",
+                "hi": "पर्वतीय आत्माएँ"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title explicitly mentions 'Ladakhi film The Dragon Letter that made it to the Oscars shortlist'.\nSource: https://indianexpress.com/article/india/ladakhi-film-the-dragon-letter-that-oscars-shortlist-lamdon-stanzin-jigmet-11008848/",
+            "hi": "शीर्षक में स्पष्ट रूप से 'लद्दाखी फिल्म द ड्रैगन लेटर का उल्लेख है जिसने ऑस्कर की शॉर्टलिस्ट में जगह बनाई।'\nस्रोत: https://indianexpress.com/article/india/ladakhi-film-the-dragon-letter-that-oscars-shortlist-lamdon-stanzin-jigmet-11008848/"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://indianexpress.com/article/india/ladakhi-film-the-dragon-letter-that-oscars-shortlist-lamdon-stanzin-jigmet-11008848/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-28"
+        },
+        {
+          "prompt": {
+            "en": "What event occurred in Chhattisgarh that led to the formation of a panel to investigate intelligence failure?",
+            "hi": "छत्तीसगढ़ में ऐसी कौन सी घटना घटी जिसके कारण खुफिया विफलता की जांच के लिए एक पैनल का गठन किया गया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A natural disaster.",
+                "hi": "एक प्राकृतिक आपदा."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A political rally.",
+                "hi": "एक राजनीतिक रैली."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A public protest against a new policy.",
+                "hi": "एक नई नीति के ख़िलाफ़ जनता का विरोध."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Chhattisgarh assembly was stormed.",
+                "hi": "छत्तीसगढ़ विधानसभा में हंगामा हुआ."
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states, 'Before Chhattisgarh assembly was stormed, tribals warned of gherao; panel to look at intel failure', indicating the storming of the assembly led to the panel's formation.\nSource: https://indianexpress.com/article/india/chhattisgarh-assembly-stormed-sarva-adivasi-samaj-15-day-warning-security-lapse-transfers-11008905/",
+            "hi": "अंश में कहा गया है, 'छत्तीसगढ़ विधानसभा पर हमले से पहले आदिवासियों ने घेराव की चेतावनी दी थी; 'इंटेल विफलता को देखने के लिए पैनल', यह दर्शाता है कि असेंबली के तूफान के कारण पैनल का गठन हुआ।\nस्रोत: https://indianexpress.com/article/india/chhattisgarh-assembly-stormed-sarva-adivasi-samaj-15-day-warning-security-lapse-transfers-11008905/"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://indianexpress.com/article/india/chhattisgarh-assembly-stormed-sarva-adivasi-samaj-15-day-warning-security-lapse-transfers-11008905/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-29"
+        },
+        {
+          "prompt": {
+            "en": "In which state did a tribal activist die after an alleged abduction while returning from court?",
+            "hi": "किस राज्य में एक आदिवासी कार्यकर्ता की अदालत से लौटते समय कथित अपहरण के बाद मृत्यु हो गई?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Jharkhand.",
+                "hi": "झारखंड."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Odisha.",
+                "hi": "ओडिशा."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Madhya Pradesh.",
+                "hi": "मध्य प्रदेश."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Chhattisgarh.",
+                "hi": "छत्तीसगढ़."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title explicitly states, 'Madhya Pradesh tribal activist dies after ‘abduction’ on way back from court'.\nSource: https://indianexpress.com/article/india/mahipal-singh-maravi-panna-tribal-activist-death-11008886/",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'मध्य प्रदेश के आदिवासी कार्यकर्ता की अदालत से लौटते समय 'अपहरण' के बाद मृत्यु हो गई।'\nस्रोत: https://indianexpress.com/article/india/mahipal-singh-maravi-panna-tribal-activist-death-11008886/"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://indianexpress.com/article/india/mahipal-singh-maravi-panna-tribal-activist-death-11008886/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-30"
+        },
+        {
+          "prompt": {
+            "en": "What tragic event occurred in Kerala involving a woman and her daughter?",
+            "hi": "केरल में एक महिला और उसकी बेटी के साथ कौन सी दुखद घटना घटी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "They went missing.",
+                "hi": "वे लापता हो गये."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "They emigrated to another country.",
+                "hi": "वे दूसरे देश में चले गये।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Kerala woman, daughter found dead months after son’s mystery death.",
+                "hi": "बेटे की रहस्यमय मौत के महीनों बाद केरल की महिला, बेटी मृत पाई गईं।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "They were found alive after a long search.",
+                "hi": "काफी तलाश के बाद वे जीवित पाए गए।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title clearly states, 'Kerala woman, daughter found dead months after son’s mystery death'.\nSource: https://indianexpress.com/article/india/kerala-nurse-daughter-found-dead-muscat-oman-11008774/",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'केरल की महिला, बेटे की रहस्यमय मौत के कुछ महीनों बाद बेटी मृत पाई गई।'\nस्रोत: https://indianexpress.com/article/india/kerala-nurse-daughter-found-dead-muscat-oman-11008774/"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://indianexpress.com/article/india/kerala-nurse-daughter-found-dead-muscat-oman-11008774/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-31"
+        },
+        {
+          "prompt": {
+            "en": "Between which two cities will the Railways run the third Vande Bharat train?",
+            "hi": "रेलवे तीसरी वंदे भारत ट्रेन किन दो शहरों के बीच चलाएगा?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Between Jammu and Srinagar.",
+                "hi": "जम्मू और श्रीनगर के बीच."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Between Delhi and Mumbai.",
+                "hi": "दिल्ली और मुंबई के बीच."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Between Kolkata and Chennai.",
+                "hi": "कोलकाता और चेन्नई के बीच."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Between Bengaluru and Hyderabad.",
+                "hi": "बेंगलुरु और हैदराबाद के बीच."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title explicitly states, 'Railways to run third Vande Bharat between Jammu and Srinagar'.\nSource: https://indianexpress.com/article/business/railways-to-run-third-vande-bharat-between-jammu-and-srinagar-check-details-11008871/",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'रेलवे जम्मू और श्रीनगर के बीच तीसरी वंदे भारत चलाएगा।'\nस्रोत: https://indianexpress.com/article/business/railways-to-run-third-vande-bharat-between-jammu-and-srinagar-check-details-11008871/"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://indianexpress.com/article/business/railways-to-run-third-vande-bharat-between-jammu-and-srinagar-check-details-11008871/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-32"
+        },
+        {
+          "prompt": {
+            "en": "What new plan has been set out by the culture secretary regarding the BBC?",
+            "hi": "संस्कृति सचिव ने बीबीसी को लेकर क्या नई योजना बनाई है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A plan to increase BBC advertising.",
+                "hi": "बीबीसी विज्ञापन बढ़ाने की योजना."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A plan to privatize the BBC.",
+                "hi": "बीबीसी के निजीकरण की योजना।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A plan to reduce BBC programming.",
+                "hi": "बीबीसी प्रोग्रामिंग को कम करने की योजना।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "New BBC licence fee plan for every household set out by culture secretary.",
+                "hi": "संस्कृति सचिव द्वारा प्रत्येक घर के लिए नई बीबीसी लाइसेंस शुल्क योजना निर्धारित की गई है।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title explicitly mentions, 'New BBC licence fee plan for every household set out by culture secretary'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से उल्लेख किया गया है, 'संस्कृति सचिव द्वारा प्रत्येक घर के लिए नई बीबीसी लाइसेंस शुल्क योजना निर्धारित की गई है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-33"
+        },
+        {
+          "prompt": {
+            "en": "What action is the US Supreme Court taking regarding the E Jean Carroll judgement against Trump?",
+            "hi": "ट्रम्प के खिलाफ ई जीन कैरोल फैसले के संबंध में अमेरिकी सुप्रीम कोर्ट क्या कार्रवाई कर रहा है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Upholding the judgement.",
+                "hi": "फैसले को कायम रखना."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Dismissing the case.",
+                "hi": "मामले को ख़ारिज करना."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Increasing the penalty.",
+                "hi": "जुर्माना बढ़ाना."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "US Supreme Court to review E Jean Carroll judgement against Trump.",
+                "hi": "अमेरिकी सुप्रीम कोर्ट ट्रम्प के खिलाफ ई जीन कैरोल के फैसले की समीक्षा करेगा।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title states, 'US Supreme Court to review E Jean Carroll judgement against Trump'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में कहा गया है, 'अमेरिकी सुप्रीम कोर्ट ट्रंप के खिलाफ ई जीन कैरोल के फैसले की समीक्षा करेगा।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-34"
+        },
+        {
+          "prompt": {
+            "en": "Why was France's National Rally criticized recently?",
+            "hi": "हाल ही में फ्रांस की राष्ट्रीय रैली की आलोचना क्यों की गई?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "For a new economic policy.",
+                "hi": "नई आर्थिक नीति के लिए."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "For its stance on immigration.",
+                "hi": "आप्रवासन पर अपने रुख के लिए."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "For proposing a new law.",
+                "hi": "नये कानून के प्रस्ताव हेतु."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor.",
+                "hi": "फ्रांस की राष्ट्रीय रैली में ऑशविट्ज़ जीवित बचे व्यक्ति को श्रद्धांजलि देने की योजना की आलोचना की गई।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title explicitly mentions, 'France's National Rally criticised over plan to attend tribute to Auschwitz survivor'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से उल्लेख किया गया है, 'फ्रांस की राष्ट्रीय रैली में ऑशविट्ज़ सर्वाइवर को श्रद्धांजलि देने की योजना की आलोचना की गई।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-35"
+        },
+        {
+          "prompt": {
+            "en": "What action is Minnesota seeking regarding an immigration agent charged in connection with Alex Pretti's death?",
+            "hi": "एलेक्स प्रीटी की मौत के संबंध में आरोपित आव्रजन एजेंट के संबंध में मिनेसोटा किस कार्रवाई की मांग कर रहा है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death.",
+                "hi": "मिनेसोटा ने एलेक्स प्रीटी की मौत के आरोप में आव्रजन एजेंट की गिरफ्तारी की मांग की।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A transfer to another state.",
+                "hi": "दूसरे राज्य में स्थानांतरण."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "His immediate release.",
+                "hi": "उनकी तत्काल रिहाई."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A public apology.",
+                "hi": "एक सार्वजनिक माफ़ी."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title clearly states, 'Minnesota seeks arrest of immigration agent charged over Alex Pretti's death'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'मिनेसोटा एलेक्स प्रीटी की मौत के आरोप में आव्रजन एजेंट की गिरफ्तारी चाहता है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-36"
         }
       ],
       "quarantined": [],
@@ -761,7 +1271,7 @@
               "label": "C",
               "text": {
                 "en": "Reduced housing prices",
-                "hi": "आवास की कीमतों में कमी"
+                "hi": "आवास की कीमतें कम की गईं"
               }
             },
             {
@@ -1090,6 +1600,363 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-17-21"
+        },
+        {
+          "prompt": {
+            "en": "What action did the EU take regarding scrap exports to India, ahead of a trade deal?",
+            "hi": "व्यापार समझौते से पहले यूरोपीय संघ ने भारत को स्क्रैप निर्यात के संबंध में क्या कार्रवाई की?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Imposed new tariffs on scrap exports.",
+                "hi": "स्क्रैप निर्यात पर नए टैरिफ लगाए गए।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Increased quotas for scrap exports.",
+                "hi": "स्क्रैप निर्यात के लिए कोटा बढ़ाया गया।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "EU lifts scrap export curbs to India ahead of trade deal.",
+                "hi": "यूरोपीय संघ ने व्यापार समझौते से पहले भारत को स्क्रैप निर्यात प्रतिबंध हटा दिया।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Banned all scrap exports to India.",
+                "hi": "भारत में सभी स्क्रैप निर्यात पर प्रतिबंध लगा दिया गया।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title explicitly states, 'EU lifts scrap export curbs to India ahead of trade deal, easing carbon tax fears'.\nSource: https://indianexpress.com/article/business/eu-lifts-scrap-export-curbs-to-india-ahead-of-trade-deal-easing-carbon-tax-fears-11009073/",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'ईयू ने व्यापार समझौते से पहले भारत में स्क्रैप निर्यात पर प्रतिबंध हटा दिया, जिससे कार्बन टैक्स की आशंका कम हो गई।'\nस्रोत: https://indianexpress.com/article/business/eu-lifts-scrap-export-curbs-to-india-ahead-of-trade-deal-easing-carbon-tax-fears-11009073/"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://indianexpress.com/article/business/eu-lifts-scrap-export-curbs-to-india-ahead-of-trade-deal-easing-carbon-tax-fears-11009073/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-37"
+        },
+        {
+          "prompt": {
+            "en": "What action has SEBI taken regarding grey market premium?",
+            "hi": "ग्रे मार्केट प्रीमियम को लेकर सेबी ने क्या कार्रवाई की है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Encouraged its publication.",
+                "hi": "इसके प्रकाशन को प्रोत्साहित किया."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "SEBI cracks down on grey market premium, tells intermediaries not to publish figures.",
+                "hi": "सेबी ने ग्रे मार्केट प्रीमियम पर नकेल कसते हुए बिचौलियों से आंकड़े प्रकाशित न करने को कहा।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Regulated its reporting.",
+                "hi": "इसकी रिपोर्टिंग को विनियमित किया."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Issued guidelines for its calculation.",
+                "hi": "इसकी गणना के लिए दिशा-निर्देश जारी किए।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title clearly states, 'SEBI cracks down on grey market premium, tells intermediaries not to publish figures'.\nSource: https://indianexpress.com/article/business/sebi-cracks-down-on-grey-market-premium-tells-intermediaries-not-to-publish-figures-11008954/",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'सेबी ने ग्रे मार्केट प्रीमियम पर नकेल कसी, बिचौलियों से आंकड़े प्रकाशित नहीं करने को कहा।'\nस्रोत: https://indianexpress.com/article/business/sebi-cracks-down-on-grey-market-premium-tells-intermediaries-not-to-publish-figures-11008954/"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://indianexpress.com/article/business/sebi-cracks-down-on-grey-market-premium-tells-intermediaries-not-to-publish-figures-11008954/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-38"
+        },
+        {
+          "prompt": {
+            "en": "Which group is planning a formal bid to revive SpiceJet?",
+            "hi": "स्पाइसजेट को पुनर्जीवित करने के लिए कौन सा समूह औपचारिक बोली लगाने की योजना बना रहा है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "US-based Cow Group.",
+                "hi": "अमेरिका स्थित गाय समूह।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A consortium of Indian banks.",
+                "hi": "भारतीय बैंकों का एक संघ।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A European investment firm.",
+                "hi": "एक यूरोपीय निवेश फर्म."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A rival airline.",
+                "hi": "एक प्रतिद्वंद्वी एयरलाइन."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title explicitly states, 'US-based Cow Group plans Rs 3,000-crore formal bid to revive SpiceJet'.\nSource: https://indianexpress.com/article/business/euro-billion-spicejet-revival-bid-us-based-cow-group-formal-expression-of-interest-ministry-of-civil-aviation-11008614/",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'अमेरिका स्थित काउ ग्रुप ने स्पाइसजेट को पुनर्जीवित करने के लिए 3,000 करोड़ रुपये की औपचारिक बोली लगाने की योजना बनाई है।'\nस्रोत: https://indianexpress.com/article/business/euro-billion-spicejet-revival-bid-us-based-cow-group-formal-expression-of-interest-ministry-of-civil-aviation-11008614/"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://indianexpress.com/article/business/euro-billion-spicejet-revival-bid-us-based-cow-group-formal-expression-of-interest-ministry-of-civil-aviation-11008614/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-39"
+        },
+        {
+          "prompt": {
+            "en": "What led to Ambrane halting power bank sales in India?",
+            "hi": "एम्ब्रेन ने भारत में पावर बैंक की बिक्री क्यों रोक दी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "After ‘typing error’ leads to BIS licence cancellation.",
+                "hi": "'टाइपिंग एरर' के बाद बीआईएस लाइसेंस रद्द हो जाता है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A change in company strategy.",
+                "hi": "कंपनी की रणनीति में बदलाव."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Increased competition.",
+                "hi": "प्रतिस्पर्धा बढ़ी."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A product recall.",
+                "hi": "एक उत्पाद स्मरण."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title states, 'Ambrane halts power bank sales in India after ‘typing error’ leads to BIS licence cancellation'.\nSource: https://indianexpress.com/article/business/ambrane-power-bank-sales-production-halted-bis-licence-11008473/",
+            "hi": "शीर्षक में कहा गया है, 'टाइपिंग त्रुटि' के कारण बीआईएस लाइसेंस रद्द होने के बाद एम्ब्रेन ने भारत में पावर बैंक की बिक्री रोक दी।'\nस्रोत: https://indianexpress.com/article/business/ambrane-power-bank-sales-production-halted-bis-licence-11008473/"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://indianexpress.com/article/business/ambrane-power-bank-sales-production-halted-bis-licence-11008473/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-40"
+        },
+        {
+          "prompt": {
+            "en": "Who became the most expensive England player in Indian Premier League history?",
+            "hi": "इंडियन प्रीमियर लीग के इतिहास में इंग्लैंड का सबसे महंगा खिलाड़ी कौन बना?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Jos Buttler.",
+                "hi": "जोस बटलर."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Ben Stokes.",
+                "hi": "बेन स्टोक्स."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Jonny Bairstow.",
+                "hi": "जॉनी बेयरस्टो."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Sonny Baker.",
+                "hi": "सन्नी बेकर."
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states, 'Sonny Baker becomes the most expensive England player in Indian Premier League history'.\nSource: BBC News · https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'सन्नी बेकर इंडियन प्रीमियर लीग के इतिहास में इंग्लैंड के सबसे महंगे खिलाड़ी बन गए हैं।'\nस्रोत: BBC News · https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-41"
+        },
+        {
+          "prompt": {
+            "en": "What was a key admission made by Nvidia boss Huang during a closed hearing?",
+            "hi": "एक बंद सुनवाई के दौरान एनवीडिया बॉस हुआंग द्वारा की गई प्रमुख स्वीकारोक्ति क्या थी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Financial misconduct.",
+                "hi": "वित्तीय कदाचार."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Insider trading.",
+                "hi": "अंदरूनी व्यापार."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Data privacy breaches.",
+                "hi": "डेटा गोपनीयता का उल्लंघन."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Huang admitted more sexual encounters with foreigners during closed hearing.",
+                "hi": "हुआंग ने बंद कमरे में सुनवाई के दौरान विदेशियों के साथ अधिक यौन संबंधों की बात स्वीकार की।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states, 'Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'एनवीडिया बॉस हुआंग ने बंद सुनवाई के दौरान विदेशियों के साथ अधिक यौन संबंधों को स्वीकार किया।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-42"
+        },
+        {
+          "prompt": {
+            "en": "What action will water firms take due to poor performance, according to Ofwat?",
+            "hi": "ऑफवाट के अनुसार, खराब प्रदर्शन के कारण जल कंपनियाँ क्या कार्रवाई करेंगी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Increase their service charges.",
+                "hi": "उनके सेवा शुल्क बढ़ाएँ।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Invest more in infrastructure.",
+                "hi": "बुनियादी ढांचे में अधिक निवेश करें."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Expand their service areas.",
+                "hi": "उनके सेवा क्षेत्रों का विस्तार करें."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Water firms to cut bills by £209m over poor performance.",
+                "hi": "जल कंपनियाँ खराब प्रदर्शन के कारण बिलों में £209 मिलियन की कटौती करेंगी।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title states, 'Water firms to cut bills by £209m over poor performance, Ofwat says'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में कहा गया है, 'खराब प्रदर्शन के कारण जल कंपनियां बिलों में 209 मिलियन पाउंड की कटौती करेंगी, ऑफवाट का कहना है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-43"
         }
       ],
       "quarantined": [],
@@ -1157,6 +2024,11 @@
       "published": "2026-12-16T21:17:56+05:30"
     },
     {
+      "title": "Baker becomes IPL's most expensive England player",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T09:14:47+00:00"
+    },
+    {
       "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-16T09:11:30+00:00"
@@ -1167,9 +2039,89 @@
       "published": "2026-12-16T12:28:25+00:00"
     },
     {
+      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T20:13:46+00:00"
+    },
+    {
       "title": "Will the Nvidia scandal help rival chip makers?",
       "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T00:03:13+00:00"
+    },
+    {
+      "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T13:46:54+00:00"
+    },
+    {
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T16:54:50+00:00"
+    },
+    {
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T14:21:56+00:00"
+    },
+    {
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T19:26:16+00:00"
+    },
+    {
+      "title": "NMC launches online portal to streamline recognition of foreign medical qualifications and enlistment of foreign medical institutions",
+      "url": "https://www.thehindu.com/sci-tech/health/nmc-launches-online-portal-to-streamline-recognition-of-foreign-medical-qualifications-and-enlistment-of-foreign-medical-institutions/article71823277.ece",
+      "published": "2026-12-17T01:31:04+05:30"
+    },
+    {
+      "title": "Ladakhi film The Dragon Letter that made it to the Oscars shortlist",
+      "url": "https://indianexpress.com/article/india/ladakhi-film-the-dragon-letter-that-oscars-shortlist-lamdon-stanzin-jigmet-11008848/",
+      "published": "2026-12-16T15:13:44+00:00"
+    },
+    {
+      "title": "Before Chhattisgarh assembly was stormed, tribals warned of gherao; panel to look at intel failure",
+      "url": "https://indianexpress.com/article/india/chhattisgarh-assembly-stormed-sarva-adivasi-samaj-15-day-warning-security-lapse-transfers-11008905/",
+      "published": "2026-12-16T14:50:05+00:00"
+    },
+    {
+      "title": "Madhya Pradesh tribal activist dies after ‘abduction’ on way back from court",
+      "url": "https://indianexpress.com/article/india/mahipal-singh-maravi-panna-tribal-activist-death-11008886/",
+      "published": "2026-12-16T14:44:51+00:00"
+    },
+    {
+      "title": "‘Goodbye’: Kerala woman, daughter found dead months after son’s mystery death",
+      "url": "https://indianexpress.com/article/india/kerala-nurse-daughter-found-dead-muscat-oman-11008774/",
+      "published": "2026-12-16T13:21:04+00:00"
+    },
+    {
+      "title": "EU lifts scrap export curbs to India ahead of trade deal, easing carbon tax fears",
+      "url": "https://indianexpress.com/article/business/eu-lifts-scrap-export-curbs-to-india-ahead-of-trade-deal-easing-carbon-tax-fears-11009073/",
+      "published": "2026-12-16T18:11:57+00:00"
+    },
+    {
+      "title": "SEBI cracks down on grey market premium, tells intermediaries not to publish figures",
+      "url": "https://indianexpress.com/article/business/sebi-cracks-down-on-grey-market-premium-tells-intermediaries-not-to-publish-figures-11008954/",
+      "published": "2026-12-16T15:33:59+00:00"
+    },
+    {
+      "title": "Railways to run third Vande Bharat between Jammu and Srinagar | Check details",
+      "url": "https://indianexpress.com/article/business/railways-to-run-third-vande-bharat-between-jammu-and-srinagar-check-details-11008871/",
+      "published": "2026-12-16T14:26:36+00:00"
+    },
+    {
+      "title": "US-based Cow Group plans Rs 3,000-crore formal bid to revive SpiceJet",
+      "url": "https://indianexpress.com/article/business/euro-billion-spicejet-revival-bid-us-based-cow-group-formal-expression-of-interest-ministry-of-civil-aviation-11008614/",
+      "published": "2026-12-16T11:43:46+00:00"
+    },
+    {
+      "title": "Ambrane halts power bank sales in India after ‘typing error’ leads to BIS licence cancellation",
+      "url": "https://indianexpress.com/article/business/ambrane-power-bank-sales-production-halted-bis-licence-11008473/",
+      "published": "2026-12-16T10:57:45+00:00"
+    },
+    {
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T21:48:51+00:00"
     }
   ]
 }
