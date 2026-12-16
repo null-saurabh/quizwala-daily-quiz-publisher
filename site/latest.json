@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-17",
-  "generated_at": "2026-12-16T22:01:25.219279+00:00",
+  "generated_at": "2026-12-16T23:12:14.387088+00:00",
   "status": "ready",
   "sets": [
     {
@@ -910,7 +910,7 @@
               "label": "D",
               "text": {
                 "en": "US Supreme Court to review E Jean Carroll judgement against Trump.",
-                "hi": "अमेरिकी सुप्रीम कोर्ट ट्रम्प के खिलाफ ई जीन कैरोल के फैसले की समीक्षा करेगा।"
+                "hi": "अमेरिकी सुप्रीम कोर्ट ट्रम्प के खिलाफ ई जीन कैरोल फैसले की समीक्षा करेगा।"
               }
             }
           ],
@@ -1027,6 +1027,516 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-17-36"
+        },
+        {
+          "prompt": {
+            "en": "What is the Union government's plan regarding addiction treatment facilities over the next three years?",
+            "hi": "अगले तीन वर्षों में व्यसन उपचार सुविधाओं के संबंध में केंद्र सरकार की क्या योजना है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To reduce the number of facilities by half.",
+                "hi": "सुविधाओं की संख्या आधी कर देना।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To maintain the current number of facilities.",
+                "hi": "सुविधाओं की वर्तमान संख्या को बनाए रखना।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To privatize all existing addiction treatment facilities.",
+                "hi": "सभी मौजूदा व्यसन उपचार सुविधाओं का निजीकरण करना।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To scale up addiction treatment facilities by more than five-fold.",
+                "hi": "व्यसन उपचार सुविधाओं को पाँच गुना से अधिक बढ़ाना।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt explicitly mentions that the 'Union government plans to scale up addiction treatment facilities by more than five-fold over the next three years'.\nSource: https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece",
+            "hi": "अंश में स्पष्ट रूप से उल्लेख किया गया है कि 'केंद्र सरकार अगले तीन वर्षों में व्यसन उपचार सुविधाओं को पांच गुना से अधिक बढ़ाने की योजना बना रही है।'\nस्रोत: https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-48"
+        },
+        {
+          "prompt": {
+            "en": "When is India's largest drug use survey scheduled to begin?",
+            "hi": "भारत का सबसे बड़ा नशीली दवा उपयोग सर्वेक्षण कब शुरू होने वाला है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "By December 2026.",
+                "hi": "दिसंबर 2026 तक."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "After the next general elections.",
+                "hi": "अगले आम चुनाव के बाद."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "By January 2027.",
+                "hi": "जनवरी 2027 तक."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "In the latter half of 2027.",
+                "hi": "2027 के उत्तरार्ध में।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The source states that 'India’s largest drug use survey to begin by January 2027'.\nSource: https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece",
+            "hi": "सूत्र का कहना है कि 'भारत का सबसे बड़ा ड्रग उपयोग सर्वेक्षण जनवरी 2027 तक शुरू होगा।'\nस्रोत: https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-49"
+        },
+        {
+          "prompt": {
+            "en": "Which states will be covered at a later stage in India's largest drug use survey?",
+            "hi": "भारत के सबसे बड़े नशीली दवाओं के उपयोग सर्वेक्षण में बाद के चरण में किन राज्यों को शामिल किया जाएगा?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "States with high drug prevalence.",
+                "hi": "उच्च नशीली दवाओं के प्रचलन वाले राज्य।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "States with ongoing development projects.",
+                "hi": "जिन राज्यों में विकास परियोजनाएँ चल रही हैं।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Union Territories.",
+                "hi": "केंद्र शासित प्रदेश."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Poll-bound States.",
+                "hi": "चुनाव वाले राज्य."
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt specifies that 'poll-bound States to be covered later' in the drug use survey.\nSource: https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece",
+            "hi": "अंश निर्दिष्ट करता है कि नशीली दवाओं के उपयोग सर्वेक्षण में 'चुनाव वाले राज्यों को बाद में कवर किया जाएगा'।\nस्रोत: https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-50"
+        },
+        {
+          "prompt": {
+            "en": "What was the concluding call of The Hindu Sustainability Dialogues?",
+            "hi": "द हिंदू सस्टेनेबिलिटी डायलॉग्स का समापन आह्वान क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To promote sustainable agriculture.",
+                "hi": "टिकाऊ कृषि को बढ़ावा देना।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To make education equitable and accessible.",
+                "hi": "शिक्षा को न्यायसंगत और सुलभ बनाना।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To invest more in renewable energy.",
+                "hi": "नवीकरणीय ऊर्जा में अधिक निवेश करना।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To reduce carbon emissions globally.",
+                "hi": "वैश्विक स्तर पर कार्बन उत्सर्जन को कम करना।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title of the source states that The Hindu Sustainability Dialogues 'ends with call to make education equitable and accessible'.\nSource: https://www.thehindu.com/news/cities/chennai/the-hindu-sustainability-dialogues-ends-with-call-to-make-education-equitable-and-accessible/article71822674.ece",
+            "hi": "स्रोत के शीर्षक में कहा गया है कि द हिंदू सस्टेनेबिलिटी डायलॉग्स 'शिक्षा को न्यायसंगत और सुलभ बनाने के आह्वान के साथ समाप्त होता है।'\nस्रोत: https://www.thehindu.com/news/cities/chennai/the-hindu-sustainability-dialogues-ends-with-call-to-make-education-equitable-and-accessible/article71822674.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/cities/chennai/the-hindu-sustainability-dialogues-ends-with-call-to-make-education-equitable-and-accessible/article71822674.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-51"
+        },
+        {
+          "prompt": {
+            "en": "What kind of learning approach did panellists stress the need for at The Hindu Sustainability Dialogues 2026?",
+            "hi": "द हिंदू सस्टेनेबिलिटी डायलॉग्स 2026 में पैनलिस्टों ने किस प्रकार के सीखने के दृष्टिकोण की आवश्यकता पर बल दिया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Rote memorization and theoretical understanding.",
+                "hi": "रटकर याद करना और सैद्धांतिक समझ।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Online-only, self-paced learning modules.",
+                "hi": "केवल-ऑनलाइन, स्व-गति से सीखने वाले मॉड्यूल।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Traditional classroom-based instruction.",
+                "hi": "पारंपरिक कक्षा-आधारित निर्देश।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Practical, hands-on contextual learning with a futuristic approach.",
+                "hi": "भविष्य के दृष्टिकोण के साथ व्यावहारिक, व्यावहारिक प्रासंगिक शिक्षा।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt highlights that 'Panellists stress need for practical, hands-on contextual learning with a futuristic approach'.\nSource: https://www.thehindu.com/news/cities/chennai/panellists-stress-need-for-practical-hands-on-contextual-learning-with-a-futuristic-approach/article71822926.ece",
+            "hi": "अंश इस बात पर प्रकाश डालता है कि 'पैनेलिस्ट भविष्य के दृष्टिकोण के साथ व्यावहारिक, व्यावहारिक प्रासंगिक शिक्षा की आवश्यकता पर जोर देते हैं।'\nस्रोत: https://www.thehindu.com/news/cities/chennai/panellists-stress-need-for-practical-hands-on-contextual-learning-with-a-futuristic-approach/article71822926.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/cities/chennai/panellists-stress-need-for-practical-hands-on-contextual-learning-with-a-futuristic-approach/article71822926.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-52"
+        },
+        {
+          "prompt": {
+            "en": "According to an expert, what three elements are needed while teaching in an inclusive classroom?",
+            "hi": "एक विशेषज्ञ के अनुसार, समावेशी कक्षा में पढ़ाते समय किन तीन तत्वों की आवश्यकता होती है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Technology, group projects, and assessments.",
+                "hi": "प्रौद्योगिकी, समूह परियोजनाएं और आकलन।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Individualized plans, quiet time, and sensory breaks.",
+                "hi": "वैयक्तिकृत योजनाएँ, शांत समय और संवेदी विराम।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Lectures, homework, and examinations.",
+                "hi": "व्याख्यान, गृहकार्य, और परीक्षाएँ।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Direct instruction, review and movement.",
+                "hi": "प्रत्यक्ष निर्देश, समीक्षा और आंदोलन।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states that 'Integration of direct instruction, review and movement needed while teaching inclusive classroom, says expert'.\nSource: https://www.thehindu.com/news/cities/chennai/integration-of-direct-instruction-review-and-movement-needed-while-teaching-inclusive-classroom-says-expert/article71822358.ece",
+            "hi": "अंश में कहा गया है कि 'विशेषज्ञ का कहना है कि समावेशी कक्षा को पढ़ाते समय प्रत्यक्ष निर्देश, समीक्षा और आंदोलन का एकीकरण आवश्यक है।'\nस्रोत: https://www.thehindu.com/news/cities/chennai/integration-of-direct-instruction-review-and-movement-needed-while-teaching-inclusive-classroom-says-expert/article71822358.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/cities/chennai/integration-of-direct-instruction-review-and-movement-needed-while-teaching-inclusive-classroom-says-expert/article71822358.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-53"
+        },
+        {
+          "prompt": {
+            "en": "What was the title of the fireside chat where Vasudha Prakash spoke at The Hindu Sustainability Dialogues 2026?",
+            "hi": "उस फायरसाइड चैट का शीर्षक क्या था जहां वसुधा प्रकाश ने द हिंदू सस्टेनेबिलिटी डायलॉग्स 2026 में बात की थी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The Future of Education in India.",
+                "hi": "भारत में शिक्षा का भविष्य."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Innovations in Classroom Pedagogy.",
+                "hi": "कक्षा शिक्षाशास्त्र में नवाचार।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Sustainability in Educational Practices.",
+                "hi": "शैक्षिक प्रथाओं में स्थिरता."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "‘Beyond the classroom: empowering every child, enabling every dream’.",
+                "hi": "'कक्षा से परे: हर बच्चे को सशक्त बनाना, हर सपने को सक्षम करना'।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt specifies the fireside chat was on '‘Beyond the classroom: empowering every child, enabling every dream’'.\nSource: https://www.thehindu.com/news/cities/chennai/integration-of-direct-instruction-review-and-movement-needed-while-teaching-inclusive-classroom-says-expert/article71822358.ece",
+            "hi": "अंश निर्दिष्ट करता है कि फायरसाइड चैट ''कक्षा से परे: हर बच्चे को सशक्त बनाना, हर सपने को सक्षम करना'' पर थी।\nस्रोत: https://www.thehindu.com/news/cities/chennai/integration-of-direct-instruction-review-and-movement-needed-while-teaching-inclusive-classroom-says-expert/article71822358.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/cities/chennai/integration-of-direct-instruction-review-and-movement-needed-while-teaching-inclusive-classroom-says-expert/article71822358.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-54"
+        },
+        {
+          "prompt": {
+            "en": "According to Jyotiraditya Scindia, what role will the Northeast play in India's development?",
+            "hi": "ज्योतिरादित्य सिंधिया के मुताबिक भारत के विकास में पूर्वोत्तर की क्या भूमिका होगी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It will be a major tourist destination.",
+                "hi": "यह एक प्रमुख पर्यटन स्थल होगा."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It will become a hub for agricultural exports.",
+                "hi": "यह कृषि निर्यात का केंद्र बनेगा।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It will be a strategic defense outpost.",
+                "hi": "यह एक रणनीतिक रक्षा चौकी होगी."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It will propel India towards Viksit Bharat.",
+                "hi": "यह भारत को विकसित भारत की ओर प्रेरित करेगा।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "Jyotiraditya Scindia's statement in the title is that the 'Northeast will propel India towards Viksit Bharat'.\nSource: https://indianexpress.com/article/india/northeast-will-propel-india-towards-viksit-bharat-jyotiraditya-scindia-11009176/",
+            "hi": "शीर्षक में ज्योतिरादित्य सिंधिया का बयान है कि 'पूर्वोत्तर भारत को विकसित भारत की ओर प्रेरित करेगा।'\nस्रोत: https://indianexpress.com/article/india/northeast-will-propel-india-towards-viksit-bharat-jyotiraditya-scindia-11009176/"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://indianexpress.com/article/india/northeast-will-propel-india-towards-viksit-bharat-jyotiraditya-scindia-11009176/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-55"
+        },
+        {
+          "prompt": {
+            "en": "What new action is the NMC undertaking regarding foreign medical colleges?",
+            "hi": "विदेशी मेडिकल कॉलेजों को लेकर एनएमसी कौन सी नई कार्रवाई कर रही है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To close down foreign medical colleges.",
+                "hi": "विदेशी मेडिकल कॉलेजों को बंद करना।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To provide financial aid to foreign medical colleges.",
+                "hi": "विदेशी मेडिकल कॉलेजों को वित्तीय सहायता प्रदान करना।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To register foreign medical colleges where Indians study.",
+                "hi": "विदेशी मेडिकल कॉलेजों को पंजीकृत करना जहां भारतीय पढ़ते हैं।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To conduct entrance exams for foreign medical colleges.",
+                "hi": "विदेशी मेडिकल कॉलेजों के लिए प्रवेश परीक्षा आयोजित करना।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title clearly states that 'NMC to register foreign medical colleges where Indians study'.\nSource: https://indianexpress.com/article/india/nmc-to-register-foreign-medical-colleges-where-indians-study-11009151/",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है कि 'एनएमसी उन विदेशी मेडिकल कॉलेजों को पंजीकृत करेगा जहां भारतीय पढ़ते हैं।'\nस्रोत: https://indianexpress.com/article/india/nmc-to-register-foreign-medical-colleges-where-indians-study-11009151/"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://indianexpress.com/article/india/nmc-to-register-foreign-medical-colleges-where-indians-study-11009151/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-56"
+        },
+        {
+          "prompt": {
+            "en": "For what reason was the US president ordered to pay E Jean Carroll $83m in 2024?",
+            "hi": "किस कारण से अमेरिकी राष्ट्रपति को 2024 में ई जीन कैरोल को 83 मिलियन डॉलर का भुगतान करने का आदेश दिया गया था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "For breach of contract.",
+                "hi": "अनुबंध के उल्लंघन के लिए."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "For copyright infringement.",
+                "hi": "कॉपीराइट उल्लंघन के लिए."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "For defamation.",
+                "hi": "मानहानि के लिए."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "For tax evasion.",
+                "hi": "कर चोरी के लिए."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states that the payment was ordered 'for defaming her'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है कि भुगतान का आदेश 'उसे बदनाम करने के लिए' दिया गया था।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-57"
         }
       ],
       "quarantined": [],
@@ -1271,7 +1781,7 @@
               "label": "C",
               "text": {
                 "en": "Reduced housing prices",
-                "hi": "आवास की कीमतें कम की गईं"
+                "hi": "आवास की कीमतों में कमी"
               }
             },
             {
@@ -1957,6 +2467,108 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-17-43"
+        },
+        {
+          "prompt": {
+            "en": "What is notable about India's IPO fundraising for the third straight year?",
+            "hi": "लगातार तीसरे वर्ष भारत के आईपीओ धन उगाहने के बारे में क्या उल्लेखनीय है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It hits a record for the third straight year.",
+                "hi": "इसने लगातार तीसरे साल रिकॉर्ड बनाया।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It has remained stagnant.",
+                "hi": "यह स्थिर बना हुआ है."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It has seen a significant decline.",
+                "hi": "इसमें काफी गिरावट देखने को मिली है."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It has shifted entirely to private placements.",
+                "hi": "यह पूरी तरह से निजी प्लेसमेंट में स्थानांतरित हो गया है।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title indicates that 'India’s IPO fundraising hits record for third straight year'.\nSource: https://www.thehindu.com/business/markets/indias-ipo-fundraising-hits-record-for-third-straight-year-on-mega-issues-sips/article71822805.ece",
+            "hi": "शीर्षक इंगित करता है कि 'भारत के आईपीओ धन उगाहने ने लगातार तीसरे वर्ष रिकॉर्ड बनाया।'\nस्रोत: https://www.thehindu.com/business/markets/indias-ipo-fundraising-hits-record-for-third-straight-year-on-mega-issues-sips/article71822805.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/markets/indias-ipo-fundraising-hits-record-for-third-straight-year-on-mega-issues-sips/article71822805.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-58"
+        },
+        {
+          "prompt": {
+            "en": "What was A.M. Naik's initial position when he joined L&T?",
+            "hi": "ए.एम. क्या था? जब नाइक एलएंडटी में शामिल हुए तो उनकी प्रारंभिक स्थिति क्या थी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "CEO.",
+                "hi": "सीईओ."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Chairman.",
+                "hi": "अध्यक्ष."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Junior engineer.",
+                "hi": "कनिष्ठ अभियंता."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Senior manager.",
+                "hi": "वरिष्ठ प्रबंधक."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title mentions 'How a junior engineer forged L&T into an engineering giant', referring to A.M. Naik.\nSource: https://indianexpress.com/article/business/lt-chairman-emeritus-a-m-naik-dies-mumbai-11008852/",
+            "hi": "शीर्षक में ए.एम. का जिक्र करते हुए बताया गया है कि 'कैसे एक जूनियर इंजीनियर ने एलएंडटी को एक इंजीनियरिंग दिग्गज बना दिया'। नाइक.\nस्रोत: https://indianexpress.com/article/business/lt-chairman-emeritus-a-m-naik-dies-mumbai-11008852/"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://indianexpress.com/article/business/lt-chairman-emeritus-a-m-naik-dies-mumbai-11008852/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-59"
         }
       ],
       "quarantined": [],
@@ -1965,6 +2577,528 @@
       ],
       "release_wave": 2,
       "release_at": "2026-12-17T13:00:00+05:30"
+    },
+    {
+      "title": "Science, Environment & World Affairs",
+      "source_filename": "daily-2026-12-17.json",
+      "questions": [
+        {
+          "prompt": {
+            "en": "What is the estimated coverage of the recently signed India-EU Free Trade Agreement in terms of population and global GDP?",
+            "hi": "जनसंख्या और वैश्विक सकल घरेलू उत्पाद के संदर्भ में हाल ही में हस्ताक्षरित भारत-यूरोपीय संघ मुक्त व्यापार समझौते का अनुमानित कवरेज क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "One billion people and one-tenth of global GDP",
+                "hi": "एक अरब लोग और वैश्विक सकल घरेलू उत्पाद का दसवां हिस्सा"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "About two billion people and a quarter of global GDP",
+                "hi": "लगभग दो अरब लोग और वैश्विक सकल घरेलू उत्पाद का एक चौथाई"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Three billion people and half of global GDP",
+                "hi": "तीन अरब लोग और वैश्विक जीडीपी का आधा हिस्सा"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Five hundred million people and one-fifth of global GDP",
+                "hi": "पाँच सौ मिलियन लोग और वैश्विक सकल घरेलू उत्पाद का पाँचवाँ हिस्सा"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states: 'Deal will cover about two billion people and a quarter of global GDP'.\nSource: https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+            "hi": "अंश में कहा गया है: 'सौदा लगभग दो अरब लोगों और वैश्विक सकल घरेलू उत्पाद के एक चौथाई को कवर करेगा।'\nस्रोत: https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-22"
+        },
+        {
+          "prompt": {
+            "en": "What is the core disagreement regarding the IPCC's publishing schedule that India and other developing countries have raised concerns about?",
+            "hi": "आईपीसीसी के प्रकाशन कार्यक्रम के संबंध में मूल असहमति क्या है जिसके बारे में भारत और अन्य विकासशील देशों ने चिंता जताई है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The format of the reports and their accessibility.",
+                "hi": "रिपोर्टों का प्रारूप और उनकी पहुंच।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The scientific methodology used in compiling the reports.",
+                "hi": "रिपोर्ट संकलित करने में प्रयुक्त वैज्ञानिक पद्धति।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Whether the IPCC should publish its reports in time for a global review of climate action due in 2028.",
+                "hi": "क्या आईपीसीसी को 2028 में होने वाली जलवायु कार्रवाई की वैश्विक समीक्षा के लिए समय पर अपनी रिपोर्ट प्रकाशित करनी चाहिए।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The language in which the reports are primarily published.",
+                "hi": "वह भाषा जिसमें रिपोर्टें मुख्य रूप से प्रकाशित की जाती हैं।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states: 'At the heart of their disagreement is whether the IPCC should publish its reports in time for a global review of climate action due in 2028'.\nSource: https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece",
+            "hi": "अंश में कहा गया है: 'उनकी असहमति के मूल में यह है कि क्या आईपीसीसी को 2028 में होने वाली जलवायु कार्रवाई की वैश्विक समीक्षा के लिए समय पर अपनी रिपोर्ट प्रकाशित करनी चाहिए।'\nस्रोत: https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-23"
+        },
+        {
+          "prompt": {
+            "en": "Which celestial event is expected to light up the night sky this week?",
+            "hi": "इस सप्ताह किस खगोलीय घटना से रात के आकाश में रोशनी होने की उम्मीद है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A lunar eclipse",
+                "hi": "एक चंद्रग्रहण"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A solar flare",
+                "hi": "एक सौर ज्वाला"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A planetary alignment",
+                "hi": "एक ग्रह संरेखण"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The Ursid meteor shower",
+                "hi": "उर्सिड उल्कापात"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title of the source clearly mentions: 'Ursid meteor shower to light up the night sky this week'.\nSource: BBC News · https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+            "hi": "स्रोत के शीर्षक में स्पष्ट रूप से उल्लेख किया गया है: 'उर्सिड उल्कापात इस सप्ताह रात के आकाश को रोशन करेगा।'\nस्रोत: BBC News · https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-24"
+        },
+        {
+          "prompt": {
+            "en": "How many UN peacekeepers were reported killed by Israeli artillery in southern Syria?",
+            "hi": "दक्षिणी सीरिया में इज़रायली तोपखाने द्वारा कितने संयुक्त राष्ट्र शांति सैनिकों के मारे जाने की सूचना है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Two",
+                "hi": "दो"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Four",
+                "hi": "चार"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Three",
+                "hi": "तीन"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Five",
+                "hi": "पांच"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title of the source clearly states: 'Four UN peacekeepers killed by Israeli artillery in southern Syria'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+            "hi": "स्रोत का शीर्षक स्पष्ट रूप से बताता है: 'दक्षिणी सीरिया में इजरायली तोपखाने द्वारा संयुक्त राष्ट्र के चार शांतिरक्षक मारे गए।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-25"
+        },
+        {
+          "prompt": {
+            "en": "Which European program has India joined as part of the new FTA?",
+            "hi": "नए FTA के हिस्से के रूप में भारत किस यूरोपीय कार्यक्रम में शामिल हो गया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Erasmus+ exchange program",
+                "hi": "इरास्मस+ विनिमय कार्यक्रम"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Copernicus Earth observation program",
+                "hi": "कॉपरनिकस पृथ्वी अवलोकन कार्यक्रम"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Horizon Europe programme",
+                "hi": "क्षितिज यूरोप कार्यक्रम"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Galileo satellite navigation system",
+                "hi": "गैलीलियो उपग्रह नेविगेशन प्रणाली"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt explicitly states: 'India joins €93.5 billion Horizon Europe programme'.\nSource: https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है: 'भारत €93.5 बिलियन के होराइजन यूरोप कार्यक्रम में शामिल हुआ।'\nस्रोत: https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-26"
+        },
+        {
+          "prompt": {
+            "en": "For what reason is Google set to pay a record $1 billion?",
+            "hi": "किस कारण से Google रिकॉर्ड $1 बिलियन का भुगतान करने के लिए तैयार है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Over 'pushing' AI tools on children and schools.",
+                "hi": "बच्चों और स्कूलों पर एआई टूल को अत्यधिक 'धक्का' देना।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "For a marketing campaign.",
+                "hi": "एक मार्केटिंग अभियान के लिए."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "For developing new AI technology.",
+                "hi": "नई एआई तकनीक विकसित करने के लिए।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "For a new acquisition.",
+                "hi": "नये अधिग्रहण के लिए."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states, 'Google to pay record $1bn over 'pushing' AI tools on children and schools'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'Google को बच्चों और स्कूलों पर AI टूल 'बढ़ाने' के लिए रिकॉर्ड 1 बिलियन डॉलर का भुगतान करना होगा।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-44"
+        },
+        {
+          "prompt": {
+            "en": "What method are researchers using to determine effective conservation measures for the threatened capercaillie in Scotland?",
+            "hi": "स्कॉटलैंड में संकटग्रस्त सपेराकैली के लिए प्रभावी संरक्षण उपाय निर्धारित करने के लिए शोधकर्ता किस विधि का उपयोग कर रहे हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Direct intervention and breeding programs.",
+                "hi": "प्रत्यक्ष हस्तक्षेप और प्रजनन कार्यक्रम।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Habitat restoration without scientific analysis.",
+                "hi": "वैज्ञानिक विश्लेषण के बिना पर्यावास की बहाली।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
+                "hi": "संकटग्रस्त सपेराकैली की सुरक्षा के लिए सबसे प्रभावी संरक्षण उपायों को समझने में मदद के लिए शोधकर्ता सांख्यिकीय मॉडलिंग का उपयोग कर रहे हैं।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Public awareness campaigns only.",
+                "hi": "केवल जन जागरूकता अभियान।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states, 'Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie'.\nSource: BBC News · https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'शोधकर्ता संकटग्रस्त सपेराकैली की रक्षा के लिए सबसे प्रभावी संरक्षण उपायों को समझने में मदद करने के लिए सांख्यिकीय मॉडलिंग का उपयोग कर रहे हैं।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-45"
+        },
+        {
+          "prompt": {
+            "en": "What is one of the new AI terms for which a dedicated sign has been developed in British Sign Language (BSL)?",
+            "hi": "नए AI शब्दों में से एक क्या है जिसके लिए ब्रिटिश साइन लैंग्वेज (BSL) में एक समर्पित संकेत विकसित किया गया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Algorithm.",
+                "hi": "एल्गोरिदम."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Neural network.",
+                "hi": "तंत्रिका नेटवर्क."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Deepfake.",
+                "hi": "डीपफेक."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Machine learning.",
+                "hi": "मशीन लर्निंग."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title explicitly mentions, ''Deepfake' among 100 new AI terms developed for BSL users'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से उल्लेख किया गया है, 'बीएसएल उपयोगकर्ताओं के लिए विकसित 100 नए एआई शब्दों में से एक' 'डीपफेक'।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-46"
+        },
+        {
+          "prompt": {
+            "en": "What significant decision have European ministers made regarding space exploration?",
+            "hi": "यूरोपीय मंत्रियों ने अंतरिक्ष अन्वेषण के संबंध में क्या महत्वपूर्ण निर्णय लिया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To collaborate more closely with NASA.",
+                "hi": "नासा के साथ अधिक निकटता से सहयोग करना।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Europe votes to develop independent astronaut programme.",
+                "hi": "यूरोप ने स्वतंत्र अंतरिक्ष यात्री कार्यक्रम विकसित करने के लिए मतदान किया।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To cease all space exploration.",
+                "hi": "सभी अंतरिक्ष अन्वेषण बंद करने के लिए।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To focus solely on robotic missions.",
+                "hi": "केवल रोबोटिक मिशनों पर ध्यान केंद्रित करना।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title states, 'Europe votes to develop independent astronaut programme'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में कहा गया है, 'यूरोप ने स्वतंत्र अंतरिक्ष यात्री कार्यक्रम विकसित करने के लिए वोट किया।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-47"
+        },
+        {
+          "prompt": {
+            "en": "According to the provided text, what complex social behavior had bacteria mastered long before the emergence of humans or complex life?",
+            "hi": "प्रदान किए गए पाठ के अनुसार, मनुष्यों या जटिल जीवन के उद्भव से बहुत पहले बैक्टीरिया ने किस जटिल सामाजिक व्यवहार में महारत हासिल कर ली थी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Advanced photosynthesis.",
+                "hi": "उन्नत प्रकाश संश्लेषण."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Social networking and collective action.",
+                "hi": "सोशल नेटवर्किंग और सामूहिक कार्रवाई।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Interstellar communication.",
+                "hi": "अंतरतारकीय संचार."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Genetic engineering.",
+                "hi": "जेनेटिक इंजीनियरिंग."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt clearly states that 'bacteria had mastered social networking and collective action' long before humans or complex life.\nSource: https://www.thehindu.com/sci-tech/science/quorum-sensing-scientists-are-snooping-on-bacteria-to-clean-water-fight-disease/article71820765.ece",
+            "hi": "अंश स्पष्ट रूप से बताता है कि 'मनुष्यों या जटिल जीवन से बहुत पहले ही 'बैक्टीरिया ने सामाजिक नेटवर्किंग और सामूहिक कार्रवाई में महारत हासिल कर ली थी।'\nस्रोत: https://www.thehindu.com/sci-tech/science/quorum-sensing-scientists-are-snooping-on-bacteria-to-clean-water-fight-disease/article71820765.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/quorum-sensing-scientists-are-snooping-on-bacteria-to-clean-water-fight-disease/article71820765.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-17-60"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 3,
+      "release_at": "2026-12-17T18:00:00+05:30"
     }
   ],
   "sources": [
@@ -2004,6 +3138,11 @@
       "published": "2026-12-17T00:07:58+05:30"
     },
     {
+      "title": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
+      "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+      "published": "2026-12-16T23:30:12+05:30"
+    },
+    {
       "title": "Starlink applies for experimental spectrum to test India-made user terminals",
       "url": "https://www.thehindu.com/business/Industry/starlink-applies-for-experimental-spectrum-to-test-india-made-user-terminals/article71824342.ece",
       "published": "2026-12-16T23:01:40+05:30"
@@ -2022,6 +3161,16 @@
       "title": "A.M. Naik, the man who kept L&T independent, dies at 84",
       "url": "https://www.thehindu.com/business/Industry/am-naik-the-man-who-kept-lt-independent-dies-at-84/article71823512.ece",
       "published": "2026-12-16T21:17:56+05:30"
+    },
+    {
+      "title": "Quorum sensing: Scientists are snooping on bacteria to clean water, fight disease",
+      "url": "https://www.thehindu.com/sci-tech/science/quorum-sensing-scientists-are-snooping-on-bacteria-to-clean-water-fight-disease/article71820765.ece",
+      "published": "2026-12-16T09:11:35+05:30"
+    },
+    {
+      "title": "While IPCC scientists wait, nations spend years squabbling over a calendar",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece",
+      "published": "2026-12-15T12:08:22+05:30"
     },
     {
       "title": "Baker becomes IPL's most expensive England player",
@@ -2049,9 +3198,34 @@
       "published": "2026-12-15T00:03:13+00:00"
     },
     {
+      "title": "Charting a comeback for one of Scotland's rarest birds",
+      "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T16:45:38+00:00"
+    },
+    {
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T06:21:05+00:00"
+    },
+    {
+      "title": "Europe votes to develop independent astronaut programme",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T16:49:01+00:00"
+    },
+    {
+      "title": "Ursid meteor shower to light up the night sky this week",
+      "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T16:26:57+00:00"
+    },
+    {
       "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
       "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T13:46:54+00:00"
+    },
+    {
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T20:46:34+00:00"
     },
     {
       "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
@@ -2109,6 +3283,11 @@
       "published": "2026-12-16T14:26:36+00:00"
     },
     {
+      "title": "AM Naik dies at 84: How a junior engineer forged L&T into an engineering giant",
+      "url": "https://indianexpress.com/article/business/lt-chairman-emeritus-a-m-naik-dies-mumbai-11008852/",
+      "published": "2026-12-16T14:11:19+00:00"
+    },
+    {
       "title": "US-based Cow Group plans Rs 3,000-crore formal bid to revive SpiceJet",
       "url": "https://indianexpress.com/article/business/euro-billion-spicejet-revival-bid-us-based-cow-group-formal-expression-of-interest-ministry-of-civil-aviation-11008614/",
       "published": "2026-12-16T11:43:46+00:00"
@@ -2122,6 +3301,41 @@
       "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
       "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-16T21:48:51+00:00"
+    },
+    {
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T21:15:58+00:00"
+    },
+    {
+      "title": "India’s largest drug use survey to begin by January 2027; poll-bound States to be covered later",
+      "url": "https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece",
+      "published": "2026-12-17T04:12:42+05:30"
+    },
+    {
+      "title": "The Hindu Sustainability Dialogues ends with call to make education equitable and accessible",
+      "url": "https://www.thehindu.com/news/cities/chennai/the-hindu-sustainability-dialogues-ends-with-call-to-make-education-equitable-and-accessible/article71822674.ece",
+      "published": "2026-12-17T04:00:51+05:30"
+    },
+    {
+      "title": "Panellists stress need for practical, hands-on contextual learning with a futuristic approach",
+      "url": "https://www.thehindu.com/news/cities/chennai/panellists-stress-need-for-practical-hands-on-contextual-learning-with-a-futuristic-approach/article71822926.ece",
+      "published": "2026-12-17T03:57:37+05:30"
+    },
+    {
+      "title": "Integration of direct instruction, review and movement needed while teaching inclusive classroom, says expert",
+      "url": "https://www.thehindu.com/news/cities/chennai/integration-of-direct-instruction-review-and-movement-needed-while-teaching-inclusive-classroom-says-expert/article71822358.ece",
+      "published": "2026-12-17T03:53:16+05:30"
+    },
+    {
+      "title": "Northeast will propel India towards Viksit Bharat: Jyotiraditya Scindia",
+      "url": "https://indianexpress.com/article/india/northeast-will-propel-india-towards-viksit-bharat-jyotiraditya-scindia-11009176/",
+      "published": "2026-12-16T22:28:37+00:00"
+    },
+    {
+      "title": "NMC to register foreign medical colleges where Indians study",
+      "url": "https://indianexpress.com/article/india/nmc-to-register-foreign-medical-colleges-where-indians-study-11009151/",
+      "published": "2026-12-16T22:20:28+00:00"
     }
   ]
 }
