@@ -1,0 +1,37 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "role": "model",
+        "parts": [
+          {
+            "text": "{\n  \"sets\": [\n    {\n      \"title\": \"Science, Environment & Technology\",\n      \"questions\": [\n        {\n          \"source_id\": \"13\",\n          \"evidence\": \"An RBI report has called on banks to adopt post-quantum cryptography by 2029\",\n          \"prompt\": {\n            \"en\": \"What is the primary recommendation of an RBI report concerning cybersecurity measures for banks?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"To upgrade to blockchain technology by 2029.\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"To adopt post-quantum cryptography by 2029.\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"To implement biometric authentication by 2029.\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"To secure all digital transactions with AI by 2029.\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"b\",\n          \"explanation\": {\n            \"en\": \"The RBI report specifically recommends the adoption of \\\"post-quantum cryptography by 2029\\\" for banks to protect against future threats from quantum computers.\"\n          }\n        },\n        {\n          \"source_id\": \"13\",\n          \"evidence\": \"the Controller of Certifying Authorities has directed that all new electronic signature certificates use longer keys as an interim security measure\",\n          \"prompt\": {\n            \"en\": \"As an interim security measure, what directive has the Controller of Certifying Authorities issued regarding new electronic signature certificates?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"To implement multi-factor authentication.\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"To encrypt all certificates with quantum-safe algorithms.\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"To use longer keys as an interim security measure.\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"To use biometric verification for all certificates.\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"c\",\n          \"explanation\": {\n            \"en\": \"The Controller of Certifying Authorities has directed that \\\"all new electronic signature certificates use longer keys as an interim security measure\\\" to enhance security.\"\n          }\n        },\n        {\n          \"source_id\": \"14\",\n          \"evidence\": \"a two-stage reefing configuration was introduced in a parachute system in India\",\n          \"prompt\": {\n            \"en\": \"What significant innovation was introduced for the first time in a parachute system in India during ISRO's recent Gaganyaan test?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"The introduction of a two-stage reefing configuration in a parachute system in India.\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"The use of a fully autonomous deployment system.\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"The deployment of a steerable parafoil design.\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"The integration of AI-powered descent control.\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"a\",\n          \"explanation\": {\n            \"en\": \"The ISRO test for Gaganyaan was notable because \\\"a two-stage reefing configuration was introduced in a parachute system in India\\\" for the first time.\"\n          }\n        },\n        {\n"
+          }
+        ]
+      },
+      "finishReason": "MAX_TOKENS"
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 14090,
+    "candidatesTokenCount": 944,
+    "totalTokenCount": 38076,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 14090
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 944
+      }
+    ],
+    "thoughtsTokenCount": 23042
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "createTime": "2026-12-17T20:41:37.918046Z",
+  "responseId": "AUkka56EOJTDu-gPrbmpqAE"
+}
