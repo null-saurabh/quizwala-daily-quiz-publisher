@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-21",
-  "generated_at": "2026-12-20T18:08:02.882446+00:00",
+  "generated_at": "2026-12-20T20:15:45.915309+00:00",
   "status": "ready",
   "sets": [
     {
@@ -164,7 +164,7 @@
         {
           "prompt": {
             "en": "According to Palaniswami, which of the following is a demand from farmers in the Cauvery delta districts?",
-            "hi": "पलानीस्वामी के अनुसार, निम्नलिखित में से कौन सी कावेरी डेल्टा जिलों के किसानों की मांग है?"
+            "hi": "पलानीस्वामी के अनुसार, कावेरी डेल्टा जिलों के किसानों की निम्नलिखित में से कौन सी मांग है?"
           },
           "options": [
             {
@@ -808,7 +808,7 @@
               "label": "D",
               "text": {
                 "en": "Unfair competition from online retailers.",
-                "hi": "ऑनलाइन खुदरा विक्रेताओं से अनुचित प्रतिस्पर्धा."
+                "hi": "ऑनलाइन खुदरा विक्रेताओं से अनुचित प्रतिस्पर्धा।"
               }
             }
           ],
@@ -1180,6 +1180,312 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-21-42"
+        },
+        {
+          "prompt": {
+            "en": "Which State Congress Committee is noted as the first in the country to launch a women’s empowerment and leadership campaign?",
+            "hi": "किस राज्य कांग्रेस कमेटी को महिला सशक्तिकरण और नेतृत्व अभियान शुरू करने वाली देश की पहली कांग्रेस कमेटी के रूप में जाना जाता है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Karnataka Pradesh Congress",
+                "hi": "कर्नाटक प्रदेश कांग्रेस"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Haryana Pradesh Congress",
+                "hi": "हरियाणा प्रदेश कांग्रेस"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Kerala Pradesh Congress",
+                "hi": "केरल प्रदेश कांग्रेस"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Uttar Pradesh Congress",
+                "hi": "उत्तर प्रदेश कांग्रेस"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt explicitly states that \"The Haryana Pradesh Congress has become the first State Congress Committee in the country to launch the women’s empowerment and leadership campaign.\"\nSource: https://www.thehindu.com/news/national/haryana/haryana-cong-holds-womens-empowerment-leadership-training-camp/article71838147.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है कि \"हरियाणा प्रदेश कांग्रेस महिला सशक्तिकरण और नेतृत्व अभियान शुरू करने वाली देश की पहली राज्य कांग्रेस कमेटी बन गई है।\"\nस्रोत: https://www.thehindu.com/news/national/haryana/haryana-cong-holds-womens-empowerment-leadership-training-camp/article71838147.ece"
+          },
+          "section": "National Affairs, Policy & Governance, Indian Economy & Business",
+          "source_label": "https://www.thehindu.com/news/national/haryana/haryana-cong-holds-womens-empowerment-leadership-training-camp/article71838147.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-43"
+        },
+        {
+          "prompt": {
+            "en": "Who hoisted the carnival flag to kick off the Cochin Carnival celebrations?",
+            "hi": "कोचीन कार्निवल समारोह की शुरुआत करने के लिए कार्निवल ध्वज किसने फहराया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The Mayor of Cochin",
+                "hi": "कोचीन के मेयर"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Fort Kochi MLA Mohammed Shiyas",
+                "hi": "फोर्ट कोच्चि विधायक मोहम्मद शियास"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The Governor of Kerala",
+                "hi": "केरल के राज्यपाल"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A local cultural leader",
+                "hi": "एक स्थानीय सांस्कृतिक नेता"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt clearly states that \"Fort Kochi MLA Mohammed Shiyas hoisted the carnival flag\".\nSource: https://www.thehindu.com/news/national/kerala/cochin-carnival-celebrations-kick-off/article71838883.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है कि \"फोर्ट कोच्चि विधायक मोहम्मद शियास ने कार्निवल ध्वज फहराया\"।\nस्रोत: https://www.thehindu.com/news/national/kerala/cochin-carnival-celebrations-kick-off/article71838883.ece"
+          },
+          "section": "National Affairs, Policy & Governance, Indian Economy & Business",
+          "source_label": "https://www.thehindu.com/news/national/kerala/cochin-carnival-celebrations-kick-off/article71838883.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-44"
+        },
+        {
+          "prompt": {
+            "en": "Besides articulating concerns about the delimitation exercise, what other issue is the Karnataka government expected to reiterate its support for in the special session?",
+            "hi": "परिसीमन अभ्यास के बारे में चिंता व्यक्त करने के अलावा, कर्नाटक सरकार को विशेष सत्र में किस अन्य मुद्दे पर अपना समर्थन दोहराने की उम्मीद है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Agricultural subsidies",
+                "hi": "कृषि सब्सिडी"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Educational reforms",
+                "hi": "शैक्षिक सुधार"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Industrial development",
+                "hi": "औद्योगिक विकास"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Women’s reservation",
+                "hi": "महिला आरक्षण"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states that the government is expected to \"reiterate its support for women’s reservation\".\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
+            "hi": "अंश में कहा गया है कि सरकार से \"महिला आरक्षण के लिए अपना समर्थन दोहराने\" की उम्मीद है।\nस्रोत: https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece"
+          },
+          "section": "National Affairs, Policy & Governance, Indian Economy & Business",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-45"
+        },
+        {
+          "prompt": {
+            "en": "In which state's cabinet did PM Modi criticize the Congress for not appointing a woman Minister?",
+            "hi": "किस राज्य की कैबिनेट में महिला मंत्री न बनाने पर पीएम मोदी ने कांग्रेस की आलोचना की?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Kerala",
+                "hi": "केरल"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Haryana",
+                "hi": "हरियाणा"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Karnataka",
+                "hi": "कर्नाटक"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Telangana",
+                "hi": "तेलंगाना"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title directly mentions \"Karnataka Cabinet\" as the focus of PM Modi's criticism.\nSource: https://www.thehindu.com/news/national/karnataka/indian-prime-minister-narendra-modi-targets-congress-for-not-appointing-a-woman-minister-in-karnataka-cabinet/article71837921.ece",
+            "hi": "शीर्षक में सीधे तौर पर पीएम मोदी की आलोचना के केंद्र के रूप में \"कर्नाटक कैबिनेट\" का उल्लेख है।\nस्रोत: https://www.thehindu.com/news/national/karnataka/indian-prime-minister-narendra-modi-targets-congress-for-not-appointing-a-woman-minister-in-karnataka-cabinet/article71837921.ece"
+          },
+          "section": "National Affairs, Policy & Governance, Indian Economy & Business",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/indian-prime-minister-narendra-modi-targets-congress-for-not-appointing-a-woman-minister-in-karnataka-cabinet/article71837921.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-46"
+        },
+        {
+          "prompt": {
+            "en": "What right do individuals NOT yet have under the Digital Personal Data Protection Act, 2023 and its 2025 Rules, concerning automated decisions?",
+            "hi": "स्वचालित निर्णयों के संबंध में डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 और इसके 2025 नियमों के तहत व्यक्तियों के पास अभी तक कौन सा अधिकार नहीं है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The right to consent to data acquisition",
+                "hi": "डेटा अधिग्रहण के लिए सहमति का अधिकार"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The right for designated firms to check algorithms",
+                "hi": "नामित फर्मों के लिए एल्गोरिदम की जांच करने का अधिकार"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The right to challenge a purely automated decision",
+                "hi": "पूर्णतः स्वचालित निर्णय को चुनौती देने का अधिकार"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The right to data privacy",
+                "hi": "डेटा गोपनीयता का अधिकार"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt explicitly states that the Act and Rules \"do not yet give individuals a right to challenge a purely automated decision\".\nSource: https://www.thehindu.com/opinion/op-ed/measure-the-brain-dont-judge-the-mind/article71839028.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है कि अधिनियम और नियम \"अभी तक व्यक्तियों को पूरी तरह से स्वचालित निर्णय को चुनौती देने का अधिकार नहीं देते हैं\"।\nस्रोत: https://www.thehindu.com/opinion/op-ed/measure-the-brain-dont-judge-the-mind/article71839028.ece"
+          },
+          "section": "National Affairs, Policy & Governance, Indian Economy & Business",
+          "source_label": "https://www.thehindu.com/opinion/op-ed/measure-the-brain-dont-judge-the-mind/article71839028.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-47"
+        },
+        {
+          "prompt": {
+            "en": "In which remote village setting is the 10-year-old boy, featured in the Oscar-shortlisted film, studying?",
+            "hi": "ऑस्कर-शॉर्टलिस्टेड फिल्म में दिखाया गया 10 वर्षीय लड़का किस सुदूर गांव में पढ़ाई कर रहा है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A strict boarding school in a remote village of Ladakh",
+                "hi": "लद्दाख के एक सुदूर गाँव में एक सख्त बोर्डिंग स्कूल"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A day school in Kerala",
+                "hi": "केरल में एक दिवसीय विद्यालय"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A public school in Bengaluru",
+                "hi": "बेंगलुरु में एक पब्लिक स्कूल"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A boarding school in Rajasthan",
+                "hi": "राजस्थान में एक बोर्डिंग स्कूल"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt describes the boy as being \"in a strict boarding school in a remote village of Ladakh\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में लड़के का वर्णन \"लद्दाख के एक दूरदराज के गांव में एक सख्त बोर्डिंग स्कूल में\" के रूप में किया गया है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance, Indian Economy & Business",
+          "source_label": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-48"
         }
       ],
       "quarantined": [],
@@ -1400,7 +1706,7 @@
         {
           "prompt": {
             "en": "What was the immediate consequence of the fresh strikes on the Crimean Bridge, according to Ukraine?",
-            "hi": "यूक्रेन के अनुसार, क्रीमिया ब्रिज पर ताजा हमलों का तत्काल परिणाम क्या था?"
+            "hi": "यूक्रेन के अनुसार, क्रीमिया ब्रिज पर ताज़ा हमलों का तत्काल परिणाम क्या था?"
           },
           "options": [
             {
@@ -1702,6 +2008,57 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-21-25"
+        },
+        {
+          "prompt": {
+            "en": "What significant event in Jordan's judicial history is the recent execution of three men for a deadly church shooting described as?",
+            "hi": "जॉर्डन के न्यायिक इतिहास में हाल ही में चर्च में घातक गोलीबारी के लिए तीन लोगों की फांसी को किस महत्वपूर्ण घटना के रूप में वर्णित किया गया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The biggest mass execution in nearly a decade.",
+                "hi": "लगभग एक दशक में सबसे बड़ी सामूहिक फांसी।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The first execution in a decade.",
+                "hi": "एक दशक में पहली फांसी."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A rare instance of capital punishment.",
+                "hi": "मृत्युदंड का एक दुर्लभ उदाहरण."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A new legal precedent for terrorism cases.",
+                "hi": "आतंकवाद के मामलों के लिए एक नई कानूनी मिसाल।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The executions are described as \"the country's biggest mass execution in nearly a decade.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+            "hi": "इस फाँसी को \"लगभग एक दशक में देश की सबसे बड़ी सामूहिक फाँसी\" के रूप में वर्णित किया गया है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "International Relations & Trade, Global Economy & Business",
+          "source_label": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-49"
         }
       ],
       "quarantined": [],
@@ -1710,6 +2067,732 @@
       ],
       "release_wave": 2,
       "release_at": "2026-12-21T13:00:00+05:30"
+    },
+    {
+      "title": "Science, Technology, Environment & Health",
+      "source_filename": "daily-2026-12-21.json",
+      "questions": [
+        {
+          "prompt": {
+            "en": "Who was recently presented with the SASTRA-Ramanujan Award?",
+            "hi": "हाल ही में शास्त्र-रामानुजन पुरस्कार किसे प्रदान किया गया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Sarah Peluse",
+                "hi": "सारा पेलुसे"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Elon Musk",
+                "hi": "एलोन मस्क"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A.S. Ganesh",
+                "hi": "ए.एस. गणेश"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "B.V. Rathish Kumar",
+                "hi": "बी.वी. रतीश कुमार"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title clearly states, \"Sarah Peluse presented SASTRA-Ramanujan Award\".\nSource: https://www.thehindu.com/news/cities/Tiruchirapalli/sarah-peluse-presented-sastra-ramanujan-award/article71837990.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, \"सारा पेलुसे ने शास्त्र-रामानुजन पुरस्कार प्रदान किया\"।\nस्रोत: https://www.thehindu.com/news/cities/Tiruchirapalli/sarah-peluse-presented-sastra-ramanujan-award/article71837990.ece"
+          },
+          "section": "Science, Technology, Environment & Health",
+          "source_label": "https://www.thehindu.com/news/cities/Tiruchirapalli/sarah-peluse-presented-sastra-ramanujan-award/article71837990.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-24"
+        },
+        {
+          "prompt": {
+            "en": "What significant achievement did Elon Musk's company accomplish last month related to rocket launches?",
+            "hi": "एलन मस्क की कंपनी ने पिछले महीने रॉकेट लॉन्च से संबंधित कौन सी महत्वपूर्ण उपलब्धि हासिल की?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The first successful orbital flight of a new rocket.",
+                "hi": "किसी नए रॉकेट की पहली सफल कक्षीय उड़ान।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The successful test of a lunar lander.",
+                "hi": "चंद्र लैंडर का सफल परीक्षण."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The deployment of a new satellite constellation.",
+                "hi": "एक नये उपग्रह समूह की तैनाती।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The first-ever “catch” of a rocket upper stage.",
+                "hi": "किसी रॉकेट के ऊपरी चरण का पहला \"पकड़\"।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states that Elon Musk’s company 'made history last month with the first-ever “catch” of a rocket upper stage'.\nSource: https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+            "hi": "अंश में कहा गया है कि एलोन मस्क की कंपनी ने 'पिछले महीने किसी रॉकेट के ऊपरी चरण के पहले \"कैच\" के साथ इतिहास रचा था।\nस्रोत: https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece"
+          },
+          "section": "Science, Technology, Environment & Health",
+          "source_label": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-26"
+        },
+        {
+          "prompt": {
+            "en": "What was the name of the reactor that first produced usable electricity from nuclear energy?",
+            "hi": "उस रिएक्टर का क्या नाम था जिसने सबसे पहले परमाणु ऊर्जा से उपयोग योग्य बिजली का उत्पादन किया था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Chernobyl Reactor-4.",
+                "hi": "चेरनोबिल रिएक्टर-4."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Three Mile Island Reactor-2.",
+                "hi": "थ्री माइल आइलैंड रिएक्टर-2."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Fukushima Daiichi Reactor-1.",
+                "hi": "फुकुशिमा दाइची रिएक्टर-1."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Experimental Breeder Reactor-I (EBR-I).",
+                "hi": "प्रायोगिक ब्रीडर रिएक्टर-I (EBR-I)।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The source identifies 'The Experimental Breeder Reactor-I (EBR-I)' as the one that first produced usable electricity from nuclear energy.\nSource: https://www.thehindu.com/sci-tech/science/first-usable-electricity-from-nuclear-energy/article71799183.ece",
+            "hi": "स्रोत 'द एक्सपेरिमेंटल ब्रीडर रिएक्टर-I (EBR-I)' की पहचान उस रिएक्टर के रूप में करता है जिसने सबसे पहले परमाणु ऊर्जा से उपयोग योग्य बिजली का उत्पादन किया था।\nस्रोत: https://www.thehindu.com/sci-tech/science/first-usable-electricity-from-nuclear-energy/article71799183.ece"
+          },
+          "section": "Science, Technology, Environment & Health",
+          "source_label": "https://www.thehindu.com/sci-tech/science/first-usable-electricity-from-nuclear-energy/article71799183.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-27"
+        },
+        {
+          "prompt": {
+            "en": "According to a study, what is the benefit of a preventive dose of statins?",
+            "hi": "एक अध्ययन के अनुसार, स्टैटिन की निवारक खुराक का क्या लाभ है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It cures all forms of cancer.",
+                "hi": "यह सभी प्रकार के कैंसर को ठीक करता है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It enhances cognitive function.",
+                "hi": "यह संज्ञानात्मक कार्य को बढ़ाता है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It means lower deaths and hospitalisation from cardiac disease.",
+                "hi": "इसका मतलब है हृदय रोग से कम मौतें और अस्पताल में भर्ती होना।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It prevents all infectious diseases.",
+                "hi": "यह सभी संक्रामक रोगों से बचाता है।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The study found that 'Preventive dose of statins means lower deaths and hospitalisation from cardiac disease'.\nSource: https://www.thehindu.com/sci-tech/health/preventive-dose-of-statins-means-lower-deaths-and-hospitalisation-from-cardiac-disease-study/article71835706.ece",
+            "hi": "अध्ययन में पाया गया कि 'स्टेटिन की निवारक खुराक का मतलब हृदय रोग से कम मौतें और अस्पताल में भर्ती होना है।'\nस्रोत: https://www.thehindu.com/sci-tech/health/preventive-dose-of-statins-means-lower-deaths-and-hospitalisation-from-cardiac-disease-study/article71835706.ece"
+          },
+          "section": "Science, Technology, Environment & Health",
+          "source_label": "https://www.thehindu.com/sci-tech/health/preventive-dose-of-statins-means-lower-deaths-and-hospitalisation-from-cardiac-disease-study/article71835706.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-28"
+        },
+        {
+          "prompt": {
+            "en": "According to an ISRO scientist, what drives technological innovation?",
+            "hi": "इसरो के एक वैज्ञानिक के अनुसार, तकनीकी नवाचार को क्या प्रेरित करता है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Pure theoretical physics.",
+                "hi": "शुद्ध सैद्धांतिक भौतिकी."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Social sciences and humanities.",
+                "hi": "सामाजिक विज्ञान और मानविकी।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Historical research and archival studies.",
+                "hi": "ऐतिहासिक अनुसंधान और पुरालेख अध्ययन।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Applied mathematics and computation.",
+                "hi": "अनुप्रयुक्त गणित और संगणना."
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "An ISRO scientist stated that 'Applied mathematics and computation drive technological innovation'.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece",
+            "hi": "इसरो के एक वैज्ञानिक ने कहा कि 'अनुप्रयुक्त गणित और संगणना तकनीकी नवाचार को बढ़ावा देते हैं।'\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece"
+          },
+          "section": "Science, Technology, Environment & Health",
+          "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-29"
+        },
+        {
+          "prompt": {
+            "en": "What new application of AI is being widely adopted, according to the source?",
+            "hi": "सूत्र के अनुसार, AI का कौन सा नया अनुप्रयोग व्यापक रूप से अपनाया जा रहा है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "AI bots are making phone calls on behalf of humans.",
+                "hi": "एआई बॉट इंसानों की ओर से फोन कॉल कर रहे हैं।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "AI bots writing novels.",
+                "hi": "एआई बॉट उपन्यास लिख रहे हैं।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "AI bots designing architectural structures.",
+                "hi": "एआई बॉट्स वास्तुशिल्प संरचनाओं को डिजाइन कर रहे हैं।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "AI bots performing complex surgeries.",
+                "hi": "एआई रोबोट जटिल सर्जरी कर रहे हैं।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source mentions that 'AI bots are making phone calls on behalf of humans in their millions'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+            "hi": "सूत्र का उल्लेख है कि 'एआई बॉट लाखों मनुष्यों की ओर से फोन कॉल कर रहे हैं।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Technology, Environment & Health",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-30"
+        },
+        {
+          "prompt": {
+            "en": "What scientific field is suggested to have a potential role in tackling the issue of cyclists running red lights?",
+            "hi": "लाल बत्ती पर चलने वाले साइकिल चालकों की समस्या से निपटने में किस वैज्ञानिक क्षेत्र की संभावित भूमिका का सुझाव दिया गया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Astrophysics.",
+                "hi": "खगोल भौतिकी।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Paleontology.",
+                "hi": "जीवाश्म विज्ञान।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Quantum mechanics.",
+                "hi": "क्वांटम यांत्रिकी."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Behavioural science.",
+                "hi": "व्यवहार विज्ञान."
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt suggests 'including a potential role for behavioural science' in addressing the issue.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश इस मुद्दे को संबोधित करने में 'व्यवहार विज्ञान के लिए एक संभावित भूमिका को शामिल करने' का सुझाव देता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Technology, Environment & Health",
+          "source_label": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-31"
+        },
+        {
+          "prompt": {
+            "en": "What is the focus of BBC's Victoria Gill's reflection regarding birdsong?",
+            "hi": "पक्षियों के गायन के संबंध में बीबीसी संवाददाता विक्टोरिया गिल के विचार का फोकस क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The economic impact of birdwatching.",
+                "hi": "बर्डवॉचिंग का आर्थिक प्रभाव."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The migratory patterns of birds.",
+                "hi": "पक्षियों के प्रवासी पैटर्न."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The science behind how birdsong can provide human comfort.",
+                "hi": "पक्षियों का गायन मानव को कैसे आराम पहुंचा सकता है, इसके पीछे का विज्ञान।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The use of birdsong in musical compositions.",
+                "hi": "संगीत रचनाओं में पक्षियों के गायन का उपयोग।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The source states that Victoria Gill reflects on 'the science behind how birdsong can provide human comfort'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+            "hi": "सूत्र का कहना है कि विक्टोरिया गिल 'पक्षियों का गायन मानव को कैसे आराम प्रदान कर सकता है, इसके पीछे का विज्ञान' पर विचार करता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Technology, Environment & Health",
+          "source_label": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-32"
+        },
+        {
+          "prompt": {
+            "en": "What was the duration of Wales' longest drought in 20 years, which recently ended?",
+            "hi": "वेल्स में 20 वर्षों का सबसे लंबा सूखा, जो हाल ही में समाप्त हुआ, की अवधि क्या थी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A total of 148 days.",
+                "hi": "कुल 148 दिन."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "90 days.",
+                "hi": "90 दिन."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "30 days.",
+                "hi": "30 दिन."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Over 200 days.",
+                "hi": "200 से अधिक दिन."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt specifies that 'Parts of the country were under drought status for a total of 148 days'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में बताया गया है कि 'देश के कुछ हिस्से कुल 148 दिनों तक सूखे की स्थिति में थे।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Technology, Environment & Health",
+          "source_label": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-33"
+        },
+        {
+          "prompt": {
+            "en": "What is a key characteristic of the mosquito-repellent cream developed by AMPRS?",
+            "hi": "एएमपीआरएस द्वारा विकसित मच्छर-विकर्षक क्रीम की प्रमुख विशेषता क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It is available in only one fragrance.",
+                "hi": "यह केवल एक ही खुशबू में उपलब्ध है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It is designed for indoor use only.",
+                "hi": "इसे केवल इनडोर उपयोग के लिए डिज़ाइन किया गया है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It is a synthetic chemical-based product.",
+                "hi": "यह एक सिंथेटिक रसायन-आधारित उत्पाद है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It is claimed to keep mosquitoes at bay for at least three hours.",
+                "hi": "दावा किया जाता है कि इससे मच्छरों को कम से कम तीन घंटे तक दूर रखा जा सकता है।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt explicitly states that the cream \"is claimed to keep mosquitoes at bay for at least three hours.\"\nSource: https://www.thehindu.com/news/national/kerala/amprs-develops-plant-based-mosquito-repellent-cream/article71838684.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है कि क्रीम \"दावा किया जाता है कि यह मच्छरों को कम से कम तीन घंटे तक दूर रखती है।\"\nस्रोत: https://www.thehindu.com/news/national/kerala/amprs-develops-plant-based-mosquito-repellent-cream/article71838684.ece"
+          },
+          "section": "Science, Technology, Environment & Health",
+          "source_label": "https://www.thehindu.com/news/national/kerala/amprs-develops-plant-based-mosquito-repellent-cream/article71838684.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-50"
+        },
+        {
+          "prompt": {
+            "en": "What potential negative impact has wildlife scientist Sanjay Gubbi warned about regarding the Mekedatu Balancing Reservoir Project?",
+            "hi": "वन्यजीव वैज्ञानिक संजय गुब्बी ने मेकेदातु संतुलन जलाशय परियोजना के संबंध में किस संभावित नकारात्मक प्रभाव के बारे में चेतावनी दी है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It will lead to increased agricultural output.",
+                "hi": "इससे कृषि उत्पादन में वृद्धि होगी।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It will create another Hassan in terms of human-elephant conflict.",
+                "hi": "यह मानव-हाथी संघर्ष के मामले में एक और हसन पैदा करेगा।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It will improve the local biodiversity significantly.",
+                "hi": "इससे स्थानीय जैव विविधता में उल्लेखनीय सुधार होगा।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It will reduce the need for water conservation efforts.",
+                "hi": "इससे जल संरक्षण प्रयासों की आवश्यकता कम हो जाएगी।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "Dr. Gubbi's warning, as stated in the title, is that the \"Mekedatu project will create another Hassan in terms of human-elephant conflict.\"\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece",
+            "hi": "डॉ. गुब्बी की चेतावनी, जैसा कि शीर्षक में कहा गया है, \"मेकेदातु परियोजना मानव-हाथी संघर्ष के मामले में एक और हसन पैदा करेगी।\"\nस्रोत: https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece"
+          },
+          "section": "Science, Technology, Environment & Health",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-51"
+        },
+        {
+          "prompt": {
+            "en": "When was usable electricity first produced from nuclear energy?",
+            "hi": "परमाणु ऊर्जा से उपयोग योग्य बिजली का उत्पादन पहली बार कब किया गया था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "December 20, 1945",
+                "hi": "20 दिसंबर, 1945"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "January 1, 1960",
+                "hi": "1 जनवरी, 1960"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "February 15, 1970",
+                "hi": "15 फ़रवरी 1970"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "December 20, 1951",
+                "hi": "20 दिसंबर 1951"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The text explicitly states that \"on December 20, 1951, usable electricity was produced for the first time from nuclear energy.\"\nSource: https://www.thehindu.com/sci-tech/science/first-usable-electricity-from-nuclear-energy/article71799183.ece",
+            "hi": "पाठ में स्पष्ट रूप से कहा गया है कि \"20 दिसंबर, 1951 को पहली बार परमाणु ऊर्जा से उपयोग योग्य बिजली का उत्पादन किया गया था।\"\nस्रोत: https://www.thehindu.com/sci-tech/science/first-usable-electricity-from-nuclear-energy/article71799183.ece"
+          },
+          "section": "Science, Technology, Environment & Health",
+          "source_label": "https://www.thehindu.com/sci-tech/science/first-usable-electricity-from-nuclear-energy/article71799183.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-52"
+        },
+        {
+          "prompt": {
+            "en": "According to a study by the University of Glasgow, what is a benefit of taking preventive statin treatment?",
+            "hi": "ग्लासगो विश्वविद्यालय के एक अध्ययन के अनुसार, निवारक स्टेटिन उपचार लेने से क्या लाभ है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It increases the risk of cardiac disease.",
+                "hi": "इससे हृदय रोग का खतरा बढ़ जाता है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It has no long-term impact on cardiac health.",
+                "hi": "हृदय स्वास्थ्य पर इसका कोई दीर्घकालिक प्रभाव नहीं पड़ता है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It leads to lower deaths and hospitalisation from cardiac disease.",
+                "hi": "इससे हृदय रोग से होने वाली मौतें और अस्पताल में भर्ती होने की दर कम हो जाती है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It is only effective for five years.",
+                "hi": "यह केवल पांच वर्षों के लिए प्रभावी है।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title and text both state that \"Preventive dose of statins means lower deaths and hospitalisation from cardiac disease\".\nSource: https://www.thehindu.com/sci-tech/health/preventive-dose-of-statins-means-lower-deaths-and-hospitalisation-from-cardiac-disease-study/article71835706.ece",
+            "hi": "शीर्षक और पाठ दोनों में कहा गया है कि \"स्टेटिन की निवारक खुराक का मतलब हृदय रोग से कम मौतें और अस्पताल में भर्ती होना है\"।\nस्रोत: https://www.thehindu.com/sci-tech/health/preventive-dose-of-statins-means-lower-deaths-and-hospitalisation-from-cardiac-disease-study/article71835706.ece"
+          },
+          "section": "Science, Technology, Environment & Health",
+          "source_label": "https://www.thehindu.com/sci-tech/health/preventive-dose-of-statins-means-lower-deaths-and-hospitalisation-from-cardiac-disease-study/article71835706.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-53"
+        },
+        {
+          "prompt": {
+            "en": "What is expected to cause problems with Christmas travel in the US?",
+            "hi": "अमेरिका में क्रिसमस यात्रा में क्या समस्याएँ उत्पन्न होने की आशंका है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A major airline strike.",
+                "hi": "एक बड़ी एयरलाइन हड़ताल."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A sudden economic downturn.",
+                "hi": "अचानक आर्थिक मंदी."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A severe storm.",
+                "hi": "भयंकर तूफ़ान."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A new travel restriction.",
+                "hi": "एक नया यात्रा प्रतिबंध."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title clearly states that a \"Storm to cause 'problems with Christmas travel' in the US\".\nSource: BBC News · https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है कि \"तूफान के कारण अमेरिका में 'क्रिसमस यात्रा में समस्याएँ' आएंगी\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Technology, Environment & Health",
+          "source_label": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-21-54"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 3,
+      "release_at": "2026-12-21T18:00:00+05:30"
     }
   ],
   "sources": [
@@ -1769,6 +2852,31 @@
       "published": "2026-12-19T22:07:42+05:30"
     },
     {
+      "title": "Sarah Peluse presented SASTRA-Ramanujan Award",
+      "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/sarah-peluse-presented-sastra-ramanujan-award/article71837990.ece",
+      "published": "2026-12-20T21:48:49+05:30"
+    },
+    {
+      "title": "SpaceX aims again for double catch on Starship rocket launch",
+      "url": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+      "published": "2026-12-20T17:37:13+05:30"
+    },
+    {
+      "title": "First usable electricity from nuclear energy",
+      "url": "https://www.thehindu.com/sci-tech/science/first-usable-electricity-from-nuclear-energy/article71799183.ece",
+      "published": "2026-12-20T14:57:22+05:30"
+    },
+    {
+      "title": "Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study",
+      "url": "https://www.thehindu.com/sci-tech/health/preventive-dose-of-statins-means-lower-deaths-and-hospitalisation-from-cardiac-disease-study/article71835706.ece",
+      "published": "2026-12-19T21:57:21+05:30"
+    },
+    {
+      "title": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece",
+      "published": "2026-12-19T11:47:18+05:30"
+    },
+    {
       "title": "India mine blast toll rises to 42 as search for missing workers continues",
       "url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18T06:13:25+00:00"
@@ -1779,9 +2887,29 @@
       "published": "2026-12-19T00:01:55+00:00"
     },
     {
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T00:40:33+00:00"
+    },
+    {
       "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
       "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18T12:20:42+00:00"
+    },
+    {
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T00:01:55+00:00"
+    },
+    {
+      "title": "Discovering birdsong's secret language during my painful year",
+      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T00:17:49+00:00"
+    },
+    {
+      "title": "Wales' longest drought in 20 years comes to an end",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T19:17:14+00:00"
     },
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -1809,6 +2937,11 @@
       "published": "2026-12-20T13:11:23+00:00"
     },
     {
+      "title": "Jordan executes three men over deadly church shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T11:32:25+00:00"
+    },
+    {
       "title": "DMK will never act against interests of minorities: Stalin",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-will-never-act-against-interests-of-minorities-stalin/article71839031.ece",
       "published": "2026-12-20T23:25:44+05:30"
@@ -1832,6 +2965,46 @@
       "title": "India at historic juncture with women’s reservation and trade deals: PM Modi",
       "url": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
       "published": "2026-12-20T23:08:00+05:30"
+    },
+    {
+      "title": "AMPRS develops plant-based mosquito-repellent cream",
+      "url": "https://www.thehindu.com/news/national/kerala/amprs-develops-plant-based-mosquito-repellent-cream/article71838684.ece",
+      "published": "2026-12-21T01:25:38+05:30"
+    },
+    {
+      "title": "Haryana Congress holds women’s empowerment, leadership training camp",
+      "url": "https://www.thehindu.com/news/national/haryana/haryana-cong-holds-womens-empowerment-leadership-training-camp/article71838147.ece",
+      "published": "2026-12-21T01:15:38+05:30"
+    },
+    {
+      "title": "Cochin Carnival celebrations kick off",
+      "url": "https://www.thehindu.com/news/national/kerala/cochin-carnival-celebrations-kick-off/article71838883.ece",
+      "published": "2026-12-21T01:05:37+05:30"
+    },
+    {
+      "title": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece",
+      "published": "2026-12-21T00:52:05+05:30"
+    },
+    {
+      "title": "Karnataka Legislature’s special session set to adopt resolution against delimitation",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
+      "published": "2026-12-21T00:25:38+05:30"
+    },
+    {
+      "title": "PM Modi targets Congress for not appointing a woman Minister in Karnataka Cabinet",
+      "url": "https://www.thehindu.com/news/national/karnataka/indian-prime-minister-narendra-modi-targets-congress-for-not-appointing-a-woman-minister-in-karnataka-cabinet/article71837921.ece",
+      "published": "2026-12-21T00:21:32+05:30"
+    },
+    {
+      "title": "Measure the brain, don’t judge the mind",
+      "url": "https://www.thehindu.com/opinion/op-ed/measure-the-brain-dont-judge-the-mind/article71839028.ece",
+      "published": "2026-12-21T00:38:40+05:30"
+    },
+    {
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T18:20:30+00:00"
     }
   ]
 }
