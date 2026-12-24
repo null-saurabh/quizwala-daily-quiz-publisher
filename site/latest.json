@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-25",
-  "generated_at": "2026-12-24T19:15:59.231540+00:00",
+  "generated_at": "2026-12-24T19:46:17.383384+00:00",
   "status": "ready",
   "sets": [
     {
@@ -305,7 +305,7 @@
           "correct_option_id": "d",
           "explanation": {
             "en": "The deadline extension was implemented \"after a special verification exercise, which ended on December 7, saw more than 46.6 lakh enumeration forms marked as \"uncollectable\"\".\nSource: https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece",
-            "hi": "समय सीमा विस्तार को \"एक विशेष सत्यापन अभ्यास के बाद लागू किया गया था, जो 7 दिसंबर को समाप्त हुआ, जिसमें 46.6 लाख से अधिक गणना प्रपत्रों को \"असंग्रहणीय\" के रूप में चिह्नित किया गया था।\nस्रोत: https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece"
+            "hi": "समय सीमा विस्तार को \"एक विशेष सत्यापन अभ्यास के बाद लागू किया गया था, जो 7 दिसंबर को समाप्त हुआ, जिसमें 46.6 लाख से अधिक गणना फॉर्मों को \"असंग्रहणीय\" के रूप में चिह्नित किया गया था।\nस्रोत: https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece"
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece",
@@ -407,7 +407,7 @@
           "correct_option_id": "d",
           "explanation": {
             "en": "The Opposition argued that increasing the FDI limit \"will affect the ability of the banks to fulfil “socialist objectives” and make them work towards increasing profits for shareholders\".\nSource: https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece",
-            "hi": "विपक्ष ने तर्क दिया कि एफडीआई सीमा बढ़ाने से बैंकों की \"समाजवादी उद्देश्यों\" को पूरा करने की क्षमता प्रभावित होगी और वे शेयरधारकों के लिए मुनाफा बढ़ाने की दिशा में काम करेंगे।\nस्रोत: https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece"
+            "hi": "विपक्ष ने तर्क दिया कि एफडीआई सीमा बढ़ाने से \"समाजवादी उद्देश्यों\" को पूरा करने की बैंकों की क्षमता प्रभावित होगी और उन्हें शेयरधारकों के लिए मुनाफा बढ़ाने की दिशा में काम करना पड़ेगा।\nस्रोत: https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece"
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece",
@@ -772,6 +772,261 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-25-15"
+        },
+        {
+          "prompt": {
+            "en": "What concern does the Christmas Eve killing in Manipur raise regarding residents along the Myanmar border?",
+            "hi": "मणिपुर में क्रिसमस की पूर्वसंध्या पर हुई हत्या म्यांमार सीमा पर रहने वाले निवासियों के संबंध में क्या चिंता पैदा करती है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "appeal by Kuki and Naga church leaders",
+                "hi": "कुकी और नागा चर्च के नेताओं की अपील"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "restraint during the festive season",
+                "hi": "त्योहारी सीजन के दौरान संयम बरतें"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Christmas Eve killing undermines an appeal",
+                "hi": "क्रिसमस की पूर्वसंध्या पर हत्या एक अपील को कमजोर करती है"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "raising concerns over the safety of residents along the Myanmar border",
+                "hi": "म्यांमार सीमा पर निवासियों की सुरक्षा पर चिंता व्यक्त करना"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states that the killing is \"raising concerns over the safety of residents along the Myanmar border\".\nSource: https://www.thehindu.com/news/national/manipur/kuki-man-killed-in-manipur-ambush/article71853748.ece",
+            "hi": "अंश में कहा गया है कि हत्या \"म्यांमार सीमा पर निवासियों की सुरक्षा पर चिंता बढ़ा रही है\"।\nस्रोत: https://www.thehindu.com/news/national/manipur/kuki-man-killed-in-manipur-ambush/article71853748.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/manipur/kuki-man-killed-in-manipur-ambush/article71853748.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-25-24"
+        },
+        {
+          "prompt": {
+            "en": "What is highlighted as a fatal consequence in the context of the Odisha asphyxiation deaths?",
+            "hi": "ओडिशा में दम घुटने से हुई मौतों के संदर्भ में घातक परिणाम के रूप में क्या उजागर किया गया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "reminder that ignorance can be fatal",
+                "hi": "याद दिलाएं कि अज्ञानता घातक हो सकती है"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Odisha asphyxiation deaths",
+                "hi": "ओडिशा में दम घुटने से मौतें"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "silent killer",
+                "hi": "मूक हत्यारा"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "editorial opinion",
+                "hi": "संपादकीय राय"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title and text explicitly state that the deaths are \"a reminder that ignorance can be fatal\".\nSource: https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece",
+            "hi": "शीर्षक और पाठ में स्पष्ट रूप से कहा गया है कि मौतें \"एक अनुस्मारक हैं कि अज्ञानता घातक हो सकती है\"।\nस्रोत: https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-25-25"
+        },
+        {
+          "prompt": {
+            "en": "What is the potential risk of the new delimitation law by tying Scheduled Caste and Scheduled Tribe seats to 2011 Census figures until after 2051?",
+            "hi": "नए परिसीमन कानून में अनुसूचित जाति और अनुसूचित जनजाति की सीटों को 2011 की जनगणना के आंकड़ों से 2051 के बाद तक बांधने का संभावित खतरा क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "tying Scheduled Caste and Scheduled Tribe seats to 2011 Census figures",
+                "hi": "अनुसूचित जाति और अनुसूचित जनजाति की सीटों को 2011 की जनगणना के आंकड़ों से जोड़ना"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "until after 2051",
+                "hi": "2051 के बाद तक"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "risks leaving marginalised communities underrepresented",
+                "hi": "हाशिये पर पड़े समुदायों का प्रतिनिधित्व कम होने का जोखिम"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "erasing a political voice",
+                "hi": "एक राजनीतिक आवाज को मिटाना"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt directly states that the law \"risks leaving marginalised communities underrepresented\".\nSource: https://www.thehindu.com/opinion/lead/delimitation-and-the-risk-of-erasing-a-political-voice/article71853601.ece",
+            "hi": "अंश में सीधे तौर पर कहा गया है कि कानून \"हाशिये पर पड़े समुदायों को कम प्रतिनिधित्व दिए जाने का जोखिम उठाता है\"।\nस्रोत: https://www.thehindu.com/opinion/lead/delimitation-and-the-risk-of-erasing-a-political-voice/article71853601.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/opinion/lead/delimitation-and-the-risk-of-erasing-a-political-voice/article71853601.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-25-26"
+        },
+        {
+          "prompt": {
+            "en": "What was the historical use of the collapsed heritage structure at Hampi's Virupaksha temple during the Vijayanagara era?",
+            "hi": "विजयनगर युग के दौरान हम्पी के विरुपाक्ष मंदिर में ढह गई विरासत संरचना का ऐतिहासिक उपयोग क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Used as a kitchen in the Vijayanagara era",
+                "hi": "विजयनगर युग में रसोई के रूप में उपयोग किया जाता था"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "portion of 500-year-old heritage structure collapses",
+                "hi": "500 साल पुरानी विरासत संरचना का हिस्सा ढह गया"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "stone foundation, and its walls were built using stones",
+                "hi": "पत्थर की नींव और इसकी दीवारें पत्थरों का उपयोग करके बनाई गई थीं"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "absence of rainfall, ask heritage enthusiasts",
+                "hi": "वर्षा की अनुपस्थिति, विरासत के प्रति उत्साही लोगों से पूछें"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt explicitly states the structure was \"Used as a kitchen in the Vijayanagara era\".\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है कि संरचना का उपयोग \"विजयनगर युग में रसोई के रूप में किया जाता था\"।\nस्रोत: https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-25-27"
+        },
+        {
+          "prompt": {
+            "en": "What is the primary focus of the Indian paediatrician who has become a public figure?",
+            "hi": "सार्वजनिक हस्ती बन चुके भारतीय बाल रोग विशेषज्ञ का प्राथमिक ध्यान क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "taking on powerful pharmaceutical companies",
+                "hi": "शक्तिशाली दवा कंपनियों से मुकाबला करना"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "to save children",
+                "hi": "बच्चों को बचाने के लिए"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The doctor taking on India's healthcare giants",
+                "hi": "डॉक्टर भारत के स्वास्थ्य सेवा दिग्गजों को टक्कर दे रहे हैं"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "An Indian paediatrician has become a public figure",
+                "hi": "एक भारतीय बाल रोग विशेषज्ञ एक सार्वजनिक हस्ती बन गए हैं"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states the paediatrician has become a public figure \"by taking on powerful pharmaceutical companies.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है कि बाल रोग विशेषज्ञ \"शक्तिशाली दवा कंपनियों को टक्कर देकर\" एक सार्वजनिक व्यक्ति बन गए हैं।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-25-28"
         }
       ],
       "quarantined": [],
@@ -827,6 +1082,26 @@
       "title": "The doctor taking on India's healthcare giants to save children",
       "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T22:54:43+00:00"
+    },
+    {
+      "title": "Kuki man killed in Manipur ambush",
+      "url": "https://www.thehindu.com/news/national/manipur/kuki-man-killed-in-manipur-ambush/article71853748.ece",
+      "published": "2026-12-25T00:56:18+05:30"
+    },
+    {
+      "title": "Silent killer: On the Odisha asphyxiation deaths",
+      "url": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece",
+      "published": "2026-12-25T00:53:15+05:30"
+    },
+    {
+      "title": "Delimitation and the risk of erasing a political voice",
+      "url": "https://www.thehindu.com/opinion/lead/delimitation-and-the-risk-of-erasing-a-political-voice/article71853601.ece",
+      "published": "2026-12-25T00:46:33+05:30"
+    },
+    {
+      "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
+      "published": "2026-12-25T00:38:21+05:30"
     }
   ]
 }
