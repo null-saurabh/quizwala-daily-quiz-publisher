@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-27",
-  "generated_at": "2026-12-26T18:37:01.796015+00:00",
+  "generated_at": "2026-12-26T20:17:17.688232+00:00",
   "status": "ready",
   "sets": [
     {
@@ -121,7 +121,7 @@
               "label": "A",
               "text": {
                 "en": "A direct increase in their honorarium was immediately implemented.",
-                "hi": "उनके मानदेय में सीधी बढ़ोतरी तत्काल लागू कर दी गई।"
+                "hi": "उनके मानदेय में सीधी वृद्धि तत्काल लागू कर दी गई।"
               }
             },
             {
@@ -152,7 +152,7 @@
           "correct_option_id": "b",
           "explanation": {
             "en": "The title clearly states, 'Karnataka Anganwadi workers call off protest after govt agrees to consider honorarium hike in Budget'.\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-anganwadi-workers-call-off-protest-after-govt-agrees-to-consider-honorarium-hike-in-budget/article71860098.ece",
-            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'कर्नाटक आंगनवाड़ी कार्यकर्ताओं ने बजट में मानदेय वृद्धि पर विचार करने के लिए सरकार के सहमत होने के बाद विरोध प्रदर्शन बंद कर दिया।'\nस्रोत: https://www.thehindu.com/news/national/karnataka/karnataka-anganwadi-workers-call-off-protest-after-govt-agrees-to-consider-honorarium-hike-in-budget/article71860098.ece"
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'कर्नाटक आंगनवाड़ी कार्यकर्ताओं ने बजट में मानदेय वृद्धि पर विचार करने पर सरकार की सहमति के बाद विरोध प्रदर्शन बंद कर दिया।'\nस्रोत: https://www.thehindu.com/news/national/karnataka/karnataka-anganwadi-workers-call-off-protest-after-govt-agrees-to-consider-honorarium-hike-in-budget/article71860098.ece"
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-anganwadi-workers-call-off-protest-after-govt-agrees-to-consider-honorarium-hike-in-budget/article71860098.ece",
@@ -874,6 +874,567 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-27-26"
+        },
+        {
+          "prompt": {
+            "en": "What alternative location for a dam has Thambi Durai proposed instead of Mekedatu?",
+            "hi": "थंबी दुरई ने मेकेदातु के बजाय बांध के लिए कौन सा वैकल्पिक स्थान प्रस्तावित किया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Hogenakkal",
+                "hi": "होगेनक्कल"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Kaveri basin",
+                "hi": "कावेरी बेसिन"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Krishnarajasagara",
+                "hi": "कृष्णराजसागर"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Stanley Reservoir",
+                "hi": "स्टेनली जलाशय"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title states that 'Thambi Durai proposes a dam at Hogenakkal instead of Mekedatu', indicating Hogenakkal as the alternative location.\nSource: https://www.thehindu.com/news/national/tamil-nadu/thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedatu/article71859308.ece",
+            "hi": "शीर्षक में कहा गया है कि 'थंबी दुरई ने मेकेदातु के बजाय होगेनक्कल में एक बांध का प्रस्ताव रखा है', जो वैकल्पिक स्थान के रूप में होगेनक्कल को दर्शाता है।\nस्रोत: https://www.thehindu.com/news/national/tamil-nadu/thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedatu/article71859308.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedatu/article71859308.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-37"
+        },
+        {
+          "prompt": {
+            "en": "In which district did V.S. Vijayaraghavan play a key role in building the Congress party?",
+            "hi": "वि.सं. किस जिले में हुआ? कांग्रेस पार्टी को खड़ा करने में विजयराघवन की अहम भूमिका?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Thiruvananthapuram",
+                "hi": "तिरुवनंतपुरम"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Kochi",
+                "hi": "कोच्चि"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Kozhikode",
+                "hi": "कोझिकोड"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Palakkad",
+                "hi": "पलक्कड़"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states that Vijayaraghavan 'had played a key role in building the party in Palakkad district'.\nSource: https://www.thehindu.com/news/national/kerala/veteran-congress-leader-vs-vijayaraghavan-passes-away/article71860141.ece",
+            "hi": "अंश में कहा गया है कि विजयराघवन ने 'पलक्कड़ जिले में पार्टी के निर्माण में महत्वपूर्ण भूमिका निभाई थी।'\nस्रोत: https://www.thehindu.com/news/national/kerala/veteran-congress-leader-vs-vijayaraghavan-passes-away/article71860141.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/kerala/veteran-congress-leader-vs-vijayaraghavan-passes-away/article71860141.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-38"
+        },
+        {
+          "prompt": {
+            "en": "What specific items were recovered by Customs officers during the gold seizure at Thiruvananthapuram airport?",
+            "hi": "तिरुवनंतपुरम हवाई अड्डे पर सोना जब्ती के दौरान सीमा शुल्क अधिकारियों द्वारा कौन सी विशिष्ट वस्तुएँ बरामद की गईं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Gold bars and coins",
+                "hi": "सोने की छड़ें और सिक्के"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A gold-covered amalgam and a pouch containing gold paste inside a tissue roll",
+                "hi": "एक सोने से ढका मिश्रण और एक थैली जिसमें एक टिशू रोल के अंदर सोने का पेस्ट होता है"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Gold jewelry and ornaments",
+                "hi": "सोने के आभूषण और आभूषण"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Gold dust and nuggets",
+                "hi": "सोने की धूल और डली"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt specifies that 'The officers recovered a gold-covered amalgam and a pouch containing gold paste inside a tissue roll'.\nSource: https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece",
+            "hi": "अंश निर्दिष्ट करता है कि 'अधिकारियों ने एक सोने से ढका मिश्रण और एक टिशू रोल के अंदर सोने के पेस्ट वाली एक थैली बरामद की।'\nस्रोत: https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-39"
+        },
+        {
+          "prompt": {
+            "en": "Which political figure has proposed a dam at Hogenakkal?",
+            "hi": "किस राजनीतिक हस्ती ने होगेनक्कल में बांध का प्रस्ताव रखा है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Thambi Durai",
+                "hi": "थम्बी दुरई"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "V.S. Vijayaraghavan",
+                "hi": "वी.एस. विजयराघवन"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Basavaraj Bommai",
+                "hi": "बसवराज बोम्मई"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Kanchi Kamakoti Peetham’s senior pontiff",
+                "hi": "कांची कामकोटि पीठम के वरिष्ठ पुजारी"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title clearly states, 'Thambi Durai proposes a dam at Hogenakkal'.\nSource: https://www.thehindu.com/news/national/tamil-nadu/thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedatu/article71859308.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'थंबी दुरई ने होगेनक्कल में एक बांध का प्रस्ताव रखा है।'\nस्रोत: https://www.thehindu.com/news/national/tamil-nadu/thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedatu/article71859308.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedatu/article71859308.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-40"
+        },
+        {
+          "prompt": {
+            "en": "What is the stance of Karnataka regarding all irrigation projects, including Mekedatu, according to Bommai?",
+            "hi": "बोम्मई के मुताबिक मेकेदातु समेत सभी सिंचाई परियोजनाओं को लेकर कर्नाटक का क्या रुख है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "There is significant internal disagreement.",
+                "hi": "महत्वपूर्ण आंतरिक असहमति है."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "There is broad unity.",
+                "hi": "व्यापक एकता है."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The state is awaiting central government approval.",
+                "hi": "राज्य को केंद्र सरकार की मंजूरी का इंतजार है."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The projects are currently on hold.",
+                "hi": "परियोजनाएं फिलहाल रुकी हुई हैं।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "Former Chief Minister Basavaraj Bommai stated that 'there is broad unity in Karnataka over the implementation of major irrigation projects'.\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-united-on-all-irrigation-projects-including-mekedatu-bommai/article71859815.ece",
+            "hi": "पूर्व मुख्यमंत्री बसवराज बोम्मई ने कहा कि 'कर्नाटक में प्रमुख सिंचाई परियोजनाओं के कार्यान्वयन पर व्यापक एकता है।'\nस्रोत: https://www.thehindu.com/news/national/karnataka/karnataka-united-on-all-irrigation-projects-including-mekedatu-bommai/article71859815.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-united-on-all-irrigation-projects-including-mekedatu-bommai/article71859815.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-41"
+        },
+        {
+          "prompt": {
+            "en": "What was the approximate value of the gold seized by Customs at Thiruvananthapuram airport?",
+            "hi": "तिरुवनंतपुरम हवाई अड्डे पर सीमा शुल्क द्वारा जब्त किए गए सोने का अनुमानित मूल्य क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "₹65.59 lakh",
+                "hi": "₹65.59 लाख"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "₹25 lakh",
+                "hi": "₹25 लाख"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "₹10 lakh",
+                "hi": "₹10 लाख"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "₹1 crore",
+                "hi": "₹1 करोड़"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title indicates 'Customs seize gold worth ₹65.59 lakh from two passengers at Thiruvananthapuram airport'.\nSource: https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece",
+            "hi": "शीर्षक से पता चलता है कि 'तिरुवनंतपुरम हवाई अड्डे पर सीमा शुल्क ने दो यात्रियों से ₹65.59 लाख का सोना जब्त किया।'\nस्रोत: https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-42"
+        },
+        {
+          "prompt": {
+            "en": "The proposal by Thambi Durai concerns the construction of a dam at which location?",
+            "hi": "थम्बी दुरई का प्रस्ताव किस स्थान पर बांध के निर्माण से संबंधित है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Mettur",
+                "hi": "मेट्टूर"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Hogenakkal",
+                "hi": "होगेनक्कल"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Mekedatu",
+                "hi": "मेकेदातु"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Bhavani",
+                "hi": "भवानी"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title indicates that 'Thambi Durai proposes a dam at Hogenakkal instead of Mekedatu'.\nSource: https://www.thehindu.com/news/national/tamil-nadu/thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedatu/article71859308.ece",
+            "hi": "शीर्षक से पता चलता है कि 'थंबी दुरई ने मेकेदातु के बजाय होगेनक्कल में एक बांध का प्रस्ताव रखा है।'\nस्रोत: https://www.thehindu.com/news/national/tamil-nadu/thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedatu/article71859308.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedatu/article71859308.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-43"
+        },
+        {
+          "prompt": {
+            "en": "Which former Chief Minister commented on Karnataka's unity regarding irrigation projects?",
+            "hi": "सिंचाई परियोजनाओं को लेकर कर्नाटक की एकता पर किस पूर्व मुख्यमंत्री ने टिप्पणी की?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "H.D. Kumaraswamy",
+                "hi": "एच.डी. कुमारस्वामी"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Siddaramaiah",
+                "hi": "सिद्धारमैया"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "B.S. Yeddyurappa",
+                "hi": "बी.एस. येदियुरप्पा"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Basavaraj Bommai",
+                "hi": "बसवराज बोम्मई"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title explicitly mentions 'Karnataka united on all irrigation projects, including Mekedatu: Bommai', referring to Former Chief Minister Basavaraj Bommai.\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-united-on-all-irrigation-projects-including-mekedatu-bommai/article71859815.ece",
+            "hi": "शीर्षक में पूर्व मुख्यमंत्री बसवराज बोम्मई का जिक्र करते हुए स्पष्ट रूप से 'मेकेदातु: बोम्मई सहित सभी सिंचाई परियोजनाओं पर कर्नाटक एकजुट' का उल्लेख है।\nस्रोत: https://www.thehindu.com/news/national/karnataka/karnataka-united-on-all-irrigation-projects-including-mekedatu-bommai/article71859815.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-united-on-all-irrigation-projects-including-mekedatu-bommai/article71859815.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-44"
+        },
+        {
+          "prompt": {
+            "en": "What was the political affiliation of V.S. Vijayaraghavan?",
+            "hi": "वी.एस. की राजनीतिक संबद्धता क्या थी? विजयराघवन?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Bharatiya Janata Party",
+                "hi": "भारतीय जनता पार्टी"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Communist Party of India (Marxist)",
+                "hi": "भारतीय कम्युनिस्ट पार्टी (मार्क्सवादी)"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Indian National Congress",
+                "hi": "भारतीय राष्ट्रीय कांग्रेस"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Dravida Munnetra Kazhagam",
+                "hi": "द्रविड़ मुनेत्र कड़गम"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title identifies him as 'Veteran Congress leader V.S. Vijayaraghavan'.\nSource: https://www.thehindu.com/news/national/kerala/veteran-congress-leader-vs-vijayaraghavan-passes-away/article71860141.ece",
+            "hi": "शीर्षक से उनकी पहचान 'दिग्गज कांग्रेस नेता वी.एस.' के रूप में होती है। विजयराघवन'.\nस्रोत: https://www.thehindu.com/news/national/kerala/veteran-congress-leader-vs-vijayaraghavan-passes-away/article71860141.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/kerala/veteran-congress-leader-vs-vijayaraghavan-passes-away/article71860141.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-45"
+        },
+        {
+          "prompt": {
+            "en": "At which airport did Customs seize gold worth ₹65.59 lakh?",
+            "hi": "किस हवाई अड्डे पर सीमा शुल्क विभाग ने ₹65.59 लाख का सोना जब्त किया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Thiruvananthapuram airport",
+                "hi": "तिरुवनंतपुरम हवाई अड्डा"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Cochin International Airport",
+                "hi": "कोचीन अंतर्राष्ट्रीय हवाई अड्डा"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Calicut International Airport",
+                "hi": "कालीकट अंतर्राष्ट्रीय हवाई अड्डा"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Kannur International Airport",
+                "hi": "कन्नूर अंतर्राष्ट्रीय हवाई अड्डा"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title specifies 'Customs seize gold worth ₹65.59 lakh from two passengers at Thiruvananthapuram airport'.\nSource: https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece",
+            "hi": "शीर्षक में बताया गया है, 'तिरुवनंतपुरम हवाई अड्डे पर सीमा शुल्क ने दो यात्रियों से ₹65.59 लाख का सोना जब्त किया।'\nस्रोत: https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-46"
+        },
+        {
+          "prompt": {
+            "en": "Where did Kanchi Kamakoti Peetham’s senior pontiff address a gathering to discuss economic progress and heritage?",
+            "hi": "कांची कामकोटि पीठम के वरिष्ठ पुजारी ने आर्थिक प्रगति और विरासत पर चर्चा के लिए एक सभा को कहाँ संबोधित किया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Chennai",
+                "hi": "चेन्नई"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Bengaluru",
+                "hi": "बेंगलुरु"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Hyderabad",
+                "hi": "हैदराबाद"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Sri City",
+                "hi": "श्री सिटी"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states, 'Addressing a gathering at Sri City, Kanchi Kamakoti Peetham’s senior pontiff underscores the importance...'\nSource: https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
+            "hi": "अंश में कहा गया है, 'श्री सिटी में एक सभा को संबोधित करते हुए, कांची कामकोटि पीठम के वरिष्ठ पुजारी ने महत्व को रेखांकित किया...'\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-47"
         }
       ],
       "quarantined": [],
@@ -884,13 +1445,943 @@
       "release_at": "2026-12-27T06:30:00+05:30"
     },
     {
+      "title": "Economy, Business & Finance",
+      "source_filename": "daily-2026-12-27.json",
+      "questions": [
+        {
+          "prompt": {
+            "en": "What is the total tax demand, penalty, and interest amount raised against Ambuja Cements by the Assistant Commissioner, State Tax (Audit), Ropar, Punjab?",
+            "hi": "सहायक आयुक्त, राज्य कर (लेखापरीक्षा), रोपड़, पंजाब द्वारा अंबुजा सीमेंट्स के खिलाफ उठाई गई कुल कर मांग, जुर्माना और ब्याज राशि क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "₹68.85 crore in tax demand.",
+                "hi": "₹68.85 करोड़ की कर मांग।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "₹6.88 crore in penalty.",
+                "hi": "₹6.88 करोड़ का जुर्माना।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A tax demand of ₹68.85 crore, along with a penalty of ₹6.88 crore and interest of ₹21.23 crore.",
+                "hi": "₹68.85 करोड़ की कर मांग, साथ में ₹6.88 करोड़ का जुर्माना और ₹21.23 करोड़ का ब्याज।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "₹21.23 crore in interest.",
+                "hi": "ब्याज में ₹21.23 करोड़।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt specifies that the order is 'raising a tax demand of ₹68.85 crore, along with a penalty of ₹6.88 crore and interest of ₹21.23 crore'.\nSource: https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+            "hi": "अंश निर्दिष्ट करता है कि आदेश '68.85 करोड़ रुपये की कर मांग के साथ-साथ 6.88 करोड़ रुपये का जुर्माना और 21.23 करोड़ रुपये का ब्याज बढ़ा रहा है।'\nस्रोत: https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-13"
+        },
+        {
+          "prompt": {
+            "en": "What is a key clarification regarding the H-1B approval numbers for Infosys and TCS?",
+            "hi": "इंफोसिस और टीसीएस के लिए एच-1बी अनुमोदन संख्या के संबंध में मुख्य स्पष्टीकरण क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "They indicate a direct increase in the number of new employees.",
+                "hi": "वे नए कर्मचारियों की संख्या में प्रत्यक्ष वृद्धि का संकेत देते हैं।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "They represent only first-time visa applicants.",
+                "hi": "वे केवल पहली बार वीज़ा आवेदकों का प्रतिनिधित्व करते हैं।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "These numbers do not represent individual employees, as a visa holder may be approved multiple times in a year if they change locations.",
+                "hi": "ये संख्याएँ व्यक्तिगत कर्मचारियों का प्रतिनिधित्व नहीं करती हैं, क्योंकि स्थान बदलने पर वीज़ा धारक को एक वर्ष में कई बार स्वीकृत किया जा सकता है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "They are solely based on new registrations.",
+                "hi": "वे पूरी तरह से नए पंजीकरणों पर आधारित हैं।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The source explicitly states, 'These numbers do not represent individual employees, as a visa holder may be approved multiple times in a year if they change locations'.\nSource: https://www.thehindu.com/business/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71860084.ece",
+            "hi": "सूत्र ने स्पष्ट रूप से कहा, 'ये संख्याएं व्यक्तिगत कर्मचारियों का प्रतिनिधित्व नहीं करती हैं, क्योंकि यदि कोई स्थान बदलता है तो वीजा धारक को एक वर्ष में कई बार मंजूरी दी जा सकती है।'\nस्रोत: https://www.thehindu.com/business/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71860084.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71860084.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-14"
+        },
+        {
+          "prompt": {
+            "en": "What are Samsonite's key priorities to increase output in response to rising demand for American Tourister?",
+            "hi": "अमेरिकन टूरिस्टर की बढ़ती मांग के जवाब में उत्पादन बढ़ाने के लिए सैमसोनाइट की प्रमुख प्राथमिकताएं क्या हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Expanding its workforce and machinery proportionately.",
+                "hi": "अपने कार्यबल और मशीनरी का आनुपातिक रूप से विस्तार करना।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Automation and operational efficiency are now key priorities as the company seeks to increase output without proportionately expanding its workforce or machinery.",
+                "hi": "स्वचालन और परिचालन दक्षता अब प्रमुख प्राथमिकताएं हैं क्योंकि कंपनी अपने कार्यबल या मशीनरी का आनुपातिक विस्तार किए बिना उत्पादन बढ़ाना चाहती है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Outsourcing production to other countries.",
+                "hi": "दूसरे देशों में उत्पादन की आउटसोर्सिंग।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Reducing the quality of products to meet demand.",
+                "hi": "मांग को पूरा करने के लिए उत्पादों की गुणवत्ता कम करना।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states, 'Automation and operational efficiency are now key priorities as the company seeks to increase output without proportionately expanding its workforce or machinery'.\nSource: https://www.thehindu.com/business/Industry/samsonite-sharpens-indias-export-push-as-american-tourister-demand-rises/article71859760.ece",
+            "hi": "अंश में कहा गया है, 'स्वचालन और परिचालन दक्षता अब प्रमुख प्राथमिकताएं हैं क्योंकि कंपनी अपने कार्यबल या मशीनरी का आनुपातिक विस्तार किए बिना उत्पादन बढ़ाना चाहती है।'\nस्रोत: https://www.thehindu.com/business/Industry/samsonite-sharpens-indias-export-push-as-american-tourister-demand-rises/article71859760.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/samsonite-sharpens-indias-export-push-as-american-tourister-demand-rises/article71859760.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-15"
+        },
+        {
+          "prompt": {
+            "en": "What is the direct consequence of the spiraling price of cotton waste comber noil on open-end spinning mills?",
+            "hi": "ओपन-एंड कताई मिलों पर कॉटन वेस्ट कॉम्बर नॉइल की बढ़ती कीमत का सीधा परिणाम क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Increased profit margins for the mills.",
+                "hi": "मिलों के लाभ मार्जिन में वृद्धि।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Forcing many open-end spinning mills to suspend production.",
+                "hi": "कई ओपन-एंड कताई मिलों को उत्पादन निलंबित करने के लिए मजबूर करना।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Expansion of production capacity.",
+                "hi": "उत्पादन क्षमता का विस्तार."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A decrease in the price of finished goods.",
+                "hi": "तैयार माल की कीमत में कमी."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The source clearly states that the price increase is 'forcing many open-end spinning mills to suspend production'.\nSource: https://www.thehindu.com/news/cities/Coimbatore/high-waste-cotton-price-hits-open-end-spinning-mills/article71859732.ece",
+            "hi": "सूत्र ने स्पष्ट रूप से कहा है कि मूल्य वृद्धि 'कई ओपन-एंड कताई मिलों को उत्पादन निलंबित करने के लिए मजबूर कर रही है।'\nस्रोत: https://www.thehindu.com/news/cities/Coimbatore/high-waste-cotton-price-hits-open-end-spinning-mills/article71859732.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/news/cities/Coimbatore/high-waste-cotton-price-hits-open-end-spinning-mills/article71859732.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-16"
+        },
+        {
+          "prompt": {
+            "en": "What reason did Accenture provide for denying offers to several candidates across many IITs?",
+            "hi": "एक्सेंचर ने कई आईआईटी में कई उम्मीदवारों को ऑफर अस्वीकार करने का क्या कारण बताया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Budgetary constraints.",
+                "hi": "बजटीय बाधाएँ."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A change in hiring strategy.",
+                "hi": "नियुक्ति रणनीति में बदलाव."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Lack of qualified candidates.",
+                "hi": "योग्य अभ्यर्थियों का अभाव."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Citing malpractice during its campus recruitment process.",
+                "hi": "इसकी कैंपस भर्ती प्रक्रिया के दौरान कदाचार का हवाला देते हुए।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states Accenture denied offers 'citing malpractice during its campus recruitment process'.\nSource: https://www.thehindu.com/education/what-we-know-so-far-about-the-iit-accenture-campus-recruitment-row/article71821260.ece",
+            "hi": "अंश में कहा गया है कि एक्सेंचर ने 'कैंपस भर्ती प्रक्रिया के दौरान कदाचार का हवाला देते हुए' प्रस्तावों को अस्वीकार कर दिया।\nस्रोत: https://www.thehindu.com/education/what-we-know-so-far-about-the-iit-accenture-campus-recruitment-row/article71821260.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/education/what-we-know-so-far-about-the-iit-accenture-campus-recruitment-row/article71821260.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-17"
+        },
+        {
+          "prompt": {
+            "en": "What was the trend in footfall across UK retail destinations during Boxing Day sales, according to MRI Software figures?",
+            "hi": "एमआरआई सॉफ्टवेयर आंकड़ों के अनुसार, बॉक्सिंग डे की बिक्री के दौरान यूके के खुदरा गंतव्यों में ग्राहकों की संख्या का रुझान क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Footfall across all UK retail destinations was 0.2% below last year's level.",
+                "hi": "यूके के सभी खुदरा गंतव्यों में ग्राहकों की संख्या पिछले वर्ष के स्तर से 0.2% कम थी।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A significant increase compared to last year.",
+                "hi": "पिछले वर्ष की तुलना में उल्लेखनीय वृद्धि।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Footfall remained exactly the same as last year.",
+                "hi": "फुटफॉल बिल्कुल पिछले साल की तरह ही रहा।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Data was inconclusive regarding footfall.",
+                "hi": "फुटफॉल के संबंध में डेटा अनिर्णायक था।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt explicitly states, 'Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है, 'एमआरआई सॉफ्टवेयर के आंकड़े बताते हैं कि ब्रिटेन के सभी खुदरा गंतव्यों में ग्राहकों की संख्या पिछले साल के स्तर से 0.2% कम थी।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-18"
+        },
+        {
+          "prompt": {
+            "en": "According to experts, what is a key tip for making money from unwanted Christmas presents?",
+            "hi": "विशेषज्ञों के अनुसार, अवांछित क्रिसमस उपहारों से पैसे कमाने का मुख्य सुझाव क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Donating them to charity for tax benefits.",
+                "hi": "कर लाभ के लिए उन्हें दान में देना।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Keeping the original packaging intact.",
+                "hi": "मूल पैकेजिंग को बरकरार रखना।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Selling them immediately with labels intact.",
+                "hi": "लेबल बरकरार रखते हुए उन्हें तुरंत बेचें।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Waiting for seasonal sales to get better prices.",
+                "hi": "बेहतर दाम पाने के लिए मौसमी बिक्री का इंतजार कर रहा हूं।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title of the source explicitly states, 'Keep the labels and sell it straight away - how to make money from unwanted Christmas presents', indicating selling immediately with labels intact is a key tip.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+            "hi": "स्रोत का शीर्षक स्पष्ट रूप से बताता है, 'लेबल रखें और इसे तुरंत बेचें - अवांछित क्रिसमस उपहारों से पैसे कैसे कमाएं', यह दर्शाता है कि लेबल बरकरार रखते हुए तुरंत बेचना एक महत्वपूर्ण टिप है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-19"
+        },
+        {
+          "prompt": {
+            "en": "What potential consequence did Trump acknowledge regarding the US chip legislation, according to China's warning?",
+            "hi": "चीन की चेतावनी के अनुसार, ट्रम्प ने अमेरिकी चिप कानून के संबंध में क्या संभावित परिणाम स्वीकार किए?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A boost in global technological innovation.",
+                "hi": "वैश्विक तकनीकी नवाचार को बढ़ावा।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Increased cooperation in semiconductor manufacturing.",
+                "hi": "सेमीकंडक्टर निर्माण में सहयोग बढ़ाया।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A decline in global economic competition.",
+                "hi": "वैश्विक आर्थिक प्रतिस्पर्धा में गिरावट."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A large-scale trade war, and worse.",
+                "hi": "बड़े पैमाने पर व्यापार युद्ध, और इससे भी बदतर।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt quotes Trump acknowledging that the legislation would 'likely cause a large-scale trade war, and worse'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में ट्रम्प को यह स्वीकार करते हुए उद्धृत किया गया है कि यह कानून 'संभवतः बड़े पैमाने पर व्यापार युद्ध और इससे भी बदतर' का कारण बनेगा।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-20"
+        },
+        {
+          "prompt": {
+            "en": "Why did demand for cash jump in Canada recently?",
+            "hi": "हाल ही में कनाडा में नकदी की मांग क्यों बढ़ी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A sudden increase in holiday spending.",
+                "hi": "छुट्टियों के खर्च में अचानक वृद्धि."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "An advisory from Ottawa to keep cash on hand due to cyber-attack warnings.",
+                "hi": "साइबर हमले की चेतावनियों के कारण नकदी अपने पास रखने के लिए ओटावा की ओर से एक सलाह।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A government mandate to use physical currency.",
+                "hi": "भौतिक मुद्रा का उपयोग करने का सरकारी आदेश।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A shortage of digital payment systems.",
+                "hi": "डिजिटल भुगतान प्रणाली की कमी."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states that 'demand for cash jumps in Canada after cyber-attack warning' and explains that 'Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है कि 'साइबर हमले की चेतावनी के बाद कनाडा में नकदी की मांग बढ़ गई है' और बताया गया है कि 'ओटावा ने साइबर हमले या डिजिटल आउटेज से ऑनलाइन बैंकिंग बाधित होने की स्थिति में निवासियों को कुछ नकदी अपने पास रखने की सलाह दी है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-21"
+        },
+        {
+          "prompt": {
+            "en": "From which authority did Ambuja Cements receive an order raising a tax demand, penalty, and interest?",
+            "hi": "अंबुजा सीमेंट्स को किस प्राधिकरण से कर मांग, जुर्माना और ब्याज बढ़ाने का आदेश प्राप्त हुआ?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The Central Board of Indirect Taxes and Customs.",
+                "hi": "केंद्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The Goods and Services Tax Council.",
+                "hi": "वस्तु एवं सेवा कर परिषद।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The Ministry of Finance, Government of India.",
+                "hi": "वित्त मंत्रालय, भारत सरकार।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The Assistant Commissioner, State Tax (Audit), Ropar, Punjab.",
+                "hi": "सहायक आयुक्त, राज्य कर (लेखापरीक्षा), रोपड़, पंजाब।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states that Ambuja Cements 'has received an order from the Assistant Commissioner, State Tax (Audit), Ropar, Punjab'.\nSource: https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+            "hi": "अंश में कहा गया है कि अंबुजा सीमेंट्स को 'सहायक आयुक्त, राज्य कर (ऑडिट), रोपड़, पंजाब से एक आदेश प्राप्त हुआ है।'\nस्रोत: https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-48"
+        },
+        {
+          "prompt": {
+            "en": "Why do the H-1B approval numbers for Infosys and TCS not necessarily represent individual employees?",
+            "hi": "इंफोसिस और टीसीएस के लिए एच-1बी अनुमोदन संख्या आवश्यक रूप से व्यक्तिगत कर्मचारियों का प्रतिनिधित्व क्यों नहीं करती है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The numbers include family members of visa holders.",
+                "hi": "संख्या में वीज़ा धारकों के परिवार के सदस्य शामिल हैं।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Many approved visas are not ultimately utilized by employees.",
+                "hi": "कई स्वीकृत वीज़ा अंततः कर्मचारियों द्वारा उपयोग नहीं किए जाते हैं।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The data combines approvals for both H-1B and L-1 visas.",
+                "hi": "डेटा में एच-1बी और एल-1 वीजा दोनों के लिए मंजूरी शामिल है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A visa holder may be approved multiple times in a year if they change locations.",
+                "hi": "स्थान बदलने पर वीज़ा धारक को एक वर्ष में कई बार स्वीकृत किया जा सकता है।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt clarifies that 'These numbers do not represent individual employees, as a visa holder may be approved multiple times in a year if they change locations'.\nSource: https://www.thehindu.com/business/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71860084.ece",
+            "hi": "अंश स्पष्ट करता है कि 'ये संख्याएँ व्यक्तिगत कर्मचारियों का प्रतिनिधित्व नहीं करती हैं, क्योंकि यदि वे स्थान बदलते हैं तो वीज़ा धारक को एक वर्ष में कई बार मंजूरी दी जा सकती है।'\nस्रोत: https://www.thehindu.com/business/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71860084.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71860084.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-49"
+        },
+        {
+          "prompt": {
+            "en": "How does Samsonite plan to increase output without proportionately expanding its workforce or machinery?",
+            "hi": "सैमसोनाइट अपने कार्यबल या मशीनरी को आनुपातिक रूप से विस्तारित किए बिना उत्पादन बढ़ाने की योजना कैसे बनाता है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "By outsourcing production to third-party manufacturers.",
+                "hi": "तीसरे पक्ष के निर्माताओं को उत्पादन आउटसोर्सिंग द्वारा।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "By reducing the quality control standards.",
+                "hi": "गुणवत्ता नियंत्रण मानकों को कम करके।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "By focusing on automation and operational efficiency.",
+                "hi": "स्वचालन और परिचालन दक्षता पर ध्यान केंद्रित करके।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "By shifting production to countries with lower labor costs.",
+                "hi": "कम श्रम लागत वाले देशों में उत्पादन स्थानांतरित करके।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states that 'Automation and operational efficiency are now key priorities as the company seeks to increase output without proportionately expanding its workforce or machinery'.\nSource: https://www.thehindu.com/business/Industry/samsonite-sharpens-indias-export-push-as-american-tourister-demand-rises/article71859760.ece",
+            "hi": "अंश में कहा गया है कि 'स्वचालन और परिचालन दक्षता अब प्रमुख प्राथमिकताएं हैं क्योंकि कंपनी अपने कार्यबल या मशीनरी का आनुपातिक विस्तार किए बिना उत्पादन बढ़ाना चाहती है।'\nस्रोत: https://www.thehindu.com/business/Industry/samsonite-sharpens-indias-export-push-as-american-tourister-demand-rises/article71859760.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/samsonite-sharpens-indias-export-push-as-american-tourister-demand-rises/article71859760.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-50"
+        },
+        {
+          "prompt": {
+            "en": "What specific type of spinning mills are being forced to suspend production due to the spiraling price of cotton waste comber noil?",
+            "hi": "कॉटन वेस्ट कॉम्बर नोइल की बढ़ती कीमत के कारण किस विशिष्ट प्रकार की कताई मिलों को उत्पादन निलंबित करने के लिए मजबूर किया जा रहा है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Integrated textile mills.",
+                "hi": "एकीकृत कपड़ा मिलें।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Ring spinning mills.",
+                "hi": "रिंग कताई मिलें।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Open-end spinning mills.",
+                "hi": "ओपन-एंड कताई मिलें।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Handloom weaving units.",
+                "hi": "हथकरघा बुनाई इकाइयाँ।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt explicitly mentions 'forcing many open-end spinning mills to suspend production' due to the price increase.\nSource: https://www.thehindu.com/news/cities/Coimbatore/high-waste-cotton-price-hits-open-end-spinning-mills/article71859732.ece",
+            "hi": "अंश में स्पष्ट रूप से मूल्य वृद्धि के कारण 'कई ओपन-एंड कताई मिलों को उत्पादन निलंबित करने के लिए मजबूर करने' का उल्लेख है।\nस्रोत: https://www.thehindu.com/news/cities/Coimbatore/high-waste-cotton-price-hits-open-end-spinning-mills/article71859732.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/news/cities/Coimbatore/high-waste-cotton-price-hits-open-end-spinning-mills/article71859732.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-51"
+        },
+        {
+          "prompt": {
+            "en": "What is Ambuja Cements' stated plan regarding the GST orders involving ₹102 crore?",
+            "hi": "₹102 करोड़ से जुड़े जीएसटी ऑर्डर के संबंध में अंबुजा सीमेंट्स की घोषित योजना क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To pay the full amount immediately.",
+                "hi": "पूरी रकम तुरंत चुकाएं."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To file an appeal.",
+                "hi": "अपील दायर करने के लिए."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To negotiate a lower settlement.",
+                "hi": "कम समझौते पर बातचीत करना."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To cease operations in Punjab.",
+                "hi": "पंजाब में परिचालन बंद करना।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title states that Ambuja Cements 'plans to file appeal' regarding the GST orders.\nSource: https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+            "hi": "शीर्षक में कहा गया है कि अंबुजा सीमेंट्स जीएसटी आदेशों के संबंध में 'अपील दायर करने की योजना बना रही है।'\nस्रोत: https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-52"
+        },
+        {
+          "prompt": {
+            "en": "What is the reported trend for H-1B registrations for Infosys and TCS in FY26?",
+            "hi": "FY26 में इंफोसिस और TCS के लिए H-1B पंजीकरण के लिए रिपोर्ट की गई प्रवृत्ति क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "They increased significantly.",
+                "hi": "उनमें उल्लेखनीय वृद्धि हुई।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "They plunged over 90%.",
+                "hi": "वे 90% से अधिक गिर गए।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "They remained stable.",
+                "hi": "वे स्थिर रहे."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "They were not reported.",
+                "hi": "उन्हें रिपोर्ट नहीं किया गया."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title indicates that H-1B 'registrations plunge over 90%' for Infosys and TCS.\nSource: https://www.thehindu.com/business/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71860084.ece",
+            "hi": "शीर्षक से पता चलता है कि इंफोसिस और टीसीएस के लिए एच-1बी 'पंजीकरण में 90% से अधिक की गिरावट' आई है।\nस्रोत: https://www.thehindu.com/business/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71860084.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71860084.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-53"
+        },
+        {
+          "prompt": {
+            "en": "What brand's rising demand is contributing to Samsonite sharpening India's export push?",
+            "hi": "किस ब्रांड की बढ़ती मांग सैमसोनाइट के भारत के निर्यात को बढ़ावा देने में योगदान दे रही है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Samsonite Black Label",
+                "hi": "सैमसोनाइट ब्लैक लेबल"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "American Tourister",
+                "hi": "अमेरिकन टूरिस्टर"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Kamiliant",
+                "hi": "कामिलिएंट"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "High Sierra",
+                "hi": "हाई सिएरा"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title states that 'Samsonite sharpens India’s export push as American Tourister demand rises'.\nSource: https://www.thehindu.com/business/Industry/samsonite-sharpens-indias-export-push-as-american-tourister-demand-rises/article71859760.ece",
+            "hi": "शीर्षक में कहा गया है कि 'अमेरिकन टूरिस्टर की मांग बढ़ने के कारण सैमसोनाइट ने भारत के निर्यात को तेज कर दिया है।'\nस्रोत: https://www.thehindu.com/business/Industry/samsonite-sharpens-indias-export-push-as-american-tourister-demand-rises/article71859760.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/samsonite-sharpens-indias-export-push-as-american-tourister-demand-rises/article71859760.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-54"
+        },
+        {
+          "prompt": {
+            "en": "What is the primary commodity whose high price is negatively impacting open-end spinning mills?",
+            "hi": "वह प्राथमिक वस्तु कौन सी है जिसकी ऊंची कीमत ओपन-एंड कताई मिलों पर नकारात्मक प्रभाव डाल रही है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Raw cotton",
+                "hi": "कच्चा कपास"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Synthetic fibers",
+                "hi": "सिंथेटिक फाइबर"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Cotton waste comber noil",
+                "hi": "कॉटन वेस्ट कॉम्बर नोइल"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Dyeing chemicals",
+                "hi": "रंगाई रसायन"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title explicitly mentions 'High waste cotton price hits open end spinning mills', and the text specifies 'price of cotton waste comber noil'.\nSource: https://www.thehindu.com/news/cities/Coimbatore/high-waste-cotton-price-hits-open-end-spinning-mills/article71859732.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से उल्लेख किया गया है कि 'उच्च अपशिष्ट कपास की कीमत ने खुली कताई मिलों को प्रभावित किया है', और पाठ 'कपास अपशिष्ट कॉम्बर नोइल की कीमत' निर्दिष्ट करता है।\nस्रोत: https://www.thehindu.com/news/cities/Coimbatore/high-waste-cotton-price-hits-open-end-spinning-mills/article71859732.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/news/cities/Coimbatore/high-waste-cotton-price-hits-open-end-spinning-mills/article71859732.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-55"
+        },
+        {
+          "prompt": {
+            "en": "What action have the IITs taken in response to Accenture denying offers to candidates?",
+            "hi": "एक्सेंचर द्वारा उम्मीदवारों को ऑफर अस्वीकार करने के जवाब में आईआईटी ने क्या कार्रवाई की है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "They have severed ties with Accenture.",
+                "hi": "उन्होंने एक्सेंचर से नाता तोड़ लिया है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "They have issued a public condemnation.",
+                "hi": "उन्होंने सार्वजनिक निंदा जारी की है."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "They have filed a lawsuit against Accenture.",
+                "hi": "उन्होंने एक्सेंचर के खिलाफ मुकदमा दायर किया है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "They have written to Accenture asking for evidence.",
+                "hi": "उन्होंने एक्सेंचर को पत्र लिखकर साक्ष्य मांगा है।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states that 'IITs have written to Accenture asking for evidence' regarding the alleged malpractice.\nSource: https://www.thehindu.com/education/what-we-know-so-far-about-the-iit-accenture-campus-recruitment-row/article71821260.ece",
+            "hi": "अंश में कहा गया है कि कथित कदाचार के संबंध में 'आईआईटी ने एक्सेंचर को पत्र लिखकर सबूत मांगे हैं।'\nस्रोत: https://www.thehindu.com/education/what-we-know-so-far-about-the-iit-accenture-campus-recruitment-row/article71821260.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/education/what-we-know-so-far-about-the-iit-accenture-campus-recruitment-row/article71821260.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-56"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 2,
+      "release_at": "2026-12-27T13:00:00+05:30"
+    },
+    {
       "title": "Science, Environment & World Affairs",
       "source_filename": "daily-2026-12-27.json",
       "questions": [
         {
           "prompt": {
             "en": "What specific data is lacking that leaves India's earthworm species unmapped?",
-            "hi": "किस विशिष्ट डेटा की कमी है जिससे भारत की केंचुए प्रजातियाँ अप्रयुक्त रह जाती हैं?"
+            "hi": "किस विशिष्ट डेटा की कमी है जिससे भारत की केंचुआ प्रजातियाँ अप्रयुक्त रह जाती हैं?"
           },
           "options": [
             {
@@ -1396,14 +2887,473 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-27-36"
+        },
+        {
+          "prompt": {
+            "en": "What is included in the 10,000 words of the third edition of the ISL Dictionary, besides general terms?",
+            "hi": "आईएसएल डिक्शनरी के तीसरे संस्करण के 10,000 शब्दों में सामान्य शब्दों के अलावा क्या शामिल है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Many medical and technical terms.",
+                "hi": "कई चिकित्सा एवं तकनीकी शब्द."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Only basic conversational phrases.",
+                "hi": "केवल बुनियादी संवादात्मक वाक्यांश।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Primarily historical and archaic words.",
+                "hi": "मुख्यतः ऐतिहासिक एवं पुरातन शब्द।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Only words related to daily household activities.",
+                "hi": "केवल दैनिक घरेलू गतिविधियों से संबंधित शब्द।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states that the third edition of the ISL Dictionary includes 'many medical and technical terms' among its 10,000 words.\nSource: https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
+            "hi": "अंश में कहा गया है कि आईएसएल डिक्शनरी के तीसरे संस्करण में 10,000 शब्दों में 'कई चिकित्सा और तकनीकी शब्द' शामिल हैं।\nस्रोत: https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-57"
+        },
+        {
+          "prompt": {
+            "en": "What is the approximate orbital period of the satellite whose closest point to Earth coincides with a full moon to create a 'supermoon'?",
+            "hi": "उस उपग्रह की अनुमानित कक्षीय अवधि क्या है जिसका पृथ्वी से निकटतम बिंदु 'सुपरमून' बनाने के लिए पूर्णिमा के साथ मेल खाता है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "365 days",
+                "hi": "365 दिन"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "27 days",
+                "hi": "27 दिन"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "7 days",
+                "hi": "7 दिन"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "180 days",
+                "hi": "180 दिन"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt defines a 'supermoon' as occurring when a full moon coincides with the satellite’s closest point to Earth in its '27-day orbit around the planet'.\nSource: https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece",
+            "hi": "अंश 'सुपरमून' को उस स्थिति के रूप में परिभाषित करता है जब पूर्णिमा 'ग्रह के चारों ओर 27-दिवसीय कक्षा' में उपग्रह के पृथ्वी के निकटतम बिंदु के साथ मेल खाती है।\nस्रोत: https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-58"
+        },
+        {
+          "prompt": {
+            "en": "What specific type of event did Ottawa advise residents to prepare for, leading to a jump in cash demand?",
+            "hi": "ओटावा ने निवासियों को किस विशिष्ट प्रकार के आयोजन के लिए तैयारी करने की सलाह दी, जिससे नकदी की मांग में उछाल आया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A natural disaster.",
+                "hi": "एक प्राकृतिक आपदा."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A cyber-attack or digital outage disrupting online banking.",
+                "hi": "साइबर हमला या डिजिटल आउटेज ऑनलाइन बैंकिंग को बाधित कर रहा है।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A major economic recession.",
+                "hi": "एक बड़ी आर्थिक मंदी."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A national holiday with bank closures.",
+                "hi": "बैंक बंद होने के साथ राष्ट्रीय अवकाश।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states that 'Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है कि 'ओटावा ने निवासियों को सलाह दी है कि साइबर हमले या डिजिटल आउटेज से ऑनलाइन बैंकिंग बाधित होने की स्थिति में कुछ चीजें संभाल कर रखें।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-59"
+        },
+        {
+          "prompt": {
+            "en": "When was the US northeast hardest hit by the recent storms?",
+            "hi": "हाल के तूफ़ानों से अमेरिका का पूर्वोत्तर क्षेत्र सबसे अधिक कब प्रभावित हुआ?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Christmas",
+                "hi": "क्रिसमस"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Thanksgiving",
+                "hi": "धन्यवाद ज्ञापन"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "New Year's Eve",
+                "hi": "नये साल की शाम"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The first day of winter",
+                "hi": "सर्दी का पहला दिन"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states that 'The US northeast was hardest hit on Christmas'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है कि 'क्रिसमस पर अमेरिका का पूर्वोत्तर क्षेत्र सबसे ज्यादा प्रभावित हुआ।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-60"
+        },
+        {
+          "prompt": {
+            "en": "How many people were killed in the DR Congo floods in Kinshasa?",
+            "hi": "किंशासा में डीआर कांगो बाढ़ में कितने लोग मारे गए?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "At least 115.",
+                "hi": "कम से कम 115."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "At least 75.",
+                "hi": "कम से कम 75."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "At least 50.",
+                "hi": "कम से कम 50."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "At least 200.",
+                "hi": "कम से कम 200."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title states, 'DR Congo floods kill at least 115 in Kinshasa'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में कहा गया है, 'डीआर कांगो में बाढ़ से किंशासा में कम से कम 115 लोगों की मौत हो गई।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-61"
+        },
+        {
+          "prompt": {
+            "en": "In which cities were attacks reported, according to Zelensky's warning about potential Russian strikes?",
+            "hi": "संभावित रूसी हमलों के बारे में ज़ेलेंस्की की चेतावनी के अनुसार, किन शहरों में हमले की सूचना मिली थी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Lviv and Kharkiv.",
+                "hi": "लविवि और खार्किव।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Mariupol and Kherson.",
+                "hi": "मारियुपोल और खेरसॉन।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Donetsk and Luhansk.",
+                "hi": "डोनेट्स्क और लुहान्स्क."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Kyiv, Zaporizhzhia and Odesa.",
+                "hi": "कीव, ज़ापोरिज्जिया और ओडेसा।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt mentions 'attacks also reported in Zaporizhzhia and Odesa' in addition to Kyiv.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में 'कीव के अलावा ज़ापोरिज़िया और ओडेसा में भी हमलों की सूचना' का उल्लेख है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-62"
+        },
+        {
+          "prompt": {
+            "en": "What specific type of violation did Finland accuse Russia of?",
+            "hi": "फ़िनलैंड ने रूस पर किस विशिष्ट प्रकार के उल्लंघन का आरोप लगाया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Naval border violation.",
+                "hi": "नौसेना सीमा का उल्लंघन."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Cyber warfare.",
+                "hi": "साइबर युद्ध."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Airspace violation.",
+                "hi": "हवाई क्षेत्र का उल्लंघन."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Economic espionage.",
+                "hi": "आर्थिक जासूसी."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title explicitly states, 'Finland accuses Russia of new airspace violation'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'फिनलैंड ने रूस पर नए हवाई क्षेत्र के उल्लंघन का आरोप लगाया है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-63"
+        },
+        {
+          "prompt": {
+            "en": "What specific information did Turkey reportedly track that indicated an Israeli plot against Hamas leaders?",
+            "hi": "कथित तौर पर तुर्की ने कौन सी विशिष्ट जानकारी ट्रैक की जो हमास नेताओं के खिलाफ इजरायली साजिश का संकेत देती है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Public statements from Israeli officials.",
+                "hi": "इज़रायली अधिकारियों के सार्वजनिक बयान।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Satellite imagery of Israeli military movements.",
+                "hi": "इजरायली सैन्य गतिविधियों की सैटेलाइट इमेजरी।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Secret messages.",
+                "hi": "गुप्त संदेश."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Intercepted phone calls.",
+                "hi": "फ़ोन कॉलें इंटरसेप्ट की गईं."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states that Turkey 'had tracked secret messages indicating an Israeli plot to kill Hamas leaders'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है कि तुर्की ने 'हमास नेताओं को मारने की इजरायली साजिश का संकेत देने वाले गुप्त संदेशों को ट्रैक किया था।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-64"
+        },
+        {
+          "prompt": {
+            "en": "What specific action are travelers forced to take due to the blocked roads caused by Hezbollah protests in Beirut?",
+            "hi": "बेरूत में हिज़्बुल्लाह विरोध प्रदर्शन के कारण अवरुद्ध सड़कों के कारण यात्रियों को कौन सी विशिष्ट कार्रवाई करने के लिए मजबूर होना पड़ता है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Re-route their flights to other airports.",
+                "hi": "उनकी उड़ानों को अन्य हवाई अड्डों पर पुनः रूट करें।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Use public transport instead of private vehicles.",
+                "hi": "निजी वाहनों के बजाय सार्वजनिक परिवहन का प्रयोग करें।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Drag their cases.",
+                "hi": "उनके मामले खींचें."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Postpone their travel plans indefinitely.",
+                "hi": "उनकी यात्रा योजनाओं को अनिश्चित काल के लिए स्थगित कर दें।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states that 'Travellers once again have to drag their cases as roads are blocked'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है कि 'सड़कें अवरुद्ध होने के कारण यात्रियों को एक बार फिर अपने मामलों को खींचना पड़ा।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-65"
         }
       ],
       "quarantined": [],
       "warnings": [
         "AI-generated from linked public news sources. Check important facts against the source."
       ],
-      "release_wave": 2,
-      "release_at": "2026-12-27T13:00:00+05:30"
+      "release_wave": 3,
+      "release_at": "2026-12-27T18:00:00+05:30"
     }
   ],
   "sources": [
@@ -1438,9 +3388,34 @@
       "published": "2026-12-26T22:27:57+05:30"
     },
     {
+      "title": "Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal",
+      "url": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+      "published": "2026-12-26T23:12:18+05:30"
+    },
+    {
+      "title": "Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%",
+      "url": "https://www.thehindu.com/business/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71860084.ece",
+      "published": "2026-12-26T22:27:25+05:30"
+    },
+    {
       "title": "Call to harmonise economic progress with India’s cultural and spiritual heritage",
       "url": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
       "published": "2026-12-26T20:56:18+05:30"
+    },
+    {
+      "title": "Samsonite sharpens India’s export push as American Tourister demand rises",
+      "url": "https://www.thehindu.com/business/Industry/samsonite-sharpens-indias-export-push-as-american-tourister-demand-rises/article71859760.ece",
+      "published": "2026-12-26T20:54:06+05:30"
+    },
+    {
+      "title": "High waste cotton price hits open end spinning mills",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/high-waste-cotton-price-hits-open-end-spinning-mills/article71859732.ece",
+      "published": "2026-12-26T20:50:40+05:30"
+    },
+    {
+      "title": "What we know so far about the IIT-Accenture campus recruitment row",
+      "url": "https://www.thehindu.com/education/what-we-know-so-far-about-the-iit-accenture-campus-recruitment-row/article71821260.ece",
+      "published": "2026-12-26T13:14:37+05:30"
     },
     {
       "title": "The sign language, heard at last in India",
@@ -1453,14 +3428,49 @@
       "published": "2026-12-24T15:01:09+05:30"
     },
     {
+      "title": "Christmas eve ‘supermoon’ 2026: Best IST times to watch",
+      "url": "https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece",
+      "published": "2026-12-24T09:13:50+05:30"
+    },
+    {
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T16:14:23+00:00"
     },
     {
+      "title": "Boxing Day sales off to steady start, early data suggests",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T16:51:44+00:00"
+    },
+    {
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T09:50:53+00:00"
+    },
+    {
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T14:01:20+00:00"
+    },
+    {
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T19:16:27+00:00"
+    },
+    {
+      "title": "US storm continues to disrupt holiday travel",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T15:12:08+00:00"
+    },
+    {
       "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-25T01:21:15+00:00"
+    },
+    {
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T23:14:26+00:00"
     },
     {
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -1511,6 +3521,21 @@
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
       "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T18:18:43+00:00"
+    },
+    {
+      "title": "Thambi Durai proposes a dam at Hogenakkal instead of Mekedatu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedatu/article71859308.ece",
+      "published": "2026-12-27T00:13:55+05:30"
+    },
+    {
+      "title": "Karnataka united on all irrigation projects, including Mekedatu: Bommai",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-united-on-all-irrigation-projects-including-mekedatu-bommai/article71859815.ece",
+      "published": "2026-12-27T00:13:38+05:30"
+    },
+    {
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T19:03:59+00:00"
     }
   ]
 }
