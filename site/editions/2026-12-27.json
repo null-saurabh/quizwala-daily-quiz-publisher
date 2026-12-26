@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-27",
-  "generated_at": "2026-12-26T17:51:43.924360+00:00",
+  "generated_at": "2026-12-26T18:37:01.796015+00:00",
   "status": "ready",
   "sets": [
     {
@@ -619,6 +619,261 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-27-12"
+        },
+        {
+          "prompt": {
+            "en": "V.S. Vijayaraghavan, a veteran Congress leader, represented Palakkad in the Lok Sabha how many times?",
+            "hi": "वी.एस. कांग्रेस के वरिष्ठ नेता विजयराघवन ने कितनी बार लोकसभा में पलक्कड़ का प्रतिनिधित्व किया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Once",
+                "hi": "एक बार"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Twice",
+                "hi": "दो बार"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Four times",
+                "hi": "चार बार"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Three times",
+                "hi": "तीन बार"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states that Vijayaraghavan 'represented Palakkad in the Lok Sabha three times, in 1980, 1984 and 1991'.\nSource: https://www.thehindu.com/news/national/kerala/veteran-congress-leader-vs-vijayaraghavan-passes-away/article71860141.ece",
+            "hi": "अंश में कहा गया है कि विजयराघवन ने '1980, 1984 और 1991 में तीन बार लोकसभा में पलक्कड़ का प्रतिनिधित्व किया।'\nस्रोत: https://www.thehindu.com/news/national/kerala/veteran-congress-leader-vs-vijayaraghavan-passes-away/article71860141.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/kerala/veteran-congress-leader-vs-vijayaraghavan-passes-away/article71860141.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-22"
+        },
+        {
+          "prompt": {
+            "en": "What items did Customs officers recover during the gold seizure at Thiruvananthapuram airport?",
+            "hi": "तिरुवनंतपुरम हवाई अड्डे पर सोना जब्ती के दौरान सीमा शुल्क अधिकारियों ने कौन सी वस्तुएं बरामद कीं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Gold bars and coins.",
+                "hi": "सोने की छड़ें और सिक्के."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Gold jewelry and ornaments.",
+                "hi": "सोने के आभूषण और आभूषण."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Gold dust and nuggets.",
+                "hi": "सोने की धूल और डली."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A gold-covered amalgam and a pouch containing gold paste.",
+                "hi": "एक सोने से ढका मिश्रण और एक थैली जिसमें सोने का पेस्ट होता है।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt mentions, 'The officers recovered a gold-covered amalgam and a pouch containing gold paste inside a tissue roll in separate incidents'.\nSource: https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece",
+            "hi": "अंश में उल्लेख किया गया है, 'अधिकारियों ने अलग-अलग घटनाओं में एक टिशू रोल के अंदर सोने से ढका हुआ मिश्रण और सोने के पेस्ट वाली एक थैली बरामद की।'\nस्रोत: https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-23"
+        },
+        {
+          "prompt": {
+            "en": "What specific facilities did Chief Minister Naidu stress the need for continuous monitoring at major temples with rising pilgrim footfalls?",
+            "hi": "तीर्थयात्रियों की बढ़ती संख्या को देखते हुए मुख्यमंत्री नायडू ने प्रमुख मंदिरों में निरंतर निगरानी की आवश्यकता पर किस विशिष्ट सुविधाओं पर बल दिया?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Medical aid, souvenir shops, and cultural programs.",
+                "hi": "चिकित्सा सहायता, स्मारिका दुकानें, और सांस्कृतिक कार्यक्रम।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Online booking systems and digital payment options.",
+                "hi": "ऑनलाइन बुकिंग सिस्टम और डिजिटल भुगतान विकल्प।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Security, parking, and public transport.",
+                "hi": "सुरक्षा, पार्किंग और सार्वजनिक परिवहन।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Darshan, accommodation, drinking water, and sanitation.",
+                "hi": "दर्शन, आवास, पेयजल एवं स्वच्छता।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states, 'Calling for continuous monitoring of darshan, accommodation, drinking water, sanitation and other facilities, the Chief Minister stresses the need to provide prompt darshan for ordinary devotees'.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/naidu-asks-officials-to-remain-alert-as-pilgrim-footfalls-rise-at-major-temples/article71859983.ece",
+            "hi": "अंश में कहा गया है, 'दर्शन, आवास, पेयजल, स्वच्छता और अन्य सुविधाओं की निरंतर निगरानी का आह्वान करते हुए, मुख्यमंत्री आम भक्तों के लिए शीघ्र दर्शन प्रदान करने की आवश्यकता पर बल देते हैं।'\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/naidu-asks-officials-to-remain-alert-as-pilgrim-footfalls-rise-at-major-temples/article71859983.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-asks-officials-to-remain-alert-as-pilgrim-footfalls-rise-at-major-temples/article71859983.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-24"
+        },
+        {
+          "prompt": {
+            "en": "How much ganja was seized in Polavaram district, leading to the arrest of a 14-member gang?",
+            "hi": "पोलावरम जिले में कितना गांजा जब्त किया गया, जिससे 14 सदस्यीय गिरोह की गिरफ्तारी हुई?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "100 kg",
+                "hi": "100 किग्रा"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "250 kg",
+                "hi": "250 किग्रा"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "500 kg",
+                "hi": "500 किग्रा"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "400 kg",
+                "hi": "400 किग्रा"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt clearly states, '14-member gang arrested, 400 kg ganja seized in Polavaram district'.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/14-member-gang-arrested-400-kg-ganja-seized-in-polavaram-district/article71859784.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है, 'पोलावरम जिले में 14 सदस्यीय गिरोह गिरफ्तार, 400 किलोग्राम गांजा जब्त किया गया।'\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/14-member-gang-arrested-400-kg-ganja-seized-in-polavaram-district/article71859784.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/14-member-gang-arrested-400-kg-ganja-seized-in-polavaram-district/article71859784.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-25"
+        },
+        {
+          "prompt": {
+            "en": "What is a current limitation of the third edition of the ISL Dictionary despite its expansion to 10,000 words?",
+            "hi": "10,000 शब्दों तक विस्तार के बावजूद आईएसएल डिक्शनरी के तीसरे संस्करण की वर्तमान सीमा क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It lacks basic conversational phrases.",
+                "hi": "इसमें बुनियादी संवादात्मक वाक्यांशों का अभाव है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "There remain many words for which there are no definitive signs.",
+                "hi": "ऐसे कई शब्द बचे हैं जिनके लिए कोई निश्चित संकेत नहीं हैं।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It does not include regional dialects of sign language.",
+                "hi": "इसमें सांकेतिक भाषा की क्षेत्रीय बोलियाँ शामिल नहीं हैं।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It is not accessible to non-native sign language users.",
+                "hi": "यह गैर-देशी सांकेतिक भाषा उपयोगकर्ताओं के लिए पहुंच योग्य नहीं है।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt mentions, 'Although the third edition of the ISL Dictionary has 10,000 words, including many medical and technical terms, there remain many words for which there are no definitive signs'.\nSource: https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
+            "hi": "अंश में उल्लेख है, 'हालांकि आईएसएल डिक्शनरी के तीसरे संस्करण में 10,000 शब्द हैं, जिनमें कई चिकित्सा और तकनीकी शब्द शामिल हैं, लेकिन ऐसे कई शब्द बचे हैं जिनके लिए कोई निश्चित संकेत नहीं हैं।'\nस्रोत: https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-26"
         }
       ],
       "quarantined": [],
@@ -627,6 +882,528 @@
       ],
       "release_wave": 1,
       "release_at": "2026-12-27T06:30:00+05:30"
+    },
+    {
+      "title": "Science, Environment & World Affairs",
+      "source_filename": "daily-2026-12-27.json",
+      "questions": [
+        {
+          "prompt": {
+            "en": "What specific data is lacking that leaves India's earthworm species unmapped?",
+            "hi": "किस विशिष्ट डेटा की कमी है जिससे भारत की केंचुए प्रजातियाँ अप्रयुक्त रह जाती हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Behavioral studies data.",
+                "hi": "व्यवहार अध्ययन डेटा."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Population density data.",
+                "hi": "जनसंख्या घनत्व डेटा."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Habitat distribution data.",
+                "hi": "पर्यावास वितरण डेटा."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "DNA data.",
+                "hi": "डीएनए डेटा."
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title and text indicate, 'Lack of DNA data leaves them unmapped' for India's earthworms.\nSource: https://www.thehindu.com/sci-tech/science/which-are-indias-earthworms-lack-of-dna-data-leaves-them-unmapped/article71851517.ece",
+            "hi": "शीर्षक और पाठ से संकेत मिलता है, 'भारत के केंचुओं के लिए 'डीएनए डेटा की कमी के कारण उनका मानचित्रण नहीं हो पाता।'\nस्रोत: https://www.thehindu.com/sci-tech/science/which-are-indias-earthworms-lack-of-dna-data-leaves-them-unmapped/article71851517.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/which-are-indias-earthworms-lack-of-dna-data-leaves-them-unmapped/article71851517.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-27"
+        },
+        {
+          "prompt": {
+            "en": "How could knowing which species of earthworms are present on farmland help experts?",
+            "hi": "यह जानने से विशेषज्ञों को कैसे मदद मिल सकती है कि खेत में केंचुओं की कौन सी प्रजाति मौजूद है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "By identifying new sources of protein for livestock.",
+                "hi": "पशुधन के लिए प्रोटीन के नए स्रोतों की पहचान करके।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "By encouraging practices to alleviate water scarcity or a lack of soil nutrients.",
+                "hi": "पानी की कमी या मिट्टी के पोषक तत्वों की कमी को कम करने के लिए प्रथाओं को प्रोत्साहित करके।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "By predicting future pest infestations.",
+                "hi": "भविष्य में कीट संक्रमण की भविष्यवाणी करके।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "By determining suitable crop rotation patterns.",
+                "hi": "उपयुक्त फसल चक्र पैटर्न का निर्धारण करके।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states, 'Knowing which species of earthworms are present on farmland could help experts say which tillage and crop residue management practices could encourage them to alleviate water scarcity or a lack of soil nutrients'.\nSource: https://www.thehindu.com/sci-tech/science/which-are-indias-earthworms-lack-of-dna-data-leaves-them-unmapped/article71851517.ece",
+            "hi": "अंश में कहा गया है, 'खेत की भूमि पर केंचुओं की कौन सी प्रजातियां मौजूद हैं, यह जानने से विशेषज्ञों को यह कहने में मदद मिल सकती है कि कौन सी जुताई और फसल अवशेष प्रबंधन प्रथाएं उन्हें पानी की कमी या मिट्टी के पोषक तत्वों की कमी को कम करने के लिए प्रोत्साहित कर सकती हैं।'\nस्रोत: https://www.thehindu.com/sci-tech/science/which-are-indias-earthworms-lack-of-dna-data-leaves-them-unmapped/article71851517.ece"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/which-are-indias-earthworms-lack-of-dna-data-leaves-them-unmapped/article71851517.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-28"
+        },
+        {
+          "prompt": {
+            "en": "What is causing unrest in a Bangladesh border town ahead of Sheikh Hasina's planned return?",
+            "hi": "शेख हसीना की योजनाबद्ध वापसी से पहले बांग्लादेश के सीमावर्ती शहर में अशांति का कारण क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Awami League activists erect barricades.",
+                "hi": "अवामी लीग के कार्यकर्ताओं ने बैरिकेड्स लगाए।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Economic sanctions imposed by neighboring countries.",
+                "hi": "पड़ोसी देशों द्वारा लगाए गए आर्थिक प्रतिबंध।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A natural disaster disrupting daily life.",
+                "hi": "एक प्राकृतिक आपदा जिसने दैनिक जीवन को अस्त-व्यस्त कर दिया है।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "International protests against the government.",
+                "hi": "सरकार के ख़िलाफ़ अंतरराष्ट्रीय विरोध प्रदर्शन."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states, 'Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'पूर्व प्रधानमंत्री की योजनाबद्ध वापसी से पहले पुलिस द्वारा सुरक्षा बढ़ाए जाने पर अवामी लीग के कार्यकर्ताओं ने बैरिकेड्स लगा दिए।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-29"
+        },
+        {
+          "prompt": {
+            "en": "Besides travel disruption, what other warnings were in place for coastal areas of the US and Canada during the Christmas Eve storms?",
+            "hi": "यात्रा में व्यवधान के अलावा, क्रिसमस की पूर्व संध्या पर आए तूफानों के दौरान अमेरिका और कनाडा के तटीय क्षेत्रों के लिए अन्य क्या चेतावनियाँ थीं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Tornado warnings.",
+                "hi": "बवंडर की चेतावनी."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Flood warnings.",
+                "hi": "बाढ़ की चेतावनी."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Blizzard warnings.",
+                "hi": "बर्फ़ीले तूफ़ान की चेतावनी."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Heatwave warnings.",
+                "hi": "लू की चेतावनी."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states, 'Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'यात्रा में व्यवधान के साथ-साथ, कनेक्टिकट के कुछ हिस्सों सहित अमेरिका और कनाडा के तटीय क्षेत्रों के लिए बाढ़ की चेतावनी दी गई थी।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-30"
+        },
+        {
+          "prompt": {
+            "en": "What did Zelensky warn of ahead of the next ceasefire?",
+            "hi": "ज़ेलेंस्की ने अगले युद्धविराम से पहले क्या चेतावनी दी?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A significant troop withdrawal by Russia.",
+                "hi": "रूस द्वारा एक महत्वपूर्ण सैन्य वापसी।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A new round of peace negotiations.",
+                "hi": "शांति वार्ता का एक नया दौर।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Increased humanitarian aid from allies.",
+                "hi": "सहयोगियों से मानवीय सहायता में वृद्धि।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Potential 'massive' Russian strikes.",
+                "hi": "संभावित 'बड़े पैमाने पर' रूसी हमले।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title and text state, 'Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक और पाठ में कहा गया है, 'ज़ेलेंस्की ने अगले युद्धविराम से पहले संभावित 'बड़े पैमाने पर' रूसी हमलों की चेतावनी दी है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-31"
+        },
+        {
+          "prompt": {
+            "en": "What action did Finland take after accusing Russia of a new airspace violation?",
+            "hi": "रूस पर नए हवाई क्षेत्र के उल्लंघन का आरोप लगाने के बाद फिनलैंड ने क्या कार्रवाई की?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Imposed economic sanctions on Russia.",
+                "hi": "रूस पर आर्थिक प्रतिबन्ध लगाये।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Initiated an investigation into the suspected territorial violation.",
+                "hi": "संदिग्ध क्षेत्रीय उल्लंघन की जांच शुरू की।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Launched a counter-violation into Russian airspace.",
+                "hi": "रूसी हवाई क्षेत्र में जवाबी उल्लंघन शुरू किया।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Called for an emergency meeting of NATO.",
+                "hi": "नाटो की आपात बैठक बुलाई."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states, 'Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'फिनलैंड के रक्षा मंत्री ने कहा कि उन्होंने \"संदिग्ध क्षेत्रीय उल्लंघन\" को गंभीरता से लिया है और जांच शुरू कर दी गई है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-32"
+        },
+        {
+          "prompt": {
+            "en": "What is the primary cause of the intensifying demonstrations in Beirut, leading to blocked roads?",
+            "hi": "बेरूत में तीव्र होते प्रदर्शनों, जिससे सड़कें अवरुद्ध हो गई हैं, का प्राथमिक कारण क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Economic recession and unemployment.",
+                "hi": "आर्थिक मंदी और बेरोजगारी."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "International sanctions affecting daily life.",
+                "hi": "अंतर्राष्ट्रीय प्रतिबंध दैनिक जीवन को प्रभावित कर रहे हैं।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Hezbollah protests against the government.",
+                "hi": "हिज़्बुल्लाह ने सरकार के ख़िलाफ़ विरोध प्रदर्शन किया."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A new tax policy implemented by the government.",
+                "hi": "सरकार द्वारा नई कर नीति लागू की गई।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title 'Hezbollah protests hit airport again' and the text 'worst showdown between Hezbollah and the government in years' indicate that Hezbollah protests are the primary cause.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक 'हिजबुल्लाह विरोध ने हवाई अड्डे पर फिर से हमला किया' और पाठ 'हिजबुल्लाह और सरकार के बीच वर्षों में सबसे खराब टकराव' से संकेत मिलता है कि हिजबुल्लाह विरोध प्राथमिक कारण है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-33"
+        },
+        {
+          "prompt": {
+            "en": "What tragic incident occurred in Nigeria, killing 21 people?",
+            "hi": "नाइजीरिया में कौन सी दुखद घटना घटी, जिसमें 21 लोगों की मौत हो गई?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A bus accident.",
+                "hi": "एक बस दुर्घटना."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A building collapse.",
+                "hi": "एक इमारत ढह गई."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A terrorist attack.",
+                "hi": "एक आतंकवादी हमला."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A crowd crush while waiting for food and Christmas gifts.",
+                "hi": "भोजन और क्रिसमस उपहारों की प्रतीक्षा में भीड़ उमड़ पड़ी।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt states, 'Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+            "hi": "अंश में कहा गया है, 'नाइजीरिया में भोजन और क्रिसमस उपहारों की प्रतीक्षा कर रहे 21 लोगों को भीड़ ने कुचल दिया, जिससे उनकी मौत हो गई।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-34"
+        },
+        {
+          "prompt": {
+            "en": "What group is responsible for killing 56 Chad soldiers near the Niger border?",
+            "hi": "नाइजर सीमा के पास 56 चाड सैनिकों की हत्या के लिए कौन सा समूह जिम्मेदार है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "ISIS.",
+                "hi": "आईएसआईएस."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Al-Qaeda.",
+                "hi": "अल-कायदा."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "An unknown militia.",
+                "hi": "एक अज्ञात मिलिशिया."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Boko Haram.",
+                "hi": "बोको हरम."
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title clearly states, 'Boko Haram kills 56 Chad soldiers near Niger border, army says'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में साफ लिखा है, 'सेना का कहना है कि बोको हराम ने नाइजर सीमा के पास 56 चाड सैनिकों को मार डाला।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-35"
+        },
+        {
+          "prompt": {
+            "en": "What tragic event occurred in Brazil, killing at least 14 elderly people?",
+            "hi": "ब्राज़ील में कौन सी दुखद घटना घटी, जिसमें कम से कम 14 बुज़ुर्गों की मौत हो गई?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A flood.",
+                "hi": "बाढ़."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A building collapse.",
+                "hi": "एक इमारत ढह गई."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A bus accident.",
+                "hi": "एक बस दुर्घटना."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A retirement home fire.",
+                "hi": "एक सेवानिवृत्ति गृह में आग."
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title clearly states, 'At least 14 elderly people killed in retirement home fire in Brazil'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'ब्राजील में सेवानिवृत्ति गृह में आग लगने से कम से कम 14 बुजुर्गों की मौत हो गई।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Science, Environment & World Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-36"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 2,
+      "release_at": "2026-12-27T13:00:00+05:30"
     }
   ],
   "sources": [
@@ -664,6 +1441,76 @@
       "title": "Call to harmonise economic progress with India’s cultural and spiritual heritage",
       "url": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
       "published": "2026-12-26T20:56:18+05:30"
+    },
+    {
+      "title": "The sign language, heard at last in India",
+      "url": "https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
+      "published": "2026-12-24T15:36:08+05:30"
+    },
+    {
+      "title": "Which are India’s earthworms? Lack of DNA data leaves them unmapped",
+      "url": "https://www.thehindu.com/sci-tech/science/which-are-indias-earthworms-lack-of-dna-data-leaves-them-unmapped/article71851517.ece",
+      "published": "2026-12-24T15:01:09+05:30"
+    },
+    {
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T16:14:23+00:00"
+    },
+    {
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T01:21:15+00:00"
+    },
+    {
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T13:05:14+00:00"
+    },
+    {
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T16:48:08+00:00"
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T15:19:58+00:00"
+    },
+    {
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T12:10:29+00:00"
+    },
+    {
+      "title": "Veteran Congress leader V.S. Vijayaraghavan passes away",
+      "url": "https://www.thehindu.com/news/national/kerala/veteran-congress-leader-vs-vijayaraghavan-passes-away/article71860141.ece",
+      "published": "2026-12-26T23:55:45+05:30"
+    },
+    {
+      "title": "Customs seize gold worth ₹65.59 lakh from two passengers at Thiruvananthapuram airport",
+      "url": "https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece",
+      "published": "2026-12-26T23:50:54+05:30"
+    },
+    {
+      "title": "Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-asks-officials-to-remain-alert-as-pilgrim-footfalls-rise-at-major-temples/article71859983.ece",
+      "published": "2026-12-26T23:40:29+05:30"
+    },
+    {
+      "title": "14-member gang arrested, 400 kg ganja seized in Polavaram district",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/14-member-gang-arrested-400-kg-ganja-seized-in-polavaram-district/article71859784.ece",
+      "published": "2026-12-26T23:36:56+05:30"
+    },
+    {
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T18:27:47+00:00"
+    },
+    {
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T18:18:43+00:00"
     }
   ]
 }
