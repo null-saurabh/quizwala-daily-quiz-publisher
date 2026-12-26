@@ -1,777 +1,624 @@
 {
   "schema_version": 2,
-  "date": "2026-12-26",
-  "generated_at": "2026-12-25T19:32:44.882596+00:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-26T17:51:43.924360+00:00",
   "status": "ready",
   "sets": [
     {
       "title": "National Affairs, Policy & Governance",
-      "source_filename": "daily-2026-12-26.json",
+      "source_filename": "daily-2026-12-27.json",
       "questions": [
         {
           "prompt": {
-            "en": "What is the primary objective of the recently approved revamped model bilateral investment treaty?",
-            "hi": "हाल ही में स्वीकृत संशोधित मॉडल द्विपक्षीय निवेश संधि का प्राथमिक उद्देश्य क्या है?"
+            "en": "What is the primary purpose of introducing the term 'notified railway' in the proposed Bill for bullet trains?",
+            "hi": "बुलेट ट्रेनों के लिए प्रस्तावित विधेयक में 'अधिसूचित रेलवे' शब्द को शामिल करने का प्राथमिक उद्देश्य क्या है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "To streamline international trade agreements.",
-                "hi": "अंतर्राष्ट्रीय व्यापार समझौतों को सुव्यवस्थित करना।"
+                "en": "To standardize all railway operations under a single act.",
+                "hi": "एक ही अधिनियम के तहत सभी रेलवे परिचालनों को मानकीकृत करना।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "To replace an older version approved by the Union Cabinet headed by Prime Minister Narendra Modi in 2015.",
-                "hi": "2015 में प्रधान मंत्री नरेंद्र मोदी की अध्यक्षता में केंद्रीय मंत्रिमंडल द्वारा अनुमोदित पुराने संस्करण को बदलने के लिए।"
+                "en": "To merge the regulatory frameworks of all existing railway lines.",
+                "hi": "सभी मौजूदा रेलवे लाइनों के नियामक ढांचे का विलय करना।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "To enhance domestic manufacturing capabilities.",
-                "hi": "घरेलू विनिर्माण क्षमताओं को बढ़ाना।"
+                "en": "To empower the government to designate a particular railway, or a part thereof, as a notified railway and exempt it from any of the provisions of the existing Railways Act",
+                "hi": "सरकार को किसी विशेष रेलवे या उसके एक हिस्से को अधिसूचित रेलवे के रूप में नामित करने और मौजूदा रेलवे अधिनियम के किसी भी प्रावधान से छूट देने का अधिकार देना।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "To boost foreign investment.",
-                "hi": "विदेशी निवेश को बढ़ावा देना।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The title clearly states that the revamped model bilateral investment treaty was approved 'to boost foreign investment'.\nSource: https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
-            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है कि संशोधित मॉडल द्विपक्षीय निवेश संधि को 'विदेशी निवेश को बढ़ावा देने के लिए' मंजूरी दी गई थी।\nस्रोत: https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-1"
-        },
-        {
-          "prompt": {
-            "en": "According to the Congress, what percentage of households in Uttar Pradesh received the mandated 100 days of work under MGNREGA?",
-            "hi": "कांग्रेस के अनुसार, उत्तर प्रदेश में कितने प्रतिशत परिवारों को मनरेगा के तहत अनिवार्य 100 दिनों का काम मिला?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Only 2% to 7% of households.",
-                "hi": "केवल 2% से 7% परिवार।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "More than 75% of households.",
-                "hi": "75% से अधिक परिवार।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Between 50% to 75% of households.",
-                "hi": "50% से 75% घरों के बीच।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Exactly 100% of households.",
-                "hi": "बिल्कुल 100% घर।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt directly quotes Jairam Ramesh stating that 'only 2% to 7% of households got the mandated 100 days of work' under MGNREGA in Uttar Pradesh.\nSource: https://www.thehindu.com/news/national/uttar-pradesh/mgnrega-left-in-disarray-in-uttar-pradesh-cm-must-answer-congress/article71855777.ece",
-            "hi": "अंश सीधे तौर पर जयराम रमेश को यह कहते हुए उद्धृत करता है कि 'उत्तर प्रदेश में मनरेगा के तहत 'केवल 2% से 7% परिवारों को अनिवार्य 100 दिनों का काम मिला'।\nस्रोत: https://www.thehindu.com/news/national/uttar-pradesh/mgnrega-left-in-disarray-in-uttar-pradesh-cm-must-answer-congress/article71855777.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/uttar-pradesh/mgnrega-left-in-disarray-in-uttar-pradesh-cm-must-answer-congress/article71855777.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-2"
-        },
-        {
-          "prompt": {
-            "en": "What is a current limitation of the third edition of the ISL Dictionary despite its expansion?",
-            "hi": "आईएसएल डिक्शनरी के विस्तार के बावजूद इसके तीसरे संस्करण की वर्तमान सीमा क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "It is not yet officially recognized in India.",
-                "hi": "भारत में इसे अभी तक आधिकारिक तौर पर मान्यता नहीं मिली है।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "It has fewer than 10,000 words.",
-                "hi": "इसमें 10,000 से भी कम शब्द हैं।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "It only includes medical and technical terms.",
-                "hi": "इसमें केवल चिकित्सा और तकनीकी शब्द शामिल हैं।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "There remain many words for which there are no definitive signs.",
-                "hi": "ऐसे कई शब्द बचे हैं जिनके लिए कोई निश्चित संकेत नहीं हैं।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The text states that 'Although the third edition of the ISL Dictionary has 10,000 words, including many medical and technical terms, there remain many words for which there are no definitive signs'.\nSource: https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
-            "hi": "पाठ में कहा गया है कि 'हालांकि आईएसएल डिक्शनरी के तीसरे संस्करण में 10,000 शब्द हैं, जिनमें कई चिकित्सा और तकनीकी शब्द शामिल हैं, लेकिन ऐसे कई शब्द बचे हैं जिनके लिए कोई निश्चित संकेत नहीं हैं।'\nस्रोत: https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-3"
-        },
-        {
-          "prompt": {
-            "en": "What is the purpose of the Vettri Tamil Nadu Thiruvizha scheduled in Madurai?",
-            "hi": "मदुरै में निर्धारित वेट्री तमिलनाडु तिरुविझा का उद्देश्य क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "To host a sports competition for southern states.",
-                "hi": "दक्षिणी राज्यों के लिए एक खेल प्रतियोगिता की मेजबानी करना।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "To discuss political alliances among southern states.",
-                "hi": "दक्षिणी राज्यों के बीच राजनीतिक गठबंधन पर चर्चा करना।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "To showcase T.N.’s traditional arts and crafts and provide a vibrant platform for artisans, farmers and youth.",
-                "hi": "टी.एन. की पारंपरिक कला और शिल्प को प्रदर्शित करना और कारीगरों, किसानों और युवाओं के लिए एक जीवंत मंच प्रदान करना।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "To promote tourism in Madurai exclusively.",
-                "hi": "मदुरै में विशेष रूप से पर्यटन को बढ़ावा देना।"
+                "en": "To restrict the government's power in railway designations.",
+                "hi": "रेलवे पदनामों में सरकार की शक्ति को प्रतिबंधित करना।"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
-            "en": "The text describes the festival as one that 'will showcase T.N.’s traditional arts and crafts and provide a vibrant platform for artisans, farmers and youth to showcase their talent and enterprise to a wider audience'.\nSource: https://www.thehindu.com/news/national/tamil-nadu/vijay-invites-southern-states-chief-ministers-to-vettri-tamil-nadu-thiruvizha-shivakumar-confirms-attendance/article71856613.ece",
-            "hi": "पाठ में इस उत्सव का वर्णन इस प्रकार किया गया है कि 'टी.एन. की पारंपरिक कला और शिल्प का प्रदर्शन किया जाएगा और कारीगरों, किसानों और युवाओं को अपनी प्रतिभा और उद्यम को व्यापक दर्शकों के सामने प्रदर्शित करने के लिए एक जीवंत मंच प्रदान किया जाएगा।'\nस्रोत: https://www.thehindu.com/news/national/tamil-nadu/vijay-invites-southern-states-chief-ministers-to-vettri-tamil-nadu-thiruvizha-shivakumar-confirms-attendance/article71856613.ece"
+            "en": "The excerpt explicitly states that the term 'notified railway' will 'empower the government to designate a particular railway, or a part thereof, as a notified railway and exempt it from any of the provisions of the existing Railways Act'.\nSource: https://www.thehindu.com/news/national/centre-proposes-separate-regulatory-framework-safety-oversight-for-bullet-trains/article71859854.ece",
+            "hi": "अंश में स्पष्ट रूप से कहा गया है कि 'अधिसूचित रेलवे' शब्द 'सरकार को किसी विशेष रेलवे, या उसके एक हिस्से को अधिसूचित रेलवे के रूप में नामित करने और मौजूदा रेलवे अधिनियम के किसी भी प्रावधान से छूट देने का अधिकार देगा।'\nस्रोत: https://www.thehindu.com/news/national/centre-proposes-separate-regulatory-framework-safety-oversight-for-bullet-trains/article71859854.ece"
           },
           "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/vijay-invites-southern-states-chief-ministers-to-vettri-tamil-nadu-thiruvizha-shivakumar-confirms-attendance/article71856613.ece",
+          "source_label": "https://www.thehindu.com/news/national/centre-proposes-separate-regulatory-framework-safety-oversight-for-bullet-trains/article71859854.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-26-4"
+          "id": "2026-12-27-1"
         },
         {
           "prompt": {
-            "en": "What action has the Chief Minister of Karnataka warned against officials camping in Bengaluru for transfers or deputations?",
-            "hi": "कर्नाटक के मुख्यमंत्री ने तबादलों या प्रतिनियुक्ति के लिए बेंगलुरु में डेरा डालने वाले अधिकारियों के खिलाफ क्या कार्रवाई की चेतावनी दी है?"
+            "en": "What was the primary reason for the Chhattisgarh government forming a committee regarding the tribal department?",
+            "hi": "छत्तीसगढ़ सरकार द्वारा आदिवासी विभाग को लेकर समिति बनाने का मूल कारण क्या था?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Transferring them to remote locations.",
-                "hi": "उन्हें दूरस्थ स्थानों पर स्थानांतरित करना।"
+                "en": "To rename the tribal department.",
+                "hi": "जनजातीय विभाग का नाम बदलने हेतु."
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Suspending their deputation requests.",
-                "hi": "उनके प्रतिनियुक्ति अनुरोधों को निलंबित किया जा रहा है।"
+                "en": "To review the existing reservation policies.",
+                "hi": "मौजूदा आरक्षण नीतियों की समीक्षा करना।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Withholding their salaries.",
-                "hi": "उनका वेतन रोका जा रहा है."
+                "en": "To merge the tribal department with other state departments.",
+                "hi": "जनजातीय विभाग का राज्य के अन्य विभागों में विलय करना।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Disciplinary action against them.",
-                "hi": "उनके खिलाफ अनुशासनात्मक कार्रवाई."
+                "en": "To address various demands raised by the tribal collective Sarv Adivasi Samaj after the December 15 Assembly protest in Raipur",
+                "hi": "रायपुर में 15 दिसंबर के विधानसभा विरोध के बाद आदिवासी सामूहिक सर्व आदिवासी समाज द्वारा उठाई गई विभिन्न मांगों को संबोधित करने के लिए"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The excerpt states that the 'CM warns of disciplinary action against them' for camping in Bengaluru without proper authorization.\nSource: https://www.thehindu.com/news/national/karnataka/officials-from-various-districts-in-karnataka-camping-in-bengaluru-unauthorisedly-for-transfers-or-deputations/article71853949.ece",
-            "hi": "अंश में कहा गया है कि उचित अनुमति के बिना बेंगलुरु में डेरा डालने के लिए 'सीएम ने उनके खिलाफ अनुशासनात्मक कार्रवाई की चेतावनी दी है।'\nस्रोत: https://www.thehindu.com/news/national/karnataka/officials-from-various-districts-in-karnataka-camping-in-bengaluru-unauthorisedly-for-transfers-or-deputations/article71853949.ece"
+            "en": "The source states, 'The government had formed the committee to address various demands raised by the tribal collective Sarv Adivasi Samaj after the December 15 Assembly protest in Raipur'.\nSource: https://www.thehindu.com/news/national/chhattisgarh/tribal-departments-name-to-be-unchanged-reservation-to-continue-chhattisgarh-minister-after-panel-meeting/article71859904.ece",
+            "hi": "सूत्र का कहना है, 'सरकार ने रायपुर में 15 दिसंबर के विधानसभा विरोध के बाद आदिवासी सामूहिक सर्व आदिवासी समाज द्वारा उठाई गई विभिन्न मांगों को संबोधित करने के लिए समिति का गठन किया था।'\nस्रोत: https://www.thehindu.com/news/national/chhattisgarh/tribal-departments-name-to-be-unchanged-reservation-to-continue-chhattisgarh-minister-after-panel-meeting/article71859904.ece"
           },
           "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/karnataka/officials-from-various-districts-in-karnataka-camping-in-bengaluru-unauthorisedly-for-transfers-or-deputations/article71853949.ece",
+          "source_label": "https://www.thehindu.com/news/national/chhattisgarh/tribal-departments-name-to-be-unchanged-reservation-to-continue-chhattisgarh-minister-after-panel-meeting/article71859904.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-26-5"
+          "id": "2026-12-27-2"
         },
         {
           "prompt": {
-            "en": "What is a notable characteristic of the third edition of the Indian Sign Language (ISL) Dictionary, despite its extensive vocabulary?",
-            "hi": "अपनी व्यापक शब्दावली के बावजूद, भारतीय सांकेतिक भाषा (आईएसएल) शब्दकोश के तीसरे संस्करण की उल्लेखनीय विशेषता क्या है?"
+            "en": "What led to the Karnataka Anganwadi workers calling off their protest?",
+            "hi": "कर्नाटक आंगनवाड़ी कार्यकर्ताओं को अपना विरोध प्रदर्शन क्यों बंद करना पड़ा?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "It exclusively focuses on medical terms.",
-                "hi": "यह विशेष रूप से चिकित्सा शर्तों पर केंद्रित है।"
+                "en": "A direct increase in their honorarium was immediately implemented.",
+                "hi": "उनके मानदेय में सीधी बढ़ोतरी तत्काल लागू कर दी गई।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "It contains over 15,000 words.",
-                "hi": "इसमें 15,000 से अधिक शब्द हैं।"
+                "en": "The government agrees to consider honorarium hike in Budget.",
+                "hi": "सरकार बजट में मानदेय बढ़ोतरी पर विचार करने को सहमत है."
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "It has been fully adopted across all educational institutions.",
-                "hi": "इसे सभी शैक्षणिक संस्थानों में पूरी तरह से अपनाया गया है।"
+                "en": "The Chief Minister’s Principal Adviser rejected their demands.",
+                "hi": "मुख्यमंत्री के प्रधान सलाहकार ने उनकी मांगों को खारिज कर दिया."
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "There remain many words for which there are no definitive signs.",
-                "hi": "ऐसे कई शब्द बचे हैं जिनके लिए कोई निश्चित संकेत नहीं हैं।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt mentions that 'Although the third edition of the ISL Dictionary has 10,000 words... there remain many words for which there are no definitive signs'.\nSource: https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
-            "hi": "अंश में उल्लेख किया गया है कि 'हालांकि आईएसएल डिक्शनरी के तीसरे संस्करण में 10,000 शब्द हैं... ऐसे कई शब्द बचे हैं जिनके लिए कोई निश्चित संकेत नहीं हैं।'\nस्रोत: https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-6"
-        },
-        {
-          "prompt": {
-            "en": "What is the primary reason an Indian paediatrician has gained public recognition?",
-            "hi": "एक भारतीय बाल रोग विशेषज्ञ को सार्वजनिक मान्यता प्राप्त होने का प्राथमिक कारण क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "For developing a new vaccine.",
-                "hi": "एक नया टीका विकसित करने के लिए."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "For leading a national health campaign.",
-                "hi": "राष्ट्रीय स्वास्थ्य अभियान का नेतृत्व करने के लिए।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "For authoring several medical textbooks.",
-                "hi": "कई चिकित्सा पाठ्यपुस्तकों के लेखन के लिए।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "By taking on powerful pharmaceutical companies.",
-                "hi": "शक्तिशाली दवा कंपनियों पर कब्ज़ा करके।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt clearly states, 'An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में स्पष्ट रूप से कहा गया है, 'एक भारतीय बाल रोग विशेषज्ञ शक्तिशाली दवा कंपनियों को टक्कर देकर एक सार्वजनिक हस्ती बन गए हैं।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-7"
-        },
-        {
-          "prompt": {
-            "en": "How many posts are available for which 1.24 lakh applications were submitted for the AP DSC-2026 exams?",
-            "hi": "AP DSC-2026 परीक्षा के लिए कितने पद उपलब्ध हैं जिनके लिए 1.24 लाख आवेदन जमा किए गए थे?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "98,000 posts",
-                "hi": "98,000 पोस्ट"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "1.24 lakh posts",
-                "hi": "1.24 लाख पोस्ट"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "2,721 posts",
-                "hi": "2,721 पद"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "103 posts",
-                "hi": "103 पद"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt specifies that 'Nearly 98,000 candidates have submited 1.24 lakh applications for 2,721 posts'.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-from-december-26/article71856526.ece",
-            "hi": "अंश में बताया गया है कि 'लगभग 98,000 उम्मीदवारों ने 2,721 पदों के लिए 1.24 लाख आवेदन जमा किए हैं।'\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-from-december-26/article71856526.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-from-december-26/article71856526.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-8"
-        },
-        {
-          "prompt": {
-            "en": "What is the reported waiting time for darshan at Tirumala due to the recent surge in devotees?",
-            "hi": "हाल ही में भक्तों की संख्या में वृद्धि के कारण तिरुमाला में दर्शन के लिए प्रतीक्षा समय क्या बताया गया है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Up to 12 hours.",
-                "hi": "12 घंटे तक."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Up to 24 hours.",
-                "hi": "24 घंटे तक."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Up to 72 hours.",
-                "hi": "72 घंटे तक."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Up to 48 hours.",
-                "hi": "48 घंटे तक."
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt states, 'Devotee surge at Tirumala stretches waiting time for darshan up to 48 hours'.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece",
-            "hi": "अंश में कहा गया है, 'तिरुमाला में भक्तों की भीड़ दर्शन के लिए प्रतीक्षा समय को 48 घंटे तक बढ़ा देती है।'\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-9"
-        },
-        {
-          "prompt": {
-            "en": "What is one of the primary objectives of the battery energy storage projects being explored by Energy Efficiency Services Limited and APEPDCL in Andhra Pradesh?",
-            "hi": "आंध्र प्रदेश में एनर्जी एफिशिएंसी सर्विसेज लिमिटेड और APEPDCL द्वारा खोजी जा रही बैटरी ऊर्जा भंडारण परियोजनाओं का प्राथमिक उद्देश्य क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "To increase the use of diesel-based power generation.",
-                "hi": "डीजल आधारित विद्युत उत्पादन का उपयोग बढ़ाना।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "To reduce the overall power generation capacity.",
-                "hi": "समग्र विद्युत उत्पादन क्षमता को कम करना।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "To solely focus on industrial power supply.",
-                "hi": "पूरी तरह से औद्योगिक बिजली आपूर्ति पर ध्यान केंद्रित करना।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "To improve distribution network efficiency.",
-                "hi": "वितरण नेटवर्क दक्षता में सुधार करना।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt states these projects 'aim to demonstrate practical applications of battery energy storage in improving distribution network efficiency'.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
-            "hi": "अंश में कहा गया है कि इन परियोजनाओं का उद्देश्य 'वितरण नेटवर्क दक्षता में सुधार के लिए बैटरी ऊर्जा भंडारण के व्यावहारिक अनुप्रयोगों को प्रदर्शित करना है।'\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-10"
-        },
-        {
-          "prompt": {
-            "en": "From which constituency did H.D. Kumaraswamy accept the challenge to contest, as mentioned in the excerpt?",
-            "hi": "एच.डी. किस निर्वाचन क्षेत्र से थे? जैसा कि अंश में बताया गया है, कुमारस्वामी ने चुनाव लड़ने की चुनौती स्वीकार कर ली है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Tumakuru district",
-                "hi": "तुमकुरु जिला"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Kanakapura",
-                "hi": "कनकपुरा"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Benche Gate",
-                "hi": "बेंचे गेट"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Sira",
-                "hi": "सिरा"
+                "en": "The Union decided to withdraw their demands voluntarily.",
+                "hi": "यूनियन ने स्वेच्छा से अपनी मांगें वापस लेने का निर्णय लिया।"
               }
             }
           ],
           "correct_option_id": "b",
           "explanation": {
-            "en": "The excerpt states that H.D. Kumaraswamy 'accepts Karnataka Chief Minister D.K. Shivakumar’s challenge to contest from Kanakapura'.\nSource: https://www.thehindu.com/news/national/karnataka/jds-leader-hd-kumaraswamy-accepts-karnataka-chief-minister-dk-shivakumars-challenge-to-contest-from-kanakapura-dares-him-to-try-contesting-from-elsewhere/article71857188.ece",
-            "hi": "अंश में कहा गया है कि एच.डी. कुमारस्वामी ने 'कर्नाटक के मुख्यमंत्री डी.के.' 'कनकपुरा से चुनाव लड़ने की शिवकुमार की चुनौती'\nस्रोत: https://www.thehindu.com/news/national/karnataka/jds-leader-hd-kumaraswamy-accepts-karnataka-chief-minister-dk-shivakumars-challenge-to-contest-from-kanakapura-dares-him-to-try-contesting-from-elsewhere/article71857188.ece"
+            "en": "The title clearly states, 'Karnataka Anganwadi workers call off protest after govt agrees to consider honorarium hike in Budget'.\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-anganwadi-workers-call-off-protest-after-govt-agrees-to-consider-honorarium-hike-in-budget/article71860098.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'कर्नाटक आंगनवाड़ी कार्यकर्ताओं ने बजट में मानदेय वृद्धि पर विचार करने के लिए सरकार के सहमत होने के बाद विरोध प्रदर्शन बंद कर दिया।'\nस्रोत: https://www.thehindu.com/news/national/karnataka/karnataka-anganwadi-workers-call-off-protest-after-govt-agrees-to-consider-honorarium-hike-in-budget/article71860098.ece"
           },
           "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/karnataka/jds-leader-hd-kumaraswamy-accepts-karnataka-chief-minister-dk-shivakumars-challenge-to-contest-from-kanakapura-dares-him-to-try-contesting-from-elsewhere/article71857188.ece",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-anganwadi-workers-call-off-protest-after-govt-agrees-to-consider-honorarium-hike-in-budget/article71860098.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-26-11"
+          "id": "2026-12-27-3"
         },
         {
           "prompt": {
-            "en": "What specific detail did Union Minister J.P. Nadda recall about former Prime Minister Atal Bihari Vajpayee's activities?",
-            "hi": "केंद्रीय मंत्री जे.पी.नड्डा ने पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की गतिविधियों के बारे में क्या खास बातें याद कीं?"
+            "en": "According to Kanchi Kamakoti Peetham’s senior pontiff, what are crucial elements for sustainable success in the industrial world, alongside economic progress?",
+            "hi": "कांची कामकोटि पीठम के वरिष्ठ पुजारी के अनुसार, आर्थिक प्रगति के साथ-साथ औद्योगिक दुनिया में स्थायी सफलता के लिए महत्वपूर्ण तत्व क्या हैं?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "His close association with Bengaluru.",
-                "hi": "बेंगलुरु से उनका गहरा नाता है."
+                "en": "Prioritizing only profit maximization and shareholder value.",
+                "hi": "केवल लाभ अधिकतमकरण और शेयरधारक मूल्य को प्राथमिकता देना।"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "His writings of several poems inside the prison.",
-                "hi": "जेल के अंदर उन्होंने कई कविताएं लिखीं।"
+                "en": "Exclusive focus on technological advancement and market expansion.",
+                "hi": "तकनीकी उन्नति और बाज़ार विस्तार पर विशेष ध्यान।"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "His speeches in Parliament.",
-                "hi": "संसद में उनके भाषण."
+                "en": "Ethical leadership, respect for labour and corporate social responsibility for a sustainable success in the industrial world.",
+                "hi": "औद्योगिक जगत में स्थायी सफलता के लिए नैतिक नेतृत्व, श्रम के प्रति सम्मान और कॉर्पोरेट सामाजिक जिम्मेदारी।"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "His role in economic reforms.",
-                "hi": "आर्थिक सुधारों में उनकी भूमिका."
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "J.P. Nadda 'recalled former Prime Minister Atal Bihari Vajpayee’s close association with Bengaluru' and noted that 'The veteran leader had written several poems inside the prison'.\nSource: https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece",
-            "hi": "जे.पी.नड्डा ने 'पूर्व प्रधान मंत्री अटल बिहारी वाजपेयी के बेंगलुरु के साथ घनिष्ठ संबंध को याद किया' और कहा कि 'दिग्गज नेता ने जेल के अंदर कई कविताएँ लिखी थीं।'\nस्रोत: https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-12"
-        },
-        {
-          "prompt": {
-            "en": "What measure did the Tirumala Tirupati Devasthanams (TTD) implement in response to the devotee surge?",
-            "hi": "भक्तों की बढ़ती संख्या के जवाब में तिरुमाला तिरुपति देवस्थानम (टीटीडी) ने क्या उपाय लागू किया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Suspended VIP break darshan from December 27 to 29.",
-                "hi": "27 से 29 दिसंबर तक वीआईपी ब्रेक दर्शन निलंबित।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Introduced new VIP darshan slots.",
-                "hi": "नए वीआईपी दर्शन स्लॉट पेश किए गए।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Extended the darshan timings.",
-                "hi": "दर्शन का समय बढ़ाया."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Opened additional queue complexes.",
-                "hi": "अतिरिक्त कतार परिसर खोले गए।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "In response to the surge, 'TTD suspends VIP break darshan from December 27 to 29'.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece",
-            "hi": "उछाल के जवाब में, 'टीटीडी ने 27 से 29 दिसंबर तक वीआईपी ब्रेक दर्शन को निलंबित कर दिया है।'\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-13"
-        },
-        {
-          "prompt": {
-            "en": "What is the stated impact of officials from various districts camping in Bengaluru without authorization?",
-            "hi": "विभिन्न जिलों के अधिकारियों के बिना अनुमति के बेंगलुरु में डेरा डालने का कथित प्रभाव क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Affecting governance.",
-                "hi": "शासन-प्रशासन पर असर."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Expediting transfer processes.",
-                "hi": "स्थानांतरण प्रक्रियाओं में तेजी लाना।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Improving inter-departmental coordination.",
-                "hi": "अंतरविभागीय समन्वय में सुधार।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Reducing administrative costs.",
-                "hi": "प्रशासनिक लागत में कमी."
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt explicitly states that their unauthorized presence is 'thus affecting governance'.\nSource: https://www.thehindu.com/news/national/karnataka/officials-from-various-districts-in-karnataka-camping-in-bengaluru-unauthorisedly-for-transfers-or-deputations/article71853949.ece",
-            "hi": "अंश में स्पष्ट रूप से कहा गया है कि उनकी अनधिकृत उपस्थिति 'इस प्रकार शासन को प्रभावित कर रही है'।\nस्रोत: https://www.thehindu.com/news/national/karnataka/officials-from-various-districts-in-karnataka-camping-in-bengaluru-unauthorisedly-for-transfers-or-deputations/article71853949.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/karnataka/officials-from-various-districts-in-karnataka-camping-in-bengaluru-unauthorisedly-for-transfers-or-deputations/article71853949.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-14"
-        },
-        {
-          "prompt": {
-            "en": "The recently approved revamped model bilateral investment treaty is intended to replace an older version that was approved in which year?",
-            "hi": "हाल ही में स्वीकृत संशोधित मॉडल द्विपक्षीय निवेश संधि का उद्देश्य पुराने संस्करण को प्रतिस्थापित करना है जिसे किस वर्ष में मंजूरी दी गई थी?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "2010",
-                "hi": "2010"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "2020",
-                "hi": "2020"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "2015",
-                "hi": "2015"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "2023",
-                "hi": "2023"
+                "en": "Reducing labor costs and minimizing corporate social responsibility.",
+                "hi": "श्रम लागत को कम करना और कॉर्पोरेट सामाजिक जिम्मेदारी को कम करना।"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
-            "en": "The excerpt states, 'The revamped BIT will replace an older version approved by the Union Cabinet headed by Prime Minister Narendra Modi in 2015'.\nSource: https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
-            "hi": "अंश में कहा गया है, 'पुनर्निर्मित बीआईटी 2015 में प्रधान मंत्री नरेंद्र मोदी की अध्यक्षता में केंद्रीय मंत्रिमंडल द्वारा अनुमोदित पुराने संस्करण की जगह लेगा।'\nस्रोत: https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece"
+            "en": "The excerpt highlights that the pontiff 'underscores the importance of ethical leadership, respect for labour and corporate social responsibility for a sustainable success in the industrial world'.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
+            "hi": "अंश इस बात पर प्रकाश डालता है कि पोंटिफ 'औद्योगिक दुनिया में स्थायी सफलता के लिए नैतिक नेतृत्व, श्रम के प्रति सम्मान और कॉर्पोरेट सामाजिक जिम्मेदारी के महत्व को रेखांकित करता है।'\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece"
           },
           "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
+          "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-26-15"
+          "id": "2026-12-27-4"
+        },
+        {
+          "prompt": {
+            "en": "According to the BJP chief, what has been achieved in Uttar Pradesh due to the 'double-engine government'?",
+            "hi": "बीजेपी अध्यक्ष के मुताबिक, 'डबल इंजन सरकार' से उत्तर प्रदेश में क्या हासिल हुआ?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Public trust has been won by the double-engine government.",
+                "hi": "डबल इंजन सरकार ने जनता का विश्वास जीता है।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A significant increase in industrial production.",
+                "hi": "औद्योगिक उत्पादन में उल्लेखनीय वृद्धि।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A reduction in state-level political conflicts.",
+                "hi": "राज्य-स्तरीय राजनीतिक संघर्षों में कमी।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "An expansion of agricultural land.",
+                "hi": "कृषि भूमि का विस्तार."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "Nitin Nabin, the BJP chief, stated that 'public trust has been won by the double-engine government'.\nSource: https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-transformed-by-development-initiatives-under-bjp-nitin-nabin/article71859719.ece",
+            "hi": "भाजपा प्रमुख नितिन नबीन ने कहा कि 'डबल इंजन सरकार ने जनता का विश्वास जीता है।'\nस्रोत: https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-transformed-by-development-initiatives-under-bjp-nitin-nabin/article71859719.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-transformed-by-development-initiatives-under-bjp-nitin-nabin/article71859719.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-5"
+        },
+        {
+          "prompt": {
+            "en": "What action did Thirumavalavan question whether Stalin would emulate, referencing Rahul?",
+            "hi": "थिरुमावलवन ने राहुल का संदर्भ देते हुए किस कार्रवाई पर सवाल उठाया कि क्या स्टालिन अनुकरण करेंगे?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Hold aloft Constitution copy like Rahul.",
+                "hi": "राहुल की तरह संविधान की प्रति उठाकर रखें।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Delivering a political speech.",
+                "hi": "राजनीतिक भाषण दे रहे हैं."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Participating in a public rally.",
+                "hi": "एक सार्वजनिक रैली में भाग लेते हुए."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Announcing election candidates.",
+                "hi": "चुनाव उम्मीदवारों की घोषणा."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title directly asks, 'Will Stalin hold aloft Constitution copy like Rahul, asks Thirumavalavan'.\nSource: https://www.thehindu.com/news/national/tamil-nadu/will-stalin-hold-aloft-constitution-copy-like-rahul-asks-thirumavalavan/article71860104.ece",
+            "hi": "शीर्षक सीधे तौर पर पूछता है, 'क्या स्टालिन राहुल की तरह संविधान की प्रति को ऊंचा रखेंगे, तिरुमावलवन पूछते हैं।'\nस्रोत: https://www.thehindu.com/news/national/tamil-nadu/will-stalin-hold-aloft-constitution-copy-like-rahul-asks-thirumavalavan/article71860104.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/will-stalin-hold-aloft-constitution-copy-like-rahul-asks-thirumavalavan/article71860104.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-6"
+        },
+        {
+          "prompt": {
+            "en": "For which upcoming elections has the Congress announced its first list of candidates in Goa?",
+            "hi": "कांग्रेस ने गोवा में किस आगामी चुनाव के लिए अपने उम्मीदवारों की पहली सूची की घोषणा की है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "2026 Lok Sabha elections.",
+                "hi": "2026 लोकसभा चुनाव."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "2028 Municipal elections.",
+                "hi": "2028 नगर निगम चुनाव।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "2027 Goa Assembly polls.",
+                "hi": "2027 गोवा विधानसभा चुनाव।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "2025 Panchayat elections.",
+                "hi": "2025 पंचायत चुनाव."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The source states, 'Congress announces first list of 11 candidates for 2027 Goa Assembly polls'.\nSource: https://www.thehindu.com/news/national/goa/congress-announces-first-list-of-11-candidates-for-2027-goa-assembly-polls/article71859903.ece",
+            "hi": "सूत्र का कहना है, 'कांग्रेस ने 2027 गोवा विधानसभा चुनाव के लिए 11 उम्मीदवारों की पहली सूची की घोषणा की।'\nस्रोत: https://www.thehindu.com/news/national/goa/congress-announces-first-list-of-11-candidates-for-2027-goa-assembly-polls/article71859903.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/goa/congress-announces-first-list-of-11-candidates-for-2027-goa-assembly-polls/article71859903.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-7"
+        },
+        {
+          "prompt": {
+            "en": "What specific aspect of railway operations is the Centre proposing a separate regulatory framework and safety oversight for?",
+            "hi": "रेलवे परिचालन के किस विशिष्ट पहलू के लिए केंद्र एक अलग नियामक ढांचे और सुरक्षा निरीक्षण का प्रस्ताव कर रहा है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Bullet trains.",
+                "hi": "बुलेट ट्रेन."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Existing passenger trains.",
+                "hi": "मौजूदा यात्री गाड़ियाँ।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "General railway maintenance.",
+                "hi": "सामान्य रेलवे रखरखाव."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Freight rail services.",
+                "hi": "माल रेल सेवाएँ।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title explicitly mentions, 'Centre proposes separate regulatory framework, safety oversight for bullet trains'.\nSource: https://www.thehindu.com/news/national/centre-proposes-separate-regulatory-framework-safety-oversight-for-bullet-trains/article71859854.ece",
+            "hi": "शीर्षक में स्पष्ट रूप से उल्लेख किया गया है, 'केंद्र बुलेट ट्रेनों के लिए अलग नियामक ढांचे, सुरक्षा निरीक्षण का प्रस्ताव करता है।'\nस्रोत: https://www.thehindu.com/news/national/centre-proposes-separate-regulatory-framework-safety-oversight-for-bullet-trains/article71859854.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/centre-proposes-separate-regulatory-framework-safety-oversight-for-bullet-trains/article71859854.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-8"
+        },
+        {
+          "prompt": {
+            "en": "What two key assurances were given by the Chhattisgarh Minister after a panel meeting concerning the tribal department?",
+            "hi": "आदिवासी विभाग से संबंधित एक पैनल बैठक के बाद छत्तीसगढ़ के मंत्री ने कौन से दो प्रमुख आश्वासन दिए?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Tribal department’s name to be unchanged, reservation to continue.",
+                "hi": "जनजातीय विभाग का नाम अपरिवर्तित रहेगा, आरक्षण जारी रहेगा।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The department's name will be changed, and reservation will be increased.",
+                "hi": "विभाग का नाम बदला जाएगा और आरक्षण बढ़ाया जाएगा."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The department will be merged, and reservation will be reviewed.",
+                "hi": "विभाग का विलय होगा और आरक्षण की समीक्षा की जायेगी."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The department will be dissolved, and reservation will be abolished.",
+                "hi": "विभाग को भंग कर दिया जाएगा और आरक्षण भी खत्म कर दिया जाएगा."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title states, 'Tribal department’s name to be unchanged, reservation to continue: Chhattisgarh Minister after panel meeting'.\nSource: https://www.thehindu.com/news/national/chhattisgarh/tribal-departments-name-to-be-unchanged-reservation-to-continue-chhattisgarh-minister-after-panel-meeting/article71859904.ece",
+            "hi": "शीर्षक में कहा गया है, 'आदिवासी विभाग का नाम अपरिवर्तित रहेगा, आरक्षण जारी रहेगा: पैनल बैठक के बाद छत्तीसगढ़ मंत्री।'\nस्रोत: https://www.thehindu.com/news/national/chhattisgarh/tribal-departments-name-to-be-unchanged-reservation-to-continue-chhattisgarh-minister-after-panel-meeting/article71859904.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/chhattisgarh/tribal-departments-name-to-be-unchanged-reservation-to-continue-chhattisgarh-minister-after-panel-meeting/article71859904.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-9"
+        },
+        {
+          "prompt": {
+            "en": "What form of assurance did the Anganwadi workers' union receive from the government?",
+            "hi": "आंगनवाड़ी कर्मचारी संघ को सरकार से किस प्रकार का आश्वासन मिला?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Written assurance that their demands will be taken up in the upcoming Budget after meeting with Chief Minister’s Principal Adviser.",
+                "hi": "मुख्यमंत्री के प्रधान सलाहकार से मिलकर आगामी बजट में उनकी मांगों पर विचार करने का लिखित आश्वासन दिया गया।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A public announcement by a state minister.",
+                "hi": "एक राज्य मंत्री द्वारा सार्वजनिक घोषणा."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A verbal promise from the Chief Minister.",
+                "hi": "मुख्यमंत्री का मौखिक वादा."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A signed agreement for immediate implementation.",
+                "hi": "तत्काल कार्यान्वयन के लिए एक हस्ताक्षरित समझौता।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt mentions, 'Union receives written assurance that their demands will be taken up in the upcoming Budget after meeting with Chief Minister’s Principal Adviser'.\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-anganwadi-workers-call-off-protest-after-govt-agrees-to-consider-honorarium-hike-in-budget/article71860098.ece",
+            "hi": "अंश में उल्लेख किया गया है, 'संघ को लिखित आश्वासन मिला है कि उनकी मांगों को मुख्यमंत्री के प्रधान सलाहकार के साथ बैठक के बाद आगामी बजट में लिया जाएगा।'\nस्रोत: https://www.thehindu.com/news/national/karnataka/karnataka-anganwadi-workers-call-off-protest-after-govt-agrees-to-consider-honorarium-hike-in-budget/article71860098.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-anganwadi-workers-call-off-protest-after-govt-agrees-to-consider-honorarium-hike-in-budget/article71860098.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-10"
+        },
+        {
+          "prompt": {
+            "en": "What is the broader call made by Kanchi Kamakoti Peetham’s senior pontiff regarding India's development?",
+            "hi": "भारत के विकास के संबंध में कांची कामकोटि पीठ के वरिष्ठ पुजारी द्वारा किया गया व्यापक आह्वान क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To prioritize industrial growth over all other aspects.",
+                "hi": "अन्य सभी पहलुओं पर औद्योगिक विकास को प्राथमिकता देना।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To harmonise economic progress with India’s cultural and spiritual heritage.",
+                "hi": "भारत की सांस्कृतिक और आध्यात्मिक विरासत के साथ आर्थिक प्रगति का सामंजस्य स्थापित करना।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To focus solely on spiritual development.",
+                "hi": "केवल आध्यात्मिक विकास पर ध्यान केंद्रित करना।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To adopt Western models of industrialization without modification.",
+                "hi": "औद्योगीकरण के पश्चिमी मॉडल को बिना संशोधन के अपनाना।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title of the article is 'Call to harmonise economic progress with India’s cultural and spiritual heritage'.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
+            "hi": "लेख का शीर्षक है 'भारत की सांस्कृतिक और आध्यात्मिक विरासत के साथ आर्थिक प्रगति में सामंजस्य बिठाने का आह्वान'।\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-11"
+        },
+        {
+          "prompt": {
+            "en": "According to Nitin Nabin, what has transformed Uttar Pradesh?",
+            "hi": "नितिन नबीन के अनुसार, उत्तर प्रदेश में किस चीज़ ने बदलाव किया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "New agricultural policies.",
+                "hi": "नई कृषि नीतियाँ।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Development initiatives under BJP.",
+                "hi": "भाजपा के तहत विकास पहल।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Increased foreign investment.",
+                "hi": "विदेशी निवेश बढ़ा."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Educational reforms.",
+                "hi": "शैक्षिक सुधार."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title states, 'Uttar Pradesh transformed by development initiatives under BJP: Nitin Nabin'.\nSource: https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-transformed-by-development-initiatives-under-bjp-nitin-nabin/article71859719.ece",
+            "hi": "शीर्षक में कहा गया है, 'भाजपा के तहत विकास पहलों से बदल गया उत्तर प्रदेश: नितिन नबीन'।\nस्रोत: https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-transformed-by-development-initiatives-under-bjp-nitin-nabin/article71859719.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-transformed-by-development-initiatives-under-bjp-nitin-nabin/article71859719.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-27-12"
         }
       ],
       "quarantined": [],
@@ -779,1616 +626,44 @@
         "AI-generated from linked public news sources. Check important facts against the source."
       ],
       "release_wave": 1,
-      "release_at": "2026-12-26T06:30:00+05:30"
-    },
-    {
-      "title": "Economy, Business & Finance",
-      "source_filename": "daily-2026-12-26.json",
-      "questions": [
-        {
-          "prompt": {
-            "en": "What specific tax is the Oil Industry seeking to remove on fuel exports?",
-            "hi": "तेल उद्योग ईंधन निर्यात पर कौन सा विशिष्ट कर हटाना चाहता है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Income tax",
-                "hi": "आयकर"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Goods and Services Tax (GST)",
-                "hi": "वस्तु एवं सेवा कर (जीएसटी)"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Windfall tax",
-                "hi": "अप्रत्याशित कर"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Corporate tax",
-                "hi": "कॉर्पोरेट टैक्स"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt states that the 'Oil Industry seeks removal of windfall tax on fuel exports', which is 'commonly referred to as the windfall tax'.\nSource: https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece",
-            "hi": "अंश में कहा गया है कि 'तेल उद्योग ईंधन निर्यात पर अप्रत्याशित कर को हटाने की मांग करता है', जिसे 'आमतौर पर अप्रत्याशित कर' के रूप में जाना जाता है।\nस्रोत: https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-16"
-        },
-        {
-          "prompt": {
-            "en": "According to CareEdge Ratings, what is one factor expected to weigh on Oil Marketing Companies' (OMC) earnings in FY27?",
-            "hi": "केयरएज रेटिंग्स के अनुसार, FY27 में ऑयल मार्केटिंग कंपनियों (OMC) की कमाई पर किस कारक का प्रभाव पड़ने की उम्मीद है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Stable crude prices",
-                "hi": "कच्चे तेल की कीमतें स्थिर"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Increased margins",
-                "hi": "बढ़ा हुआ मार्जिन"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "LPG under-recoveries",
-                "hi": "एलपीजी की कम वसूली"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Lower logistics costs",
-                "hi": "कम रसद लागत"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt lists 'LPG under-recoveries and higher logistics costs weigh on earnings' as factors affecting OMC profitability.\nSource: https://www.thehindu.com/business/Industry/indian-oil-marketing-companies-funding-requirement/article71857305.ece",
-            "hi": "अंश में ओएमसी लाभप्रदता को प्रभावित करने वाले कारकों के रूप में 'एलपीजी अंडर-रिकवरी और उच्च लॉजिस्टिक्स लागत कमाई पर असर डालती है' को सूचीबद्ध किया गया है।\nस्रोत: https://www.thehindu.com/business/Industry/indian-oil-marketing-companies-funding-requirement/article71857305.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Industry/indian-oil-marketing-companies-funding-requirement/article71857305.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-17"
-        },
-        {
-          "prompt": {
-            "en": "What was the closing value of the 30-share BSE Sensex, as mentioned in the excerpt?",
-            "hi": "जैसा कि अंश में बताया गया है, 30-शेयर बीएसई सेंसेक्स का समापन मूल्य क्या था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "82,965.33",
-                "hi": "82,965.33"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "82,347.31",
-                "hi": "82,347.31"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "83,070.55",
-                "hi": "83,070.55"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "133.77",
-                "hi": "133.77"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt states, 'the 30-share BSE Sensex ended higher by 133.77 points, or 0.16%, at 82,965.33'.\nSource: https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece",
-            "hi": "अंश में कहा गया है, '30 शेयरों वाला बीएसई सेंसेक्स 133.77 अंक या 0.16% बढ़कर 82,965.33 पर बंद हुआ।'\nस्रोत: https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-18"
-        },
-        {
-          "prompt": {
-            "en": "What is a primary method used by hackers in 'LLMjacking' to hijack AI access?",
-            "hi": "एआई एक्सेस को हाईजैक करने के लिए 'एलएलएमजैकिंग' में हैकर्स द्वारा उपयोग की जाने वाली प्राथमिक विधि क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Direct infiltration of AI model servers.",
-                "hi": "एआई मॉडल सर्वर में सीधी घुसपैठ।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Distributing malicious AI models.",
-                "hi": "दुर्भावनापूर्ण AI मॉडल वितरित करना।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Exploiting hardware vulnerabilities in AI systems.",
-                "hi": "एआई सिस्टम में हार्डवेयर कमजोरियों का फायदा उठाना।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Reselling stolen API keys and compromised cloud access.",
-                "hi": "चुराई गई एपीआई कुंजी और समझौता किए गए क्लाउड एक्सेस को फिर से बेचना।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt describes 'An underground market is reselling stolen API keys and compromised cloud access to AI models' as part of LLMjacking.\nSource: https://www.thehindu.com/business/Industry/llmjacking-hackers-hijack-ai-access-leaving-enterprises-with-crores-in-cloud-bills/article71852959.ece",
-            "hi": "अंश में एलएलएमजैकिंग के हिस्से के रूप में 'एक भूमिगत बाजार चोरी की गई एपीआई कुंजियों और एआई मॉडलों के लिए समझौता किए गए क्लाउड एक्सेस को फिर से बेच रहा है' का वर्णन किया गया है।\nस्रोत: https://www.thehindu.com/business/Industry/llmjacking-hackers-hijack-ai-access-leaving-enterprises-with-crores-in-cloud-bills/article71852959.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Industry/llmjacking-hackers-hijack-ai-access-leaving-enterprises-with-crores-in-cloud-bills/article71852959.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-19"
-        },
-        {
-          "prompt": {
-            "en": "Which two major markets are expected to create new demand for Indian industries by opening up, according to industry association heads in Coimbatore?",
-            "hi": "कोयंबटूर में उद्योग संघ के प्रमुखों के अनुसार, किन दो प्रमुख बाजारों के खुलने से भारतीय उद्योगों के लिए नई मांग पैदा होने की उम्मीद है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "China and Japan",
-                "hi": "चीन और जापान"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Canada and the European Union",
-                "hi": "कनाडा और यूरोपीय संघ"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Australia and New Zealand",
-                "hi": "ऑस्ट्रेलिया और न्यूजीलैंड"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "United States and Mexico",
-                "hi": "संयुक्त राज्य अमेरिका और मेक्सिको"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt states that 'opening up of Canada and the European Union markets for Indian goods will create new demand for Indian industries'.\nSource: https://www.thehindu.com/news/cities/Coimbatore/coimbatore-industries-revive-investments-bullish-about-orders-in-2027/article71857000.ece",
-            "hi": "अंश में कहा गया है कि 'भारतीय वस्तुओं के लिए कनाडा और यूरोपीय संघ के बाजार खुलने से भारतीय उद्योगों के लिए नई मांग पैदा होगी।'\nस्रोत: https://www.thehindu.com/news/cities/Coimbatore/coimbatore-industries-revive-investments-bullish-about-orders-in-2027/article71857000.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-industries-revive-investments-bullish-about-orders-in-2027/article71857000.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-20"
-        },
-        {
-          "prompt": {
-            "en": "What questions does the cyber-attack on the Bank of Maharashtra raise, according to the excerpt?",
-            "hi": "अंश के अनुसार, बैंक ऑफ महाराष्ट्र पर साइबर हमला क्या सवाल उठाता है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "The bank's profitability and market share.",
-                "hi": "बैंक की लाभप्रदता और बाजार हिस्सेदारी।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "How banking security is implemented and whether this specific attack could have been prevented.",
-                "hi": "बैंकिंग सुरक्षा कैसे लागू की जाती है और क्या इस विशिष्ट हमले को रोका जा सकता था।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "The effectiveness of its customer service.",
-                "hi": "इसकी ग्राहक सेवा की प्रभावशीलता."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "The bank's expansion plans.",
-                "hi": "बैंक की विस्तार योजना."
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt explicitly states, 'the episode raises questions about how banking security is implemented and whether this specific attack could have been prevented'.\nSource: https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
-            "hi": "अंश में स्पष्ट रूप से कहा गया है, 'यह प्रकरण इस बात पर सवाल उठाता है कि बैंकिंग सुरक्षा कैसे लागू की जाती है और क्या इस विशिष्ट हमले को रोका जा सकता था।'\nस्रोत: https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-21"
-        },
-        {
-          "prompt": {
-            "en": "Which tobacco giant is mentioned as being set to leave the UK stock market in a £30bn takeover?",
-            "hi": "किस तम्बाकू कंपनी के बारे में कहा जाता है कि वह £30 बिलियन के अधिग्रहण के साथ ब्रिटेन के शेयर बाज़ार को छोड़ने वाली है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Davidoff cigarettes",
-                "hi": "डेविडॉफ़ सिगरेट"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Blu Vapes",
-                "hi": "ब्लू वेप्स"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Imperial Brands",
-                "hi": "इंपीरियल ब्रांड्स"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "FTSE 100",
-                "hi": "एफटीएसई 100"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt clearly identifies 'Imperial Brands' as the tobacco giant.\nSource: BBC News · https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश स्पष्ट रूप से 'इंपीरियल ब्रांड्स' को तंबाकू की दिग्गज कंपनी के रूप में पहचानता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-22"
-        },
-        {
-          "prompt": {
-            "en": "What is the estimated funding need for Oil Marketing Companies (OMCs) in FY27, according to CareEdge Ratings?",
-            "hi": "केयरएज रेटिंग्स के अनुसार, FY27 में ऑयल मार्केटिंग कंपनियों (OMCs) के लिए अनुमानित फंडिंग की आवश्यकता क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "₹1.0 lakh crore",
-                "hi": "₹1.0 लाख करोड़"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "₹1.4 lakh crore",
-                "hi": "₹1.4 लाख करोड़"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "₹1.2 lakh crore",
-                "hi": "₹1.2 लाख करोड़"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "₹1.6 lakh crore",
-                "hi": "₹1.6 लाख करोड़"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt states, 'OMCs stare at ₹1.4 lakh crore funding need in FY27'.\nSource: https://www.thehindu.com/business/Industry/indian-oil-marketing-companies-funding-requirement/article71857305.ece",
-            "hi": "अंश में कहा गया है, 'ओएमसी को वित्त वर्ष 27 में ₹1.4 लाख करोड़ की फंडिंग की जरूरत है।'\nस्रोत: https://www.thehindu.com/business/Industry/indian-oil-marketing-companies-funding-requirement/article71857305.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Industry/indian-oil-marketing-companies-funding-requirement/article71857305.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-23"
-        },
-        {
-          "prompt": {
-            "en": "What type of products are subject to the SAED (windfall tax) that the oil industry is seeking to remove?",
-            "hi": "किस प्रकार के उत्पाद SAED (अप्रत्याशित कर) के अधीन हैं जिन्हें तेल उद्योग हटाना चाहता है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Crude oil imports",
-                "hi": "कच्चे तेल का आयात"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Refined petroleum products",
-                "hi": "परिष्कृत पेट्रोलियम उत्पाद"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Natural gas",
-                "hi": "प्राकृतिक गैस"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Renewable energy equipment",
-                "hi": "नवीकरणीय ऊर्जा उपकरण"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt states the request is for removal of SAED 'on exports of refined petroleum products'.\nSource: https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece",
-            "hi": "अंश में कहा गया है कि अनुरोध 'परिष्कृत पेट्रोलियम उत्पादों के निर्यात पर SAED को हटाने' के लिए है।\nस्रोत: https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-24"
-        },
-        {
-          "prompt": {
-            "en": "What factor contributed to the Sensex ending higher, as mentioned in the excerpt?",
-            "hi": "जैसा कि अंश में बताया गया है, सेंसेक्स के ऊंचे स्तर पर बंद होने में किस कारक ने योगदान दिया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Rise in crude oil prices.",
-                "hi": "कच्चे तेल की कीमतों में बढ़ोतरी."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Government policy changes.",
-                "hi": "सरकार की नीति में बदलाव."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Sharp fall in crude oil prices.",
-                "hi": "कच्चे तेल की कीमतों में भारी गिरावट."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Increased foreign investment.",
-                "hi": "विदेशी निवेश बढ़ा."
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt states, 'Markets snap second-day slide amid sharp fall in crude oil prices; Sensex up 134 points'.\nSource: https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece",
-            "hi": "अंश में कहा गया है, 'कच्चे तेल की कीमतों में भारी गिरावट के बीच बाजार में दूसरे दिन की गिरावट रुकी; सेंसेक्स 134 अंक ऊपर'.\nस्रोत: https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-25"
-        },
-        {
-          "prompt": {
-            "en": "What was the approximate increase in monthly cloud spend for a Mumbai software firm due to LLMjacking?",
-            "hi": "एलएलएमजैकिंग के कारण मुंबई की एक सॉफ्टवेयर फर्म के मासिक क्लाउड खर्च में अनुमानित वृद्धि क्या थी?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "From ₹10,000 to ₹1 crore.",
-                "hi": "₹10,000 से ₹1 करोड़ तक."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "From ₹1 lakh to ₹3.15 crore.",
-                "hi": "₹1 लाख से ₹3.15 करोड़ तक."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "From ₹5 lakh to ₹50 lakh.",
-                "hi": "₹5 लाख से ₹50 लाख तक."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "From ₹2 lakh to ₹2.5 crore.",
-                "hi": "₹2 लाख से ₹2.5 करोड़ तक."
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt provides the exact figures: 'One Mumbai software firm’s monthly cloud spend surged from about ₹1 lakh to ₹3.15 crore'.\nSource: https://www.thehindu.com/business/Industry/llmjacking-hackers-hijack-ai-access-leaving-enterprises-with-crores-in-cloud-bills/article71852959.ece",
-            "hi": "अंश सटीक आंकड़े प्रदान करता है: 'मुंबई की एक सॉफ्टवेयर फर्म का मासिक क्लाउड खर्च लगभग ₹1 लाख से बढ़कर ₹3.15 करोड़ हो गया।'\nस्रोत: https://www.thehindu.com/business/Industry/llmjacking-hackers-hijack-ai-access-leaving-enterprises-with-crores-in-cloud-bills/article71852959.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Industry/llmjacking-hackers-hijack-ai-access-leaving-enterprises-with-crores-in-cloud-bills/article71852959.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-26"
-        },
-        {
-          "prompt": {
-            "en": "What is the outlook for Coimbatore industries regarding orders in 2027?",
-            "hi": "2027 में ऑर्डर के संबंध में कोयंबटूर उद्योगों के लिए क्या दृष्टिकोण है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Cautious",
-                "hi": "सावधान"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Bearish",
-                "hi": "मंदी"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Bullish",
-                "hi": "बुलिश"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Stagnant",
-                "hi": "स्थिर"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt states that Coimbatore industries are 'bullish about orders in 2027'.\nSource: https://www.thehindu.com/news/cities/Coimbatore/coimbatore-industries-revive-investments-bullish-about-orders-in-2027/article71857000.ece",
-            "hi": "अंश में कहा गया है कि कोयंबटूर के उद्योग '2027 में ऑर्डर को लेकर उत्साहित' हैं।\nस्रोत: https://www.thehindu.com/news/cities/Coimbatore/coimbatore-industries-revive-investments-bullish-about-orders-in-2027/article71857000.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-industries-revive-investments-bullish-about-orders-in-2027/article71857000.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-27"
-        },
-        {
-          "prompt": {
-            "en": "Which bank was recently subjected to a cyber-attack, raising questions about banking security?",
-            "hi": "हाल ही में किस बैंक पर साइबर हमला हुआ, जिससे बैंकिंग सुरक्षा पर सवाल खड़े हो गए?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Bank of Maharashtra",
-                "hi": "बैंक ऑफ महाराष्ट्र"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "State Bank of India",
-                "hi": "भारतीय स्टेट बैंक"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "HDFC Bank",
-                "hi": "एचडीएफसी बैंक"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "ICICI Bank",
-                "hi": "आईसीआईसीआई बैंक"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The title and text refer to 'the Bank of Maharashtra' in the context of a cyber-attack.\nSource: https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
-            "hi": "शीर्षक और पाठ में साइबर हमले के संदर्भ में 'बैंक ऑफ महाराष्ट्र' का उल्लेख है।\nस्रोत: https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-28"
-        }
-      ],
-      "quarantined": [],
-      "warnings": [
-        "AI-generated from linked public news sources. Check important facts against the source."
-      ],
-      "release_wave": 2,
-      "release_at": "2026-12-26T13:00:00+05:30"
-    },
-    {
-      "title": "Science, Environment & World Affairs",
-      "source_filename": "daily-2026-12-26.json",
-      "questions": [
-        {
-          "prompt": {
-            "en": "According to the excerpt, what astronomical event defines a 'supermoon'?",
-            "hi": "अंश के अनुसार, कौन सी खगोलीय घटना 'सुपरमून' को परिभाषित करती है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "A new moon coinciding with its furthest point from Earth.",
-                "hi": "एक अमावस्या जो पृथ्वी से अपने सबसे दूर बिंदु के साथ मेल खाती है।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "A solar eclipse during a full moon.",
-                "hi": "पूर्णिमा के दौरान सूर्य ग्रहण."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "A lunar eclipse during a new moon.",
-                "hi": "अमावस्या के दौरान चंद्र ग्रहण।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "A full moon coincides with the satellite’s closest point to Earth.",
-                "hi": "पूर्णिमा उपग्रह के पृथ्वी के निकटतम बिंदु के साथ मेल खाती है।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt defines a supermoon as occurring 'when a full moon coincides with the satellite’s closest point to Earth in its 27-day orbit around the planet'.\nSource: https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece",
-            "hi": "अंश एक सुपरमून को परिभाषित करता है, 'जब एक पूर्णिमा ग्रह के चारों ओर अपनी 27-दिवसीय कक्षा में उपग्रह के पृथ्वी के निकटतम बिंदु के साथ मेल खाती है।'\nस्रोत: https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-29"
-        },
-        {
-          "prompt": {
-            "en": "What is cited as a reason for simmering tensions between India and Bangladesh?",
-            "hi": "भारत और बांग्लादेश के बीच बढ़ते तनाव का कारण क्या बताया गया है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Hasina signals bid to return.",
-                "hi": "हसीना ने वापसी के संकेत दिये।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Trade disagreements.",
-                "hi": "व्यापार असहमति."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Border disputes.",
-                "hi": "सीमा विवाद."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Cultural differences.",
-                "hi": "सांस्कृतिक मतभेद."
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The headline explicitly links the tensions to 'Hasina signals bid to return'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-            "hi": "शीर्षक स्पष्ट रूप से तनाव को 'हसीना की वापसी के संकेत' से जोड़ता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-30"
-        },
-        {
-          "prompt": {
-            "en": "For how long have the US and China agreed to extend their trade truce?",
-            "hi": "अमेरिका और चीन अपने व्यापार युद्धविराम को कितने समय तक बढ़ाने पर सहमत हुए हैं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Three months",
-                "hi": "तीन महीने"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "One year",
-                "hi": "एक साल"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Six months",
-                "hi": "छह महीने"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Indefinitely",
-                "hi": "अनिश्चित काल तक"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt states, 'US and China agree to extend trade truce by six months'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, 'अमेरिका और चीन व्यापार युद्धविराम को छह महीने तक बढ़ाने पर सहमत हैं।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-31"
-        },
-        {
-          "prompt": {
-            "en": "What advice did Ottawa give to Canadian residents in anticipation of a potential cyber-attack or digital outage?",
-            "hi": "संभावित साइबर हमले या डिजिटल आउटेज की आशंका में ओटावा ने कनाडाई निवासियों को क्या सलाह दी?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "To switch to digital payments entirely.",
-                "hi": "पूरी तरह से डिजिटल भुगतान पर स्विच करना।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "To invest in cryptocurrency.",
-                "hi": "क्रिप्टोकरेंसी में निवेश करने के लिए."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "To keep some cash on hand.",
-                "hi": "हाथ में कुछ नकदी रखने के लिए."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "To open multiple bank accounts.",
-                "hi": "एकाधिक बैंक खाते खोलने के लिए."
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt mentions 'Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में उल्लेख किया गया है कि 'ओटावा ने निवासियों को साइबर हमले या डिजिटल आउटेज से ऑनलाइन बैंकिंग बाधित होने की स्थिति में कुछ सावधानी बरतने की सलाह दी है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-32"
-        },
-        {
-          "prompt": {
-            "en": "What new requirement has been introduced for large UK vets regarding pet care costs?",
-            "hi": "पालतू जानवरों की देखभाल की लागत के संबंध में यूके के बड़े पशु चिकित्सकों के लिए कौन सी नई आवश्यकता शुरू की गई है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "To publish price lists for common treatments.",
-                "hi": "सामान्य उपचारों के लिए मूल्य सूची प्रकाशित करना।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "To provide discounts for loyal customers.",
-                "hi": "वफादार ग्राहकों के लिए छूट प्रदान करना।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "To offer free consultations.",
-                "hi": "निःशुल्क परामर्श प्रदान करना।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "To accept all pet insurance plans.",
-                "hi": "सभी पालतू पशु बीमा योजनाओं को स्वीकार करना।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt states, 'Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, 'ब्रिटेन के बड़े पशु चिकित्सकों को अब सामान्य उपचारों और पालतू जानवरों की देखभाल योजनाओं के स्पष्ट विवरण के लिए मूल्य सूची प्रकाशित करनी चाहिए।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-33"
-        },
-        {
-          "prompt": {
-            "en": "Which region in the US has been hardest hit by the recent storms, causing travel disruptions?",
-            "hi": "अमेरिका का कौन सा क्षेत्र हाल के तूफानों से सबसे अधिक प्रभावित हुआ है, जिससे यात्रा में बाधा उत्पन्न हुई है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "The Southwest",
-                "hi": "दक्षिण पश्चिम"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "The Midwest",
-                "hi": "मिडवेस्ट"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "The Northeast",
-                "hi": "पूर्वोत्तर"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "The Pacific Northwest",
-                "hi": "प्रशांत उत्तर पश्चिम"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt specifies, 'The northeast has been hardest hit'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में बताया गया है, 'पूर्वोत्तर सबसे ज्यादा प्रभावित हुआ है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-34"
-        },
-        {
-          "prompt": {
-            "en": "What is the primary focus of the Scotland-based scientist's work on Christmas Island?",
-            "hi": "क्रिसमस द्वीप पर स्कॉटलैंड स्थित वैज्ञानिक के काम का प्राथमिक फोकस क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Studying marine biodiversity.",
-                "hi": "समुद्री जैव विविधता का अध्ययन."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Studying the annual migration of red crabs.",
-                "hi": "लाल केकड़ों के वार्षिक प्रवास का अध्ययन।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Observing climate change impacts.",
-                "hi": "जलवायु परिवर्तन के प्रभावों का अवलोकन करना।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Researching island ecosystems.",
-                "hi": "द्वीप पारिस्थितिकी तंत्र पर शोध।"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt states the scientist is there 'to study the annual migration of red crabs'.\nSource: BBC News · https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है कि वैज्ञानिक 'लाल केकड़ों के वार्षिक प्रवास का अध्ययन करने के लिए' वहाँ हैं।\nस्रोत: BBC News · https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-35"
-        },
-        {
-          "prompt": {
-            "en": "What were some of the causes of death reported in the DR Congo floods in Kinshasa?",
-            "hi": "किंशासा में डीआर कांगो बाढ़ में हुई मौत के कुछ कारण क्या थे?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Starvation and dehydration.",
-                "hi": "भुखमरी और निर्जलीकरण."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Heatstroke and exhaustion.",
-                "hi": "हीटस्ट्रोक और थकावट."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Animal attacks and disease outbreaks.",
-                "hi": "जानवरों के हमले और बीमारी का प्रकोप."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Drowning, electrocution, or killed when buildings collapsed.",
-                "hi": "डूबना, बिजली का झटका लगना या इमारतें गिरने से मौत होना।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt explicitly lists these as causes: 'Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में स्पष्ट रूप से इन्हें कारणों के रूप में सूचीबद्ध किया गया है: 'कुछ पीड़ित इस सप्ताह डूब गए, जबकि अन्य बिजली के झटके से मारे गए या इमारतें गिरने से मारे गए।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-36"
-        },
-        {
-          "prompt": {
-            "en": "What was the status of the Christmas truce between Russia and Ukraine, as reported?",
-            "hi": "जैसा कि रिपोर्ट किया गया है, रूस और यूक्रेन के बीच क्रिसमस संघर्ष विराम की स्थिति क्या थी?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "It was fully observed by both sides.",
-                "hi": "इसका दोनों पक्षों ने पूरी तरह से पालन किया।'"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "It was extended indefinitely.",
-                "hi": "इसे अनिश्चितकाल के लिए बढ़ा दिया गया."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "It was immediately broken by major strikes.",
-                "hi": "बड़े हमलों से इसे तुरंत तोड़ दिया गया।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Both sides accused each other of violations but neither reported major strikes.",
-                "hi": "दोनों पक्षों ने एक-दूसरे पर उल्लंघन का आरोप लगाया लेकिन किसी ने भी बड़े हमले की सूचना नहीं दी।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt states, 'Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.'\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, 'दोनों पक्षों ने एक-दूसरे पर उल्लंघन का आरोप लगाया लेकिन किसी ने भी तीन छोटे युद्धविरामों में से दूसरे पर बड़े हमले की सूचना नहीं दी।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-37"
-        },
-        {
-          "prompt": {
-            "en": "What potential consequence has China warned about regarding the US chip law?",
-            "hi": "चीन ने अमेरिकी चिप कानून के संबंध में किस संभावित परिणाम के बारे में चेतावनी दी है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Increased technological cooperation.",
-                "hi": "तकनीकी सहयोग में वृद्धि।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Global economic chaos.",
-                "hi": "वैश्विक आर्थिक अराजकता."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "A boost in chip production.",
-                "hi": "चिप उत्पादन में वृद्धि."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Reduced trade deficits.",
-                "hi": "व्यापार घाटे में कमी."
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The headline states 'China warns of global economic chaos over US chip law', indicating the potential consequence.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-            "hi": "शीर्षक में कहा गया है, 'चीन ने अमेरिकी चिप कानून पर वैश्विक आर्थिक अराजकता की चेतावनी दी है', जो संभावित परिणाम का संकेत देता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-38"
-        },
-        {
-          "prompt": {
-            "en": "Besides ongoing conflicts, what other issues did Pope Leo mention in his Christmas blessing?",
-            "hi": "चल रहे संघर्षों के अलावा, पोप लियो ने अपने क्रिसमस आशीर्वाद में अन्य किन मुद्दों का उल्लेख किया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "The darkness experienced by the lonely and the homeless.",
-                "hi": "अकेले और बेघर लोगों द्वारा अनुभव किया जाने वाला अंधकार।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Economic prosperity and technological advancements.",
-                "hi": "आर्थिक समृद्धि और तकनीकी प्रगति।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Environmental degradation and climate change.",
-                "hi": "पर्यावरणीय गिरावट और जलवायु परिवर्तन।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Political stability and international cooperation.",
-                "hi": "राजनीतिक स्थिरता और अंतर्राष्ट्रीय सहयोग।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt states, 'The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, 'पोंटिफ ने चल रहे संघर्षों के अंधेरे के साथ-साथ अकेले और बेघर लोगों द्वारा अनुभव किए गए अंधेरे के बारे में बात की।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-39"
-        },
-        {
-          "prompt": {
-            "en": "Why did Bangladesh's ousted leader go into exile?",
-            "hi": "बांग्लादेश के अपदस्थ नेता निर्वासन में क्यों गए?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Due to health reasons.",
-                "hi": "स्वास्थ्य कारणों से."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "To avoid political elections.",
-                "hi": "राजनीतिक चुनावों से बचने के लिए."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "To pursue international diplomacy.",
-                "hi": "अंतर्राष्ट्रीय कूटनीति को आगे बढ़ाने के लिए।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "After a brutal crackdown on anti-government protests.",
-                "hi": "सरकार विरोधी प्रदर्शनों पर क्रूर कार्रवाई के बाद।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt states she 'went into exile after a brutal crackdown on anti-government protests'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है कि 'सरकार विरोधी प्रदर्शनों पर क्रूर कार्रवाई के बाद वह निर्वासन में चली गईं।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-40"
-        },
-        {
-          "prompt": {
-            "en": "What is the combined capacity of the two battery energy storage projects being explored in Andhra Pradesh?",
-            "hi": "आंध्र प्रदेश में खोजी जा रही दो बैटरी ऊर्जा भंडारण परियोजनाओं की संयुक्त क्षमता क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "4 MW/16 MWh",
-                "hi": "4 मेगावाट/16 मेगावाट"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "2 MW/8 MWh",
-                "hi": "2 मेगावाट/8 मेगावाट"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "8 MW/32 MWh",
-                "hi": "8 मेगावाट/32 मेगावाट"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "16 MW/64 MWh",
-                "hi": "16 मेगावाट/64 मेगावाट"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt specifies, 'With a combined capacity of 4 MW/16 MWh'.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
-            "hi": "अंश निर्दिष्ट करता है, '4 मेगावाट/16 मेगावाट की संयुक्त क्षमता के साथ'।\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-41"
-        },
-        {
-          "prompt": {
-            "en": "In which district of Karnataka was the fossil of the ancient turtle species 'Gokakelys eos' discovered?",
-            "hi": "कर्नाटक के किस जिले में कछुए की प्राचीन प्रजाति 'गोकाकेलिस ईओस' का जीवाश्म खोजा गया था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Bengaluru",
-                "hi": "बेंगलुरु"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Tumakuru",
-                "hi": "तुमकुरु"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Kanakapura",
-                "hi": "कनकपुरा"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Belagavi",
-                "hi": "बेलगावी"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt states the discovery was made 'in Gokak in Belagavi'.\nSource: https://www.thehindu.com/news/national/karnataka/ancient-turtle-species-discovered-in-gokak-in-belagavi-in-lucky-accident/article71847841.ece",
-            "hi": "अंश में कहा गया है कि खोज 'बेलगावी के गोकक में' की गई थी।\nस्रोत: https://www.thehindu.com/news/national/karnataka/ancient-turtle-species-discovered-in-gokak-in-belagavi-in-lucky-accident/article71847841.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/news/national/karnataka/ancient-turtle-species-discovered-in-gokak-in-belagavi-in-lucky-accident/article71847841.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-42"
-        },
-        {
-          "prompt": {
-            "en": "What was the reported cause of death for South African influencer Sbahle Mpisane in Johannesburg?",
-            "hi": "जोहान्सबर्ग में दक्षिण अफ़्रीकी प्रभावशाली व्यक्ति सबहले मपिसेन की मृत्यु का कथित कारण क्या था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Natural causes",
-                "hi": "प्राकृतिक कारण"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Stabbed",
-                "hi": "छुरा घोंपा"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "An accident",
-                "hi": "एक दुर्घटना"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "A long illness",
-                "hi": "एक लंबी बीमारी"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt states, 'Police say Mpisane... had been stabbed.'\nSource: BBC News · https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, 'पुलिस का कहना है कि मपिसेन... को चाकू मार दिया गया था।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-26-43"
-        }
-      ],
-      "quarantined": [],
-      "warnings": [
-        "AI-generated from linked public news sources. Check important facts against the source."
-      ],
-      "release_wave": 3,
-      "release_at": "2026-12-26T18:00:00+05:30"
+      "release_at": "2026-12-27T06:30:00+05:30"
     }
   ],
   "sources": [
     {
-      "title": "U.P. govt. failed to provide 100 days of work under MGNREGA, says Congress",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/mgnrega-left-in-disarray-in-uttar-pradesh-cm-must-answer-congress/article71855777.ece",
-      "published": "2026-12-25T23:30:11+05:30"
+      "title": "Will Stalin hold aloft Constitution copy like Rahul, asks Thirumavalavan",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/will-stalin-hold-aloft-constitution-copy-like-rahul-asks-thirumavalavan/article71860104.ece",
+      "published": "2026-12-26T22:57:13+05:30"
     },
     {
-      "title": "Vijay invites southern States’ Chief Ministers to Vettri Tamil Nadu Thiruvizha; Shivakumar confirms participation",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/vijay-invites-southern-states-chief-ministers-to-vettri-tamil-nadu-thiruvizha-shivakumar-confirms-attendance/article71856613.ece",
-      "published": "2026-12-25T23:17:04+05:30"
+      "title": "Congress announces first list of 11 candidates for 2027 Goa Assembly polls",
+      "url": "https://www.thehindu.com/news/national/goa/congress-announces-first-list-of-11-candidates-for-2027-goa-assembly-polls/article71859903.ece",
+      "published": "2026-12-26T22:54:53+05:30"
     },
     {
-      "title": "Cabinet approves revamped model bilateral investment treaty to boost foreign investment",
-      "url": "https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
-      "published": "2026-12-25T23:06:19+05:30"
+      "title": "Karnataka Anganwadi workers call off protest after govt agrees to consider honorarium hike in Budget",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-anganwadi-workers-call-off-protest-after-govt-agrees-to-consider-honorarium-hike-in-budget/article71860098.ece",
+      "published": "2026-12-26T22:47:28+05:30"
     },
     {
-      "title": "Oil Industry seeks removal of windfall tax on fuel exports",
-      "url": "https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece",
-      "published": "2026-12-25T22:54:24+05:30"
+      "title": "Tribal department’s name to be unchanged, reservation to continue: Chhattisgarh Minister after panel meeting",
+      "url": "https://www.thehindu.com/news/national/chhattisgarh/tribal-departments-name-to-be-unchanged-reservation-to-continue-chhattisgarh-minister-after-panel-meeting/article71859904.ece",
+      "published": "2026-12-26T22:45:01+05:30"
     },
     {
-      "title": "OMCs stare at ₹1.4 lakh crore funding need in FY27 as oil volatility, capex boost debt: CareEdge Ratings",
-      "url": "https://www.thehindu.com/business/Industry/indian-oil-marketing-companies-funding-requirement/article71857305.ece",
-      "published": "2026-12-25T22:37:05+05:30"
+      "title": "Centre proposes separate regulatory framework, safety oversight for bullet trains",
+      "url": "https://www.thehindu.com/news/national/centre-proposes-separate-regulatory-framework-safety-oversight-for-bullet-trains/article71859854.ece",
+      "published": "2026-12-26T22:43:50+05:30"
     },
     {
-      "title": "Markets snap second-day slide amid sharp fall in crude oil prices; Sensex up 134 points",
-      "url": "https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece",
-      "published": "2026-12-25T22:31:34+05:30"
+      "title": "Uttar Pradesh transformed by development initiatives under BJP: Nitin Nabin",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-transformed-by-development-initiatives-under-bjp-nitin-nabin/article71859719.ece",
+      "published": "2026-12-26T22:27:57+05:30"
     },
     {
-      "title": "LLMjacking: Hackers hijack AI access, leaving enterprises with crores in cloud bills",
-      "url": "https://www.thehindu.com/business/Industry/llmjacking-hackers-hijack-ai-access-leaving-enterprises-with-crores-in-cloud-bills/article71852959.ece",
-      "published": "2026-12-25T22:06:45+05:30"
-    },
-    {
-      "title": "Coimbatore industries revive investments, bullish about orders in 2027",
-      "url": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-industries-revive-investments-bullish-about-orders-in-2027/article71857000.ece",
-      "published": "2026-12-25T21:17:22+05:30"
-    },
-    {
-      "title": "The sign language, heard at last in India",
-      "url": "https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
-      "published": "2026-12-24T15:36:08+05:30"
-    },
-    {
-      "title": "Christmas eve ‘supermoon’ 2026: Best IST times to watch",
-      "url": "https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece",
-      "published": "2026-12-24T09:13:50+05:30"
-    },
-    {
-      "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
-      "url": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
-      "published": "2026-12-24T06:48:42+05:30"
-    },
-    {
-      "title": "Fossil of ancient turtle species discovered in Gokak in Belagavi was ‘lucky accident’, say scientists",
-      "url": "https://www.thehindu.com/news/national/karnataka/ancient-turtle-species-discovered-in-gokak-in-belagavi-in-lucky-accident/article71847841.ece",
-      "published": "2026-12-23T20:43:08+05:30"
-    },
-    {
-      "title": "The doctor taking on India's healthcare giants to save children",
-      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T22:54:43+00:00"
-    },
-    {
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T01:18:57+00:00"
-    },
-    {
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T15:28:06+00:00"
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T14:25:11+00:00"
-    },
-    {
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T19:16:27+00:00"
-    },
-    {
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T15:14:00+00:00"
-    },
-    {
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T17:30:13+00:00"
-    },
-    {
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T09:14:22+00:00"
-    },
-    {
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T23:14:26+00:00"
-    },
-    {
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T13:03:48+00:00"
-    },
-    {
-      "title": "China warns of global economic chaos over US chip law",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T14:01:20+00:00"
-    },
-    {
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T16:09:00+00:00"
-    },
-    {
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T17:00:53+00:00"
-    },
-    {
-      "title": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
-      "published": "2026-12-26T00:52:16+05:30"
-    },
-    {
-      "title": "AP DSC-2026 exams to be held at 103 centres in five States from December 26",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-from-december-26/article71856526.ece",
-      "published": "2026-12-26T00:50:04+05:30"
-    },
-    {
-      "title": "Devotee surge at Tirumala stretches waiting time for darshan up to 48 hours",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece",
-      "published": "2026-12-26T00:47:03+05:30"
-    },
-    {
-      "title": "Officials from various districts in Karnataka camping in Bengaluru unauthorisedly for transfers or deputations",
-      "url": "https://www.thehindu.com/news/national/karnataka/officials-from-various-districts-in-karnataka-camping-in-bengaluru-unauthorisedly-for-transfers-or-deputations/article71853949.ece",
-      "published": "2026-12-26T00:42:20+05:30"
-    },
-    {
-      "title": "Union Minister J.P. Nadda recalls former Prime Minister Atal Bihari Vajpayee’s close association with Bengaluru",
-      "url": "https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece",
-      "published": "2026-12-26T00:40:48+05:30"
-    },
-    {
-      "title": "JD(S) leader H.D. Kumaraswamy accepts Karnataka Chief Minister D.K. Shivakumar’s challenge to contest from Kanakapura, dares him to try contesting from elsewhere",
-      "url": "https://www.thehindu.com/news/national/karnataka/jds-leader-hd-kumaraswamy-accepts-karnataka-chief-minister-dk-shivakumars-challenge-to-contest-from-kanakapura-dares-him-to-try-contesting-from-elsewhere/article71857188.ece",
-      "published": "2026-12-26T00:37:44+05:30"
+      "title": "Call to harmonise economic progress with India’s cultural and spiritual heritage",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
+      "published": "2026-12-26T20:56:18+05:30"
     }
   ]
 }
