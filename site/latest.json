@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-28",
-  "generated_at": "2026-12-27T20:54:25.602666+00:00",
+  "generated_at": "2026-12-27T23:07:26.480276+00:00",
   "status": "ready",
   "sets": [
     {
@@ -983,6 +983,478 @@
       "release_at": "2026-12-28T06:30:00+05:30"
     },
     {
+      "title": "Economy, Business & Finance",
+      "source_filename": "daily-2026-12-28.json",
+      "questions": [
+        {
+          "prompt": {
+            "en": "What new initiatives is SEBI undertaking, according to Chairman Tuhin Kanta Pandey, in relation to artificial intelligence?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The market watchdog explores domestic market AI model, prepares new AI security guidelines"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Investing heavily in AI startups."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Banning the use of AI in financial markets."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Collaborating with international AI regulators."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states, \"The market watchdog explores domestic market AI model, prepares new AI security guidelines,\" outlining SEBI's new initiatives.\nSource: https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-28-13"
+        },
+        {
+          "prompt": {
+            "en": "From which authority did Ambuja Cements receive the GST order involving a significant tax demand and penalty?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Assistant Commissioner, State Tax (Audit), Ropar, Punjab"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Central Board of Indirect Taxes and Customs."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Goods and Services Tax Council."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Ministry of Finance."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt specifies that Ambuja Cements \"received an order from the Assistant Commissioner, State Tax (Audit), Ropar, Punjab\".\nSource: https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-28-14"
+        },
+        {
+          "prompt": {
+            "en": "According to the excerpt, what will be the increasing measure of success for India's chip industry in its next phase?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The total financial investment in chip manufacturing."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "the measure of success will increasingly be commercial than financial: whether Indian facilities secure global customers, domestic firms develop competitive products and the ecosystem generates IP that can stand on its own."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The volume of chips produced for domestic consumption."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The number of new chip fabrication plants established."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states, \"the measure of success will increasingly be commercial than financial: whether Indian facilities secure global customers, domestic firms develop competitive products and the ecosystem generates IP that can stand on its own.\".\nSource: https://www.thehindu.com/business/Industry/chips-are-rolling-out-now-india-has-to-build-an-industry/article71855963.ece",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/chips-are-rolling-out-now-india-has-to-build-an-industry/article71855963.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-28-15"
+        },
+        {
+          "prompt": {
+            "en": "What is the trade objective set by India and Poland for the year 2030, as stated by Polish Envoy Piotr Antoni Switalski?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To achieve a trade surplus for both nations."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "India, Poland eye doubling trade by 2030"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To diversify trade partners beyond Europe."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To reduce trade barriers and tariffs."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title of the source explicitly states, \"India, Poland eye doubling trade by 2030: Polish Envoy Piotr Antoni Switalski\".\nSource: https://indianexpress.com/article/business/india-poland-eye-doubling-trade-by-2030-polish-envoy-piotr-antoni-switalski-11022242/",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://indianexpress.com/article/business/india-poland-eye-doubling-trade-by-2030-polish-envoy-piotr-antoni-switalski-11022242/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-28-16"
+        },
+        {
+          "prompt": {
+            "en": "How did Nasscom characterize offshoring in response to Trump’s review order?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Offshoring is a beneficial strategy for all."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Offshoring not a ‘zero-sum game’"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Offshoring leads to job losses in developed nations."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Offshoring is a temporary economic phenomenon."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title of the source directly quotes Nasscom's characterization: \"Offshoring not a ‘zero-sum game’: Nasscom on Trump’s review order\".\nSource: https://indianexpress.com/article/business/donald-trump-offshoring-not-a-zero-sum-game-nasscom-review-order-11021173/",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://indianexpress.com/article/business/donald-trump-offshoring-not-a-zero-sum-game-nasscom-review-order-11021173/",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-28-17"
+        },
+        {
+          "prompt": {
+            "en": "What were the primary reasons cited for the closure of the historic Paris BHV department store after 170 years?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A shift in consumer preferences towards online shopping."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Increased competition from new luxury brands."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "years of difficulties and recent failed takeover bids."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Government regulations impacting retail businesses."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states, \"The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-28-18"
+        },
+        {
+          "prompt": {
+            "en": "What was the deadline for landlords to initiate court proceedings for no-fault evictions after they were abolished in May?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "landlords who had served notice had until 31 July to start court proceedings."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "June 15th."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "August 31st."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "April 30th."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt clearly states, \"No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-28-19"
+        },
+        {
+          "prompt": {
+            "en": "What was the impact of the detected cybersecurity incident on Axis Bank's operations?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It had no impact on the bank’s operations or business continuity."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It led to a significant disruption in business continuity."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It caused a temporary halt in the bank's operations."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It resulted in a partial suspension of services."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt explicitly states, \"The incident had no ​impact ‌on the bank’s operations ‌or business ​continuity\", indicating that the cybersecurity incident did not affect the bank's functioning.\nSource: https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-28-48"
+        },
+        {
+          "prompt": {
+            "en": "According to SEBI Chairman Tuhin Kanta Pandey, what is a key factor that attracts capital?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Innovation attracts capital."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Trust attracts capital."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Regulation attracts capital."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Stability attracts capital."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The SEBI Chairman Tuhin Kanta Pandey is quoted as saying, \"Trust attracts capital\", directly identifying trust as the key factor.\nSource: https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-28-49"
+        },
+        {
+          "prompt": {
+            "en": "What new initiatives is SEBI undertaking in relation to artificial intelligence?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Collaborating with international bodies on AI regulations."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Investing in AI startups for market surveillance."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Exploring domestic market AI models and preparing new AI security guidelines."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Developing new AI-powered trading algorithms."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt states that SEBI, as the market watchdog, \"explores domestic market AI model, prepares new AI security guidelines\", outlining its new AI-related initiatives.\nSource: https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+            "hi": null
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-28-50"
+        }
+      ],
+      "quarantined": [],
+      "warnings": [
+        "AI-generated from linked public news sources. Check important facts against the source."
+      ],
+      "release_wave": 2,
+      "release_at": "2026-12-28T13:00:00+05:30"
+    },
+    {
       "title": "Science, Environment & World Affairs",
       "source_filename": "daily-2026-12-28.json",
       "questions": [
@@ -1865,8 +2337,8 @@
       "warnings": [
         "AI-generated from linked public news sources. Check important facts against the source."
       ],
-      "release_wave": 2,
-      "release_at": "2026-12-28T13:00:00+05:30"
+      "release_wave": 3,
+      "release_at": "2026-12-28T18:00:00+05:30"
     }
   ],
   "sources": [
@@ -1899,6 +2371,21 @@
       "title": "Chhattisgarh civic polls: BJP wins 8 mayor-president posts, Congress 6; counting underway",
       "url": "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-civic-polls-bjp-wins-8-mayor-president-posts-congress-6-counting-underway/article71862193.ece",
       "published": "2026-12-27T23:05:36+05:30"
+    },
+    {
+      "title": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
+      "url": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+      "published": "2026-12-27T08:43:23+05:30"
+    },
+    {
+      "title": "Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal",
+      "url": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+      "published": "2026-12-26T23:12:18+05:30"
+    },
+    {
+      "title": "Chips are rolling out; now India has to build an industry",
+      "url": "https://www.thehindu.com/business/Industry/chips-are-rolling-out-now-india-has-to-build-an-industry/article71855963.ece",
+      "published": "2026-12-26T21:20:24+05:30"
     },
     {
       "title": "Now agentic AI can perform complex lab research, and maybe cheaper too",
@@ -1951,9 +2438,19 @@
       "published": "2026-12-27T01:30:42+00:00"
     },
     {
+      "title": "India, Poland eye doubling trade by 2030: Polish Envoy Piotr Antoni Switalski",
+      "url": "https://indianexpress.com/article/business/india-poland-eye-doubling-trade-by-2030-polish-envoy-piotr-antoni-switalski-11022242/",
+      "published": "2026-12-26T22:36:16+00:00"
+    },
+    {
       "title": "Bullet train operations, linen theft penalty: Railways to change 37-year-old law",
       "url": "https://indianexpress.com/article/business/bullet-train-operations-linen-theft-penalty-railways-to-change-37-year-old-law-11021214/",
       "published": "2026-12-26T01:30:59+00:00"
+    },
+    {
+      "title": "Offshoring not a ‘zero-sum game’: Nasscom on Trump’s review order",
+      "url": "https://indianexpress.com/article/business/donald-trump-offshoring-not-a-zero-sum-game-nasscom-review-order-11021173/",
+      "published": "2026-12-26T01:30:05+00:00"
     },
     {
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
@@ -1969,6 +2466,16 @@
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
       "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T14:00:47+00:00"
+    },
+    {
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T16:09:39+00:00"
+    },
+    {
+      "title": "Record rush to court before no-fault evictions ended",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T08:03:38+00:00"
     },
     {
       "title": "US northeast braces for another powerful winter storm",
@@ -2049,6 +2556,11 @@
       "title": "TDB Board chief K Jayakumar, who made mark in world of film & books, dies while reviewing Sabarimala preparation",
       "url": "https://indianexpress.com/article/india/kerala-tdb-board-chief-k-jayakumar-dead-sabarimala-temple-11023248/",
       "published": "2026-12-27T19:31:18+00:00"
+    },
+    {
+      "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+      "url": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+      "published": "2026-12-28T00:48:23+05:30"
     }
   ]
 }
