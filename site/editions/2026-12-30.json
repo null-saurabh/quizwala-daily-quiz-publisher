@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-30",
-  "generated_at": "2026-12-29T21:03:38.886430+00:00",
+  "generated_at": "2026-12-29T22:20:09.414260+00:00",
   "status": "ready",
   "sets": [
     {
@@ -619,6 +619,567 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-30-28"
+        },
+        {
+          "prompt": {
+            "en": "What was the specific request made by Maulana Rehmatullah Qasim to the locals of Sonamarg regarding stranded tourists?",
+            "hi": "फंसे हुए पर्यटकों के संबंध में मौलाना रहमतुल्लाह कासिम द्वारा सोनमर्ग के स्थानीय लोगों से किया गया विशिष्ट अनुरोध क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To provide financial compensation to the tourists.",
+                "hi": "पर्यटकों को वित्तीय मुआवजा प्रदान करना।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To come forward and provide necessary help to tourists and “ensure their safe stay”.",
+                "hi": "आगे आकर पर्यटकों को आवश्यक सहायता प्रदान करना और \"उनका सुरक्षित रहना सुनिश्चित करना\"।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To arrange for their immediate evacuation by air.",
+                "hi": "हवाई मार्ग से उनकी तत्काल निकासी की व्यवस्था करना।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To organize protests demanding government intervention for the tourists.",
+                "hi": "पर्यटकों के लिए सरकारी हस्तक्षेप की मांग करते हुए विरोध प्रदर्शन आयोजित करना।"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states that Maulana Rehmatullah Qasim appealed to locals 'to come forward and provide necessary help to tourists and “ensure their safe stay”'.\nSource: https://www.thehindu.com/news/national/jammu-and-kashmir/open-maqtabs-madrasas-of-mosques-for-stranded-tourists-kashmir-clergy-amid-winter-fury/article71869915.ece",
+            "hi": "अंश में कहा गया है कि मौलाना रहमतुल्ला कासिम ने स्थानीय लोगों से आगे आने और पर्यटकों को आवश्यक सहायता प्रदान करने और \"उनका सुरक्षित रहना सुनिश्चित करने\" की अपील की।\nस्रोत: https://www.thehindu.com/news/national/jammu-and-kashmir/open-maqtabs-madrasas-of-mosques-for-stranded-tourists-kashmir-clergy-amid-winter-fury/article71869915.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/jammu-and-kashmir/open-maqtabs-madrasas-of-mosques-for-stranded-tourists-kashmir-clergy-amid-winter-fury/article71869915.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-29"
+        },
+        {
+          "prompt": {
+            "en": "Which two policies did the West Bengal Chief Minister announce would be made mandatory in all schools?",
+            "hi": "पश्चिम बंगाल की मुख्यमंत्री ने किन दो नीतियों को सभी स्कूलों में अनिवार्य बनाने की घोषणा की?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Sports education and vocational training.",
+                "hi": "खेल शिक्षा एवं व्यावसायिक प्रशिक्षण।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Health check-ups and nutritional meals.",
+                "hi": "स्वास्थ्य जांच एवं पौष्टिक भोजन।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Digital literacy and environmental studies.",
+                "hi": "डिजिटल साक्षरता और पर्यावरण अध्ययन।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Uniform Civil Code (UCC) and Vande Mataram.",
+                "hi": "समान नागरिक संहिता (यूसीसी) और वंदे मातरम।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The West Bengal Chief Minister stated, 'Will implement UCC, Vande Mataram mandatory in all schools'.\nSource: https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece",
+            "hi": "पश्चिम बंगाल की मुख्यमंत्री ने कहा, 'सभी स्कूलों में यूसीसी, वंदे मातरम अनिवार्य लागू करेंगे।'\nस्रोत: https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-30"
+        },
+        {
+          "prompt": {
+            "en": "What was the name of the event organized by Sanatan Sanskriti Parishad at the Brigade Parade Grounds in Kolkata?",
+            "hi": "कोलकाता के ब्रिगेड परेड मैदान में सनातन संस्कृति परिषद द्वारा आयोजित कार्यक्रम का नाम क्या था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The Kolkata Cultural Festival.",
+                "hi": "कोलकाता सांस्कृतिक महोत्सव."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The Grand Gita Mahotsav.",
+                "hi": "भव्य गीता महोत्सव."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The National Spiritual Conclave.",
+                "hi": "राष्ट्रीय आध्यात्मिक सम्मेलन."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "‘10 lakh konthe Gitapath o Gita Utsav (Gita recitation in 10 lakh voices)’.",
+                "hi": "'10 लाख कोंठे गीतापाठ ओ गीता उत्सव (10 लाख स्वरों में गीता पाठ)'।"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt explicitly names the event as '10 lakh konthe Gitapath o Gita Utsav (Gita recitation in 10 lakh voices)'.\nSource: https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece",
+            "hi": "अंश में स्पष्ट रूप से इस आयोजन का नाम '10 लाख कोन्थे गीतापाठ ओ गीता उत्सव (10 लाख स्वरों में गीता पाठ)' रखा गया है।\nस्रोत: https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-31"
+        },
+        {
+          "prompt": {
+            "en": "What action was taken regarding Bhopal Metro pillars found to be two to three inches off their designated alignment?",
+            "hi": "भोपाल मेट्रो के खंभे अपने निर्धारित संरेखण से दो से तीन इंच दूर पाए जाने पर क्या कार्रवाई की गई?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "They were being demolished and rebuilt.",
+                "hi": "उन्हें तोड़कर दोबारा बनाया जा रहा था."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "They were adjusted using hydraulic jacks.",
+                "hi": "उन्हें हाइड्रोलिक जैक का उपयोग करके समायोजित किया गया था।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "They were painted to conceal the error.",
+                "hi": "गलती छुपाने के लिए उन्हें पेंट किया गया था।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "They were reinforced with additional steel structures.",
+                "hi": "उन्हें अतिरिक्त इस्पात संरचनाओं के साथ मजबूत किया गया।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source states that the pillars 'were being demolished and rebuilt' due to being off alignment.\nSource: https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece",
+            "hi": "सूत्र का कहना है कि खंभों को असंरेखित होने के कारण 'गिराया जा रहा था और फिर से बनाया जा रहा था।'\nस्रोत: https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-32"
+        },
+        {
+          "prompt": {
+            "en": "What is the current state of pending cases in Indian courts, as mentioned in the excerpt?",
+            "hi": "जैसा कि अंश में बताया गया है, भारतीय अदालतों में लंबित मामलों की वर्तमान स्थिति क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Less than 10 million pending cases.",
+                "hi": "10 मिलियन से भी कम लंबित मामले।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Approximately 25 million pending cases.",
+                "hi": "लगभग 25 मिलियन लंबित मामले।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "More than 50 million pending cases.",
+                "hi": "50 मिलियन से अधिक लंबित मामले।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Around 100 million pending cases.",
+                "hi": "लगभग 100 मिलियन लंबित मामले।"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The source explicitly states, 'Indian courts have more than 50 million pending cases'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+            "hi": "सूत्र ने स्पष्ट रूप से कहा, 'भारतीय अदालतों में 50 मिलियन से अधिक मामले लंबित हैं।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-33"
+        },
+        {
+          "prompt": {
+            "en": "According to a Parliament Committee, which government entity bears the primary responsibility for reporting and enforcing against illegal mining?",
+            "hi": "संसद समिति के अनुसार, कौन सी सरकारी इकाई अवैध खनन के खिलाफ रिपोर्ट करने और लागू करने की प्राथमिक जिम्मेदारी निभाती है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "State governments’.",
+                "hi": "राज्य सरकारें'."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The Central Ministry of Mines.",
+                "hi": "केंद्रीय खान मंत्रालय."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The Indian Bureau of Mines.",
+                "hi": "भारतीय खान ब्यूरो।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Local district administrations.",
+                "hi": "स्थानीय जिला प्रशासन."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The Parliament Committee stated that 'State governments’ have primary responsibility for reporting illegal mining, enforcement'.\nSource: https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
+            "hi": "संसदीय समिति ने कहा कि अवैध खनन, प्रवर्तन की रिपोर्ट करने की प्राथमिक जिम्मेदारी 'राज्य सरकारों' की है।'\nस्रोत: https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-34"
+        },
+        {
+          "prompt": {
+            "en": "How many cases of illegal mining were detected across twelve states in fiscal year 2025-26, according to data presented to a Parliament Committee?",
+            "hi": "संसद समिति को प्रस्तुत आंकड़ों के अनुसार, वित्तीय वर्ष 2025-26 में बारह राज्यों में अवैध खनन के कितने मामले पकड़े गए?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "12,960 cases.",
+                "hi": "12,960 मामले."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "62,960 cases.",
+                "hi": "62,960 मामले."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "36,334 cases.",
+                "hi": "36,334 मामले."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "1,59,660 cases.",
+                "hi": "1,59,660 मामले."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The data presented to the committee showed 'twelve states cumulatively detected 62,960 cases of illegal mining in fiscal year 2025-26'.\nSource: https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
+            "hi": "समिति को प्रस्तुत आंकड़ों से पता चला कि 'बारह राज्यों ने वित्तीय वर्ष 2025-26 में कुल मिलाकर अवैध खनन के 62,960 मामलों का पता लगाया।'\nस्रोत: https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-35"
+        },
+        {
+          "prompt": {
+            "en": "Which Ministry sanctioned ₹1,177 crore for the installation of 11,864 EV chargers under the PM e-Drive scheme?",
+            "hi": "किस मंत्रालय ने पीएम ई-ड्राइव योजना के तहत 11,864 ईवी चार्जर की स्थापना के लिए ₹1,177 करोड़ मंजूर किए?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Ministry of Power.",
+                "hi": "विद्युत मंत्रालय."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Ministry of Road Transport and Highways.",
+                "hi": "सड़क परिवहन और राजमार्ग मंत्रालय।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Ministry of New and Renewable Energy.",
+                "hi": "नवीन और नवीकरणीय ऊर्जा मंत्रालय।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Heavy Industries Ministry.",
+                "hi": "भारी उद्योग मंत्रालय."
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title of the source explicitly states, 'Heavy Industries Ministry sanctions ₹1,177 crore for installation of 11,864 EV chargers'.\nSource: https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
+            "hi": "स्रोत के शीर्षक में स्पष्ट रूप से कहा गया है, 'भारी उद्योग मंत्रालय ने 11,864 ईवी चार्जर की स्थापना के लिए ₹1,177 करोड़ की मंजूरी दी।'\nस्रोत: https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-36"
+        },
+        {
+          "prompt": {
+            "en": "What is the total allocation for the deployment of public EV charging infrastructure under the PM e-Drive scheme?",
+            "hi": "पीएम ई-ड्राइव योजना के तहत सार्वजनिक ईवी चार्जिंग बुनियादी ढांचे की तैनाती के लिए कुल आवंटन कितना है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "₹2,000 crore.",
+                "hi": "₹2,000 करोड़।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "₹1,177 crore.",
+                "hi": "₹1,177 करोड़।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "₹11,864 crore.",
+                "hi": "₹11,864 करोड़।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "₹500 crore.",
+                "hi": "₹500 करोड़।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The Minister of State for Heavy Industries and Steel stated, 'The scheme provides an allocation of ₹2,000 crore for the deployment of public EV charging infrastructure across the country'.\nSource: https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
+            "hi": "भारी उद्योग और इस्पात राज्य मंत्री ने कहा, 'यह योजना देश भर में सार्वजनिक ईवी चार्जिंग बुनियादी ढांचे की तैनाती के लिए ₹2,000 करोड़ का आवंटन प्रदान करती है।'\nस्रोत: https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-37"
+        },
+        {
+          "prompt": {
+            "en": "How many accused individuals has the CBI filed chargesheets against in the Gain Bitcoin cases?",
+            "hi": "गेन बिटकॉइन मामलों में सीबीआई ने कितने आरोपी व्यक्तियों के खिलाफ आरोप पत्र दायर किया है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "10 accused.",
+                "hi": "10 आरोपी."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "15 accused.",
+                "hi": "15 आरोपी."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "23 accused.",
+                "hi": "23 आरोपी."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "30 accused.",
+                "hi": "30 आरोपी."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The source title states, 'CBI files chargesheets against 23 accused in Gain Bitcoin cases'.\nSource: https://www.thehindu.com/news/national/cbi-files-chargesheets-against-23-accused-in-gain-bitcoin-cases-involving-over-159-lakh-bitcoins/article71869184.ece",
+            "hi": "स्रोत शीर्षक में कहा गया है, 'सीबीआई ने गेन बिटकॉइन मामलों में 23 आरोपियों के खिलाफ आरोपपत्र दायर किया।'\nस्रोत: https://www.thehindu.com/news/national/cbi-files-chargesheets-against-23-accused-in-gain-bitcoin-cases-involving-over-159-lakh-bitcoins/article71869184.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/cbi-files-chargesheets-against-23-accused-in-gain-bitcoin-cases-involving-over-159-lakh-bitcoins/article71869184.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-38"
+        },
+        {
+          "prompt": {
+            "en": "What economic activities in Karnataka have been affected by the ongoing crushers’ strike?",
+            "hi": "क्रशरों की चल रही हड़ताल से कर्नाटक में कौन सी आर्थिक गतिविधियाँ प्रभावित हुई हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Civil works and private construction projects.",
+                "hi": "सिविल कार्य और निजी निर्माण परियोजनाएँ।"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "IT services and software development.",
+                "hi": "आईटी सेवाएँ और सॉफ्टवेयर विकास।"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Tourism and hospitality services.",
+                "hi": "पर्यटन और आतिथ्य सेवाएँ।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Agricultural production and food processing.",
+                "hi": "कृषि उत्पादन एवं खाद्य प्रसंस्करण।"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states, 'The strike has already affected civil works and private construction projects across the State'.\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
+            "hi": "अंश में कहा गया है, 'हड़ताल ने पहले ही राज्य भर में सिविल कार्यों और निजी निर्माण परियोजनाओं को प्रभावित किया है।'\nस्रोत: https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-39"
         }
       ],
       "quarantined": [],
@@ -929,7 +1490,7 @@
           "correct_option_id": "d",
           "explanation": {
             "en": "The excerpt states, 'Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, 'पुलिस का कहना है कि रविवार की घटना अलग-थलग प्रतीत होती है और फिलहाल ऐसा कुछ भी नहीं है जिससे संकेत मिले कि सिख समुदाय को जानबूझकर निशाना बनाया गया था।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+            "hi": "अंश में कहा गया है, 'पुलिस का कहना है कि रविवार की घटना अलग-थलग प्रतीत होती है और फिलहाल ऐसा कुछ भी नहीं है जिससे पता चले कि सिख समुदाय को जानबूझकर निशाना बनाया गया था।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
           },
           "section": "Economy, Business & Finance",
           "source_label": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
@@ -1365,7 +1926,7 @@
               "label": "B",
               "text": {
                 "en": "Individual reading practice.",
-                "hi": "व्यक्तिगत पढ़ने का अभ्यास."
+                "hi": "व्यक्तिगत पढ़ने का अभ्यास।"
               }
             },
             {
@@ -1489,6 +2050,11 @@
       "published": "2026-12-29T23:59:31+05:30"
     },
     {
+      "title": "PM e-Drive scheme: Heavy Industries Ministry sanctions ₹1,177 crore for installation of 11,864 EV chargers",
+      "url": "https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
+      "published": "2026-12-29T22:52:55+05:30"
+    },
+    {
       "title": "Jio Allianz General Insurance gets IRDAI approval for business",
       "url": "https://www.thehindu.com/business/jio-allianz-general-insurance-gets-irdai-approval-for-business/article71869624.ece",
       "published": "2026-12-29T22:40:03+05:30"
@@ -1497,6 +2063,11 @@
       "title": "U.S. attack on Cuba may have indirect impact on India, say analysts",
       "url": "https://www.thehindu.com/business/us-attack-on-cuba-may-have-indirect-impact-on-india-say-analysts/article71869876.ece",
       "published": "2026-12-29T22:28:59+05:30"
+    },
+    {
+      "title": "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
+      "url": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
+      "published": "2026-12-29T22:12:35+05:30"
     },
     {
       "title": "In 2026, India’s space economy fell out of step with the space programme",
@@ -1559,9 +2130,29 @@
       "published": "2026-12-29T01:41:10+00:00"
     },
     {
+      "title": "CBI files chargesheets against 23 accused in Gain Bitcoin cases involving over 1.59 lakh Bitcoins",
+      "url": "https://www.thehindu.com/news/national/cbi-files-chargesheets-against-23-accused-in-gain-bitcoin-cases-involving-over-159-lakh-bitcoins/article71869184.ece",
+      "published": "2026-12-30T02:14:50+05:30"
+    },
+    {
       "title": "Former Kolkata Mayor and Bengal Minister Firhad Hakim appears before CBI",
       "url": "https://www.thehindu.com/news/national/west-bengal/former-kolkata-mayor-and-bengal-minister-firhad-hakim-appears-before-cbi/article71869097.ece",
       "published": "2026-12-30T02:11:15+05:30"
+    },
+    {
+      "title": "Open maqtabs, madrasas of mosques for stranded tourists: Kashmir clergy amid winter fury",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/open-maqtabs-madrasas-of-mosques-for-stranded-tourists-kashmir-clergy-amid-winter-fury/article71869915.ece",
+      "published": "2026-12-30T03:01:05+05:30"
+    },
+    {
+      "title": "Will implement UCC, Vande Mataram mandatory in all schools says W.B. CM",
+      "url": "https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece",
+      "published": "2026-12-30T02:34:58+05:30"
+    },
+    {
+      "title": "Bhopal Metro pillars being demolished, rebuilt over alignment error; Congress slams Govt",
+      "url": "https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece",
+      "published": "2026-12-30T02:18:57+05:30"
     }
   ]
 }
