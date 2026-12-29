@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-30",
-  "generated_at": "2026-12-29T20:29:34.384735+00:00",
+  "generated_at": "2026-12-29T21:03:38.886430+00:00",
   "status": "ready",
   "sets": [
     {
@@ -517,6 +517,108 @@
           "warnings": [],
           "page": 1,
           "id": "2026-12-30-22"
+        },
+        {
+          "prompt": {
+            "en": "In relation to what specific issue was former Kolkata Mayor and Bengal Minister Firhad Hakim summoned by the CBI?",
+            "hi": "कोलकाता के पूर्व मेयर और बंगाल के मंत्री फिरहाद हकीम को किस विशेष मुद्दे के संबंध में सीबीआई ने तलब किया था?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A municipal corporation recruitment scam.",
+                "hi": "नगर निगम भर्ती घोटाला."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "An illegal mining case.",
+                "hi": "अवैध खनन का मामला."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A public works tender irregularity.",
+                "hi": "लोक निर्माण निविदा में अनियमितता।"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A land allocation scam.",
+                "hi": "भूमि आवंटन घोटाला."
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt states that Firhad Hakim 'was summoned in relation to the municipal corporation recruitment scam', directly identifying the reason for his summons.\nSource: https://www.thehindu.com/news/national/west-bengal/former-kolkata-mayor-and-bengal-minister-firhad-hakim-appears-before-cbi/article71869097.ece",
+            "hi": "अंश में कहा गया है कि फिरहाद हकीम को 'नगर निगम भर्ती घोटाले के संबंध में तलब किया गया था', जो सीधे तौर पर उनके समन के कारण की पहचान करता है।\nस्रोत: https://www.thehindu.com/news/national/west-bengal/former-kolkata-mayor-and-bengal-minister-firhad-hakim-appears-before-cbi/article71869097.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/west-bengal/former-kolkata-mayor-and-bengal-minister-firhad-hakim-appears-before-cbi/article71869097.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-27"
+        },
+        {
+          "prompt": {
+            "en": "What specific materials are in short supply due to the crushers' strike in Karnataka, affecting construction projects?",
+            "hi": "कर्नाटक में क्रशरों की हड़ताल के कारण किन विशिष्ट सामग्रियों की आपूर्ति कम है, जिससे निर्माण परियोजनाएं प्रभावित हो रही हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Cement and steel",
+                "hi": "सीमेंट और स्टील"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Bricks and timber",
+                "hi": "ईंटें और लकड़ी"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Concrete and aggregates",
+                "hi": "कंक्रीट और समुच्चय"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Jelly stones and manufactured sand (M-sand)",
+                "hi": "जेली पत्थर और निर्मित रेत (एम-रेत)"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The source explicitly states that construction projects have come to a standstill 'because of shortage of jelly stones and manufactured sand (M-sand).'\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
+            "hi": "सूत्र ने स्पष्ट रूप से कहा है कि निर्माण परियोजनाएं 'जेली स्टोन और निर्मित रेत (एम-रेत) की कमी के कारण रुकी हुई हैं।'\nस्रोत: https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece"
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-28"
         }
       ],
       "quarantined": [],
@@ -827,7 +929,7 @@
           "correct_option_id": "d",
           "explanation": {
             "en": "The excerpt states, 'Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, 'पुलिस का कहना है कि रविवार की घटना अलग-थलग प्रतीत होती है और फिलहाल ऐसा कुछ भी नहीं है जिससे पता चले कि सिख समुदाय को जानबूझकर निशाना बनाया गया था।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+            "hi": "अंश में कहा गया है, 'पुलिस का कहना है कि रविवार की घटना अलग-थलग प्रतीत होती है और फिलहाल ऐसा कुछ भी नहीं है जिससे संकेत मिले कि सिख समुदाय को जानबूझकर निशाना बनाया गया था।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
           },
           "section": "Economy, Business & Finance",
           "source_label": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
@@ -1016,7 +1118,7 @@
               "label": "C",
               "text": {
                 "en": "An instrument of scientific and socioeconomic development.",
-                "hi": "वैज्ञानिक और सामाजिक-आर्थिक विकास का एक साधन।"
+                "hi": "वैज्ञानिक और सामाजिक आर्थिक विकास का एक साधन।"
               }
             },
             {
@@ -1043,7 +1145,7 @@
         {
           "prompt": {
             "en": "What recent trend has been observed regarding India's space economy and space programme?",
-            "hi": "भारत की अंतरिक्ष अर्थव्यवस्था और अंतरिक्ष कार्यक्रम के संबंध में हालिया रुझान क्या देखा गया है?"
+            "hi": "भारत की अंतरिक्ष अर्थव्यवस्था और अंतरिक्ष कार्यक्रम के संबंध में हाल ही में क्या रुझान देखा गया है?"
           },
           "options": [
             {
@@ -1094,7 +1196,7 @@
         {
           "prompt": {
             "en": "What was the underlying biological mechanism discovered for the insecticide's counterproductive effect on cotton bollworms?",
-            "hi": "कपास के बॉलवर्म पर कीटनाशक के प्रतिकूल प्रभाव के लिए खोजी गई अंतर्निहित जैविक तंत्र क्या थी?"
+            "hi": "कपास के कीड़ों पर कीटनाशक के प्रतिकूल प्रभाव के लिए खोजी गई अंतर्निहित जैविक तंत्र क्या थी?"
           },
           "options": [
             {
@@ -1126,7 +1228,7 @@
               "label": "D",
               "text": {
                 "en": "The insecticide neutralized the natural predators of the bollworms.",
-                "hi": "कीटनाशक ने बॉलवॉर्म के प्राकृतिक शिकारियों को निष्क्रिय कर दिया।"
+                "hi": "कीटनाशक ने बॉलवर्म के प्राकृतिक शिकारियों को निष्क्रिय कर दिया।"
               }
             }
           ],
@@ -1263,7 +1365,7 @@
               "label": "B",
               "text": {
                 "en": "Individual reading practice.",
-                "hi": "व्यक्तिगत पढ़ने का अभ्यास।"
+                "hi": "व्यक्तिगत पढ़ने का अभ्यास."
               }
             },
             {
@@ -1455,6 +1557,11 @@
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
       "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-29T01:41:10+00:00"
+    },
+    {
+      "title": "Former Kolkata Mayor and Bengal Minister Firhad Hakim appears before CBI",
+      "url": "https://www.thehindu.com/news/national/west-bengal/former-kolkata-mayor-and-bengal-minister-firhad-hakim-appears-before-cbi/article71869097.ece",
+      "published": "2026-12-30T02:11:15+05:30"
     }
   ]
 }

@@ -1,0 +1,37 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "role": "model",
+        "parts": [
+          {
+            "text": "{\n  \"sets\": [\n    {\n      \"title\": \"National Affairs, Policy & Governance\",\n      \"questions\": [\n        {\n          \"source_id\": \"2\",\n          \"evidence\": \"He was summoned in relation to the municipal corporation recruitment scam\",\n          \"prompt\": {\n            \"en\": \"In relation to what specific issue was former Kolkata Mayor and Bengal Minister Firhad Hakim summoned by the CBI?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"An illegal mining case.\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"A municipal corporation recruitment scam.\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"A public works tender irregularity.\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"A land allocation scam.\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"b\",\n          \"explanation\": {\n            \"en\": \"The excerpt states that Firhad Hakim 'was summoned in relation to the municipal corporation recruitment scam', directly identifying the reason for his summons.\"\n          }\n        },\n        {\n          \"source_id\": \"3\",\n          \"evidence\": \"shortage of jelly stones and manufactured sand (M-sand).\",\n          \"prompt\": {\n            \"en\": \"What specific materials are in short supply due to the crushers' strike in Karnataka, affecting construction projects?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"Cement and steel\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"Bricks and timber\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"Jelly stones and manufactured sand (M-sand)\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"Concrete and aggregates\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"c\",\n          \"explanation\": {\n            \"en\": \"The source explicitly states that construction projects have come to a standstill 'because of shortage of jelly stones and manufactured sand (M-sand).'\"\n          }\n        },\n        {\n          \"source_id\": \"4\",\n          \"evidence\": \"denying the Corporation revenue from user fees\",\n          \"prompt\": {\n            \"en\": \"What is one of the allegations made by the LDF opposition regarding the disruption in Kochi Corporation’s bulk waste collection?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"The Corporation is overcharging for waste disposal.\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"Commercial establishments are being forced to make alternative arrangements for waste disposal.\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"The disruption is denying the Corporation revenue from user fees.\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"The waste collection agency's service has been extended without proper tender.\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"c\",\n          \"explanation\": {\n            \"en\": \"The excerpt mentions that the Opposition 'says the disruption is denying the Corporation revenue from user fees'.\"\n          }\n        },\n        {\n          \"source_id\": \"5\",\n          \"evidence\": \"Kerala High Court concludes 90-year-old woman’s legal battle to reclaim encroached land in Kannur\",\n          \"prompt\": {\n            \"en\": \"What was the subject of the 90-year-old woman's legal battle that was concluded by the Kerala High Court in Kann"
+          }
+        ]
+      },
+      "finishReason": "MAX_TOKENS"
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13929,
+    "candidatesTokenCount": 948,
+    "totalTokenCount": 37915,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13929
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 948
+      }
+    ],
+    "thoughtsTokenCount": 23038
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "createTime": "2026-12-29T21:01:48.711075Z",
+  "responseId": "vB80a6OzK4O3998Py7bY-Ak"
+}
