@@ -1,0 +1,37 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "role": "model",
+        "parts": [
+          {
+            "text": "{\n  \"sets\": [\n    {\n      \"title\": \"National Affairs, Policy & Governance\",\n      \"questions\": [\n        {\n          \"source_id\": \"1\",\n          \"evidence\": \"demands manual ballot for Zero Hour notices\",\n          \"prompt\": {\n            \"en\": \"What specific change has the Trinamool Congress demanded for the system of submitting Zero Hour notices in the Rajya Sabha?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"A fully automated digital system.\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"A manual ballot system.\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"A system based on seniority of MPs.\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"A system where the Chairman directly allocates notices.\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"b\",\n          \"explanation\": {\n            \"en\": \"The Trinamool Congress has explicitly demanded a \\\"manual ballot for Zero Hour notices\\\" to address concerns about transparency in the current computer-based system.\"\n          }\n        },\n        {\n          \"source_id\": \"1\",\n          \"evidence\": \"computer-based system lacks transparency\",\n          \"prompt\": {\n            \"en\": \"Derek O’Brien of the Trinamool Congress criticized the computer-based system for Zero Hour notices primarily due to a perceived lack of what?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"Efficiency.\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"Speed.\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"Transparency.\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"Accessibility.\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"c\",\n          \"explanation\": {\n            \"en\": \"Derek O’Brien stated that the \\\"computer-based system lacks transparency,\\\" which is why the Trinamool Congress is advocating for a manual ballot system for Zero Hour notices.\"\n          }\n        },\n        {\n          \"source_id\": \"3\",\n          \"evidence\": \"Five Lok Sabha members and five MLAs from each State will be nominated as associate members\",\n          \"prompt\": {\n            \"en\": \"How many Lok Sabha members are nominated as associate members to assist the Delimitation Commission from each State?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"Five.\"\n              }\n            },\n            {\n              \"id\": \"b\",\n              \"text\": {\n                \"en\": \"Three.\"\n              }\n            },\n            {\n              \"id\": \"c\",\n              \"text\": {\n                \"en\": \"Ten.\"\n              }\n            },\n            {\n              \"id\": \"d\",\n              \"text\": {\n                \"en\": \"Two.\"\n              }\n            }\n          ],\n          \"correct_option_id\": \"a\",\n          \"explanation\": {\n            \"en\": \"The excerpt states that \\\"Five Lok Sabha members and five MLAs from each State will be nominated as associate members to assist the Commission.\\\"\"\n          }\n        },\n        {\n          \"source_id\": \"3\",\n          \"evidence\": \"they will not have voting rights or the authority to sign its decisions\",\n          \"prompt\": {\n            \"en\": \"Which of the following is explicitly stated as a right not held by the associate members of the Delimitation Commission?\"\n          },\n          \"options\": [\n            {\n              \"id\": \"a\",\n              \"text\": {\n                \"en\": \"The right to attend meetings.\"\n              }\n            },"
+          }
+        ]
+      },
+      "finishReason": "MAX_TOKENS"
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 14414,
+    "candidatesTokenCount": 950,
+    "totalTokenCount": 38400,
+    "trafficType": "ON_DEMAND",
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 14414
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 950
+      }
+    ],
+    "thoughtsTokenCount": 23036
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "createTime": "2026-12-30T20:31:12.233463Z",
+  "responseId": "EGo1a_efDpypotQPhdqx8Ak"
+}
