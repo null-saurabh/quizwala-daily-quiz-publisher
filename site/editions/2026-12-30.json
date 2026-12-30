@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-30",
-  "generated_at": "2026-12-29T22:20:09.414260+00:00",
+  "generated_at": "2026-12-30T00:55:23.074496+00:00",
   "status": "ready",
   "sets": [
     {
@@ -1654,360 +1654,462 @@
         },
         {
           "prompt": {
-            "en": "Historically, what has been the role of the Indian space programme?",
-            "hi": "ऐतिहासिक दृष्टि से भारतीय अंतरिक्ष कार्यक्रम की क्या भूमिका रही है?"
+            "en": "What is the primary objective of the amended directions issued by the Reserve Bank of India (RBI)?",
+            "hi": "भारतीय रिज़र्व बैंक (RBI) द्वारा जारी संशोधित निर्देशों का प्राथमिक उद्देश्य क्या है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Primarily focused on military applications.",
-                "hi": "मुख्य रूप से सैन्य अनुप्रयोगों पर ध्यान केंद्रित किया गया।"
+                "en": "To curb digital frauds",
+                "hi": "डिजिटल धोखाधड़ी पर अंकुश लगाना"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Solely dedicated to commercial satellite launches.",
-                "hi": "पूरी तरह से वाणिज्यिक उपग्रह प्रक्षेपण के लिए समर्पित।"
+                "en": "To enhance digital payment infrastructure",
+                "hi": "डिजिटल भुगतान अवसंरचना को बढ़ाना"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "An instrument of scientific and socioeconomic development.",
-                "hi": "वैज्ञानिक और सामाजिक आर्थिक विकास का एक साधन।"
+                "en": "To regulate cryptocurrency transactions",
+                "hi": "क्रिप्टोक्यूरेंसी लेनदेन को विनियमित करने के लिए"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Focused on international collaborations rather than domestic development.",
-                "hi": "घरेलू विकास के बजाय अंतर्राष्ट्रीय सहयोग पर ध्यान केंद्रित किया।"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt states, 'The Indian space programme in India has historically been an instrument of scientific and socioeconomic development'.\nSource: https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-            "hi": "अंश में कहा गया है, 'भारत में भारतीय अंतरिक्ष कार्यक्रम ऐतिहासिक रूप से वैज्ञानिक और सामाजिक आर्थिक विकास का एक साधन रहा है।'\nस्रोत: https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-14"
-        },
-        {
-          "prompt": {
-            "en": "What recent trend has been observed regarding India's space economy and space programme?",
-            "hi": "भारत की अंतरिक्ष अर्थव्यवस्था और अंतरिक्ष कार्यक्रम के संबंध में हाल ही में क्या रुझान देखा गया है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Both the space economy and space programme are advancing rapidly.",
-                "hi": "अंतरिक्ष अर्थव्यवस्था और अंतरिक्ष कार्यक्रम दोनों तेजी से आगे बढ़ रहे हैं।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "The space programme is advancing, but the space economy is stagnant.",
-                "hi": "अंतरिक्ष कार्यक्रम आगे बढ़ रहा है, लेकिन अंतरिक्ष अर्थव्यवस्था स्थिर है।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Both the space economy and space programme are experiencing a decline.",
-                "hi": "अंतरिक्ष अर्थव्यवस्था और अंतरिक्ष कार्यक्रम दोनों में गिरावट देखी जा रही है।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "The space economy is growing, but the space programme is not advancing at the same pace.",
-                "hi": "अंतरिक्ष अर्थव्यवस्था बढ़ रही है, लेकिन अंतरिक्ष कार्यक्रम उसी गति से आगे नहीं बढ़ रहा है।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The source indicates that 'even if the space economy grows, it is no more the case that the space programme advances as well'.\nSource: https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-            "hi": "सूत्र बताता है कि 'भले ही अंतरिक्ष अर्थव्यवस्था बढ़ती है, लेकिन अब ऐसा नहीं है कि अंतरिक्ष कार्यक्रम भी आगे बढ़ता है।'\nस्रोत: https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-15"
-        },
-        {
-          "prompt": {
-            "en": "What was the underlying biological mechanism discovered for the insecticide's counterproductive effect on cotton bollworms?",
-            "hi": "कपास के कीड़ों पर कीटनाशक के प्रतिकूल प्रभाव के लिए खोजी गई अंतर्निहित जैविक तंत्र क्या थी?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "The insecticide acted as a pheromone, attracting more pests.",
-                "hi": "कीटनाशक ने फेरोमोन के रूप में काम किया, जिससे अधिक कीट आकर्षित हुए।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "The insecticide triggered a stress response that increased feeding.",
-                "hi": "कीटनाशक ने एक तनाव प्रतिक्रिया उत्पन्न की जिससे भोजन में वृद्धि हुई।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "A bacterium in the bollworms' gut used the insecticide as a nutrition source.",
-                "hi": "बॉलवॉर्म की आंत में एक जीवाणु पोषण स्रोत के रूप में कीटनाशक का उपयोग करता था।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "The insecticide neutralized the natural predators of the bollworms.",
-                "hi": "कीटनाशक ने बॉलवर्म के प्राकृतिक शिकारियों को निष्क्रिय कर दिया।"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt explains, 'The culprit was found to be a bacterium in the cotton bollworms’ gut that, instead of being damaged by the insecticide, used it as a nutrition source'.\nSource: https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
-            "hi": "अंश बताता है, 'कपास के कीड़ों की आंत में एक जीवाणु को दोषी पाया गया, जो कीटनाशक से क्षतिग्रस्त होने के बजाय, इसे पोषण स्रोत के रूप में उपयोग करता था।'\nस्रोत: https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-16"
-        },
-        {
-          "prompt": {
-            "en": "What concept describes the historical understanding of the nature of light in physics?",
-            "hi": "कौन सी अवधारणा भौतिकी में प्रकाश की प्रकृति की ऐतिहासिक समझ का वर्णन करती है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Wave-particle duality.",
-                "hi": "तरंग-कण द्वैत."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "The uncertainty principle.",
-                "hi": "अनिश्चितता सिद्धांत."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "The theory of relativity.",
-                "hi": "सापेक्षता का सिद्धांत."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "The law of conservation of energy.",
-                "hi": "ऊर्जा संरक्षण का नियम."
+                "en": "To promote financial inclusion",
+                "hi": "वित्तीय समावेशन को बढ़ावा देना"
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
-            "en": "The source states that scientists ended up 'with the wave-particle duality' regarding the nature of light.\nSource: https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
-            "hi": "सूत्र का कहना है कि वैज्ञानिकों ने प्रकाश की प्रकृति के संबंध में 'तरंग-कण द्वंद्व' को समाप्त कर दिया है।\nस्रोत: https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece"
+            "en": "The source explicitly states that the RBI \"issues issues amended directions to curb digital frauds\".\nSource: https://www.thehindu.com/business/rbi-issues-issues-amended-directions-to-curb-digital-frauds/article71870174.ece",
+            "hi": "सूत्र ने स्पष्ट रूप से कहा कि आरबीआई \"डिजिटल धोखाधड़ी पर अंकुश लगाने के लिए संशोधित निर्देश जारी करता है\"।\nस्रोत: https://www.thehindu.com/business/rbi-issues-issues-amended-directions-to-curb-digital-frauds/article71870174.ece"
           },
           "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
+          "source_label": "https://www.thehindu.com/business/rbi-issues-issues-amended-directions-to-curb-digital-frauds/article71870174.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-30-17"
+          "id": "2026-12-30-40"
         },
         {
           "prompt": {
-            "en": "What is a current frontier of modern-day physics related to the nature of light?",
-            "hi": "प्रकाश की प्रकृति से संबंधित आधुनिक भौतिकी की वर्तमान सीमा क्या है?"
+            "en": "What was identified as the most common vulnerability exploit type affecting 70% of organizations in India's financial sector last month?",
+            "hi": "पिछले महीने भारत के वित्तीय क्षेत्र में 70% संगठनों को प्रभावित करने वाले सबसे आम भेद्यता शोषण प्रकार के रूप में क्या पहचाना गया था?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Studying the speed of light in a vacuum.",
-                "hi": "निर्वात में प्रकाश की गति का अध्ययन।"
+                "en": "Information Disclosure",
+                "hi": "सूचना प्रकटीकरण"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Investigating the classical wave properties of light.",
-                "hi": "प्रकाश की शास्त्रीय तरंग गुणों की जांच करना।"
+                "en": "Malware injection",
+                "hi": "मैलवेयर इंजेक्शन"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Playing with the quantum properties of photons.",
-                "hi": "फोटॉन के क्वांटम गुणों के साथ खेलना।"
+                "en": "Phishing attacks",
+                "hi": "फ़िशिंग हमले"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Developing new methods for light refraction.",
-                "hi": "प्रकाश अपवर्तन के लिए नई विधियों का विकास करना।"
+                "en": "Denial of Service",
+                "hi": "सेवा से इनकार"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The study mentioned in the source found that \"Information Disclosure was the most common vulnerability exploit type, affecting 70% of organisations\" in India's financial sector.\nSource: https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece",
+            "hi": "स्रोत में उल्लिखित अध्ययन में पाया गया कि भारत के वित्तीय क्षेत्र में \"सूचना प्रकटीकरण सबसे आम भेद्यता शोषण प्रकार था, जिसने 70% संगठनों को प्रभावित किया\"।\nस्रोत: https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-41"
+        },
+        {
+          "prompt": {
+            "en": "What is the current situation of the discount retailer Poundstretcher, as reported?",
+            "hi": "जैसा कि रिपोर्ट किया गया है, डिस्काउंट रिटेलर पाउंडस्ट्रेचर की वर्तमान स्थिति क्या है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Expanding its operations",
+                "hi": "अपने कार्यों का विस्तार करना"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "On the brink of administration",
+                "hi": "प्रशासन के कगार पर"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Announcing record profits",
+                "hi": "रिकॉर्ड मुनाफ़े की घोषणा"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Acquired by a larger firm",
+                "hi": "एक बड़ी फर्म द्वारा अधिग्रहण किया गया"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The source states that \"Discount retailer Poundstretcher on brink of administration\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+            "hi": "सूत्र का कहना है कि \"डिस्काउंट रिटेलर पाउंडस्ट्रेचर प्रशासन के कगार पर है\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-42"
+        },
+        {
+          "prompt": {
+            "en": "What do consumers have various rights for, especially during the holiday season, as mentioned in the article?",
+            "hi": "जैसा कि लेख में बताया गया है, उपभोक्ताओं के पास विशेष रूप से छुट्टियों के मौसम के दौरान विभिन्न अधिकार क्या हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Price matching",
+                "hi": "मूल्य मिलान"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Free shipping",
+                "hi": "मुफ़्त शिपिंग"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Returns, exchanges or refunds",
+                "hi": "रिटर्न, एक्सचेंज या रिफंड"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Extended warranties",
+                "hi": "विस्तारित वारंटी"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
-            "en": "The excerpt mentions, 'scientists are playing with the quantum properties of photons in one of the frontiers of modern-day physics'.\nSource: https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
-            "hi": "अंश में उल्लेख किया गया है, 'वैज्ञानिक आधुनिक भौतिकी की सीमाओं में से एक में फोटॉन के क्वांटम गुणों के साथ खेल रहे हैं।'\nस्रोत: https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece"
+            "en": "The article mentions that \"Consumers have various rights for returns, exchanges or refunds\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+            "hi": "लेख में उल्लेख किया गया है कि \"उपभोक्ताओं के पास रिटर्न, एक्सचेंज या रिफंड के लिए विभिन्न अधिकार हैं\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
           },
           "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
+          "source_label": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-30-18"
+          "id": "2026-12-30-43"
         },
         {
           "prompt": {
-            "en": "According to Jean Piaget, what activities help young children learn languages better?",
-            "hi": "जीन पियागेट के अनुसार, कौन सी गतिविधियाँ छोटे बच्चों को भाषाएँ बेहतर ढंग से सीखने में मदद करती हैं?"
+            "en": "What led to the closure of the historic Paris BHV department store after 170 years?",
+            "hi": "170 वर्षों के बाद ऐतिहासिक पेरिस बीएचवी डिपार्टमेंट स्टोर को बंद करने का क्या कारण है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Watching educational television programs.",
-                "hi": "शैक्षिक टेलीविजन कार्यक्रम देखना।"
+                "en": "Years of difficulties and recent failed takeover bids",
+                "hi": "वर्षों की कठिनाइयाँ और हाल ही में असफल अधिग्रहण बोलियाँ"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Individual reading practice.",
-                "hi": "व्यक्तिगत पढ़ने का अभ्यास।"
+                "en": "Government regulations",
+                "hi": "सरकारी नियम"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Structured classroom instruction.",
-                "hi": "संरचित कक्षा निर्देश."
+                "en": "A shift to online-only sales",
+                "hi": "केवल-ऑनलाइन बिक्री की ओर बदलाव"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Playing with friends and singing rhymes together.",
-                "hi": "दोस्तों के साथ खेलना और साथ में कविताएँ गाना।"
+                "en": "A change in ownership",
+                "hi": "स्वामित्व में परिवर्तन"
               }
             }
           ],
-          "correct_option_id": "d",
+          "correct_option_id": "a",
           "explanation": {
-            "en": "The excerpt states, 'The Swiss psychologist Jean Piaget has shown that when young children play with friends and sing rhymes together, they learn languages better'.\nSource: https://www.thehindu.com/sci-tech/science/listen-to-music-and-read-books-to-improve-mental-health/article71791129.ece",
-            "hi": "अंश में कहा गया है, 'स्विस मनोवैज्ञानिक जीन पियागेट ने दिखाया है कि जब छोटे बच्चे दोस्तों के साथ खेलते हैं और एक साथ कविता गाते हैं, तो वे भाषाएं बेहतर तरीके से सीखते हैं।'\nस्रोत: https://www.thehindu.com/sci-tech/science/listen-to-music-and-read-books-to-improve-mental-health/article71791129.ece"
+            "en": "The source states that \"The closure of the famous store... follows years of difficulties and recent failed takeover bids\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+            "hi": "सूत्र का कहना है कि \"प्रसिद्ध स्टोर का बंद होना... वर्षों की कठिनाइयों और हाल ही में असफल अधिग्रहण बोलियों के बाद हुआ है\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
           },
           "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/listen-to-music-and-read-books-to-improve-mental-health/article71791129.ece",
+          "source_label": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-30-19"
+          "id": "2026-12-30-44"
         },
         {
           "prompt": {
-            "en": "When is the peak viewing period expected for the Quadrantid meteor shower?",
-            "hi": "क्वाड्रंटिड उल्कापात को देखने की चरम अवधि कब अपेक्षित है?"
+            "en": "How many weekly cyberattacks per organization does India's financial sector face, according to Check Point?",
+            "hi": "चेक प्वाइंट के अनुसार, भारत के वित्तीय क्षेत्र को प्रति संगठन कितने साप्ताहिक साइबर हमलों का सामना करना पड़ता है?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "December 30-31.",
-                "hi": "30-31 दिसंबर."
+                "en": "97",
+                "hi": "97"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "January 1-2.",
-                "hi": "1-2 जनवरी."
+                "en": "70",
+                "hi": "70"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "January 10-12.",
-                "hi": "10-12 जनवरी."
+                "en": "3,697",
+                "hi": "3,697"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "January 3-4.",
-                "hi": "3-4 जनवरी."
+                "en": "10",
+                "hi": "10"
               }
             }
           ],
-          "correct_option_id": "d",
+          "correct_option_id": "c",
           "explanation": {
-            "en": "The excerpt states, 'peak viewing expected between 3 and 4 January'.\nSource: BBC News · https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, '3 से 4 जनवरी के बीच पीक व्यूइंग की उम्मीद है।'\nस्रोत: BBC News · https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
+            "en": "Check Point reported that \"India’s financial sector faces 3,697 weekly cyberattacks per organisation\".\nSource: https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece",
+            "hi": "चेक प्वाइंट ने बताया कि \"भारत के वित्तीय क्षेत्र को प्रति संगठन 3,697 साप्ताहिक साइबर हमलों का सामना करना पड़ता है\"।\nस्रोत: https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece"
           },
           "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+          "source_label": "https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-30-20"
+          "id": "2026-12-30-45"
+        },
+        {
+          "prompt": {
+            "en": "How many EV chargers are sanctioned for installation under the PM e-Drive scheme with a funding of ₹1,177 crore?",
+            "hi": "₹1,177 करोड़ की फंडिंग के साथ पीएम ई-ड्राइव योजना के तहत स्थापना के लिए कितने ईवी चार्जर स्वीकृत किए गए हैं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "11,864",
+                "hi": "11,864"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "1,177",
+                "hi": "1,177"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "2,000",
+                "hi": "2,000"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "3,485",
+                "hi": "3,485"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The Heavy Industries Ministry \"sanctions ₹1,177 crore for installation of 11,864 EV chargers\".\nSource: https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
+            "hi": "भारी उद्योग मंत्रालय ने \"11,864 ईवी चार्जर की स्थापना के लिए ₹1,177 करोड़ की मंजूरी दी\"।\nस्रोत: https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-46"
+        },
+        {
+          "prompt": {
+            "en": "What percentage of malicious files in India were delivered through the web last month, according to the study by Check Point?",
+            "hi": "चेक प्वाइंट के अध्ययन के अनुसार, पिछले महीने भारत में कितने प्रतिशत दुर्भावनापूर्ण फ़ाइलें वेब के माध्यम से वितरित की गईं?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "97%",
+                "hi": "97%"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "10%",
+                "hi": "10%"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "3,697%",
+                "hi": "3,697%"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "70%",
+                "hi": "70%"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The study found that \"97% of malicious files in India were delivered through the web last month\".\nSource: https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece",
+            "hi": "अध्ययन में पाया गया कि \"भारत में 97% दुर्भावनापूर्ण फ़ाइलें पिछले महीने वेब के माध्यम से वितरित की गईं\"।\nस्रोत: https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-47"
+        },
+        {
+          "prompt": {
+            "en": "How much breathing room has Poundstretcher been given from its creditors to find a new owner?",
+            "hi": "नए मालिक को खोजने के लिए पाउंडस्ट्रेचर को अपने लेनदारों से कितनी राहत की गुंजाइश दी गई है?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "10 business days",
+                "hi": "10 व्यावसायिक दिन"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "5 business days",
+                "hi": "5 व्यावसायिक दिन"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "20 business days",
+                "hi": "20 व्यावसायिक दिन"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "30 business days",
+                "hi": "30 व्यावसायिक दिन"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The source states that \"The firm now has 10 business days of breathing room from its creditors\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+            "hi": "सूत्र का कहना है कि \"कंपनी के पास अब अपने लेनदारों से 10 व्यावसायिक दिनों की राहत की गुंजाइश है\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+          },
+          "section": "Economy, Business & Finance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-30-48"
         }
       ],
       "quarantined": [],
@@ -2055,6 +2157,11 @@
       "published": "2026-12-29T22:52:55+05:30"
     },
     {
+      "title": "India’s financial sector faces 3,697 weekly cyberattacks per organisation, says Check Point",
+      "url": "https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece",
+      "published": "2026-12-29T22:47:52+05:30"
+    },
+    {
       "title": "Jio Allianz General Insurance gets IRDAI approval for business",
       "url": "https://www.thehindu.com/business/jio-allianz-general-insurance-gets-irdai-approval-for-business/article71869624.ece",
       "published": "2026-12-29T22:40:03+05:30"
@@ -2068,26 +2175,6 @@
       "title": "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
       "url": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
       "published": "2026-12-29T22:12:35+05:30"
-    },
-    {
-      "title": "In 2026, India’s space economy fell out of step with the space programme",
-      "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-      "published": "2026-12-29T08:44:49+05:30"
-    },
-    {
-      "title": "A common insecticide makes a pest eat even more pepper, tomatoes",
-      "url": "https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
-      "published": "2026-12-29T07:17:34+05:30"
-    },
-    {
-      "title": "A rooftop sunbath opens a window into the secret life of light",
-      "url": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
-      "published": "2026-12-28T22:54:50+05:30"
-    },
-    {
-      "title": "Listen to music and read books to improve mental health",
-      "url": "https://www.thehindu.com/sci-tech/science/listen-to-music-and-read-books-to-improve-mental-health/article71791129.ece",
-      "published": "2026-12-28T20:36:01+05:30"
     },
     {
       "title": "The new math behind RBI panel’s 2029 post-quantum deadline",
@@ -2110,14 +2197,24 @@
       "published": "2026-12-28T00:20:31+00:00"
     },
     {
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T16:18:28+00:00"
+    },
+    {
+      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T09:25:52+00:00"
+    },
+    {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-28T08:29:23+00:00"
     },
     {
-      "title": "'Fireball' meteor shower to end the year and start 2027",
-      "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T14:16:14+00:00"
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T16:09:39+00:00"
     },
     {
       "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
