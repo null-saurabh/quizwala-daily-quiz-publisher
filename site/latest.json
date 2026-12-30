@@ -1,1185 +1,472 @@
 {
   "schema_version": 2,
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T02:55:40.505767+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-30T19:55:23.936559+00:00",
   "status": "ready",
   "sets": [
     {
       "title": "National Affairs, Policy & Governance",
-      "source_filename": "daily-2026-12-30.json",
+      "source_filename": "daily-2026-12-31.json",
       "questions": [
         {
           "prompt": {
-            "en": "What is the primary reason cited for the slowdown of roadworks and standstill of construction projects in Karnataka?",
-            "hi": "कर्नाटक में सड़क कार्यों की धीमी गति और निर्माण परियोजनाओं के रुकने का प्राथमिक कारण क्या बताया गया है?"
+            "en": "What specific action by the Centre regarding drought assistance has been termed as \"financial injustice\" by the Karnataka government?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Lack of government funding for infrastructure projects.",
-                "hi": "बुनियादी ढांचा परियोजनाओं के लिए सरकारी धन की कमी।"
+                "en": "Imposing new conditions on the aid"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Migration of construction laborers to other states.",
-                "hi": "निर्माण मजदूरों का दूसरे राज्यों में पलायन।"
+                "en": "Approving only ₹3,957.83 crore in total assistance"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Disputes over land acquisition for new projects.",
-                "hi": "नई परियोजनाओं के लिए भूमि अधिग्रहण पर विवाद।"
+                "en": "Delaying the release of funds"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Shortage of jelly stones and manufactured sand (M-sand).",
-                "hi": "जेली पत्थरों और निर्मित रेत (एम-रेत) की कमी।"
+                "en": "Deducting the State Disaster Response Fund (SDRF) of ₹1,195.55 crore"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The excerpt explicitly states that 'Many roadworks have slowed down in Bengaluru and several construction projects have come to a standstill, because of shortage of jelly stones and manufactured sand (M-sand).'\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
-            "hi": "अंश में स्पष्ट रूप से कहा गया है कि 'जेली पत्थरों और निर्मित रेत (एम-रेत) की कमी के कारण बेंगलुरु में कई सड़क निर्माण कार्य धीमे हो गए हैं और कई निर्माण परियोजनाएं रुक गई हैं।'\nस्रोत: https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece"
+            "en": "The excerpt states that the Centre 'deducts SDRF of ₹1,195.55 crore' from the drought assistance, and this deduction is what angered the state government, terming it 'financial injustice'.\nSource: https://www.thehindu.com/news/national/karnataka/centre-approves-drought-assistance-of-395783-crore-to-karnataka-but-deducts-sdrf-of-119555-crore/article71873937.ece",
+            "hi": null
           },
           "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/centre-approves-drought-assistance-of-395783-crore-to-karnataka-but-deducts-sdrf-of-119555-crore/article71873937.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-30-1"
+          "id": "2026-12-31-1"
         },
         {
           "prompt": {
-            "en": "Which sector in Karnataka has been significantly impacted by the ongoing crushers’ strike?",
-            "hi": "क्रशरों की चल रही हड़ताल से कर्नाटक का कौन सा क्षेत्र काफी प्रभावित हुआ है?"
+            "en": "Who has been appointed as the chairperson of the newly constituted Delimitation Commission?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Construction and civil works, including roadworks and private projects.",
-                "hi": "सड़क निर्माण और निजी परियोजनाओं सहित निर्माण और सिविल कार्य।"
+                "en": "Gyanesh Is Kumar"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Manufacturing industry, facing raw material shortages.",
-                "hi": "विनिर्माण उद्योग कच्चे माल की कमी से जूझ रहा है।"
+                "en": "Five Lok Sabha members"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Agricultural sector, due to lack of irrigation infrastructure.",
-                "hi": "सिंचाई के बुनियादी ढांचे की कमी के कारण कृषि क्षेत्र।"
+                "en": "Satish Chandra Sharma"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Tourism industry, due to reduced accessibility.",
-                "hi": "कम पहुंच के कारण पर्यटन उद्योग।"
+                "en": "Five MLAs from each State"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The source explicitly states that the 'Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson'.\nSource: https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
+            "hi": null
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-31-2"
+        },
+        {
+          "prompt": {
+            "en": "What is a key characteristic of the associate members nominated to assist the Delimitation Commission?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "They have full voting rights on all decisions"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "They are permanent members of the Commission"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "They are responsible for implementing the Commission's final report"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "They assist the Commission but do not have voting rights or the authority to sign its decisions"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The excerpt clarifies that associate members 'will not have voting rights or the authority to sign its decisions'.\nSource: https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
+            "hi": null
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-31-3"
+        },
+        {
+          "prompt": {
+            "en": "The Adani Group rejected the Congress's claim of 1.5 lakh acres of Adivasi land gift. What was a key point in Adani's detailed rebuttal regarding the Congress's annexure?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "It neither established Adani Group ownership nor provided evidence of Adivasi ownership"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "It provided clear evidence that the land in question was Adivasi-owned"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "It established that the entire acreage belonged to the Adani Group"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "It confirmed that the land was acquired legally from Adivasi communities"
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
-            "en": "The source states, 'The strike has already affected civil works and private construction projects across the State. Many roadworks have slowed down in Bengaluru and several construction projects have come to a standstill'.\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
-            "hi": "सूत्र का कहना है, 'हड़ताल से पहले ही राज्य भर में सिविल कार्यों और निजी निर्माण परियोजनाओं पर असर पड़ा है। बेंगलुरु में कई सड़कों का काम धीमा हो गया है और कई निर्माण परियोजनाएं रुक गई हैं।'\nस्रोत: https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece"
+            "en": "Adani's rebuttal stated that 'the group said the Congress annexure neither establishes that the entire acreage belongs to the Adani Group nor provides evidence that the land in question is Adivasi-owned'.\nSource: https://www.thehindu.com/business/Industry/adani-rejects-congress-claim-of-15-lakh-acres-of-adivasi-land-gift-says-42455-acres-in-list-linked-to-projects-it-has-no-role-in/article71874049.ece",
+            "hi": null
           },
           "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
+          "source_label": "https://www.thehindu.com/business/Industry/adani-rejects-congress-claim-of-15-lakh-acres-of-adivasi-land-gift-says-42455-acres-in-list-linked-to-projects-it-has-no-role-in/article71874049.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-30-2"
+          "id": "2026-12-31-4"
         },
         {
           "prompt": {
-            "en": "What is one of the allegations made by the Opposition regarding the disruption in Kochi Corporation’s bulk waste collection?",
-            "hi": "कोच्चि निगम के थोक कचरा संग्रहण में व्यवधान के संबंध में विपक्ष द्वारा लगाए गए आरोपों में से एक क्या है?"
+            "en": "What is the approximate number of pending cases in Indian courts, as highlighted in the context of potentially using AI for quicker justice?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "The Corporation is overcharging for waste disposal services.",
-                "hi": "निगम कूड़ा निस्तारण सेवाओं के लिए अधिक शुल्क वसूल रहा है।"
+                "en": "More than 5 million"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "The Corporation is not investing in new waste processing technologies.",
-                "hi": "निगम नई अपशिष्ट प्रसंस्करण प्रौद्योगिकियों में निवेश नहीं कर रहा है।"
+                "en": "More than 50 million"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "The waste collection agency has terminated its contract prematurely.",
-                "hi": "कचरा संग्रहण एजेंसी ने समय से पहले ही अपना अनुबंध समाप्त कर दिया है."
+                "en": "More than 15 million"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Commercial establishments are being forced to make alternative arrangements for waste disposal.",
-                "hi": "व्यवसायिक प्रतिष्ठानों को कूड़ा निस्तारण के लिए वैकल्पिक व्यवस्था करने के लिए बाध्य किया जा रहा है।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt explicitly states, 'Opposition alleges that commercial establishments are being forced to make alternative arrangements for waste disposal'.\nSource: https://www.thehindu.com/news/national/kerala/ldf-alleges-disruption-in-kochi-corporations-bulk-waste-collection/article71868728.ece",
-            "hi": "अंश में स्पष्ट रूप से कहा गया है, 'विपक्ष का आरोप है कि व्यावसायिक प्रतिष्ठानों को कचरा निपटान के लिए वैकल्पिक व्यवस्था करने के लिए मजबूर किया जा रहा है।'\nस्रोत: https://www.thehindu.com/news/national/kerala/ldf-alleges-disruption-in-kochi-corporations-bulk-waste-collection/article71868728.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/kerala/ldf-alleges-disruption-in-kochi-corporations-bulk-waste-collection/article71868728.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-3"
-        },
-        {
-          "prompt": {
-            "en": "How did Mayor V.K. Minimol and health wing officials respond to allegations of disruption in Kochi Corporation’s bulk waste collection?",
-            "hi": "मेयर वी.के. ने कैसे कहा? मिनिमोल और स्वास्थ्य विंग के अधिकारी कोच्चि निगम के थोक अपशिष्ट संग्रह में व्यवधान के आरोपों का जवाब देते हैं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "They admitted to the disruption and promised immediate corrective action.",
-                "hi": "उन्होंने व्यवधान को स्वीकार किया और तत्काल सुधारात्मक कार्रवाई का वादा किया।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "They blamed the commercial establishments for non-compliance.",
-                "hi": "उन्होंने अनुपालन न करने के लिए व्यावसायिक प्रतिष्ठानों को दोषी ठहराया।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "They announced a new tender for waste collection services.",
-                "hi": "उन्होंने कचरा संग्रहण सेवाओं के लिए एक नई निविदा की घोषणा की।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "They denied any disruption, stating the agency’s service has been extended by three months.",
-                "hi": "उन्होंने किसी भी व्यवधान से इनकार किया और कहा कि एजेंसी की सेवा तीन महीने के लिए बढ़ा दी गई है।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The source states, 'Mayor V.K. Minimol and health wing officials deny any disruption, saying the agency’s service has been extended by three months'.\nSource: https://www.thehindu.com/news/national/kerala/ldf-alleges-disruption-in-kochi-corporations-bulk-waste-collection/article71868728.ece",
-            "hi": "सूत्र का कहना है, 'मेयर वी.के. मिनिमोल और स्वास्थ्य विंग के अधिकारी किसी भी व्यवधान से इनकार करते हैं, कहते हैं कि एजेंसी की सेवा तीन महीने के लिए बढ़ा दी गई है।'\nस्रोत: https://www.thehindu.com/news/national/kerala/ldf-alleges-disruption-in-kochi-corporations-bulk-waste-collection/article71868728.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/kerala/ldf-alleges-disruption-in-kochi-corporations-bulk-waste-collection/article71868728.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-4"
-        },
-        {
-          "prompt": {
-            "en": "What was the subject of the 90-year-old woman's legal battle concluded by the Kerala High Court?",
-            "hi": "केरल उच्च न्यायालय द्वारा 90 वर्षीय महिला की कानूनी लड़ाई का निष्कर्ष क्या था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "A dispute over property inheritance.",
-                "hi": "संपत्ति के उत्तराधिकार पर विवाद."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "A case seeking compensation for damages.",
-                "hi": "नुकसान की भरपाई की मांग का मामला."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "A petition against a government development project.",
-                "hi": "एक सरकारी विकास परियोजना के ख़िलाफ़ याचिका."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "A battle to reclaim encroached land in Kannur.",
-                "hi": "कन्नूर में अतिक्रमित भूमि को पुनः प्राप्त करने की लड़ाई।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The title clearly states, 'Kerala High Court concludes 90-year-old woman’s legal battle to reclaim encroached land in Kannur'.\nSource: https://www.thehindu.com/news/national/kerala/kerala-high-court-concludes-90-year-old-womans-legal-battle-to-reclaim-encroached-land-in-kannur/article71869506.ece",
-            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'केरल उच्च न्यायालय ने कन्नूर में अतिक्रमित भूमि को पुनः प्राप्त करने के लिए 90 वर्षीय महिला की कानूनी लड़ाई समाप्त की।'\nस्रोत: https://www.thehindu.com/news/national/kerala/kerala-high-court-concludes-90-year-old-womans-legal-battle-to-reclaim-encroached-land-in-kannur/article71869506.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/kerala/kerala-high-court-concludes-90-year-old-womans-legal-battle-to-reclaim-encroached-land-in-kannur/article71869506.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-5"
-        },
-        {
-          "prompt": {
-            "en": "What were the key topics discussed during the security review meeting chaired by Amit Shah on Manipur?",
-            "hi": "मणिपुर पर अमित शाह की अध्यक्षता में हुई सुरक्षा समीक्षा बैठक में किन प्रमुख विषयों पर चर्चा हुई?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Economic development projects and infrastructure upgrades.",
-                "hi": "आर्थिक विकास परियोजनाएं और बुनियादी ढांचे का उन्नयन।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Agricultural reforms and food security measures.",
-                "hi": "कृषि सुधार एवं खाद्य सुरक्षा उपाय।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Cross-border trade agreements and regional cooperation.",
-                "hi": "सीमा पार व्यापार समझौते और क्षेत्रीय सहयोग।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Recent violence involving Naga and Kuki communities and deployment of security forces.",
-                "hi": "हाल की हिंसा में नागा और कुकी समुदाय शामिल हैं और सुरक्षा बलों की तैनाती हुई है।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The source explicitly mentions, 'The meeting discusses recent spate of violence involving Naga and Kuki communities and deployment of security forces in areas witnessing fresh violence'.\nSource: https://www.thehindu.com/news/national/amit-shah-chairs-security-review-meeting-on-manipur/article71870069.ece",
-            "hi": "सूत्र ने स्पष्ट रूप से उल्लेख किया है, 'बैठक में नागा और कुकी समुदायों से जुड़ी हालिया हिंसा और ताजा हिंसा वाले क्षेत्रों में सुरक्षा बलों की तैनाती पर चर्चा हुई।'\nस्रोत: https://www.thehindu.com/news/national/amit-shah-chairs-security-review-meeting-on-manipur/article71870069.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/amit-shah-chairs-security-review-meeting-on-manipur/article71870069.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-6"
-        },
-        {
-          "prompt": {
-            "en": "Beyond shopping and food, what additional benefits does the Saras mela offer to visitors and participants?",
-            "hi": "खरीदारी और भोजन के अलावा, सरस मेला आगंतुकों और प्रतिभागियों को क्या अतिरिक्त लाभ प्रदान करता है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Workshops on traditional arts and crafts only.",
-                "hi": "केवल पारंपरिक कला और शिल्प पर कार्यशालाएँ।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Lessons in health and nutrition, and a platform for women entrepreneurs and young students.",
-                "hi": "स्वास्थ्य और पोषण में पाठ, और महिला उद्यमियों और युवा छात्रों के लिए एक मंच।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Free medical check-ups and legal aid services.",
-                "hi": "निःशुल्क चिकित्सा जांच और कानूनी सहायता सेवाएँ।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Seminars on financial planning and investment strategies.",
-                "hi": "वित्तीय योजना और निवेश रणनीतियों पर सेमिनार।"
+                "en": "More than 100 million"
               }
             }
           ],
           "correct_option_id": "b",
           "explanation": {
-            "en": "The excerpt states, 'the fair offers visitors lessons in health and nutrition, while giving women entrepreneurs and young students a platform to explore new opportunities'.\nSource: https://www.thehindu.com/news/national/kerala/innovation-enterprise-and-tradition-come-together-at-saras-mela/article71869326.ece",
-            "hi": "अंश में कहा गया है, 'मेला आगंतुकों को स्वास्थ्य और पोषण में सबक प्रदान करता है, जबकि महिला उद्यमियों और युवा छात्रों को नए अवसरों का पता लगाने के लिए एक मंच देता है।'\nस्रोत: https://www.thehindu.com/news/national/kerala/innovation-enterprise-and-tradition-come-together-at-saras-mela/article71869326.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/kerala/innovation-enterprise-and-tradition-come-together-at-saras-mela/article71869326.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-7"
-        },
-        {
-          "prompt": {
-            "en": "What is the potential role of AI, as suggested by 'Adalat AI' and 'Nyaay AI', in the Indian judicial system?",
-            "hi": "भारतीय न्यायिक प्रणाली में 'अदालत एआई' और 'न्याय एआई' द्वारा सुझाए गए एआई की संभावित भूमिका क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "To assist in unclogging courts and delivering quicker justice.",
-                "hi": "अदालतों में रुकावटें दूर करने और त्वरित न्याय दिलाने में सहायता करना।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "To replace human judges and lawyers entirely.",
-                "hi": "मानव न्यायाधीशों और वकीलों को पूरी तरह से प्रतिस्थापित करना।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "To introduce new forms of digital evidence.",
-                "hi": "डिजिटल साक्ष्य के नए रूप पेश करना।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "To automate the process of filing legal appeals.",
-                "hi": "कानूनी अपील दायर करने की प्रक्रिया को स्वचालित करना।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The source asks, 'Can AI help unclog India's courts and deliver quicker justice?', indicating this as its potential role.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-            "hi": "सूत्र पूछता है, 'क्या एआई भारत की अदालतों की रुकावटें दूर करने और त्वरित न्याय दिलाने में मदद कर सकता है?', यह इसकी संभावित भूमिका के रूप में इंगित करता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
+            "en": "The excerpt explicitly states that 'Indian courts have more than 50 million pending cases'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+            "hi": null
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-30-8"
+          "id": "2026-12-31-5"
         },
         {
           "prompt": {
-            "en": "According to analysts, what could be a consequence of the U.S. attack on Cuba for India?",
-            "hi": "विश्लेषकों के मुताबिक क्यूबा पर अमेरिकी हमले का भारत पर क्या असर हो सकता है?"
+            "en": "What is the primary objective of AI tools like 'Adalat AI' and 'Nyaay AI' in the Indian judicial system?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "A direct military alliance between India and Cuba.",
-                "hi": "भारत और क्यूबा के बीच सीधा सैन्य गठबंधन।"
+                "en": "To replace human judges"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "An indirect impact on India.",
-                "hi": "भारत पर अप्रत्यक्ष प्रभाव."
+                "en": "To automate the entire legal process"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Significant economic benefits for India.",
-                "hi": "भारत के लिए महत्वपूर्ण आर्थिक लाभ।"
+                "en": "To provide legal advice to the public"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Increased tourism from Cuba to India.",
-                "hi": "क्यूबा से भारत में पर्यटन बढ़ा।"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The title explicitly states, 'U.S. attack on Cuba may have indirect impact on India, say analysts'.\nSource: https://www.thehindu.com/business/us-attack-on-cuba-may-have-indirect-impact-on-india-say-analysts/article71869876.ece",
-            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'यू.एस. विश्लेषकों का कहना है कि क्यूबा पर हमले का भारत पर अप्रत्यक्ष असर हो सकता है।\nस्रोत: https://www.thehindu.com/business/us-attack-on-cuba-may-have-indirect-impact-on-india-say-analysts/article71869876.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/business/us-attack-on-cuba-may-have-indirect-impact-on-india-say-analysts/article71869876.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-21"
-        },
-        {
-          "prompt": {
-            "en": "What is a consequence of Hasina’s failed homecoming, according to the source?",
-            "hi": "सूत्र के अनुसार, हसीना की असफल घर वापसी का परिणाम क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "It has strengthened India's ties with Dhaka.",
-                "hi": "इससे ढाका के साथ भारत के रिश्ते मजबूत हुए हैं।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "It has exposed India’s risky bet on the Awami League and strained ties with Dhaka.",
-                "hi": "इसने अवामी लीग पर भारत के जोखिम भरे दांव और ढाका के साथ तनावपूर्ण संबंधों को उजागर कर दिया है।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "It has led to a new trade agreement between India and Bangladesh.",
-                "hi": "इससे भारत और बांग्लादेश के बीच एक नया व्यापार समझौता हुआ है।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "It has resulted in increased regional stability.",
-                "hi": "इसके परिणामस्वरूप क्षेत्रीय स्थिरता बढ़ी है।"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt states, 'Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, 'हसीना की असफल घर वापसी अवामी लीग पर भारत के जोखिम भरे दांव को उजागर करती है और ढाका के साथ संबंधों में तनाव लाती है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-22"
-        },
-        {
-          "prompt": {
-            "en": "In relation to what specific issue was former Kolkata Mayor and Bengal Minister Firhad Hakim summoned by the CBI?",
-            "hi": "कोलकाता के पूर्व मेयर और बंगाल के मंत्री फिरहाद हकीम को किस विशेष मुद्दे के संबंध में सीबीआई ने तलब किया था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "A municipal corporation recruitment scam.",
-                "hi": "नगर निगम भर्ती घोटाला."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "An illegal mining case.",
-                "hi": "अवैध खनन का मामला."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "A public works tender irregularity.",
-                "hi": "लोक निर्माण निविदा में अनियमितता।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "A land allocation scam.",
-                "hi": "भूमि आवंटन घोटाला."
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt states that Firhad Hakim 'was summoned in relation to the municipal corporation recruitment scam', directly identifying the reason for his summons.\nSource: https://www.thehindu.com/news/national/west-bengal/former-kolkata-mayor-and-bengal-minister-firhad-hakim-appears-before-cbi/article71869097.ece",
-            "hi": "अंश में कहा गया है कि फिरहाद हकीम को 'नगर निगम भर्ती घोटाले के संबंध में तलब किया गया था', जो सीधे तौर पर उनके समन के कारण की पहचान करता है।\nस्रोत: https://www.thehindu.com/news/national/west-bengal/former-kolkata-mayor-and-bengal-minister-firhad-hakim-appears-before-cbi/article71869097.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/west-bengal/former-kolkata-mayor-and-bengal-minister-firhad-hakim-appears-before-cbi/article71869097.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-27"
-        },
-        {
-          "prompt": {
-            "en": "What specific materials are in short supply due to the crushers' strike in Karnataka, affecting construction projects?",
-            "hi": "कर्नाटक में क्रशरों की हड़ताल के कारण किन विशिष्ट सामग्रियों की आपूर्ति कम है, जिससे निर्माण परियोजनाएं प्रभावित हो रही हैं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Cement and steel",
-                "hi": "सीमेंट और स्टील"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Bricks and timber",
-                "hi": "ईंटें और लकड़ी"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Concrete and aggregates",
-                "hi": "कंक्रीट और समुच्चय"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Jelly stones and manufactured sand (M-sand)",
-                "hi": "जेली पत्थर और निर्मित रेत (एम-रेत)"
+                "en": "To help unclog India's courts and deliver quicker justice"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The source explicitly states that construction projects have come to a standstill 'because of shortage of jelly stones and manufactured sand (M-sand).'\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
-            "hi": "सूत्र ने स्पष्ट रूप से कहा है कि निर्माण परियोजनाएं 'जेली स्टोन और निर्मित रेत (एम-रेत) की कमी के कारण रुकी हुई हैं।'\nस्रोत: https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-28"
-        },
-        {
-          "prompt": {
-            "en": "What was the specific request made by Maulana Rehmatullah Qasim to the locals of Sonamarg regarding stranded tourists?",
-            "hi": "फंसे हुए पर्यटकों के संबंध में मौलाना रहमतुल्लाह कासिम द्वारा सोनमर्ग के स्थानीय लोगों से किया गया विशिष्ट अनुरोध क्या था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "To provide financial compensation to the tourists.",
-                "hi": "पर्यटकों को वित्तीय मुआवजा प्रदान करना।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "To come forward and provide necessary help to tourists and “ensure their safe stay”.",
-                "hi": "आगे आकर पर्यटकों को आवश्यक सहायता प्रदान करना और \"उनका सुरक्षित रहना सुनिश्चित करना\"।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "To arrange for their immediate evacuation by air.",
-                "hi": "हवाई मार्ग से उनकी तत्काल निकासी की व्यवस्था करना।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "To organize protests demanding government intervention for the tourists.",
-                "hi": "पर्यटकों के लिए सरकारी हस्तक्षेप की मांग करते हुए विरोध प्रदर्शन आयोजित करना।"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt states that Maulana Rehmatullah Qasim appealed to locals 'to come forward and provide necessary help to tourists and “ensure their safe stay”'.\nSource: https://www.thehindu.com/news/national/jammu-and-kashmir/open-maqtabs-madrasas-of-mosques-for-stranded-tourists-kashmir-clergy-amid-winter-fury/article71869915.ece",
-            "hi": "अंश में कहा गया है कि मौलाना रहमतुल्ला कासिम ने स्थानीय लोगों से आगे आने और पर्यटकों को आवश्यक सहायता प्रदान करने और \"उनका सुरक्षित रहना सुनिश्चित करने\" की अपील की।\nस्रोत: https://www.thehindu.com/news/national/jammu-and-kashmir/open-maqtabs-madrasas-of-mosques-for-stranded-tourists-kashmir-clergy-amid-winter-fury/article71869915.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/jammu-and-kashmir/open-maqtabs-madrasas-of-mosques-for-stranded-tourists-kashmir-clergy-amid-winter-fury/article71869915.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-29"
-        },
-        {
-          "prompt": {
-            "en": "Which two policies did the West Bengal Chief Minister announce would be made mandatory in all schools?",
-            "hi": "पश्चिम बंगाल की मुख्यमंत्री ने किन दो नीतियों को सभी स्कूलों में अनिवार्य बनाने की घोषणा की?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Sports education and vocational training.",
-                "hi": "खेल शिक्षा एवं व्यावसायिक प्रशिक्षण।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Health check-ups and nutritional meals.",
-                "hi": "स्वास्थ्य जांच एवं पौष्टिक भोजन।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Digital literacy and environmental studies.",
-                "hi": "डिजिटल साक्षरता और पर्यावरण अध्ययन।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Uniform Civil Code (UCC) and Vande Mataram.",
-                "hi": "समान नागरिक संहिता (यूसीसी) और वंदे मातरम।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The West Bengal Chief Minister stated, 'Will implement UCC, Vande Mataram mandatory in all schools'.\nSource: https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece",
-            "hi": "पश्चिम बंगाल की मुख्यमंत्री ने कहा, 'सभी स्कूलों में यूसीसी, वंदे मातरम अनिवार्य लागू करेंगे।'\nस्रोत: https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-30"
-        },
-        {
-          "prompt": {
-            "en": "What was the name of the event organized by Sanatan Sanskriti Parishad at the Brigade Parade Grounds in Kolkata?",
-            "hi": "कोलकाता के ब्रिगेड परेड मैदान में सनातन संस्कृति परिषद द्वारा आयोजित कार्यक्रम का नाम क्या था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "The Kolkata Cultural Festival.",
-                "hi": "कोलकाता सांस्कृतिक महोत्सव."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "The Grand Gita Mahotsav.",
-                "hi": "भव्य गीता महोत्सव."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "The National Spiritual Conclave.",
-                "hi": "राष्ट्रीय आध्यात्मिक सम्मेलन."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "‘10 lakh konthe Gitapath o Gita Utsav (Gita recitation in 10 lakh voices)’.",
-                "hi": "'10 लाख कोंठे गीतापाठ ओ गीता उत्सव (10 लाख स्वरों में गीता पाठ)'।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt explicitly names the event as '10 lakh konthe Gitapath o Gita Utsav (Gita recitation in 10 lakh voices)'.\nSource: https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece",
-            "hi": "अंश में स्पष्ट रूप से इस आयोजन का नाम '10 लाख कोन्थे गीतापाठ ओ गीता उत्सव (10 लाख स्वरों में गीता पाठ)' रखा गया है।\nस्रोत: https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-31"
-        },
-        {
-          "prompt": {
-            "en": "What action was taken regarding Bhopal Metro pillars found to be two to three inches off their designated alignment?",
-            "hi": "भोपाल मेट्रो के खंभे अपने निर्धारित संरेखण से दो से तीन इंच दूर पाए जाने पर क्या कार्रवाई की गई?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "They were being demolished and rebuilt.",
-                "hi": "उन्हें तोड़कर दोबारा बनाया जा रहा था."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "They were adjusted using hydraulic jacks.",
-                "hi": "उन्हें हाइड्रोलिक जैक का उपयोग करके समायोजित किया गया था।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "They were painted to conceal the error.",
-                "hi": "गलती छुपाने के लिए उन्हें पेंट किया गया था।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "They were reinforced with additional steel structures.",
-                "hi": "उन्हें अतिरिक्त इस्पात संरचनाओं के साथ मजबूत किया गया।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The source states that the pillars 'were being demolished and rebuilt' due to being off alignment.\nSource: https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece",
-            "hi": "सूत्र का कहना है कि खंभों को असंरेखित होने के कारण 'गिराया जा रहा था और फिर से बनाया जा रहा था।'\nस्रोत: https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-32"
-        },
-        {
-          "prompt": {
-            "en": "What is the current state of pending cases in Indian courts, as mentioned in the excerpt?",
-            "hi": "जैसा कि अंश में बताया गया है, भारतीय अदालतों में लंबित मामलों की वर्तमान स्थिति क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Less than 10 million pending cases.",
-                "hi": "10 मिलियन से भी कम लंबित मामले।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Approximately 25 million pending cases.",
-                "hi": "लगभग 25 मिलियन लंबित मामले।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "More than 50 million pending cases.",
-                "hi": "50 मिलियन से अधिक लंबित मामले।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Around 100 million pending cases.",
-                "hi": "लगभग 100 मिलियन लंबित मामले।"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The source explicitly states, 'Indian courts have more than 50 million pending cases'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-            "hi": "सूत्र ने स्पष्ट रूप से कहा, 'भारतीय अदालतों में 50 मिलियन से अधिक मामले लंबित हैं।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
+            "en": "The source asks, 'Can AI help unclog India's courts and deliver quicker justice?', indicating this as the primary objective.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+            "hi": null
           },
           "section": "National Affairs, Policy & Governance",
           "source_label": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-30-33"
+          "id": "2026-12-31-6"
         },
         {
           "prompt": {
-            "en": "According to a Parliament Committee, which government entity bears the primary responsibility for reporting and enforcing against illegal mining?",
-            "hi": "संसद समिति के अनुसार, कौन सी सरकारी इकाई अवैध खनन के खिलाफ रिपोर्ट करने और लागू करने की प्राथमिक जिम्मेदारी निभाती है?"
+            "en": "DCM Parameshwara termed the Centre's deduction of SDRF from drought assistance as a \"betrayal of spirit of cooperative federalism.\" What was the total drought assistance approved by the Centre?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "State governments’.",
-                "hi": "राज्य सरकारें'."
+                "en": "₹1,195.55 crore"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "The Central Ministry of Mines.",
-                "hi": "केंद्रीय खान मंत्रालय."
+                "en": "₹2,762.28 crore"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "The Indian Bureau of Mines.",
-                "hi": "भारतीय खान ब्यूरो।"
+                "en": "₹5,153.38 crore"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Local district administrations.",
-                "hi": "स्थानीय जिला प्रशासन."
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The Parliament Committee stated that 'State governments’ have primary responsibility for reporting illegal mining, enforcement'.\nSource: https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
-            "hi": "संसदीय समिति ने कहा कि अवैध खनन, प्रवर्तन की रिपोर्ट करने की प्राथमिक जिम्मेदारी 'राज्य सरकारों' की है।'\nस्रोत: https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-34"
-        },
-        {
-          "prompt": {
-            "en": "How many cases of illegal mining were detected across twelve states in fiscal year 2025-26, according to data presented to a Parliament Committee?",
-            "hi": "संसद समिति को प्रस्तुत आंकड़ों के अनुसार, वित्तीय वर्ष 2025-26 में बारह राज्यों में अवैध खनन के कितने मामले पकड़े गए?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "12,960 cases.",
-                "hi": "12,960 मामले."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "62,960 cases.",
-                "hi": "62,960 मामले."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "36,334 cases.",
-                "hi": "36,334 मामले."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "1,59,660 cases.",
-                "hi": "1,59,660 मामले."
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The data presented to the committee showed 'twelve states cumulatively detected 62,960 cases of illegal mining in fiscal year 2025-26'.\nSource: https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
-            "hi": "समिति को प्रस्तुत आंकड़ों से पता चला कि 'बारह राज्यों ने वित्तीय वर्ष 2025-26 में कुल मिलाकर अवैध खनन के 62,960 मामलों का पता लगाया।'\nस्रोत: https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-35"
-        },
-        {
-          "prompt": {
-            "en": "Which Ministry sanctioned ₹1,177 crore for the installation of 11,864 EV chargers under the PM e-Drive scheme?",
-            "hi": "किस मंत्रालय ने पीएम ई-ड्राइव योजना के तहत 11,864 ईवी चार्जर की स्थापना के लिए ₹1,177 करोड़ मंजूर किए?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Ministry of Power.",
-                "hi": "विद्युत मंत्रालय."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Ministry of Road Transport and Highways.",
-                "hi": "सड़क परिवहन और राजमार्ग मंत्रालय।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Ministry of New and Renewable Energy.",
-                "hi": "नवीन और नवीकरणीय ऊर्जा मंत्रालय।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Heavy Industries Ministry.",
-                "hi": "भारी उद्योग मंत्रालय."
+                "en": "₹3,957.83 crore"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The title of the source explicitly states, 'Heavy Industries Ministry sanctions ₹1,177 crore for installation of 11,864 EV chargers'.\nSource: https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
-            "hi": "स्रोत के शीर्षक में स्पष्ट रूप से कहा गया है, 'भारी उद्योग मंत्रालय ने 11,864 ईवी चार्जर की स्थापना के लिए ₹1,177 करोड़ की मंजूरी दी।'\nस्रोत: https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece"
+            "en": "The title states, 'Centre approves drought assistance of ₹3,957.83 crore to Karnataka'.\nSource: https://www.thehindu.com/news/national/karnataka/centre-approves-drought-assistance-of-395783-crore-to-karnataka-but-deducts-sdrf-of-119555-crore/article71873937.ece",
+            "hi": null
           },
           "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/centre-approves-drought-assistance-of-395783-crore-to-karnataka-but-deducts-sdrf-of-119555-crore/article71873937.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-30-36"
+          "id": "2026-12-31-7"
         },
         {
           "prompt": {
-            "en": "What is the total allocation for the deployment of public EV charging infrastructure under the PM e-Drive scheme?",
-            "hi": "पीएम ई-ड्राइव योजना के तहत सार्वजनिक ईवी चार्जिंग बुनियादी ढांचे की तैनाती के लिए कुल आवंटन कितना है?"
+            "en": "CPI(M) leader Madhusoodanan was arrested over a controversial speech delivered at a public meeting. What was the purpose of this public meeting?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "₹2,000 crore.",
-                "hi": "₹2,000 करोड़।"
+                "en": "To protest against a government policy"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "₹1,177 crore.",
-                "hi": "₹1,177 करोड़।"
+                "en": "To mark Koothuparamba Martyr’s Day"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "₹11,864 crore.",
-                "hi": "₹11,864 करोड़।"
+                "en": "To celebrate a party anniversary"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "₹500 crore.",
-                "hi": "₹500 करोड़।"
+                "en": "To launch an election campaign"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states that the speech was delivered at 'a public meeting organised on November 25 to mark Koothuparamba Martyr’s Day'.\nSource: https://www.thehindu.com/news/national/kerala/cpim-leader-madhusoodanan-arrested-over-controversial-speech-released-on-bail/article71873989.ece",
+            "hi": null
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/kerala/cpim-leader-madhusoodanan-arrested-over-controversial-speech-released-on-bail/article71873989.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-31-8"
+        },
+        {
+          "prompt": {
+            "en": "The Karnataka government's anger over the SDRF deduction was expressed by whom?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The Chief Minister"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The Finance Minister"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The Home Minister"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "DCM Parameshwara"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The source explicitly states, 'DCM Parameshwara terms it as financial injustice'.\nSource: https://www.thehindu.com/news/national/karnataka/centre-approves-drought-assistance-of-395783-crore-to-karnataka-but-deducts-sdrf-of-119555-crore/article71873937.ece",
+            "hi": null
+          },
+          "section": "National Affairs, Policy & Governance",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/centre-approves-drought-assistance-of-395783-crore-to-karnataka-but-deducts-sdrf-of-119555-crore/article71873937.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2026-12-31-9"
+        },
+        {
+          "prompt": {
+            "en": "The Delimitation Commission is assisted by associate members. How many Lok Sabha members are nominated as associate members?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Five"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Three"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Four"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Two"
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
-            "en": "The Minister of State for Heavy Industries and Steel stated, 'The scheme provides an allocation of ₹2,000 crore for the deployment of public EV charging infrastructure across the country'.\nSource: https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
-            "hi": "भारी उद्योग और इस्पात राज्य मंत्री ने कहा, 'यह योजना देश भर में सार्वजनिक ईवी चार्जिंग बुनियादी ढांचे की तैनाती के लिए ₹2,000 करोड़ का आवंटन प्रदान करती है।'\nस्रोत: https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece"
+            "en": "The excerpt states, 'Five Lok Sabha members and five MLAs from each State will be nominated as associate members'.\nSource: https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
+            "hi": null
           },
           "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
+          "source_label": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2026-12-30-37"
-        },
-        {
-          "prompt": {
-            "en": "How many accused individuals has the CBI filed chargesheets against in the Gain Bitcoin cases?",
-            "hi": "गेन बिटकॉइन मामलों में सीबीआई ने कितने आरोपी व्यक्तियों के खिलाफ आरोप पत्र दायर किया है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "10 accused.",
-                "hi": "10 आरोपी."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "15 accused.",
-                "hi": "15 आरोपी."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "23 accused.",
-                "hi": "23 आरोपी."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "30 accused.",
-                "hi": "30 आरोपी."
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The source title states, 'CBI files chargesheets against 23 accused in Gain Bitcoin cases'.\nSource: https://www.thehindu.com/news/national/cbi-files-chargesheets-against-23-accused-in-gain-bitcoin-cases-involving-over-159-lakh-bitcoins/article71869184.ece",
-            "hi": "स्रोत शीर्षक में कहा गया है, 'सीबीआई ने गेन बिटकॉइन मामलों में 23 आरोपियों के खिलाफ आरोपपत्र दायर किया।'\nस्रोत: https://www.thehindu.com/news/national/cbi-files-chargesheets-against-23-accused-in-gain-bitcoin-cases-involving-over-159-lakh-bitcoins/article71869184.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/cbi-files-chargesheets-against-23-accused-in-gain-bitcoin-cases-involving-over-159-lakh-bitcoins/article71869184.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-38"
-        },
-        {
-          "prompt": {
-            "en": "What economic activities in Karnataka have been affected by the ongoing crushers’ strike?",
-            "hi": "क्रशरों की चल रही हड़ताल से कर्नाटक में कौन सी आर्थिक गतिविधियाँ प्रभावित हुई हैं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Civil works and private construction projects.",
-                "hi": "सिविल कार्य और निजी निर्माण परियोजनाएँ।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "IT services and software development.",
-                "hi": "आईटी सेवाएँ और सॉफ्टवेयर विकास।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Tourism and hospitality services.",
-                "hi": "पर्यटन और आतिथ्य सेवाएँ।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Agricultural production and food processing.",
-                "hi": "कृषि उत्पादन एवं खाद्य प्रसंस्करण।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt states, 'The strike has already affected civil works and private construction projects across the State'.\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
-            "hi": "अंश में कहा गया है, 'हड़ताल ने पहले ही राज्य भर में सिविल कार्यों और निजी निर्माण परियोजनाओं को प्रभावित किया है।'\nस्रोत: https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece"
-          },
-          "section": "National Affairs, Policy & Governance",
-          "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-39"
+          "id": "2026-12-31-10"
         }
       ],
       "quarantined": [],
@@ -1187,1835 +474,34 @@
         "AI-generated from linked public news sources. Check important facts against the source."
       ],
       "release_wave": 1,
-      "release_at": "2026-12-30T06:30:00+05:30"
-    },
-    {
-      "title": "Economy, Business & Finance",
-      "source_filename": "daily-2026-12-30.json",
-      "questions": [
-        {
-          "prompt": {
-            "en": "What recent action has the RBI taken concerning digital frauds?",
-            "hi": "डिजिटल धोखाधड़ी के संबंध में RBI ने हाल ही में क्या कार्रवाई की है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Issued amended directions to curb digital frauds.",
-                "hi": "डिजिटल धोखाधड़ी पर अंकुश लगाने के लिए संशोधित निर्देश जारी किए।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Launched a new digital payment platform.",
-                "hi": "एक नया डिजिटल भुगतान प्लेटफ़ॉर्म लॉन्च किया गया।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Imposed a ban on all digital transactions.",
-                "hi": "सभी डिजिटल लेनदेन पर प्रतिबंध लगा दिया."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Initiated a public awareness campaign about online safety.",
-                "hi": "ऑनलाइन सुरक्षा के बारे में जन जागरूकता अभियान शुरू किया।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The title explicitly states, 'RBI issues issues amended directions to curb digital frauds'.\nSource: https://www.thehindu.com/business/rbi-issues-issues-amended-directions-to-curb-digital-frauds/article71870174.ece",
-            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'आरबीआई ने डिजिटल धोखाधड़ी पर अंकुश लगाने के लिए संशोधित निर्देश जारी किए हैं।'\nस्रोत: https://www.thehindu.com/business/rbi-issues-issues-amended-directions-to-curb-digital-frauds/article71870174.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/rbi-issues-issues-amended-directions-to-curb-digital-frauds/article71870174.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-9"
-        },
-        {
-          "prompt": {
-            "en": "Which regulatory body has granted approval to Jio Allianz General Insurance to commence business?",
-            "hi": "किस नियामक संस्था ने जियो एलियांज जनरल इंश्योरेंस को व्यवसाय शुरू करने की मंजूरी दे दी है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Reserve Bank of India (RBI).",
-                "hi": "भारतीय रिजर्व बैंक (आरबीआई)।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Securities and Exchange Board of India (SEBI).",
-                "hi": "भारतीय प्रतिभूति एवं विनिमय बोर्ड (सेबी)।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Ministry of Finance.",
-                "hi": "वित्त मंत्रालय."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Insurance Regulatory and Development Authority of India (IRDAI).",
-                "hi": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI)।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The title clearly states, 'Jio Allianz General Insurance gets IRDAI approval for business'.\nSource: https://www.thehindu.com/business/jio-allianz-general-insurance-gets-irdai-approval-for-business/article71869624.ece",
-            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, 'जियो एलियांज जनरल इंश्योरेंस को कारोबार के लिए IRDAI की मंजूरी मिल गई है।'\nस्रोत: https://www.thehindu.com/business/jio-allianz-general-insurance-gets-irdai-approval-for-business/article71869624.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/jio-allianz-general-insurance-gets-irdai-approval-for-business/article71869624.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-10"
-        },
-        {
-          "prompt": {
-            "en": "What is the deadline set by an RBI report for banks to adopt post-quantum cryptography?",
-            "hi": "पोस्ट-क्वांटम क्रिप्टोग्राफी को अपनाने के लिए बैंकों के लिए RBI रिपोर्ट द्वारा निर्धारित समय सीमा क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "By 2029.",
-                "hi": "2029 तक."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "By 2028.",
-                "hi": "2028 तक."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "By 2027.",
-                "hi": "2027 तक."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "By 2030.",
-                "hi": "2030 तक."
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The source states, 'An RBI report has called on banks to adopt post-quantum cryptography by 2029'.\nSource: https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
-            "hi": "सूत्र का कहना है, 'आरबीआई की एक रिपोर्ट में बैंकों से 2029 तक पोस्ट-क्वांटम क्रिप्टोग्राफी अपनाने का आह्वान किया गया है।'\nस्रोत: https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-11"
-        },
-        {
-          "prompt": {
-            "en": "What is the primary threat that post-quantum cryptography aims to guard against, according to the RBI report?",
-            "hi": "आरबीआई की रिपोर्ट के अनुसार, प्राथमिक खतरा क्या है जिससे पोस्ट-क्वांटम क्रिप्टोग्राफी का बचाव करना है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Traditional cyberattacks.",
-                "hi": "पारंपरिक साइबर हमले."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Insider trading.",
-                "hi": "अंदरूनी व्यापार."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "The threat posed by quantum computers.",
-                "hi": "क्वांटम कंप्यूटर से उत्पन्न खतरा।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Financial market volatility.",
-                "hi": "वित्तीय बाज़ार में अस्थिरता."
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt states that post-quantum cryptography is to 'guard against the threat posed by quantum computers'.\nSource: https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
-            "hi": "अंश में कहा गया है कि पोस्ट-क्वांटम क्रिप्टोग्राफी 'क्वांटम कंप्यूटरों द्वारा उत्पन्न खतरे से बचाव' के लिए है।\nस्रोत: https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-12"
-        },
-        {
-          "prompt": {
-            "en": "What interim security measure has the Controller of Certifying Authorities directed for new electronic signature certificates?",
-            "hi": "नए इलेक्ट्रॉनिक हस्ताक्षर प्रमाणपत्रों के लिए प्रमाणन प्राधिकारियों के नियंत्रक ने किस अंतरिम सुरक्षा उपाय का निर्देश दिया है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "To use biometric authentication.",
-                "hi": "बायोमेट्रिक प्रमाणीकरण का उपयोग करने के लिए."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "To implement multi-factor authentication.",
-                "hi": "बहु-कारक प्रमाणीकरण लागू करना।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "To encrypt all digital communications.",
-                "hi": "सभी डिजिटल संचार को एन्क्रिप्ट करने के लिए।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "To use longer keys.",
-                "hi": "लंबी कुंजियों का उपयोग करने के लिए."
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The source mentions, 'the Controller of Certifying Authorities has directed that all new electronic signature certificates use longer keys as an interim security measure'.\nSource: https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
-            "hi": "सूत्र का उल्लेख है, 'प्रमाणीकरण प्राधिकारियों के नियंत्रक ने निर्देश दिया है कि सभी नए इलेक्ट्रॉनिक हस्ताक्षर प्रमाणपत्र अंतरिम सुरक्षा उपाय के रूप में लंबी कुंजियों का उपयोग करते हैं।'\nस्रोत: https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-13"
-        },
-        {
-          "prompt": {
-            "en": "What was the initial assessment by the police regarding the California Sikh temple shooting?",
-            "hi": "कैलिफ़ोर्निया सिख मंदिर में गोलीबारी के संबंध में पुलिस का प्रारंभिक आकलन क्या था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "It was a hate crime targeting the Sikh community.",
-                "hi": "यह सिख समुदाय को निशाना बनाकर किया गया घृणा अपराध था।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "The motive was directly linked to international terrorism.",
-                "hi": "मकसद सीधे तौर पर अंतरराष्ट्रीय आतंकवाद से जुड़ा था।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "It was part of a larger pattern of violence.",
-                "hi": "यह हिंसा के एक बड़े पैटर्न का हिस्सा था।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "It appeared to be an isolated incident with no indication of intentional targeting of the Sikh community.",
-                "hi": "ऐसा प्रतीत होता है कि यह एक अलग घटना है जिसमें सिख समुदाय को जानबूझकर निशाना बनाने का कोई संकेत नहीं है।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt states, 'Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, 'पुलिस का कहना है कि रविवार की घटना अलग-थलग प्रतीत होती है और फिलहाल ऐसा कुछ भी नहीं है जिससे पता चले कि सिख समुदाय को जानबूझकर निशाना बनाया गया था।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-23"
-        },
-        {
-          "prompt": {
-            "en": "What reason did Donald Trump give for not signing the bill limiting AI chip exports?",
-            "hi": "डोनाल्ड ट्रम्प ने AI चिप निर्यात को सीमित करने वाले विधेयक पर हस्ताक्षर न करने का क्या कारण बताया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "It would harm the US domestic chip industry.",
-                "hi": "इससे अमेरिका के घरेलू चिप उद्योग को नुकसान होगा।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "It would damage the US relationship with China.",
-                "hi": "इससे चीन के साथ अमेरिका के रिश्ते खराब होंगे।'"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "It was unconstitutional.",
-                "hi": "यह असंवैधानिक था."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "It did not go far enough in restricting exports.",
-                "hi": "यह निर्यात को सीमित करने में बहुत आगे नहीं बढ़ पाया।"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The source states, 'Donald Trump said the bill would damage the US relationship with China'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-            "hi": "सूत्र का कहना है, 'डोनाल्ड ट्रंप ने कहा कि यह बिल चीन के साथ अमेरिका के रिश्ते को नुकसान पहुंचाएगा।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-24"
-        },
-        {
-          "prompt": {
-            "en": "What accusation did UN Secretary General António Guterres make against the US regarding its strike on Cuba?",
-            "hi": "संयुक्त राष्ट्र महासचिव एंटोनियो गुटेरेस ने क्यूबा पर हमले के संबंध में अमेरिका पर क्या आरोप लगाया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Breaching international law.",
-                "hi": "अंतरराष्ट्रीय कानून का उल्लंघन."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Violating trade agreements.",
-                "hi": "व्यापार समझौतों का उल्लंघन."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Breaching human rights.",
-                "hi": "मानवाधिकारों का उल्लंघन."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Endangering civilian lives.",
-                "hi": "नागरिक जीवन को खतरे में डालना।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt states, 'UN Secretary General António Guterres accused the US of breaching international law with the strike'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, 'संयुक्त राष्ट्र महासचिव एंटोनियो गुटेरेस ने अमेरिका पर हमले के साथ अंतरराष्ट्रीय कानून का उल्लंघन करने का आरोप लगाया।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-25"
-        },
-        {
-          "prompt": {
-            "en": "What specific action have top Democrats threatened in response to their dissatisfaction with the Trump administration's justification for the Cuba strikes?",
-            "hi": "क्यूबा हमलों के लिए ट्रम्प प्रशासन के औचित्य पर अपने असंतोष के जवाब में शीर्ष डेमोक्रेट्स ने किस विशिष्ट कार्रवाई की धमकी दी है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "To curb military funding.",
-                "hi": "सैन्य फंडिंग पर अंकुश लगाना।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "To increase military aid to Cuba.",
-                "hi": "क्यूबा को सैन्य सहायता बढ़ाना।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "To initiate impeachment proceedings against Trump.",
-                "hi": "ट्रंप के खिलाफ महाभियोग की कार्यवाही शुरू करने के लिए."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "To impose economic sanctions on Cuba.",
-                "hi": "क्यूबा पर आर्थिक प्रतिबंध लगाना."
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt states, 'Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding'.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, 'शीर्ष डेमोक्रेट्स का कहना है कि वे हमलों के लिए ट्रम्प प्रशासन के औचित्य से असंतुष्ट हैं और उन्होंने सैन्य फंडिंग पर अंकुश लगाने की धमकी दी है।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-26"
-        },
-        {
-          "prompt": {
-            "en": "What is the primary objective of the amended directions issued by the Reserve Bank of India (RBI)?",
-            "hi": "भारतीय रिज़र्व बैंक (RBI) द्वारा जारी संशोधित निर्देशों का प्राथमिक उद्देश्य क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "To curb digital frauds",
-                "hi": "डिजिटल धोखाधड़ी पर अंकुश लगाना"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "To enhance digital payment infrastructure",
-                "hi": "डिजिटल भुगतान अवसंरचना को बढ़ाना"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "To regulate cryptocurrency transactions",
-                "hi": "क्रिप्टोक्यूरेंसी लेनदेन को विनियमित करने के लिए"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "To promote financial inclusion",
-                "hi": "वित्तीय समावेशन को बढ़ावा देना"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The source explicitly states that the RBI \"issues issues amended directions to curb digital frauds\".\nSource: https://www.thehindu.com/business/rbi-issues-issues-amended-directions-to-curb-digital-frauds/article71870174.ece",
-            "hi": "सूत्र ने स्पष्ट रूप से कहा कि आरबीआई \"डिजिटल धोखाधड़ी पर अंकुश लगाने के लिए संशोधित निर्देश जारी करता है\"।\nस्रोत: https://www.thehindu.com/business/rbi-issues-issues-amended-directions-to-curb-digital-frauds/article71870174.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/rbi-issues-issues-amended-directions-to-curb-digital-frauds/article71870174.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-40"
-        },
-        {
-          "prompt": {
-            "en": "What was identified as the most common vulnerability exploit type affecting 70% of organizations in India's financial sector last month?",
-            "hi": "पिछले महीने भारत के वित्तीय क्षेत्र में 70% संगठनों को प्रभावित करने वाले सबसे आम भेद्यता शोषण प्रकार के रूप में क्या पहचाना गया था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Information Disclosure",
-                "hi": "सूचना प्रकटीकरण"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Malware injection",
-                "hi": "मैलवेयर इंजेक्शन"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Phishing attacks",
-                "hi": "फ़िशिंग हमले"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Denial of Service",
-                "hi": "सेवा से इनकार"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The study mentioned in the source found that \"Information Disclosure was the most common vulnerability exploit type, affecting 70% of organisations\" in India's financial sector.\nSource: https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece",
-            "hi": "स्रोत में उल्लिखित अध्ययन में पाया गया कि भारत के वित्तीय क्षेत्र में \"सूचना प्रकटीकरण सबसे आम भेद्यता शोषण प्रकार था, जिसने 70% संगठनों को प्रभावित किया\"।\nस्रोत: https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-41"
-        },
-        {
-          "prompt": {
-            "en": "What is the current situation of the discount retailer Poundstretcher, as reported?",
-            "hi": "जैसा कि रिपोर्ट किया गया है, डिस्काउंट रिटेलर पाउंडस्ट्रेचर की वर्तमान स्थिति क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Expanding its operations",
-                "hi": "अपने कार्यों का विस्तार करना"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "On the brink of administration",
-                "hi": "प्रशासन के कगार पर"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Announcing record profits",
-                "hi": "रिकॉर्ड मुनाफ़े की घोषणा"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Acquired by a larger firm",
-                "hi": "एक बड़ी फर्म द्वारा अधिग्रहण किया गया"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The source states that \"Discount retailer Poundstretcher on brink of administration\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-            "hi": "सूत्र का कहना है कि \"डिस्काउंट रिटेलर पाउंडस्ट्रेचर प्रशासन के कगार पर है\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-42"
-        },
-        {
-          "prompt": {
-            "en": "What do consumers have various rights for, especially during the holiday season, as mentioned in the article?",
-            "hi": "जैसा कि लेख में बताया गया है, उपभोक्ताओं के पास विशेष रूप से छुट्टियों के मौसम के दौरान विभिन्न अधिकार क्या हैं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Price matching",
-                "hi": "मूल्य मिलान"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Free shipping",
-                "hi": "मुफ़्त शिपिंग"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Returns, exchanges or refunds",
-                "hi": "रिटर्न, एक्सचेंज या रिफंड"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Extended warranties",
-                "hi": "विस्तारित वारंटी"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The article mentions that \"Consumers have various rights for returns, exchanges or refunds\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-            "hi": "लेख में उल्लेख किया गया है कि \"उपभोक्ताओं के पास रिटर्न, एक्सचेंज या रिफंड के लिए विभिन्न अधिकार हैं\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-43"
-        },
-        {
-          "prompt": {
-            "en": "What led to the closure of the historic Paris BHV department store after 170 years?",
-            "hi": "170 वर्षों के बाद ऐतिहासिक पेरिस बीएचवी डिपार्टमेंट स्टोर को बंद करने का क्या कारण है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Years of difficulties and recent failed takeover bids",
-                "hi": "वर्षों की कठिनाइयाँ और हाल ही में असफल अधिग्रहण बोलियाँ"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Government regulations",
-                "hi": "सरकारी नियम"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "A shift to online-only sales",
-                "hi": "केवल-ऑनलाइन बिक्री की ओर बदलाव"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "A change in ownership",
-                "hi": "स्वामित्व में परिवर्तन"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The source states that \"The closure of the famous store... follows years of difficulties and recent failed takeover bids\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-            "hi": "सूत्र का कहना है कि \"प्रसिद्ध स्टोर का बंद होना... वर्षों की कठिनाइयों और हाल ही में असफल अधिग्रहण बोलियों के बाद हुआ है\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-44"
-        },
-        {
-          "prompt": {
-            "en": "How many weekly cyberattacks per organization does India's financial sector face, according to Check Point?",
-            "hi": "चेक प्वाइंट के अनुसार, भारत के वित्तीय क्षेत्र को प्रति संगठन कितने साप्ताहिक साइबर हमलों का सामना करना पड़ता है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "97",
-                "hi": "97"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "70",
-                "hi": "70"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "3,697",
-                "hi": "3,697"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "10",
-                "hi": "10"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "Check Point reported that \"India’s financial sector faces 3,697 weekly cyberattacks per organisation\".\nSource: https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece",
-            "hi": "चेक प्वाइंट ने बताया कि \"भारत के वित्तीय क्षेत्र को प्रति संगठन 3,697 साप्ताहिक साइबर हमलों का सामना करना पड़ता है\"।\nस्रोत: https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-45"
-        },
-        {
-          "prompt": {
-            "en": "How many EV chargers are sanctioned for installation under the PM e-Drive scheme with a funding of ₹1,177 crore?",
-            "hi": "₹1,177 करोड़ की फंडिंग के साथ पीएम ई-ड्राइव योजना के तहत स्थापना के लिए कितने ईवी चार्जर स्वीकृत किए गए हैं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "11,864",
-                "hi": "11,864"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "1,177",
-                "hi": "1,177"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "2,000",
-                "hi": "2,000"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "3,485",
-                "hi": "3,485"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The Heavy Industries Ministry \"sanctions ₹1,177 crore for installation of 11,864 EV chargers\".\nSource: https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
-            "hi": "भारी उद्योग मंत्रालय ने \"11,864 ईवी चार्जर की स्थापना के लिए ₹1,177 करोड़ की मंजूरी दी\"।\nस्रोत: https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-46"
-        },
-        {
-          "prompt": {
-            "en": "What percentage of malicious files in India were delivered through the web last month, according to the study by Check Point?",
-            "hi": "चेक प्वाइंट के अध्ययन के अनुसार, पिछले महीने भारत में कितने प्रतिशत दुर्भावनापूर्ण फ़ाइलें वेब के माध्यम से वितरित की गईं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "97%",
-                "hi": "97%"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "10%",
-                "hi": "10%"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "3,697%",
-                "hi": "3,697%"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "70%",
-                "hi": "70%"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The study found that \"97% of malicious files in India were delivered through the web last month\".\nSource: https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece",
-            "hi": "अध्ययन में पाया गया कि \"भारत में 97% दुर्भावनापूर्ण फ़ाइलें पिछले महीने वेब के माध्यम से वितरित की गईं\"।\nस्रोत: https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-47"
-        },
-        {
-          "prompt": {
-            "en": "How much breathing room has Poundstretcher been given from its creditors to find a new owner?",
-            "hi": "नए मालिक को खोजने के लिए पाउंडस्ट्रेचर को अपने लेनदारों से कितनी राहत की गुंजाइश दी गई है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "10 business days",
-                "hi": "10 व्यावसायिक दिन"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "5 business days",
-                "hi": "5 व्यावसायिक दिन"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "20 business days",
-                "hi": "20 व्यावसायिक दिन"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "30 business days",
-                "hi": "30 व्यावसायिक दिन"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The source states that \"The firm now has 10 business days of breathing room from its creditors\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-            "hi": "सूत्र का कहना है कि \"कंपनी के पास अब अपने लेनदारों से 10 व्यावसायिक दिनों की राहत की गुंजाइश है\"।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-48"
-        }
-      ],
-      "quarantined": [],
-      "warnings": [
-        "AI-generated from linked public news sources. Check important facts against the source."
-      ],
-      "release_wave": 2,
-      "release_at": "2026-12-30T13:00:00+05:30"
-    },
-    {
-      "title": "Science, Environment & World Affairs",
-      "source_filename": "daily-2026-12-30.json",
-      "questions": [
-        {
-          "prompt": {
-            "en": "Historically, what has been the role of the Indian space programme?",
-            "hi": "ऐतिहासिक दृष्टि से भारतीय अंतरिक्ष कार्यक्रम की क्या भूमिका रही है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Primarily focused on military applications.",
-                "hi": "मुख्य रूप से सैन्य अनुप्रयोगों पर ध्यान केंद्रित किया गया।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Solely dedicated to commercial satellite launches.",
-                "hi": "पूरी तरह से वाणिज्यिक उपग्रह प्रक्षेपण के लिए समर्पित।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "An instrument of scientific and socioeconomic development.",
-                "hi": "वैज्ञानिक और सामाजिक आर्थिक विकास का एक साधन।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Focused on international collaborations rather than domestic development.",
-                "hi": "घरेलू विकास के बजाय अंतर्राष्ट्रीय सहयोग पर ध्यान केंद्रित किया।"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt states, 'The Indian space programme in India has historically been an instrument of scientific and socioeconomic development'.\nSource: https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-            "hi": "अंश में कहा गया है, 'भारत में भारतीय अंतरिक्ष कार्यक्रम ऐतिहासिक रूप से वैज्ञानिक और सामाजिक आर्थिक विकास का एक साधन रहा है।'\nस्रोत: https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-14"
-        },
-        {
-          "prompt": {
-            "en": "What recent trend has been observed regarding India's space economy and space programme?",
-            "hi": "भारत की अंतरिक्ष अर्थव्यवस्था और अंतरिक्ष कार्यक्रम के संबंध में हाल ही में क्या रुझान देखा गया है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Both the space economy and space programme are advancing rapidly.",
-                "hi": "अंतरिक्ष अर्थव्यवस्था और अंतरिक्ष कार्यक्रम दोनों तेजी से आगे बढ़ रहे हैं।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "The space programme is advancing, but the space economy is stagnant.",
-                "hi": "अंतरिक्ष कार्यक्रम आगे बढ़ रहा है, लेकिन अंतरिक्ष अर्थव्यवस्था स्थिर है।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Both the space economy and space programme are experiencing a decline.",
-                "hi": "अंतरिक्ष अर्थव्यवस्था और अंतरिक्ष कार्यक्रम दोनों में गिरावट देखी जा रही है।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "The space economy is growing, but the space programme is not advancing at the same pace.",
-                "hi": "अंतरिक्ष अर्थव्यवस्था बढ़ रही है, लेकिन अंतरिक्ष कार्यक्रम उसी गति से आगे नहीं बढ़ रहा है।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The source indicates that 'even if the space economy grows, it is no more the case that the space programme advances as well'.\nSource: https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-            "hi": "सूत्र बताता है कि 'भले ही अंतरिक्ष अर्थव्यवस्था बढ़ती है, लेकिन अब ऐसा नहीं है कि अंतरिक्ष कार्यक्रम भी आगे बढ़ता है।'\nस्रोत: https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-15"
-        },
-        {
-          "prompt": {
-            "en": "What was the underlying biological mechanism discovered for the insecticide's counterproductive effect on cotton bollworms?",
-            "hi": "कपास के कीड़ों पर कीटनाशक के प्रतिकूल प्रभाव के लिए खोजी गई अंतर्निहित जैविक तंत्र क्या थी?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "The insecticide acted as a pheromone, attracting more pests.",
-                "hi": "कीटनाशक ने फेरोमोन के रूप में काम किया, जिससे अधिक कीट आकर्षित हुए।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "The insecticide triggered a stress response that increased feeding.",
-                "hi": "कीटनाशक ने एक तनाव प्रतिक्रिया उत्पन्न की जिससे भोजन में वृद्धि हुई।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "A bacterium in the bollworms' gut used the insecticide as a nutrition source.",
-                "hi": "बॉलवॉर्म की आंत में एक जीवाणु पोषण स्रोत के रूप में कीटनाशक का उपयोग करता था।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "The insecticide neutralized the natural predators of the bollworms.",
-                "hi": "कीटनाशक ने बॉलवर्म के प्राकृतिक शिकारियों को निष्क्रिय कर दिया।"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt explains, 'The culprit was found to be a bacterium in the cotton bollworms’ gut that, instead of being damaged by the insecticide, used it as a nutrition source'.\nSource: https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
-            "hi": "अंश बताता है, 'कपास के कीड़ों की आंत में एक जीवाणु को दोषी पाया गया, जो कीटनाशक से क्षतिग्रस्त होने के बजाय, इसे पोषण स्रोत के रूप में उपयोग करता था।'\nस्रोत: https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-16"
-        },
-        {
-          "prompt": {
-            "en": "What concept describes the historical understanding of the nature of light in physics?",
-            "hi": "कौन सी अवधारणा भौतिकी में प्रकाश की प्रकृति की ऐतिहासिक समझ का वर्णन करती है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Wave-particle duality.",
-                "hi": "तरंग-कण द्वैत."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "The uncertainty principle.",
-                "hi": "अनिश्चितता सिद्धांत."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "The theory of relativity.",
-                "hi": "सापेक्षता का सिद्धांत."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "The law of conservation of energy.",
-                "hi": "ऊर्जा संरक्षण का नियम."
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The source states that scientists ended up 'with the wave-particle duality' regarding the nature of light.\nSource: https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
-            "hi": "सूत्र का कहना है कि वैज्ञानिकों ने प्रकाश की प्रकृति के संबंध में 'तरंग-कण द्वंद्व' को समाप्त कर दिया है।\nस्रोत: https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-17"
-        },
-        {
-          "prompt": {
-            "en": "What is a current frontier of modern-day physics related to the nature of light?",
-            "hi": "प्रकाश की प्रकृति से संबंधित आधुनिक भौतिकी की वर्तमान सीमा क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Studying the speed of light in a vacuum.",
-                "hi": "निर्वात में प्रकाश की गति का अध्ययन।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Investigating the classical wave properties of light.",
-                "hi": "प्रकाश की शास्त्रीय तरंग गुणों की जांच करना।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Playing with the quantum properties of photons.",
-                "hi": "फोटॉन के क्वांटम गुणों के साथ खेलना।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Developing new methods for light refraction.",
-                "hi": "प्रकाश अपवर्तन के लिए नई विधियों का विकास करना।"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt mentions, 'scientists are playing with the quantum properties of photons in one of the frontiers of modern-day physics'.\nSource: https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
-            "hi": "अंश में उल्लेख किया गया है, 'वैज्ञानिक आधुनिक भौतिकी की सीमाओं में से एक में फोटॉन के क्वांटम गुणों के साथ खेल रहे हैं।'\nस्रोत: https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-18"
-        },
-        {
-          "prompt": {
-            "en": "According to Jean Piaget, what activities help young children learn languages better?",
-            "hi": "जीन पियागेट के अनुसार, कौन सी गतिविधियाँ छोटे बच्चों को भाषाएँ बेहतर ढंग से सीखने में मदद करती हैं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Watching educational television programs.",
-                "hi": "शैक्षिक टेलीविजन कार्यक्रम देखना।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Individual reading practice.",
-                "hi": "व्यक्तिगत पढ़ने का अभ्यास।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Structured classroom instruction.",
-                "hi": "संरचित कक्षा निर्देश."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Playing with friends and singing rhymes together.",
-                "hi": "दोस्तों के साथ खेलना और साथ में कविताएँ गाना।"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt states, 'The Swiss psychologist Jean Piaget has shown that when young children play with friends and sing rhymes together, they learn languages better'.\nSource: https://www.thehindu.com/sci-tech/science/listen-to-music-and-read-books-to-improve-mental-health/article71791129.ece",
-            "hi": "अंश में कहा गया है, 'स्विस मनोवैज्ञानिक जीन पियागेट ने दिखाया है कि जब छोटे बच्चे दोस्तों के साथ खेलते हैं और एक साथ कविता गाते हैं, तो वे भाषाएं बेहतर तरीके से सीखते हैं।'\nस्रोत: https://www.thehindu.com/sci-tech/science/listen-to-music-and-read-books-to-improve-mental-health/article71791129.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/listen-to-music-and-read-books-to-improve-mental-health/article71791129.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-19"
-        },
-        {
-          "prompt": {
-            "en": "When is the peak viewing period expected for the Quadrantid meteor shower?",
-            "hi": "क्वाड्रंटिड उल्कापात को देखने की चरम अवधि कब अपेक्षित है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "December 30-31.",
-                "hi": "30-31 दिसंबर."
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "January 1-2.",
-                "hi": "1-2 जनवरी."
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "January 10-12.",
-                "hi": "10-12 जनवरी."
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "January 3-4.",
-                "hi": "3-4 जनवरी."
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt states, 'peak viewing expected between 3 and 4 January'.\nSource: BBC News · https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, '3 से 4 जनवरी के बीच पीक व्यूइंग की उम्मीद है।'\nस्रोत: BBC News · https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-20"
-        },
-        {
-          "prompt": {
-            "en": "What was found to be the culprit that enabled cotton bollworms to use insecticide as a nutrition source, leading them to eat more pepper and tomatoes?",
-            "hi": "ऐसा क्या दोषी पाया गया जिसने कपास के कीड़ों को पोषण स्रोत के रूप में कीटनाशकों का उपयोग करने में सक्षम बनाया, जिससे वे अधिक मिर्च और टमाटर खाने लगे?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "A bacterium in the cotton bollworms’ gut",
-                "hi": "कपास के कीड़ों की आंत में एक जीवाणु"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "A specific type of plant enzyme",
-                "hi": "एक विशिष्ट प्रकार का पादप एंजाइम"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "A genetic mutation in the bollworms",
-                "hi": "बॉलवॉर्म में आनुवंशिक उत्परिवर्तन"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "An environmental pollutant",
-                "hi": "एक पर्यावरण प्रदूषक"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The source identifies \"a bacterium in the cotton bollworms’ gut that, instead of being damaged by the insecticide, used it as a nutrition source\" as the culprit.\nSource: https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
-            "hi": "स्रोत अपराधी के रूप में \"कपास के कीड़ों की आंत में एक जीवाणु की पहचान करता है, जो कीटनाशक से क्षतिग्रस्त होने के बजाय, इसे पोषण स्रोत के रूप में उपयोग करता है\"।\nस्रोत: https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-49"
-        },
-        {
-          "prompt": {
-            "en": "What concept describes the historical understanding of the nature of light, where scientists debated between two models before settling on a unified view?",
-            "hi": "कौन सी अवधारणा प्रकाश की प्रकृति की ऐतिहासिक समझ का वर्णन करती है, जहां वैज्ञानिकों ने एकीकृत दृष्टिकोण पर निर्णय लेने से पहले दो मॉडलों के बीच बहस की?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Quantum entanglement",
-                "hi": "क्वांटम उलझाव"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Electromagnetic spectrum",
-                "hi": "विद्युत चुम्बकीय स्पेक्ट्रम"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "General relativity",
-                "hi": "सामान्य सापेक्षता"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Wave-particle duality",
-                "hi": "तरंग-कण द्वैत"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt explains that \"scientists went back and forth between the wave and particle pictures before ending up with the wave-particle duality\".\nSource: https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
-            "hi": "अंश बताता है कि \"तरंग-कण द्वंद्व को समाप्त करने से पहले वैज्ञानिक तरंग और कण चित्रों के बीच आगे-पीछे होते रहे\"।\nस्रोत: https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-50"
-        },
-        {
-          "prompt": {
-            "en": "Which critically endangered bird, endemic to the Eastern Ghats, has possibly been detected after nearly two decades using technology?",
-            "hi": "पूर्वी घाट के किस स्थानिक लुप्तप्राय पक्षी का संभवतः लगभग दो दशकों के बाद प्रौद्योगिकी का उपयोग करके पता लगाया गया है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Great Indian Bustard",
-                "hi": "ग्रेट इंडियन बस्टर्ड"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Jerdon’s Courser",
-                "hi": "जेर्डन का कौरसर"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Spoon-billed Sandpiper",
-                "hi": "चम्मच चोंच वाला सैंडपाइपर"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Forest Owlet",
-                "hi": "वन उल्लू"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt explicitly mentions 'Jerdon’s Courser' as the critically endangered bird endemic to the scrub forest of the Eastern Ghats in A.P, whose call was possibly detected after nearly two decades.\nSource: https://www.thehindu.com/news/national/andhra-pradesh/technology-helps-detect-possible-jerdons-courser-call-after-nearly-two-decades/article71868955.ece",
-            "hi": "अंश में स्पष्ट रूप से 'जेर्डन कौरसर' का उल्लेख किया गया है, जो कि एपी में पूर्वी घाट के झाड़ियों वाले जंगलों में पाए जाने वाले गंभीर रूप से लुप्तप्राय पक्षी के रूप में है, जिसकी आवाज़ संभवतः लगभग दो दशकों के बाद पाई गई थी।\nस्रोत: https://www.thehindu.com/news/national/andhra-pradesh/technology-helps-detect-possible-jerdons-courser-call-after-nearly-two-decades/article71868955.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/news/national/andhra-pradesh/technology-helps-detect-possible-jerdons-courser-call-after-nearly-two-decades/article71868955.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-51"
-        },
-        {
-          "prompt": {
-            "en": "What is a key requirement of the draft framework for alternative fuels in international flights?",
-            "hi": "अंतरराष्ट्रीय उड़ानों में वैकल्पिक ईंधन के लिए मसौदा ढांचे की प्रमुख आवश्यकता क्या है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "To use only imported sustainable aviation fuel.",
-                "hi": "केवल आयातित टिकाऊ विमानन ईंधन का उपयोग करना।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "To blend domestically manufactured sustainable aviation fuel with conventional aviation turbine fuel.",
-                "hi": "पारंपरिक विमानन टरबाइन ईंधन के साथ घरेलू स्तर पर निर्मित टिकाऊ विमानन ईंधन का मिश्रण करना।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "To completely replace conventional aviation fuel with alternative fuels by 2027.",
-                "hi": "2027 तक पारंपरिक विमानन ईंधन को पूरी तरह से वैकल्पिक ईंधन से बदलना।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "To prioritize biofuels over sustainable aviation fuel.",
-                "hi": "टिकाऊ विमानन ईंधन पर जैव ईंधन को प्राथमिकता देना।"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The draft framework 'requires suppliers to blend only domestically manufactured sustainable aviation fuel with conventional aviation turbine fuel for international flights'.\nSource: https://www.thehindu.com/news/national/draft-framework-sets-blending-targets-on-alternative-fuels-for-international-flights/article71868738.ece",
-            "hi": "मसौदा ढांचे में 'आपूर्तिकर्ताओं को अंतरराष्ट्रीय उड़ानों के लिए पारंपरिक विमानन टरबाइन ईंधन के साथ केवल घरेलू स्तर पर निर्मित टिकाऊ विमानन ईंधन को मिश्रित करने की आवश्यकता है।'\nस्रोत: https://www.thehindu.com/news/national/draft-framework-sets-blending-targets-on-alternative-fuels-for-international-flights/article71868738.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/news/national/draft-framework-sets-blending-targets-on-alternative-fuels-for-international-flights/article71868738.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-52"
-        },
-        {
-          "prompt": {
-            "en": "What unexpected effect was observed when a common insecticide was applied to a pest affecting pepper and tomatoes?",
-            "hi": "जब काली मिर्च और टमाटर को प्रभावित करने वाले कीट पर एक सामान्य कीटनाशक लगाया गया तो क्या अप्रत्याशित प्रभाव देखा गया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "The pest started eating even more pepper and tomatoes.",
-                "hi": "कीट ने और भी अधिक मिर्च और टमाटर खाना शुरू कर दिया।"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "The insecticide caused a mutation in the pest.",
-                "hi": "कीटनाशक के कारण कीट में उत्परिवर्तन हुआ।"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "The insecticide attracted new pests to the crops.",
-                "hi": "कीटनाशक ने फसलों की ओर नये कीटों को आकर्षित किया।"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "The pest developed immediate resistance to the insecticide.",
-                "hi": "कीट ने कीटनाशक के प्रति तुरंत प्रतिरोध विकसित कर लिया।"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The excerpt states that 'A common insecticide makes a pest eat even more pepper, tomatoes', indicating an unexpected counterproductive effect.\nSource: https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
-            "hi": "अंश में कहा गया है कि 'एक सामान्य कीटनाशक एक कीट को और भी अधिक मिर्च, टमाटर खाने पर मजबूर करता है', जो एक अप्रत्याशित प्रतिकूल प्रभाव का संकेत देता है।\nस्रोत: https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-53"
-        },
-        {
-          "prompt": {
-            "en": "Which fundamental concept in physics describes the dual nature of light, where it exhibits properties of both waves and particles?",
-            "hi": "भौतिकी में कौन सी मौलिक अवधारणा प्रकाश की दोहरी प्रकृति का वर्णन करती है, जहां यह तरंगों और कणों दोनों के गुणों को प्रदर्शित करती है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Wave-particle duality",
-                "hi": "तरंग-कण द्वैत"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Superposition principle",
-                "hi": "सुपरपोजिशन सिद्धांत"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Uncertainty principle",
-                "hi": "अनिश्चितता सिद्धांत"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Quantum entanglement",
-                "hi": "क्वांटम उलझाव"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The text explicitly mentions that scientists 'ended up with the wave-particle duality' to describe the nature of light, which combines both wave and particle pictures.\nSource: https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
-            "hi": "पाठ में स्पष्ट रूप से उल्लेख किया गया है कि वैज्ञानिकों ने प्रकाश की प्रकृति का वर्णन करने के लिए 'तरंग-कण द्वंद्व को समाप्त कर दिया', जो तरंग और कण चित्रों दोनों को जोड़ता है।\nस्रोत: https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-54"
-        },
-        {
-          "prompt": {
-            "en": "What climatic phenomenon have experts linked to the record Himalayan snow and rain, which raises the threat of avalanches and landslides?",
-            "hi": "विशेषज्ञों ने रिकॉर्ड हिमालयी बर्फबारी और बारिश को किस जलवायु घटना से जोड़ा है, जिससे हिमस्खलन और भूस्खलन का खतरा बढ़ जाता है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "La Niña",
-                "hi": "ला नीना"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Indian Ocean Dipole",
-                "hi": "हिंद महासागर द्विध्रुव"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "El Niño",
-                "hi": "अल नीनो"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Arctic Oscillation",
-                "hi": "आर्कटिक दोलन"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The source explicitly states that 'experts linking El Niño to the heavier precipitation' in the Himalayas.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-            "hi": "सूत्र स्पष्ट रूप से बताता है कि 'विशेषज्ञ हिमालय में अल नीनो को भारी वर्षा से जोड़ रहे हैं।'\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2026-12-30-55"
-        }
-      ],
-      "quarantined": [],
-      "warnings": [
-        "AI-generated from linked public news sources. Check important facts against the source."
-      ],
-      "release_wave": 3,
-      "release_at": "2026-12-30T18:00:00+05:30"
+      "release_at": "2026-12-31T06:30:00+05:30"
     }
   ],
   "sources": [
     {
-      "title": "Karnataka: No end to crushers’ strike; construction and civil works affected",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
-      "published": "2026-12-30T00:59:28+05:30"
+      "title": "Centre approves drought assistance of ₹3,957.83 crore to Karnataka, but deducts SDRF of ₹1,195.55 crore",
+      "url": "https://www.thehindu.com/news/national/karnataka/centre-approves-drought-assistance-of-395783-crore-to-karnataka-but-deducts-sdrf-of-119555-crore/article71873937.ece",
+      "published": "2026-12-31T01:11:10+05:30"
     },
     {
-      "title": "LDF alleges disruption in Kochi Corporation’s bulk waste collection",
-      "url": "https://www.thehindu.com/news/national/kerala/ldf-alleges-disruption-in-kochi-corporations-bulk-waste-collection/article71868728.ece",
-      "published": "2026-12-30T00:57:04+05:30"
+      "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
+      "url": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
+      "published": "2026-12-31T01:05:03+05:30"
     },
     {
-      "title": "Kerala High Court concludes 90-year-old woman’s legal battle to reclaim encroached land in Kannur",
-      "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-concludes-90-year-old-womans-legal-battle-to-reclaim-encroached-land-in-kannur/article71869506.ece",
-      "published": "2026-12-30T00:50:32+05:30"
+      "title": "CPI(M) leader Madhusoodanan arrested over controversial speech, released on bail",
+      "url": "https://www.thehindu.com/news/national/kerala/cpim-leader-madhusoodanan-arrested-over-controversial-speech-released-on-bail/article71873989.ece",
+      "published": "2026-12-31T00:55:16+05:30"
     },
     {
-      "title": "Amit Shah chairs security review meeting on Manipur",
-      "url": "https://www.thehindu.com/news/national/amit-shah-chairs-security-review-meeting-on-manipur/article71870069.ece",
-      "published": "2026-12-30T00:15:39+05:30"
-    },
-    {
-      "title": "Innovation, enterprise and tradition come together at Saras mela",
-      "url": "https://www.thehindu.com/news/national/kerala/innovation-enterprise-and-tradition-come-together-at-saras-mela/article71869326.ece",
-      "published": "2026-12-30T00:15:12+05:30"
-    },
-    {
-      "title": "RBI issues issues amended directions to curb digital frauds",
-      "url": "https://www.thehindu.com/business/rbi-issues-issues-amended-directions-to-curb-digital-frauds/article71870174.ece",
-      "published": "2026-12-29T23:59:31+05:30"
-    },
-    {
-      "title": "PM e-Drive scheme: Heavy Industries Ministry sanctions ₹1,177 crore for installation of 11,864 EV chargers",
-      "url": "https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
-      "published": "2026-12-29T22:52:55+05:30"
-    },
-    {
-      "title": "India’s financial sector faces 3,697 weekly cyberattacks per organisation, says Check Point",
-      "url": "https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece",
-      "published": "2026-12-29T22:47:52+05:30"
-    },
-    {
-      "title": "Jio Allianz General Insurance gets IRDAI approval for business",
-      "url": "https://www.thehindu.com/business/jio-allianz-general-insurance-gets-irdai-approval-for-business/article71869624.ece",
-      "published": "2026-12-29T22:40:03+05:30"
-    },
-    {
-      "title": "U.S. attack on Cuba may have indirect impact on India, say analysts",
-      "url": "https://www.thehindu.com/business/us-attack-on-cuba-may-have-indirect-impact-on-india-say-analysts/article71869876.ece",
-      "published": "2026-12-29T22:28:59+05:30"
-    },
-    {
-      "title": "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
-      "url": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
-      "published": "2026-12-29T22:12:35+05:30"
-    },
-    {
-      "title": "In 2026, India’s space economy fell out of step with the space programme",
-      "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-      "published": "2026-12-29T08:44:49+05:30"
-    },
-    {
-      "title": "A common insecticide makes a pest eat even more pepper, tomatoes",
-      "url": "https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
-      "published": "2026-12-29T07:17:34+05:30"
-    },
-    {
-      "title": "A rooftop sunbath opens a window into the secret life of light",
-      "url": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
-      "published": "2026-12-28T22:54:50+05:30"
-    },
-    {
-      "title": "Listen to music and read books to improve mental health",
-      "url": "https://www.thehindu.com/sci-tech/science/listen-to-music-and-read-books-to-improve-mental-health/article71791129.ece",
-      "published": "2026-12-28T20:36:01+05:30"
-    },
-    {
-      "title": "The new math behind RBI panel’s 2029 post-quantum deadline",
-      "url": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
-      "published": "2026-12-28T20:33:12+05:30"
-    },
-    {
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T00:02:30+00:00"
-    },
-    {
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T14:27:41+00:00"
+      "title": "Adani rejects Congress claim of 1.5 lakh acres of Adivasi land gift, says 42,455 acres in list linked to projects it has no role in",
+      "url": "https://www.thehindu.com/business/Industry/adani-rejects-congress-claim-of-15-lakh-acres-of-adivasi-land-gift-says-42455-acres-in-list-linked-to-projects-it-has-no-role-in/article71874049.ece",
+      "published": "2026-12-30T23:32:10+05:30"
     },
     {
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
       "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-28T00:20:31+00:00"
-    },
-    {
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T22:37:54+00:00"
-    },
-    {
-      "title": "Discount retailer Poundstretcher on brink of administration",
-      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T16:18:28+00:00"
-    },
-    {
-      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T09:25:52+00:00"
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T08:29:23+00:00"
-    },
-    {
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T16:09:39+00:00"
-    },
-    {
-      "title": "'Fireball' meteor shower to end the year and start 2027",
-      "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T14:16:14+00:00"
-    },
-    {
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T19:53:33+00:00"
-    },
-    {
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T01:41:10+00:00"
-    },
-    {
-      "title": "CBI files chargesheets against 23 accused in Gain Bitcoin cases involving over 1.59 lakh Bitcoins",
-      "url": "https://www.thehindu.com/news/national/cbi-files-chargesheets-against-23-accused-in-gain-bitcoin-cases-involving-over-159-lakh-bitcoins/article71869184.ece",
-      "published": "2026-12-30T02:14:50+05:30"
-    },
-    {
-      "title": "Former Kolkata Mayor and Bengal Minister Firhad Hakim appears before CBI",
-      "url": "https://www.thehindu.com/news/national/west-bengal/former-kolkata-mayor-and-bengal-minister-firhad-hakim-appears-before-cbi/article71869097.ece",
-      "published": "2026-12-30T02:11:15+05:30"
-    },
-    {
-      "title": "Open maqtabs, madrasas of mosques for stranded tourists: Kashmir clergy amid winter fury",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/open-maqtabs-madrasas-of-mosques-for-stranded-tourists-kashmir-clergy-amid-winter-fury/article71869915.ece",
-      "published": "2026-12-30T03:01:05+05:30"
-    },
-    {
-      "title": "Will implement UCC, Vande Mataram mandatory in all schools says W.B. CM",
-      "url": "https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece",
-      "published": "2026-12-30T02:34:58+05:30"
-    },
-    {
-      "title": "Bhopal Metro pillars being demolished, rebuilt over alignment error; Congress slams Govt",
-      "url": "https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece",
-      "published": "2026-12-30T02:18:57+05:30"
-    },
-    {
-      "title": "Technology helps detect possible ‘Jerdon’s Courser’ call after nearly two decades",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/technology-helps-detect-possible-jerdons-courser-call-after-nearly-two-decades/article71868955.ece",
-      "published": "2026-12-30T08:02:02+05:30"
-    },
-    {
-      "title": "Draft framework sets blending targets on alternative fuels for international flights",
-      "url": "https://www.thehindu.com/news/national/draft-framework-sets-blending-targets-on-alternative-fuels-for-international-flights/article71868738.ece",
-      "published": "2026-12-30T07:16:04+05:30"
     }
   ]
 }
