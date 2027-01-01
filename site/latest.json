@@ -1,675 +1,610 @@
 {
   "schema_version": 2,
-  "date": "2027-01-01",
-  "generated_at": "2026-12-31T20:13:48.741726+00:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-01T20:29:59.922553+00:00",
   "status": "ready",
   "sets": [
     {
       "title": "National Affairs & Governance",
-      "source_filename": "daily-2027-01-01.json",
+      "source_filename": "daily-2027-01-02.json",
       "questions": [
         {
           "prompt": {
-            "en": "What financial assistance was announced by PM Modi for the families of those who died in the J&K avalanche?",
-            "hi": "जम्मू-कश्मीर हिमस्खलन में मारे गए लोगों के परिवारों के लिए पीएम मोदी ने किस वित्तीय सहायता की घोषणा की?"
+            "en": "Which specific block in Assam has been identified for the potential auction of rare earth mineral deposits?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "₹1 lakh ex-gratia",
-                "hi": "₹1 लाख की अनुग्रह राशि"
+                "en": "Dima Hasao’s Haflong block"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "₹2 lakh ex-gratia",
-                "hi": "₹2 लाख की अनुग्रह राशि"
+                "en": "Goalpara’s Dudhnoi block"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "₹50,000 ex-gratia",
-                "hi": "₹50,000 की अनुग्रह राशि"
+                "en": "Cachar’s Silchar block"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "₹2.5 lakh ex-gratia",
-                "hi": "₹2.5 लाख अनुग्रह राशि"
+                "en": "Karbi Anglong’s Jashora block"
               }
             }
           ],
-          "correct_option_id": "b",
+          "correct_option_id": "d",
           "explanation": {
-            "en": "The source states, \"PM Modi announces ₹2 lakh ex-gratia for the families of those dead and ₹50,000 for those injured,\" directly indicating the amount for the deceased.\nSource: https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
-            "hi": "सूत्र का कहना है, \"पीएम मोदी ने मृतकों के परिवारों के लिए ₹2 लाख और घायलों के लिए ₹50,000 की अनुग्रह राशि की घोषणा की है,\" सीधे तौर पर मृतकों के लिए राशि का संकेत दिया गया है।\nस्रोत: https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece"
+            "en": "The excerpt states that \"Karbi Anglong’s Jashora block has been identified for potential auction\" of rare earth mineral deposits.\nSource: https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
+            "hi": null
           },
           "section": "National Affairs & Governance",
-          "source_label": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
+          "source_label": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-1"
+          "id": "2027-01-02-1"
         },
         {
           "prompt": {
-            "en": "What was the primary purpose of J&K CM Omar Abdullah's meeting with Amit Shah following the avalanche?",
-            "hi": "हिमस्खलन के बाद जम्मू-कश्मीर के मुख्यमंत्री उमर अब्दुल्ला की अमित शाह से मुलाकात का मुख्य उद्देश्य क्या था?"
+            "en": "According to the Chief Minister of Assam, how many locations are currently being explored for rare earth mineral deposits in the State?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "To discuss the New Year celebrations",
-                "hi": "नए साल के जश्न पर चर्चा करने के लिए"
+                "en": "10 locations"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "To seek additional NDRF teams and helicopters for rescue operations",
-                "hi": "बचाव कार्यों के लिए अतिरिक्त एनडीआरएफ टीमों और हेलीकॉप्टरों की तलाश करना"
+                "en": "12 locations"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "To request financial aid for the state budget",
-                "hi": "राज्य के बजट के लिए वित्तीय सहायता का अनुरोध करना"
+                "en": "16 locations"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "To provide an update on the law and order situation",
-                "hi": "कानून एवं व्यवस्था की स्थिति पर अद्यतन जानकारी प्रदान करना"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt explicitly mentions, \"J&K CM Omar Abdullah meets Amit Shah, seeks additional NDRF teams, helicopters for avalanche rescue operations,\" clarifying the meeting's objective.\nSource: https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
-            "hi": "अंश में स्पष्ट रूप से उल्लेख किया गया है, \"जम्मू-कश्मीर के सीएम उमर अब्दुल्ला ने अमित शाह से मुलाकात की, अतिरिक्त एनडीआरएफ टीमों, हिमस्खलन बचाव कार्यों के लिए हेलीकॉप्टर की मांग की,\" बैठक के उद्देश्य को स्पष्ट करते हुए।\nस्रोत: https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece"
-          },
-          "section": "National Affairs & Governance",
-          "source_label": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2027-01-01-2"
-        },
-        {
-          "prompt": {
-            "en": "What position did P.C. Mody relinquish, as per the provided information?",
-            "hi": "पी.सी. ने कौन सा पद संभाला? दी गई जानकारी के अनुसार, मोदी ने त्याग दिया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Speaker of Lok Sabha",
-                "hi": "लोकसभा अध्यक्ष"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Chief Election Commissioner",
-                "hi": "मुख्य चुनाव आयुक्त"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Rajya Sabha Secretary General",
-                "hi": "राज्यसभा महासचिव"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Union Finance Secretary",
-                "hi": "केंद्रीय वित्त सचिव"
+                "en": "20 locations"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
-            "en": "The title of the article clearly states, \"P.C. Mody relinquishes charge as Rajya Sabha Secretary General,\" identifying the position.\nSource: https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
-            "hi": "लेख के शीर्षक में स्पष्ट रूप से कहा गया है, \"पी.सी. मोदी ने राज्यसभा महासचिव के रूप में कार्यभार छोड़ा,\" पद की पहचान करते हुए।\nस्रोत: https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece"
+            "en": "The Chief Minister Himanta Biswa Sarma stated that \"the State is exploring rare earth mineral deposits in 16 locations\".\nSource: https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
+            "hi": null
           },
           "section": "National Affairs & Governance",
-          "source_label": "https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
+          "source_label": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-3"
+          "id": "2027-01-02-2"
         },
         {
           "prompt": {
-            "en": "Prior to becoming the Rajya Sabha Secretary General, P.C. Mody was associated with which service?",
-            "hi": "राज्यसभा महासचिव बनने से पहले पी.सी. मोदी किस सेवा से जुड़े थे?"
+            "en": "What is the primary demand of farmers in Tiruvannamalai concerning the Kuppanatham dam?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Indian Administrative Service",
-                "hi": "भारतीय प्रशासनिक सेवा"
+                "en": "To increase the dam's storage capacity"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Indian Foreign Service",
-                "hi": "भारतीय विदेश सेवा"
+                "en": "To construct new irrigation channels"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Indian Police Service",
-                "hi": "भारतीय पुलिस सेवा"
+                "en": "To release water for standing crops"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Indian Revenue Service",
-                "hi": "भारतीय राजस्व सेवा"
-              }
-            }
-          ],
-          "correct_option_id": "d",
-          "explanation": {
-            "en": "The excerpt states, \"The former Indian Revenue Service officer held the post of Secretary General from November 2021,\" indicating his previous service.\nSource: https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
-            "hi": "अंश में कहा गया है, \"पूर्व भारतीय राजस्व सेवा अधिकारी ने नवंबर 2021 से महासचिव का पद संभाला,\" उनकी पिछली सेवा का संकेत मिलता है।\nस्रोत: https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece"
-          },
-          "section": "National Affairs & Governance",
-          "source_label": "https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2027-01-01-4"
-        },
-        {
-          "prompt": {
-            "en": "What was the reason for the Jammu and Kashmir Government cancelling New Year celebration programmes across Kashmir?",
-            "hi": "जम्मू-कश्मीर सरकार द्वारा पूरे कश्मीर में नए साल के जश्न के कार्यक्रम रद्द करने का क्या कारण था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Security concerns due to protests",
-                "hi": "विरोध प्रदर्शन के कारण सुरक्षा संबंधी चिंताएँ"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Economic austerity measures",
-                "hi": "आर्थिक मितव्ययता के उपाय"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "In light of the avalanche in Gurez",
-                "hi": "गुरेज़ में हिमस्खलन के आलोक में"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "To promote cultural events instead",
-                "hi": "इसके बजाय सांस्कृतिक कार्यक्रमों को बढ़ावा देना"
+                "en": "To conduct a survey of the dam's structural integrity"
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
-            "en": "The source clearly states, \"Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials.\"\nSource: https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-            "hi": "सूत्र ने साफ कहा, 'अधिकारियों के मुताबिक, जम्मू-कश्मीर सरकार ने गुरेज में हुए हिमस्खलन के मद्देनजर पूरे कश्मीर में होने वाले नए साल के जश्न के सभी कार्यक्रमों को रद्द कर दिया है।'\nस्रोत: https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+            "en": "The title explicitly states: \"Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops\".\nSource: https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece",
+            "hi": null
           },
           "section": "National Affairs & Governance",
-          "source_label": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-5"
+          "id": "2027-01-02-3"
         },
         {
           "prompt": {
-            "en": "How many police personnel were deployed for crowd management during the New Year celebrations in Kochi?",
-            "hi": "कोच्चि में नए साल के जश्न के दौरान भीड़ प्रबंधन के लिए कितने पुलिसकर्मी तैनात किए गए थे?"
+            "en": "Which APMC recorded the lowest wholesale price for tomatoes at ₹6 per kg on January 1, 2027?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "1,300 personnel",
-                "hi": "1,300 कार्मिक"
+                "en": "Bangarpet APMC"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "2,000 personnel",
-                "hi": "2,000 कर्मी"
+                "en": "Bengaluru South district APMC"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "2,300 police personnel",
-                "hi": "2,300 पुलिसकर्मी"
+                "en": "Most APMCs"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "3,000 personnel",
-                "hi": "3,000 कर्मी"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt specifies, \"2,300 police personnel deployed for crowd management, including 1,300 in Fort Kochi,\" indicating the total deployment.\nSource: https://www.thehindu.com/children/carnival-spirit-grips-kochi-as-city-welcomes-2027/article71876642.ece",
-            "hi": "अंश में बताया गया है, \"भीड़ प्रबंधन के लिए 2,300 पुलिस कर्मियों को तैनात किया गया है, जिसमें फोर्ट कोच्चि में 1,300 पुलिसकर्मी शामिल हैं,\" जो कुल तैनाती को दर्शाता है।\nस्रोत: https://www.thehindu.com/children/carnival-spirit-grips-kochi-as-city-welcomes-2027/article71876642.ece"
-          },
-          "section": "National Affairs & Governance",
-          "source_label": "https://www.thehindu.com/children/carnival-spirit-grips-kochi-as-city-welcomes-2027/article71876642.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2027-01-01-6"
-        },
-        {
-          "prompt": {
-            "en": "Which regulatory body oversees the Bima Sugam initiative for motor insurance renewal?",
-            "hi": "कौन सी नियामक संस्था मोटर बीमा नवीनीकरण के लिए बीमा सुगम पहल की देखरेख करती है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Reserve Bank of India (RBI)",
-                "hi": "भारतीय रिजर्व बैंक (आरबीआई)"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Securities and Exchange Board of India (SEBI)",
-                "hi": "भारतीय प्रतिभूति एवं विनिमय बोर्ड (सेबी)"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Ministry of Finance",
-                "hi": "वित्त मंत्रालय"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Insurance Regulatory and Development Authority of India (IRDAI)",
-                "hi": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI)"
+                "en": "Kolar APMC"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The source explicitly states, \"The initiative, regulated by the IRDAI, is aimed at providing vehicle owners with greater transparency, choice and competitive pricing while renewing their motor insurance policies,\" identifying the regulator.\nSource: https://www.thehindu.com/business/bima-sugam-launches-motor-insurance-renewal-facility-for-existing-car-two-wheeler-owners/article71877700.ece",
-            "hi": "सूत्र ने स्पष्ट रूप से कहा, \"आईआरडीएआई द्वारा विनियमित इस पहल का उद्देश्य वाहन मालिकों को उनकी मोटर बीमा पॉलिसियों को नवीनीकृत करते समय अधिक पारदर्शिता, विकल्प और प्रतिस्पर्धी मूल्य प्रदान करना है,\" नियामक की पहचान।\nस्रोत: https://www.thehindu.com/business/bima-sugam-launches-motor-insurance-renewal-facility-for-existing-car-two-wheeler-owners/article71877700.ece"
+            "en": "The excerpt states, \"APMCs in Kolar and Bengaluru South district recorded prices as low as ₹6 and ₹8 per kg, respectively,\" indicating Kolar had the lowest price of ₹6.\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
+            "hi": null
           },
           "section": "National Affairs & Governance",
-          "source_label": "https://www.thehindu.com/business/bima-sugam-launches-motor-insurance-renewal-facility-for-existing-car-two-wheeler-owners/article71877700.ece",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-7"
+          "id": "2027-01-02-4"
         },
         {
           "prompt": {
-            "en": "By how long has the Centre extended the cotton import duty exemption?",
-            "hi": "केंद्र ने कपास आयात शुल्क छूट को कब तक बढ़ा दिया है?"
+            "en": "What is the primary consequence for farmers in Karnataka due to the plunge in tomato prices?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Six months",
-                "hi": "छह महीने"
+                "en": "They are able to invest more in cultivation."
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Three months",
-                "hi": "तीन महीने"
+                "en": "They are shifting to other cash crops immediately."
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "One year",
-                "hi": "एक साल"
+                "en": "They are expanding their tomato cultivation areas."
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Until further notice",
-                "hi": "अगली सूचना तक"
-              }
-            }
-          ],
-          "correct_option_id": "a",
-          "explanation": {
-            "en": "The headline clearly states, \"Centre extends cotton import duty exemption by six months.\"\nSource: https://www.thehindu.com/business/centre-extends-cotton-import-duty-exemption-by-six-months/article71877358.ece",
-            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, \"केंद्र ने कपास आयात शुल्क छूट छह महीने तक बढ़ा दी है।\"\nस्रोत: https://www.thehindu.com/business/centre-extends-cotton-import-duty-exemption-by-six-months/article71877358.ece"
-          },
-          "section": "National Affairs & Governance",
-          "source_label": "https://www.thehindu.com/business/centre-extends-cotton-import-duty-exemption-by-six-months/article71877358.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2027-01-01-8"
-        },
-        {
-          "prompt": {
-            "en": "What was the percentage of the cotton import duty exemption that was extended?",
-            "hi": "कपास आयात शुल्क छूट का कितना प्रतिशत बढ़ाया गया था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "5%",
-                "hi": "5%"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "11%",
-                "hi": "11%"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "8%",
-                "hi": "8%"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "15%",
-                "hi": "15%"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt mentions, \"The 11% duty exemption was due to expire on December 31, 2026,\" specifying the duty percentage.\nSource: https://www.thehindu.com/business/centre-extends-cotton-import-duty-exemption-by-six-months/article71877358.ece",
-            "hi": "अंश में उल्लेख किया गया है, \"11% शुल्क छूट 31 दिसंबर, 2026 को समाप्त होने वाली थी,\" शुल्क प्रतिशत निर्दिष्ट करते हुए।\nस्रोत: https://www.thehindu.com/business/centre-extends-cotton-import-duty-exemption-by-six-months/article71877358.ece"
-          },
-          "section": "National Affairs & Governance",
-          "source_label": "https://www.thehindu.com/business/centre-extends-cotton-import-duty-exemption-by-six-months/article71877358.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2027-01-01-9"
-        },
-        {
-          "prompt": {
-            "en": "Which major Indian bank recently experienced a digital outage affecting its mobile app and internet banking services?",
-            "hi": "हाल ही में किस प्रमुख भारतीय बैंक ने डिजिटल आउटेज का अनुभव किया, जिससे उसके मोबाइल ऐप और इंटरनेट बैंकिंग सेवाएं प्रभावित हुईं?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "State Bank of India",
-                "hi": "भारतीय स्टेट बैंक"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "HDFC Bank",
-                "hi": "एचडीएफसी बैंक"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Axis Bank",
-                "hi": "एक्सिस बैंक"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "ICICI Bank",
-                "hi": "आईसीआईसीआई बैंक"
+                "en": "They are struggling to recover money invested for cultivation."
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The title of the article clearly states, \"ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services.\"\nSource: https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece",
-            "hi": "लेख का शीर्षक स्पष्ट रूप से बताता है, \"आईसीआईसीआई बैंक को डिजिटल आउटेज का सामना करना पड़ रहा है; व्यवधान बैंक के मोबाइल ऐप, इंटरनेट बैंकिंग सेवाओं को प्रभावित करता है।\"\nस्रोत: https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece"
+            "en": "The title clearly states, \"Tomato prices plunge, farmers struggle to recover money invested for cultivation\".\nSource: https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
+            "hi": null
           },
           "section": "National Affairs & Governance",
-          "source_label": "https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece",
+          "source_label": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-10"
+          "id": "2027-01-02-5"
         },
         {
           "prompt": {
-            "en": "What broader concern in India's banking sector is highlighted by the recent digital outage at ICICI Bank?",
-            "hi": "आईसीआईसीआई बैंक में हालिया डिजिटल आउटेज से भारत के बैंकिंग क्षेत्र में कौन सी व्यापक चिंता उजागर हुई है?"
+            "en": "What is one of the key policyholder-centric changes being mulled by IRDAI regarding claims?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Liquidity crunch",
-                "hi": "तरलता की कमी"
+                "en": "Introducing new types of insurance policies."
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Increased competition from fintechs",
-                "hi": "फिनटेक से बढ़ती प्रतिस्पर्धा"
+                "en": "Enabling tracking of claims by policyholders in real time."
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Declining customer base",
-                "hi": "घटता ग्राहक आधार"
+                "en": "Increasing the premium rates for all policies."
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Heightened cybersecurity concerns",
-                "hi": "बढ़ी हुई साइबर सुरक्षा संबंधी चिंताएँ"
+                "en": "Reducing the number of available insurance providers."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt mentions that IRDAI is mulling \"enabling tracking of claims by policyholders in real time\" as a policyholder-centric change.\nSource: https://www.thehindu.com/business/irdai-proposes-product-claim-grievance-redressal-reforms/article71880581.ece",
+            "hi": null
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/business/irdai-proposes-product-claim-grievance-redressal-reforms/article71880581.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-6"
+        },
+        {
+          "prompt": {
+            "en": "Which area is NOT explicitly mentioned as a focus of IRDAI's proposed reforms?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Product design"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Claim processing"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Grievance redressal"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Investment strategies of insurers"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The excerpt states, \"The outage comes amid heightened cybersecurity concerns across India's banking sector, following a succession of incidents...\" directly linking the outage to this concern.\nSource: https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece",
-            "hi": "अंश में कहा गया है, \"एक के बाद एक घटनाओं के बाद भारत के बैंकिंग क्षेत्र में बढ़ी साइबर सुरक्षा चिंताओं के बीच यह आउटेज आया है...\" इस आउटेज को सीधे तौर पर इस चिंता से जोड़ा गया है।\nस्रोत: https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece"
+            "en": "The title explicitly states \"IRDAI proposes product, claim, grievance redressal reforms\", but does not mention investment strategies of insurers.\nSource: https://www.thehindu.com/business/irdai-proposes-product-claim-grievance-redressal-reforms/article71880581.ece",
+            "hi": null
           },
           "section": "National Affairs & Governance",
-          "source_label": "https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece",
+          "source_label": "https://www.thehindu.com/business/irdai-proposes-product-claim-grievance-redressal-reforms/article71880581.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-11"
+          "id": "2027-01-02-7"
         },
         {
           "prompt": {
-            "en": "How many launches does ISRO plan for the year 2027, according to Minister Jitendra Singh?",
-            "hi": "मंत्री जितेंद्र सिंह के अनुसार, इसरो वर्ष 2027 के लिए कितने लॉन्च की योजना बना रहा है?"
+            "en": "What immediate challenges did local people face while searching for avalanche survivors in Kashmir?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "10 launches",
-                "hi": "10 लॉन्च"
+                "en": "Lack of medical supplies and personnel."
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "14 launches",
-                "hi": "14 लॉन्च"
+                "en": "Shortage of food and water."
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "12 launches",
-                "hi": "12 लॉन्च"
+                "en": "Heavy rainfall and strong winds."
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "16 launches",
-                "hi": "16 लॉन्च"
+                "en": "Mobile networks were down and roads blocked."
               }
             }
           ],
-          "correct_option_id": "b",
+          "correct_option_id": "d",
           "explanation": {
-            "en": "The title and text explicitly state, \"ISRO plans 14 launches in 2027: Minister Jitendra Singh.\"\nSource: https://www.thehindu.com/news/national/isro-plans-14-launches-in-2027-minister-jitendra-singh/article71872358.ece",
-            "hi": "शीर्षक और पाठ में स्पष्ट रूप से कहा गया है, \"इसरो ने 2027 में 14 लॉन्च की योजना बनाई है: मंत्री जितेंद्र सिंह।\"\nस्रोत: https://www.thehindu.com/news/national/isro-plans-14-launches-in-2027-minister-jitendra-singh/article71872358.ece"
+            "en": "The excerpt states, \"Local people were left to search for survivors on their own as mobile networks were down and roads blocked.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+            "hi": null
           },
           "section": "National Affairs & Governance",
-          "source_label": "https://www.thehindu.com/news/national/isro-plans-14-launches-in-2027-minister-jitendra-singh/article71872358.ece",
+          "source_label": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-12"
+          "id": "2027-01-02-8"
         },
         {
           "prompt": {
-            "en": "Where did the massive avalanche, which prompted ongoing search and rescue operations, occur?",
-            "hi": "भारी हिमस्खलन कहाँ हुआ, जिसके कारण खोज और बचाव अभियान जारी रहा?"
+            "en": "What is the expectation regarding the death toll from the Kashmir avalanches as rescue operations continue?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "A remote Himalayan peak",
-                "hi": "सुदूर हिमालय की चोटी"
+                "en": "It is expected to remain stable."
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "A remote Kashmir valley",
-                "hi": "एक सुदूर कश्मीर घाटी"
+                "en": "It is expected to decrease significantly."
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "A village in Himachal Pradesh",
-                "hi": "हिमाचल प्रदेश का एक गाँव"
+                "en": "It is expected to be finalized soon."
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Near the Ladakh border",
-                "hi": "लद्दाख सीमा के पास"
+                "en": "It is expected to go up."
               }
             }
           ],
-          "correct_option_id": "b",
+          "correct_option_id": "d",
           "explanation": {
-            "en": "The source states, \"Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-            "hi": "सूत्र का कहना है, \"सुदूर कश्मीर घाटी में भारी हिमस्खलन के बाद खोज और बचाव अभियान जारी है।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+            "en": "The excerpt explicitly states, \"The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-9"
+        },
+        {
+          "prompt": {
+            "en": "What was the initial reported number of fatalities from the avalanche that buried a Kashmir village?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "At least 20 dead"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "At least 72 dead"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "At least 50 dead"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "At least 31 dead"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title of the article states, \"At least 31 dead and dozens missing after avalanche buries Kashmir village\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+            "hi": null
           },
           "section": "National Affairs & Governance",
           "source_label": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-13"
+          "id": "2027-01-02-10"
+        },
+        {
+          "prompt": {
+            "en": "What was the total number of commuters using Kochi Metro, Water Metro, and electric feeder buses on New Year?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Approximately 1.5 lakh"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Over 2 lakh"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Exactly 1.69 lakh"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Around 1.2 lakh"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title explicitly states, \"1.69 lakh commute on Kochi Metro, Water Metro, electric feeder buses on New Year\".\nSource: https://www.thehindu.com/news/national/kerala/169-lakh-commuteon-kochi-metro-water-metro-electric-feeder-buses-on-new-year/article71879623.ece",
+            "hi": null
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/kerala/169-lakh-commuteon-kochi-metro-water-metro-electric-feeder-buses-on-new-year/article71879623.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-11"
+        },
+        {
+          "prompt": {
+            "en": "Which modes of public transport in Kochi were utilized by a significant number of commuters on New Year?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Kochi Metro, Water Metro, and electric feeder buses"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Only Kochi Metro and local buses"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Water Metro and private taxis"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Electric feeder buses and auto-rickshaws"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title specifies that \"Kochi Metro, Water Metro, electric feeder buses\" were used by commuters on New Year.\nSource: https://www.thehindu.com/news/national/kerala/169-lakh-commuteon-kochi-metro-water-metro-electric-feeder-buses-on-new-year/article71879623.ece",
+            "hi": null
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/kerala/169-lakh-commuteon-kochi-metro-water-metro-electric-feeder-buses-on-new-year/article71879623.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-12"
+        },
+        {
+          "prompt": {
+            "en": "In which district were two individuals recently held for possession of ganja?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Tiruvannamalai"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Kollam"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Tirupattur"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Kochi"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title explicitly states, \"Two held in Tirupattur for possession of ganja\".\nSource: https://www.thehindu.com/news/national/tamil-nadu/two-held-in-tirupattur-for-possession-of-ganja/article71880258.ece",
+            "hi": null
+          },
+          "section": "National Affairs & Governance",
+          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/two-held-in-tirupattur-for-possession-of-ganja/article71880258.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-13"
         }
       ],
       "quarantined": [],
@@ -677,521 +612,609 @@
         "AI-generated from linked public news sources. Check important facts against the source."
       ],
       "release_wave": 1,
-      "release_at": "2027-01-01T06:30:00+05:30"
+      "release_at": "2027-01-02T06:30:00+05:30"
     },
     {
-      "title": "Economy, Business & Finance",
-      "source_filename": "daily-2027-01-01.json",
+      "title": "Economy & Business",
+      "source_filename": "daily-2027-01-02.json",
       "questions": [
         {
           "prompt": {
-            "en": "What new facility has Bima Sugam launched for existing car and two-wheeler owners?",
-            "hi": "बीमा सुगम ने मौजूदा कार और दोपहिया वाहन मालिकों के लिए कौन सी नई सुविधा शुरू की है?"
+            "en": "What was the overall trend observed in Private Equity-Venture Capital (PE-VC) investment deals in Tamil Nadu?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Motor insurance renewal facility",
-                "hi": "मोटर बीमा नवीनीकरण सुविधा"
+                "en": "A significant increase"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Vehicle registration services",
-                "hi": "वाहन पंजीकरण सेवाएँ"
+                "en": "No change"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Driving license application",
-                "hi": "ड्राइविंग लाइसेंस आवेदन"
+                "en": "A marginal dip"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Road tax payment portal",
-                "hi": "सड़क कर भुगतान पोर्टल"
+                "en": "A substantial rise"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title indicates that \"Tamil Nadu sees marginal dip in PE-VC investment deals\".\nSource: https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-sees-marginal-dip-in-pe-vc-investment-deals-but-emerging-ventures-attract-funding/article71881094.ece",
+            "hi": null
+          },
+          "section": "Economy & Business",
+          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-sees-marginal-dip-in-pe-vc-investment-deals-but-emerging-ventures-attract-funding/article71881094.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-14"
+        },
+        {
+          "prompt": {
+            "en": "Despite a marginal dip in overall PE-VC investment deals, which specific type of ventures continued to attract funding in Tamil Nadu?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Emerging ventures"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Traditional service industries"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Established manufacturing units"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Large-scale infrastructure projects"
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
-            "en": "The title clearly states, \"Bima Sugam launches motor insurance renewal facility for existing car, two-wheeler owners.\"\nSource: https://www.thehindu.com/business/bima-sugam-launches-motor-insurance-renewal-facility-for-existing-car-two-wheeler-owners/article71877700.ece",
-            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, \"बीमा सुगम ने मौजूदा कार, दोपहिया वाहन मालिकों के लिए मोटर बीमा नवीनीकरण सुविधा शुरू की है।\"\nस्रोत: https://www.thehindu.com/business/bima-sugam-launches-motor-insurance-renewal-facility-for-existing-car-two-wheeler-owners/article71877700.ece"
+            "en": "The title states that \"emerging ventures attract funding\" despite the overall dip in PE-VC investment deals.\nSource: https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-sees-marginal-dip-in-pe-vc-investment-deals-but-emerging-ventures-attract-funding/article71881094.ece",
+            "hi": null
           },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/bima-sugam-launches-motor-insurance-renewal-facility-for-existing-car-two-wheeler-owners/article71877700.ece",
+          "section": "Economy & Business",
+          "source_label": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-sees-marginal-dip-in-pe-vc-investment-deals-but-emerging-ventures-attract-funding/article71881094.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-14"
+          "id": "2027-01-02-15"
         },
         {
           "prompt": {
-            "en": "What are the key objectives of the Bima Sugam initiative for vehicle owners?",
-            "hi": "वाहन मालिकों के लिए बीमा सुगम पहल के मुख्य उद्देश्य क्या हैं?"
+            "en": "What is the Adani Group's target for green-powered AI data centre capacity by the year 2030?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "To increase government revenue from insurance",
-                "hi": "बीमा से सरकारी राजस्व बढ़ाना"
+                "en": "1 GW"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "To simplify vehicle registration processes",
-                "hi": "वाहन पंजीकरण प्रक्रियाओं को सरल बनाना"
+                "en": "3 GW"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "To mandate specific insurance providers",
-                "hi": "विशिष्ट बीमा प्रदाताओं को अधिदेशित करना"
+                "en": "5 GW"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "To provide greater transparency, choice and competitive pricing for motor insurance renewal",
-                "hi": "मोटर बीमा नवीनीकरण के लिए अधिक पारदर्शिता, विकल्प और प्रतिस्पर्धी मूल्य निर्धारण प्रदान करना"
+                "en": "10 GW"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt mentions, \"The Group plans to develop 5 GW of green-powered AI data centre capacity by 2035, with 3 GW targeted by 2030.\"\nSource: https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+            "hi": null
+          },
+          "section": "Economy & Business",
+          "source_label": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-16"
+        },
+        {
+          "prompt": {
+            "en": "What is the estimated investment by the Adani Group in AI data centres, energy, and manufacturing?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "$50 billion"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "$75 billion"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "$100 billion"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "$120 billion"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title states, \"Adani Group bets $100 billion on AI data centres, energy and manufacturing\".\nSource: https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+            "hi": null
+          },
+          "section": "Economy & Business",
+          "source_label": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-17"
+        },
+        {
+          "prompt": {
+            "en": "Which companies are key partners for the Adani Group in realizing its AI data centre ambition, specifically for AI hardware?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Microsoft and Tata"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Amazon and Reliance"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Google and Jabil"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "IBM and Wipro"
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The excerpt mentions, \"Partnerships with Google in Visakhapatnam and Jabil for AI hardware will be key to realising the ambition\".\nSource: https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+            "hi": null
+          },
+          "section": "Economy & Business",
+          "source_label": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-18"
+        },
+        {
+          "prompt": {
+            "en": "By what percentage did NMDC's iron ore output increase up to Q3?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "15.0%"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "25.5%"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "22.0%"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "19.5%"
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The excerpt states, \"The initiative... is aimed at providing vehicle owners with greater transparency, choice and competitive pricing while renewing their motor insurance policies.\"\nSource: https://www.thehindu.com/business/bima-sugam-launches-motor-insurance-renewal-facility-for-existing-car-two-wheeler-owners/article71877700.ece",
-            "hi": "अंश में कहा गया है, \"पहल... का उद्देश्य वाहन मालिकों को उनकी मोटर बीमा पॉलिसियों को नवीनीकृत करते समय अधिक पारदर्शिता, विकल्प और प्रतिस्पर्धी मूल्य निर्धारण प्रदान करना है।\"\nस्रोत: https://www.thehindu.com/business/bima-sugam-launches-motor-insurance-renewal-facility-for-existing-car-two-wheeler-owners/article71877700.ece"
+            "en": "The title states, \"NMDC iron ore output rose 19.5% to 44 MT upto Q3\".\nSource: https://www.thehindu.com/business/Economy/nmdc-iron-ore-output-rose-195-to-44-mt-upto-q3/article71881030.ece",
+            "hi": null
           },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/bima-sugam-launches-motor-insurance-renewal-facility-for-existing-car-two-wheeler-owners/article71877700.ece",
+          "section": "Economy & Business",
+          "source_label": "https://www.thehindu.com/business/Economy/nmdc-iron-ore-output-rose-195-to-44-mt-upto-q3/article71881030.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-15"
+          "id": "2027-01-02-19"
         },
         {
           "prompt": {
-            "en": "What new strategic focus are Coimbatore pumpset manufacturers adopting?",
-            "hi": "कोयंबटूर पंपसेट निर्माता कौन सा नया रणनीतिक फोकस अपना रहे हैं?"
+            "en": "What is CMD Amitava Mukherjee's stated focus for NMDC to complement its production momentum?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Diversifying into automobile manufacturing",
-                "hi": "ऑटोमोबाइल विनिर्माण में विविधता लाना"
+                "en": "Strengthening evacuation efficiencies."
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Shifting to renewable energy products",
-                "hi": "नवीकरणीय ऊर्जा उत्पादों की ओर स्थानांतरण"
+                "en": "Expanding into new mineral markets."
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Focusing on international business",
-                "hi": "अंतरराष्ट्रीय कारोबार पर फोकस"
+                "en": "Diversifying product offerings."
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Consolidating domestic market share",
-                "hi": "घरेलू बाजार हिस्सेदारी को मजबूत करना"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The title clearly indicates, \"Coimbatore pumpset manufacturers to focus on international business.\"\nSource: https://www.thehindu.com/news/cities/Coimbatore/coimbatore-pumpset-manufacturers-to-focus-on-international-business/article71877196.ece",
-            "hi": "शीर्षक स्पष्ट रूप से इंगित करता है, \"कोयंबटूर पंपसेट निर्माता अंतरराष्ट्रीय व्यापार पर ध्यान केंद्रित करेंगे।\"\nस्रोत: https://www.thehindu.com/news/cities/Coimbatore/coimbatore-pumpset-manufacturers-to-focus-on-international-business/article71877196.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-pumpset-manufacturers-to-focus-on-international-business/article71877196.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2027-01-01-16"
-        },
-        {
-          "prompt": {
-            "en": "Which Indian public sector undertakings are affected by Petronet LNG's declaration of force majeure?",
-            "hi": "पेट्रोनेट एलएनजी की अप्रत्याशित घटना की घोषणा से कौन से भारतीय सार्वजनिक क्षेत्र के उपक्रम प्रभावित होंगे?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "ONGC, Reliance, and Adani",
-                "hi": "ओएनजीसी, रिलायंस और अदानी"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "NTPC, PowerGrid, and Coal India",
-                "hi": "एनटीपीसी, पावरग्रिड और कोल इंडिया"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "IOCL, BPCL and GAIL",
-                "hi": "आईओसीएल, बीपीसीएल और गेल"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "SAIL, BHEL, and HAL",
-                "hi": "सेल, बीएचईएल और एचएएल"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The excerpt states, \"Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL,\" listing the affected entities.\nSource: https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece",
-            "hi": "अंश में कहा गया है, \"पेट्रोनेट एलएनजी ने प्रभावित संस्थाओं को सूचीबद्ध करते हुए आईओसीएल, बीपीसीएल और गेल को आपूर्ति के लिए अप्रत्याशित घटना की घोषणा की है।\"\nस्रोत: https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece"
-          },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2027-01-01-17"
-        },
-        {
-          "prompt": {
-            "en": "Which country was traditionally India's largest and most reliable LNG supplier before the recent conflict?",
-            "hi": "हालिया संघर्ष से पहले कौन सा देश पारंपरिक रूप से भारत का सबसे बड़ा और सबसे विश्वसनीय एलएनजी आपूर्तिकर्ता था?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Qatar",
-                "hi": "कतर"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "United States",
-                "hi": "संयुक्त राज्य अमेरिका"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Russia",
-                "hi": "रूस"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Australia",
-                "hi": "ऑस्ट्रेलिया"
+                "en": "Reducing overall production targets."
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
-            "en": "The source mentions, \"Before the conflict, Qatar was traditionally India’s largest and most reliable LNG supplier.\"\nSource: https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece",
-            "hi": "सूत्र का उल्लेख है, \"संघर्ष से पहले, कतर पारंपरिक रूप से भारत का सबसे बड़ा और सबसे विश्वसनीय एलएनजी आपूर्तिकर्ता था।\"\nस्रोत: https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece"
+            "en": "CMD Amitava Mukherjee stated, \"We remain focused on strengthening evacuation efficiencies to match our robust production momentum.\"\nSource: https://www.thehindu.com/business/Economy/nmdc-iron-ore-output-rose-195-to-44-mt-upto-q3/article71881030.ece",
+            "hi": null
           },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece",
+          "section": "Economy & Business",
+          "source_label": "https://www.thehindu.com/business/Economy/nmdc-iron-ore-output-rose-195-to-44-mt-upto-q3/article71881030.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-18"
+          "id": "2027-01-02-20"
         },
         {
           "prompt": {
-            "en": "What measures are industry associations advocating for to protect micro enterprises in Tamil Nadu?",
-            "hi": "तमिलनाडु में सूक्ष्म उद्यमों की सुरक्षा के लिए उद्योग संघ किन उपायों की वकालत कर रहे हैं?"
+            "en": "According to Anil Kumar Bhansali, what were the primary factors contributing to the rupee's marginal weakness?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Increased taxation and stricter regulations",
-                "hi": "कराधान में वृद्धि और सख्त नियम"
+                "en": "Increased foreign investment and stable crude prices."
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Mandatory mergers with larger corporations",
-                "hi": "बड़े निगमों के साथ अनिवार्य विलय"
+                "en": "Weak global economy and low inflation."
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Subsidies and incentives",
-                "hi": "सब्सिडी और प्रोत्साहन"
+                "en": "Strong dollar and elevated crude prices."
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Focus on export-only markets",
-                "hi": "केवल निर्यात बाजारों पर ध्यान दें"
+                "en": "Domestic policy changes and export growth."
               }
             }
           ],
           "correct_option_id": "c",
           "explanation": {
-            "en": "The title clearly states, \"Protect micro enterprises in T.N. with subsidies and incentives: industry associations.\"\nSource: https://www.thehindu.com/news/cities/Coimbatore/protect-micro-enterprises-in-tn-with-subsidies-and-incentives-industry-associations/article71876939.ece",
-            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, \"सब्सिडी और प्रोत्साहन के साथ टी.एन. में सूक्ष्म उद्यमों को सुरक्षित रखें: उद्योग संघ।\"\nस्रोत: https://www.thehindu.com/news/cities/Coimbatore/protect-micro-enterprises-in-tn-with-subsidies-and-incentives-industry-associations/article71876939.ece"
+            "en": "Anil Kumar Bhansali stated, \"Overall, the rupee ended marginally weaker, with the strong dollar and elevated crude prices continuing to pose challenges.\"\nSource: https://www.thehindu.com/business/markets/rupee-closes-first-trading-session-of-2027-down-10-paise-at-9356/article71879984.ece",
+            "hi": null
           },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/news/cities/Coimbatore/protect-micro-enterprises-in-tn-with-subsidies-and-incentives-industry-associations/article71876939.ece",
+          "section": "Economy & Business",
+          "source_label": "https://www.thehindu.com/business/markets/rupee-closes-first-trading-session-of-2027-down-10-paise-at-9356/article71879984.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-19"
+          "id": "2027-01-02-21"
         },
         {
           "prompt": {
-            "en": "What services were primarily affected by the digital outage at ICICI Bank?",
-            "hi": "ICICI बैंक में डिजिटल आउटेज से मुख्य रूप से कौन सी सेवाएँ प्रभावित हुईं?"
+            "en": "At what value did the rupee close on its first trading session of 2027?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Mobile app and internet banking services",
-                "hi": "मोबाइल ऐप और इंटरनेट बैंकिंग सेवाएं"
+                "en": "93.55"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Branch operations and cash deposits",
-                "hi": "शाखा संचालन एवं नकद जमा"
+                "en": "92.50"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "ATM network and credit card processing",
-                "hi": "एटीएम नेटवर्क और क्रेडिट कार्ड प्रोसेसिंग"
+                "en": "94.00"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "International wire transfers and forex services",
-                "hi": "अंतर्राष्ट्रीय वायर ट्रांसफ़र और विदेशी मुद्रा सेवाएँ"
+                "en": "93.00"
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
-            "en": "The excerpt states, \"disruption affects bank’s mobile app, internet banking services,\" detailing the impact.\nSource: https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece",
-            "hi": "अंश में कहा गया है, \"व्यवधान बैंक के मोबाइल ऐप, इंटरनेट बैंकिंग सेवाओं को प्रभावित करता है,\" प्रभाव का विवरण देता है।\nस्रोत: https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece"
+            "en": "The title states, \"Rupee ends 2027’s first session weaker at 93.55 as crude, dollar weigh\".\nSource: https://www.thehindu.com/business/markets/rupee-closes-first-trading-session-of-2027-down-10-paise-at-9356/article71879984.ece",
+            "hi": null
           },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece",
+          "section": "Economy & Business",
+          "source_label": "https://www.thehindu.com/business/markets/rupee-closes-first-trading-session-of-2027-down-10-paise-at-9356/article71879984.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-20"
+          "id": "2027-01-02-22"
         },
         {
           "prompt": {
-            "en": "What was the observed relationship between India's space economy and its space programme in 2026?",
-            "hi": "2026 में भारत की अंतरिक्ष अर्थव्यवस्था और उसके अंतरिक्ष कार्यक्रम के बीच क्या संबंध देखा गया?"
+            "en": "What was Coal India's output in December, and by what percentage did it rise?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "The space economy fell out of step with the space programme.",
-                "hi": "अंतरिक्ष अर्थव्यवस्था अंतरिक्ष कार्यक्रम के साथ तालमेल से बाहर हो गई।"
+                "en": "75.0 MT, 7% rise"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "The space economy significantly outpaced the space programme.",
-                "hi": "अंतरिक्ष अर्थव्यवस्था ने अंतरिक्ष कार्यक्रम को काफी पीछे छोड़ दिया।"
+                "en": "82.2 MT, 9% rise"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Both the space economy and programme experienced parallel growth.",
-                "hi": "अंतरिक्ष अर्थव्यवस्था और कार्यक्रम दोनों ने समानांतर विकास का अनुभव किया।"
+                "en": "90.5 MT, 10% rise"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "The space programme advanced, leading to a decline in the space economy.",
-                "hi": "अंतरिक्ष कार्यक्रम आगे बढ़ा, जिससे अंतरिक्ष अर्थव्यवस्था में गिरावट आई।"
+                "en": "68.0 MT, 5% rise"
               }
             }
           ],
-          "correct_option_id": "a",
+          "correct_option_id": "b",
           "explanation": {
-            "en": "The title of the article clearly states, \"In 2026, India’s space economy fell out of step with the space programme.\"\nSource: https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-            "hi": "लेख के शीर्षक में स्पष्ट रूप से कहा गया है, \"2026 में, भारत की अंतरिक्ष अर्थव्यवस्था अंतरिक्ष कार्यक्रम के साथ तालमेल से बाहर हो गई।\"\nस्रोत: https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece"
+            "en": "The title states, \"Coal India output rises 9% to 82.2 MT in December\".\nSource: https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece",
+            "hi": null
           },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
+          "section": "Economy & Business",
+          "source_label": "https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-21"
+          "id": "2027-01-02-23"
         },
         {
           "prompt": {
-            "en": "What was the financial trend for Bet365's profits, despite a significant payout to its boss?",
-            "hi": "अपने बॉस को महत्वपूर्ण भुगतान के बावजूद, Bet365 के मुनाफे की वित्तीय प्रवृत्ति क्या थी?"
+            "en": "What is Coal India's production target for the current fiscal year?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Profits increased by 50%",
-                "hi": "मुनाफा 50% बढ़ा"
+                "en": "750 MT"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Profits remained stable",
-                "hi": "मुनाफा स्थिर रहा"
+                "en": "800 MT"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Profits dropped by about 50%",
-                "hi": "मुनाफ़ा लगभग 50% गिरा"
+                "en": "850 MT"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Profits slightly decreased by 10%",
-                "hi": "मुनाफ़ा थोड़ा 10% कम हुआ"
+                "en": "815 MT"
               }
             }
           ],
-          "correct_option_id": "c",
+          "correct_option_id": "d",
           "explanation": {
-            "en": "The excerpt states, \"The payout for Denise Coates... comes as profits drop by about 50%.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, \"डेनिस कोट्स के लिए भुगतान...मुनाफ़े में लगभग 50% की गिरावट के रूप में आता है।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss"
+            "en": "The excerpt states, \"Coal India has a production target of 815 MT for the ongoing fiscal.\"\nSource: https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece",
+            "hi": null
           },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+          "section": "Economy & Business",
+          "source_label": "https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-22"
+          "id": "2027-01-02-24"
         },
         {
           "prompt": {
-            "en": "What concerns are being raised regarding Britain's energy sector?",
-            "hi": "ब्रिटेन के ऊर्जा क्षेत्र को लेकर क्या चिंताएँ जताई जा रही हैं?"
+            "en": "By what percentage did energy bills rise for millions of people, according to the price cap jump?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Oversupply of energy and falling prices",
-                "hi": "ऊर्जा की अधिक आपूर्ति और गिरती कीमतें"
+                "en": "15%"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Lack of investment in renewable sources",
-                "hi": "नवीकरणीय स्रोतों में निवेश का अभाव"
+                "en": "26%"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Britain's energy security and increasing cost",
-                "hi": "ब्रिटेन की ऊर्जा सुरक्षा और बढ़ती लागत"
+                "en": "20%"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Dependence on a single energy source",
-                "hi": "एकल ऊर्जा स्रोत पर निर्भरता"
+                "en": "30%"
               }
             }
           ],
-          "correct_option_id": "c",
+          "correct_option_id": "b",
           "explanation": {
-            "en": "The excerpt states, \"Questions are being raised about Britain's energy security and the system's increasing cost.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, \"ब्रिटेन की ऊर्जा सुरक्षा और सिस्टम की बढ़ती लागत के बारे में सवाल उठाए जा रहे हैं।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
+            "en": "The title states, \"Energy bills rise for millions as price cap jumps by 26%\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+            "hi": null
           },
-          "section": "Economy, Business & Finance",
-          "source_label": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+          "section": "Economy & Business",
+          "source_label": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-23"
+          "id": "2027-01-02-25"
+        },
+        {
+          "prompt": {
+            "en": "What financial support will 20 million homes receive as gas and electricity costs rise?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "A £50 payment"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "A £100 payment"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "A £150 payment"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "A £200 payment"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states that \"20 million homes will get a £100 payment\" as energy costs rise.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Economy & Business",
+          "source_label": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-26"
         }
       ],
       "quarantined": [],
@@ -1199,725 +1222,885 @@
         "AI-generated from linked public news sources. Check important facts against the source."
       ],
       "release_wave": 2,
-      "release_at": "2027-01-01T13:00:00+05:30"
+      "release_at": "2027-01-02T13:00:00+05:30"
     },
     {
-      "title": "Science, Environment & World Affairs",
-      "source_filename": "daily-2027-01-01.json",
+      "title": "Science, Technology & International Affairs",
+      "source_filename": "daily-2027-01-02.json",
       "questions": [
         {
           "prompt": {
-            "en": "What was a primary scientific objective of the proposed Neutrino Observatory?",
-            "hi": "प्रस्तावित न्यूट्रिनो वेधशाला का प्राथमिक वैज्ञानिक उद्देश्य क्या था?"
+            "en": "What percentage of the total observing time for XPoSat data is open to Indian scientists and researchers?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "To discover new galaxies",
-                "hi": "नई आकाशगंगाओं की खोज करना"
+                "en": "60%"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "To study the properties of the neutrino using cosmic ray produced ‘atmospheric neutrinos’",
-                "hi": "उत्पादित 'वायुमंडलीय न्यूट्रिनो' का उपयोग करके न्यूट्रिनो के गुणों का अध्ययन करना"
+                "en": "50%"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "To monitor seismic activity",
-                "hi": "भूकंपीय गतिविधि पर नजर रखने के लिए"
+                "en": "40%"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "To develop new satellite communication technologies",
-                "hi": "नई उपग्रह संचार प्रौद्योगिकियों का विकास करना"
-              }
-            }
-          ],
-          "correct_option_id": "b",
-          "explanation": {
-            "en": "The excerpt clearly states, \"The idea behind the proposed observatory was to study the properties of the neutrino using cosmic ray produced ‘atmospheric neutrinos’.\"\nSource: https://www.thehindu.com/sci-tech/science/the-idea-behind-the-proposed-observatory-was-to-study-the-properties-of-the-neutrino-using-cosmic-ray-produced-atmospheric-neutrinos-develop-skilled-human-resources-for-experimental-programmes-in-part/article71875680.ece",
-            "hi": "अंश में स्पष्ट रूप से कहा गया है, \"प्रस्तावित वेधशाला के पीछे का विचार ब्रह्मांडीय किरण उत्पादित 'वायुमंडलीय न्यूट्रिनो' का उपयोग करके न्यूट्रिनो के गुणों का अध्ययन करना था।\"\nस्रोत: https://www.thehindu.com/sci-tech/science/the-idea-behind-the-proposed-observatory-was-to-study-the-properties-of-the-neutrino-using-cosmic-ray-produced-atmospheric-neutrinos-develop-skilled-human-resources-for-experimental-programmes-in-part/article71875680.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/the-idea-behind-the-proposed-observatory-was-to-study-the-properties-of-the-neutrino-using-cosmic-ray-produced-atmospheric-neutrinos-develop-skilled-human-resources-for-experimental-programmes-in-part/article71875680.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2027-01-01-24"
-        },
-        {
-          "prompt": {
-            "en": "Beyond basic science, what societal application was envisioned for the particle detectors developed through the Neutrino Observatory project?",
-            "hi": "बुनियादी विज्ञान से परे, न्यूट्रिनो वेधशाला परियोजना के माध्यम से विकसित कण डिटेक्टरों के लिए किस सामाजिक अनुप्रयोग की कल्पना की गई थी?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Weather forecasting",
-                "hi": "मौसम का पूर्वानुमान"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Agricultural yield improvement",
-                "hi": "कृषि उपज में सुधार"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Medical imaging",
-                "hi": "मेडिकल इमेजिंग"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Space exploration",
-                "hi": "अंतरिक्ष अन्वेषण"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The source mentions, \"societal application including medical imaging,\" as a benefit of the particle detectors.\nSource: https://www.thehindu.com/sci-tech/science/the-idea-behind-the-proposed-observatory-was-to-study-the-properties-of-the-neutrino-using-cosmic-ray-produced-atmospheric-neutrinos-develop-skilled-human-resources-for-experimental-programmes-in-part/article71875680.ece",
-            "hi": "स्रोत में कण डिटेक्टरों के लाभ के रूप में, \"चिकित्सा इमेजिंग सहित सामाजिक अनुप्रयोग\" का उल्लेख किया गया है।\nस्रोत: https://www.thehindu.com/sci-tech/science/the-idea-behind-the-proposed-observatory-was-to-study-the-properties-of-the-neutrino-using-cosmic-ray-produced-atmospheric-neutrinos-develop-skilled-human-resources-for-experimental-programmes-in-part/article71875680.ece"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/the-idea-behind-the-proposed-observatory-was-to-study-the-properties-of-the-neutrino-using-cosmic-ray-produced-atmospheric-neutrinos-develop-skilled-human-resources-for-experimental-programmes-in-part/article71875680.ece",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2027-01-01-25"
-        },
-        {
-          "prompt": {
-            "en": "What issue is India stated to be 'no stranger to' in the context of indigenous intellectual rights?",
-            "hi": "स्वदेशी बौद्धिक अधिकारों के संदर्भ में भारत को कौन सा मुद्दा 'अजनबी नहीं' बताया गया है?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Violating tribal people’s knowledge",
-                "hi": "जनजातीय लोगों के ज्ञान का हनन करना"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Promoting tribal languages",
-                "hi": "जनजातीय भाषाओं को बढ़ावा देना"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Documenting tribal traditions",
-                "hi": "जनजातीय परंपराओं का दस्तावेजीकरण"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Protecting tribal lands",
-                "hi": "जनजातीय भूमि की रक्षा करना"
+                "en": "75%"
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
-            "en": "The excerpt states, \"India is no stranger to violating tribal people’s knowledge,\" directly answering the question.\nSource: https://www.thehindu.com/sci-tech/science/science-and-the-oversight-of-indigenous-intellectual-rights/article71867263.ece",
-            "hi": "अंश में कहा गया है, \"भारत आदिवासी लोगों के ज्ञान का उल्लंघन करने के लिए कोई अजनबी नहीं है,\" सीधे सवाल का जवाब देते हुए।\nस्रोत: https://www.thehindu.com/sci-tech/science/science-and-the-oversight-of-indigenous-intellectual-rights/article71867263.ece"
+            "en": "The excerpt states, \"60% of total observing time is open to Indian scientists and researchers residing and working at institutes, universities and colleges in India\".\nSource: https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece",
+            "hi": null
           },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/science-and-the-oversight-of-indigenous-intellectual-rights/article71867263.ece",
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-26"
+          "id": "2027-01-02-27"
         },
         {
           "prompt": {
-            "en": "What unexpected effect did a common insecticide have on a pest affecting pepper and tomatoes?",
-            "hi": "काली मिर्च और टमाटर को प्रभावित करने वाले कीट पर एक सामान्य कीटनाशक का क्या अप्रत्याशित प्रभाव पड़ा?"
+            "en": "What is ISRO inviting proposals for, related to the XPoSat mission?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "It made the pest resistant to other chemicals.",
-                "hi": "इसने कीट को अन्य रसायनों के प्रति प्रतिरोधी बना दिया।"
+                "en": "To develop new X-ray telescopes"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "It had no noticeable effect on the pest.",
-                "hi": "कीट पर इसका कोई उल्लेखनीय प्रभाव नहीं पड़ा।"
+                "en": "To study data from XPoSat mission"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "It caused the pest to migrate to other crops.",
-                "hi": "इससे कीट अन्य फसलों की ओर चले गए।"
+                "en": "To design future space missions"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "It made the pest eat even more pepper, tomatoes.",
-                "hi": "इससे कीट और भी अधिक मिर्च, टमाटर खाने लगे।"
+                "en": "To provide ground support for XPoSat"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title clearly states, \"ISRO invites proposals to study data from XPoSat mission\".\nSource: https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece",
+            "hi": null
+          },
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-28"
+        },
+        {
+          "prompt": {
+            "en": "On what date was usable electricity produced for the first time from nuclear energy?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "December 1, 1950"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "December 20, 1951"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "January 1, 1952"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "November 15, 1949"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt states, \"Seventy five years ago, on December 20, 1951, usable electricity was produced for the first time from nuclear energy.\"\nSource: https://www.thehindu.com/sci-tech/science/first-usable-electricity-from-nuclear-energy/article71799183.ece",
+            "hi": null
+          },
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/first-usable-electricity-from-nuclear-energy/article71799183.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-29"
+        },
+        {
+          "prompt": {
+            "en": "What was the name of the reactor that first produced usable electricity from nuclear energy?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Fast Breeder Test Reactor (FBTR)"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Experimental Breeder Reactor-I (EBR-I)"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Pressurized Water Reactor (PWR)"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Boiling Water Reactor (BWR)"
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The excerpt identifies \"The Experimental Breeder Reactor-I (EBR-I) that made it happen\" as the reactor.\nSource: https://www.thehindu.com/sci-tech/science/first-usable-electricity-from-nuclear-energy/article71799183.ece",
+            "hi": null
+          },
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/first-usable-electricity-from-nuclear-energy/article71799183.ece",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-30"
+        },
+        {
+          "prompt": {
+            "en": "What is a significant challenge for space engineers when sending probes to outer planets and moons, compared to missions to Mars?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "The need for faster communication speeds."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The shorter travel times involved."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The absence of gravitational assistance."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The consequences of years of travel."
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The title clearly states, \"A common insecticide makes a pest eat even more pepper, tomatoes.\"\nSource: https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
-            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, \"एक सामान्य कीटनाशक एक कीट को और भी अधिक मिर्च, टमाटर खाने पर मजबूर कर देता है।\"\nस्रोत: https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece"
+            "en": "The excerpt states that space engineers \"must reckon with the consequences of years of travel rather than the months it usually takes to access, say, Mars\".\nSource: https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece",
+            "hi": null
           },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-27"
+          "id": "2027-01-02-31"
         },
         {
           "prompt": {
-            "en": "What was a consequence of Hasina’s foiled homecoming for India's relationship with Bangladesh?",
-            "hi": "बांग्लादेश के साथ भारत के संबंधों के लिए हसीना की असफल घर वापसी का क्या परिणाम हुआ?"
+            "en": "Which celestial body's moon is the target of China's upcoming deep-space voyage?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "It exposed India’s risky bet on the Awami League and strained ties with Dhaka.",
-                "hi": "इसने अवामी लीग पर भारत के जोखिम भरे दांव और ढाका के साथ तनावपूर्ण संबंधों को उजागर किया।"
+                "en": "Jupiter"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "It improved trade relations between the two countries.",
-                "hi": "इससे दोनों देशों के बीच व्यापार संबंधों में सुधार हुआ।"
+                "en": "Mars"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "It strengthened India's strategic alliance with Dhaka.",
-                "hi": "इसने ढाका के साथ भारत के रणनीतिक गठबंधन को मजबूत किया।"
+                "en": "Saturn"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "It led to a new bilateral agreement on border security.",
-                "hi": "इससे सीमा सुरक्षा पर एक नया द्विपक्षीय समझौता हुआ।"
+                "en": "Uranus"
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
-            "en": "The excerpt states, \"Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, \"हसीना की असफल घर वापसी अवामी लीग पर भारत के जोखिम भरे दांव को उजागर करती है और ढाका के साथ संबंधों में तनाव लाती है।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+            "en": "The title specifies, \"How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge\".\nSource: https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece",
+            "hi": null
           },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-28"
+          "id": "2027-01-02-32"
         },
         {
           "prompt": {
-            "en": "What are the two main questions being considered regarding the US ban on Chinese cars?",
-            "hi": "चीनी कारों पर अमेरिकी प्रतिबंध के संबंध में किन दो मुख्य प्रश्नों पर विचार किया जा रहा है?"
+            "en": "What capability did a U.S.-based study demonstrate regarding an AI model in healthcare?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-                "hi": "क्या चीनी कारें अमेरिका में बनी कारों से अधिक उन्नत हैं या क्या राज्य सब्सिडी उन्हें सस्ती बनाती है?"
+                "en": "Predicting disease outbreaks globally."
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Are Chinese cars more fuel-efficient or safer?",
-                "hi": "क्या चीनी कारें अधिक ईंधन-कुशल या सुरक्षित हैं?"
+                "en": "Performing complex surgical procedures autonomously."
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Are Chinese cars more luxurious or environmentally friendly?",
-                "hi": "क्या चीनी कारें अधिक शानदार या पर्यावरण के अनुकूल हैं?"
+                "en": "Developing new pharmaceutical drugs."
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Are Chinese cars more durable or easier to maintain?",
-                "hi": "क्या चीनी कारें अधिक टिकाऊ या रखरखाव में आसान हैं?"
+                "en": "Identifying diseased individuals from CT and MRI scans, while preserving patient privacy."
               }
             }
           ],
-          "correct_option_id": "a",
+          "correct_option_id": "d",
           "explanation": {
-            "en": "The excerpt poses these exact questions: \"Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश ये सटीक प्रश्न प्रस्तुत करता है: \"क्या चीनी कारें अमेरिका में बनी कारों की तुलना में अधिक उन्नत हैं या क्या राज्य सब्सिडी उन्हें सस्ती बनाती है?\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+            "en": "The excerpt states that the study \"demonstrated the capability of an AI model in identifying diseased individuals from CT and MRI scans, while preserving patient privacy.\"\nSource: https://www.thehindu.com/sci-tech/health/what-can-hospitals-teach-artificial-intelligence/article71864030.ece",
+            "hi": null
           },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.thehindu.com/sci-tech/health/what-can-hospitals-teach-artificial-intelligence/article71864030.ece",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-29"
+          "id": "2027-01-02-33"
         },
         {
           "prompt": {
-            "en": "What were the primary concerns that led Trump to sign legislation banning Chinese cars from the US market?",
-            "hi": "वे कौन सी प्राथमिक चिंताएँ थीं जिनके कारण ट्रम्प को अमेरिकी बाज़ार में चीनी कारों पर प्रतिबंध लगाने वाले कानून पर हस्ताक्षर करना पड़ा?"
+            "en": "What action did Trump take regarding US auto tariffs on Canada?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Environmental impact and traffic congestion",
-                "hi": "पर्यावरणीय प्रभाव और यातायात भीड़"
+                "en": "He lowered them."
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "National security and jobs",
-                "hi": "राष्ट्रीय सुरक्षा और नौकरियाँ"
+                "en": "He maintained them at previous levels."
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Consumer safety and vehicle reliability",
-                "hi": "उपभोक्ता सुरक्षा और वाहन विश्वसनीयता"
+                "en": "He raised them."
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Trade deficit and intellectual property theft",
-                "hi": "व्यापार घाटा और बौद्धिक संपदा की चोरी"
+                "en": "He abolished them completely."
+              }
+            }
+          ],
+          "correct_option_id": "c",
+          "explanation": {
+            "en": "The title states, \"Trump raises US auto tariffs on Canada in trade war escalation\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-34"
+        },
+        {
+          "prompt": {
+            "en": "What significant legislation did Trump sign concerning Chinese cars?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Legislation to promote Chinese car imports."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "Legislation to ban Chinese cars from US market."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Legislation to impose minor tariffs on Chinese cars."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "Legislation to encourage joint ventures with Chinese car manufacturers."
               }
             }
           ],
           "correct_option_id": "b",
           "explanation": {
-            "en": "The excerpt states, \"The measure... follows concerns about national security and jobs,\" indicating the reasons for the ban.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, \"यह उपाय...राष्ट्रीय सुरक्षा और नौकरियों के बारे में चिंताओं का पालन करता है,\" प्रतिबंध के कारणों का संकेत देता है।\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+            "en": "The title clearly states, \"Trump signs legislation to ban Chinese cars from US market\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+            "hi": null
           },
-          "section": "Science, Environment & World Affairs",
+          "section": "Science, Technology & International Affairs",
           "source_label": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-30"
+          "id": "2027-01-02-35"
         },
         {
           "prompt": {
-            "en": "What characterized the weather in Northern Ireland during 2026?",
-            "hi": "2026 के दौरान उत्तरी आयरलैंड में मौसम की विशेषता क्या थी?"
+            "en": "What were the primary concerns that led to the US ban on Chinese cars?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Consistently mild temperatures",
-                "hi": "लगातार हल्का तापमान"
+                "en": "Environmental impact and fuel efficiency."
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Severe blizzards in winter and spring",
-                "hi": "सर्दी और वसंत ऋतु में भयंकर बर्फ़ीला तूफ़ान"
+                "en": "Design aesthetics and consumer preferences."
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Unusually dry conditions throughout the year",
-                "hi": "पूरे वर्ष असामान्य रूप से शुष्क स्थितियाँ"
+                "en": "Technological innovation and market competition."
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "A year of contrasting weather, including record rainfall and heatwaves",
-                "hi": "रिकॉर्ड वर्षा और लू सहित विपरीत मौसम का वर्ष"
+                "en": "National security and jobs."
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The excerpt describes, \"From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश वर्णन करता है, \"लगभग 150 वर्षों में सबसे अधिक बारिश वाली जनवरी से लेकर चार गर्मियों की लू तक, 2026 पूरे उत्तरी आयरलैंड में विपरीत मौसम का वर्ष रहा है।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss"
+            "en": "The excerpt states that the measure \"follows concerns about national security and jobs.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+            "hi": null
           },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-31"
+          "id": "2027-01-02-36"
         },
         {
           "prompt": {
-            "en": "Why is England's record-breaking coastal path facing rerouting?",
-            "hi": "इंग्लैंड के रिकॉर्ड तोड़ने वाले तटीय मार्ग को फिर से मार्ग बदलने का सामना क्यों करना पड़ रहा है?"
+            "en": "What was the name of the storm that brought snow and ice to parts of the UK?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "To accommodate new urban development",
-                "hi": "नये शहरी विकास को समायोजित करना"
+                "en": "Storm Daniel"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Due to increased tourist footfall",
-                "hi": "पर्यटकों की संख्या में बढ़ोतरी के कारण"
+                "en": "Storm Gloria"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Because of the forces of nature",
-                "hi": "प्रकृति की शक्तियों के कारण"
+                "en": "Storm Frank"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "To protect endangered wildlife habitats",
-                "hi": "लुप्तप्राय वन्यजीव आवासों की रक्षा करना"
+                "en": "Storm Eric"
               }
             }
           ],
-          "correct_option_id": "c",
+          "correct_option_id": "d",
           "explanation": {
-            "en": "The excerpt states, \"The world's longest managed coastal path is having to be moved inland because of the forces of nature.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, \"दुनिया के सबसे लंबे समय तक प्रबंधित तटीय पथ को प्रकृति की शक्तियों के कारण अंतर्देशीय स्थानांतरित करना पड़ रहा है।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss"
+            "en": "The title explicitly states, \"Storm Eric brings snow and ice for parts of the UK\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+            "hi": null
           },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-32"
+          "id": "2027-01-02-37"
         },
         {
           "prompt": {
-            "en": "What was an immediate economic consequence of reports that the US president was considering major strikes against Iran?",
-            "hi": "उन रिपोर्टों का तात्कालिक आर्थिक परिणाम क्या था कि अमेरिकी राष्ट्रपति ईरान के ख़िलाफ़ बड़े हमलों पर विचार कर रहे थे?"
+            "en": "What extreme weather event was a powerful storm threatening near Los Angeles?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "Oil prices jump more than 6%.",
-                "hi": "तेल की कीमतें 6% से अधिक बढ़ीं।"
+                "en": "A major earthquake"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Gold prices fell sharply.",
-                "hi": "सोने की कीमतों में भारी गिरावट आई।"
+                "en": "A volcanic eruption"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Stock markets crashed globally.",
-                "hi": "वैश्विक स्तर पर शेयर बाज़ार धराशायी हो गए।"
+                "en": "A severe blizzard"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "Currency exchange rates stabilized.",
-                "hi": "मुद्रा विनिमय दरें स्थिर हो गईं।"
+                "en": "A second tornado"
+              }
+            }
+          ],
+          "correct_option_id": "d",
+          "explanation": {
+            "en": "The title states, \"Powerful storm threatens second tornado near Los Angeles\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-38"
+        },
+        {
+          "prompt": {
+            "en": "Which major event in California was postponed for the first time ever due to a relentless storm?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "California's Rose Parade"
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "The Coachella Music Festival"
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "The Academy Awards"
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "The San Francisco Marathon"
               }
             }
           ],
           "correct_option_id": "a",
           "explanation": {
-            "en": "The excerpt states, \"Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, \"उन रिपोर्टों पर तेल की कीमतें 6% से अधिक बढ़ गई हैं कि अमेरिकी राष्ट्रपति ने बुधवार को एक बैठक में प्रमुख युद्ध अभियानों को फिर से शुरू करने पर चर्चा की।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+            "en": "The title states, \"California's Rose Parade postponed for first time ever over relentless storm\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+            "hi": null
           },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-33"
+          "id": "2027-01-02-39"
         },
         {
           "prompt": {
-            "en": "What significant event occurred between Russia and Ukraine as a new year ceasefire was underway?",
-            "hi": "जब नए साल का युद्ध विराम चल रहा था तो रूस और यूक्रेन के बीच कौन सी महत्वपूर्ण घटना घटी?"
+            "en": "What type of facility in Cuba was targeted by US strikes, according to the BBC correspondent?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "A major military offensive",
-                "hi": "एक बड़ा सैन्य आक्रमण"
+                "en": "A military facility and naval shipyard"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "Withdrawal of troops from the border",
-                "hi": "सीमा से सैनिकों की वापसी"
+                "en": "A tourist resort"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Signing of a new peace treaty",
-                "hi": "एक नई शांति संधि पर हस्ताक्षर"
+                "en": "A civilian port"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "A prisoner swap involving hundreds of individuals",
-                "hi": "एक कैदी की अदला-बदली जिसमें सैकड़ों व्यक्ति शामिल हैं"
+                "en": "An agricultural processing plant"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The excerpt mentions, \"BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.\"\nSource: BBC News · https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-40"
+        },
+        {
+          "prompt": {
+            "en": "What did Cuba claim about the drones targeted in the US strikes?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "They were for offensive operations."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "They were part of a foreign aid package."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "They were for commercial purposes."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "They were for 'defensive' use."
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The title states, \"Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-            "hi": "शीर्षक में कहा गया है, \"रूस और यूक्रेन ने नए साल के युद्धविराम के चलते सैकड़ों और कैदियों की अदला-बदली की।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+            "en": "The title states, \"Cuba says drones targeted in US strikes were for 'defensive' use\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+            "hi": null
           },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-34"
+          "id": "2027-01-02-41"
         },
         {
           "prompt": {
-            "en": "What violation of the new year ceasefire was reported in Ukraine?",
-            "hi": "यूक्रेन में नए साल के युद्धविराम के किस उल्लंघन की सूचना मिली?"
+            "en": "How many Palestinians were reportedly killed in recent Israeli attacks in Gaza?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "A ground invasion by Russian forces",
-                "hi": "रूसी सेना द्वारा जमीनी आक्रमण"
+                "en": "18"
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "A naval blockade in the Black Sea",
-                "hi": "काला सागर में नौसैनिक नाकाबंदी"
+                "en": "10"
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "Cyberattacks on critical infrastructure",
-                "hi": "महत्वपूर्ण बुनियादी ढांचे पर साइबर हमले"
+                "en": "25"
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "A teenager killed by a Russian drone in Kharkiv",
-                "hi": "खार्किव में रूसी ड्रोन द्वारा एक किशोर की मौत"
+                "en": "30"
+              }
+            }
+          ],
+          "correct_option_id": "a",
+          "explanation": {
+            "en": "The title states, \"Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-42"
+        },
+        {
+          "prompt": {
+            "en": "What was the stated objective of Israeli Prime Minister Gadi Eisenkot upon taking office, leading to near daily attacks?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "To establish new settlements."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "To negotiate a peace treaty."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "To expand trade relations."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "To end Hamas rule."
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The excerpt states, \"A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, \"48 घंटे के संघर्ष विराम के पहले दिन यूक्रेनी शहर खार्किव में एक रूसी ड्रोन द्वारा एक किशोर की मौत हो गई, मेयर ने कहा।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+            "en": "The excerpt states that PM Gadi Eisenkot took office \"vowing to end Hamas rule\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+            "hi": null
           },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-35"
+          "id": "2027-01-02-43"
         },
         {
           "prompt": {
-            "en": "What was the reaction of Cubans following the US airstrikes on their country?",
-            "hi": "अपने देश पर अमेरिकी हवाई हमले के बाद क्यूबावासियों की क्या प्रतिक्रिया थी?"
+            "en": "What action did the UK Foreign Office confirm regarding staff at its embassy in Iran?"
           },
           "options": [
             {
               "id": "a",
               "label": "A",
               "text": {
-                "en": "They expressed relief and support for the strikes.",
-                "hi": "उन्होंने हड़तालों के प्रति राहत और समर्थन व्यक्त किया।"
+                "en": "Staff were permanently relocated."
               }
             },
             {
               "id": "b",
               "label": "B",
               "text": {
-                "en": "They celebrated the potential for political change.",
-                "hi": "उन्होंने राजनीतिक परिवर्तन की संभावना का जश्न मनाया।"
+                "en": "Staff were temporarily pulled out."
               }
             },
             {
               "id": "c",
               "label": "C",
               "text": {
-                "en": "They remained indifferent to the situation.",
-                "hi": "वे स्थिति के प्रति उदासीन रहे।"
+                "en": "Additional staff were deployed."
               }
             },
             {
               "id": "d",
               "label": "D",
               "text": {
-                "en": "They worry about what may lie in store.",
-                "hi": "उन्हें इस बात की चिंता रहती है कि भविष्य में क्या हो सकता है।"
+                "en": "The embassy was closed indefinitely."
+              }
+            }
+          ],
+          "correct_option_id": "b",
+          "explanation": {
+            "en": "The title states, \"Staff temporarily pulled out of UK embassy in Iran, says Foreign Office\".\nSource: BBC News · https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+            "hi": null
+          },
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "status": "ready",
+          "warnings": [],
+          "page": 1,
+          "id": "2027-01-02-44"
+        },
+        {
+          "prompt": {
+            "en": "What did US President Donald Trump state regarding plans against Iran, despite reports of considering renewed strikes?"
+          },
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": {
+                "en": "Major military exercises were imminent."
+              }
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": {
+                "en": "New sanctions would be imposed immediately."
+              }
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": {
+                "en": "Diplomatic talks were about to commence."
+              }
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": {
+                "en": "There was \"nothing imminent\" planned against Iran."
               }
             }
           ],
           "correct_option_id": "d",
           "explanation": {
-            "en": "The excerpt states, \"Following the US airstrikes on Cuba, people on the island worry about what may lie in store.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-            "hi": "अंश में कहा गया है, \"क्यूबा पर अमेरिकी हवाई हमलों के बाद, द्वीप पर लोगों को चिंता है कि भविष्य में क्या हो सकता है।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+            "en": "US President Donald Trump stated there was \"nothing imminent\" planned against Iran.\nSource: BBC News · https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+            "hi": null
           },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+          "section": "Science, Technology & International Affairs",
+          "source_label": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
           "status": "ready",
           "warnings": [],
           "page": 1,
-          "id": "2027-01-01-36"
-        },
-        {
-          "prompt": {
-            "en": "Where was an Al Jazeera cameraman killed in a drone strike?",
-            "hi": "ड्रोन हमले में अल जज़ीरा कैमरामैन कहाँ मारा गया?"
-          },
-          "options": [
-            {
-              "id": "a",
-              "label": "A",
-              "text": {
-                "en": "Yemen",
-                "hi": "यमन"
-              }
-            },
-            {
-              "id": "b",
-              "label": "B",
-              "text": {
-                "en": "Syria",
-                "hi": "सीरिया"
-              }
-            },
-            {
-              "id": "c",
-              "label": "C",
-              "text": {
-                "en": "Sudan",
-                "hi": "सूडान"
-              }
-            },
-            {
-              "id": "d",
-              "label": "D",
-              "text": {
-                "en": "Ethiopia",
-                "hi": "इथियोपिया"
-              }
-            }
-          ],
-          "correct_option_id": "c",
-          "explanation": {
-            "en": "The title clearly states, \"Al Jazeera cameraman killed in drone strike on hotel in Sudan.\"\nSource: BBC News · https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-            "hi": "शीर्षक में स्पष्ट रूप से कहा गया है, \"सूडान में होटल पर ड्रोन हमले में अल जज़ीरा कैमरामैन की मौत।\"\nस्रोत: BBC News · https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
-          },
-          "section": "Science, Environment & World Affairs",
-          "source_label": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-          "status": "ready",
-          "warnings": [],
-          "page": 1,
-          "id": "2027-01-01-37"
+          "id": "2027-01-02-45"
         }
       ],
       "quarantined": [],
@@ -1925,99 +2108,104 @@
         "AI-generated from linked public news sources. Check important facts against the source."
       ],
       "release_wave": 3,
-      "release_at": "2027-01-01T18:00:00+05:30"
+      "release_at": "2027-01-02T18:00:00+05:30"
     }
   ],
   "sources": [
     {
-      "title": "J&K avalanche updates on December 31, 2026: 31 people dead, 25 missing; rescue efforts continue in Gurez",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
-      "published": "2027-01-01T01:13:44+05:30"
+      "title": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+      "url": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
+      "published": "2027-01-02T01:53:28+05:30"
     },
     {
-      "title": "P.C. Mody relinquishes charge as Rajya Sabha Secretary General",
-      "url": "https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
-      "published": "2027-01-01T01:03:34+05:30"
+      "title": "1.69 lakh commute on Kochi Metro, Water Metro, electric feeder buses on New Year",
+      "url": "https://www.thehindu.com/news/national/kerala/169-lakh-commuteon-kochi-metro-water-metro-electric-feeder-buses-on-new-year/article71879623.ece",
+      "published": "2027-01-02T01:31:06+05:30"
     },
     {
-      "title": "New Year celebrations LIVE: India rings in 2027",
-      "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-      "published": "2027-01-01T00:51:17+05:30"
+      "title": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece",
+      "published": "2027-01-02T00:56:00+05:30"
     },
     {
-      "title": "Carnival spirit grips Kochi as city welcomes 2027",
-      "url": "https://www.thehindu.com/children/carnival-spirit-grips-kochi-as-city-welcomes-2027/article71876642.ece",
-      "published": "2027-01-01T00:30:35+05:30"
+      "title": "Two held in Tirupattur for possession of ganja",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/two-held-in-tirupattur-for-possession-of-ganja/article71880258.ece",
+      "published": "2027-01-02T00:55:35+05:30"
     },
     {
-      "title": "Bima Sugam launches motor insurance renewal facility for existing car, two-wheeler owners",
-      "url": "https://www.thehindu.com/business/bima-sugam-launches-motor-insurance-renewal-facility-for-existing-car-two-wheeler-owners/article71877700.ece",
-      "published": "2026-12-31T22:53:33+05:30"
+      "title": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
+      "published": "2027-01-02T00:54:35+05:30"
     },
     {
-      "title": "Centre extends cotton import duty exemption by six months",
-      "url": "https://www.thehindu.com/business/centre-extends-cotton-import-duty-exemption-by-six-months/article71877358.ece",
-      "published": "2026-12-31T21:40:43+05:30"
+      "title": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-sees-marginal-dip-in-pe-vc-investment-deals-but-emerging-ventures-attract-funding/article71881094.ece",
+      "published": "2027-01-02T00:48:00+05:30"
     },
     {
-      "title": "Coimbatore pumpset manufacturers to focus on international business",
-      "url": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-pumpset-manufacturers-to-focus-on-international-business/article71877196.ece",
-      "published": "2026-12-31T20:19:05+05:30"
+      "title": "Adani Group bets $100 billion on AI data centres, energy and manufacturing",
+      "url": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+      "published": "2027-01-01T22:19:34+05:30"
     },
     {
-      "title": "Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL",
-      "url": "https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece",
-      "published": "2026-12-31T19:55:25+05:30"
+      "title": "NMDC iron ore output rose 19.5% to 44 MT upto Q3",
+      "url": "https://www.thehindu.com/business/Economy/nmdc-iron-ore-output-rose-195-to-44-mt-upto-q3/article71881030.ece",
+      "published": "2027-01-01T21:14:13+05:30"
     },
     {
-      "title": "Protect micro enterprises in T.N. with subsidies and incentives: industry associations",
-      "url": "https://www.thehindu.com/news/cities/Coimbatore/protect-micro-enterprises-in-tn-with-subsidies-and-incentives-industry-associations/article71876939.ece",
-      "published": "2026-12-31T19:46:45+05:30"
+      "title": "Rupee ends 2027’s first session weaker at 93.55 as crude, dollar weigh",
+      "url": "https://www.thehindu.com/business/markets/rupee-closes-first-trading-session-of-2027-down-10-paise-at-9356/article71879984.ece",
+      "published": "2027-01-01T21:00:20+05:30"
     },
     {
-      "title": "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services",
-      "url": "https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece",
-      "published": "2026-12-31T19:37:22+05:30"
+      "title": "IRDAI proposes product, claim, grievance redressal reforms",
+      "url": "https://www.thehindu.com/business/irdai-proposes-product-claim-grievance-redressal-reforms/article71880581.ece",
+      "published": "2027-01-01T20:57:47+05:30"
     },
     {
-      "title": "What the Neutrino Observatory meant to the future of basic sciences; how constant opposition led to its shelving | Explained",
-      "url": "https://www.thehindu.com/sci-tech/science/the-idea-behind-the-proposed-observatory-was-to-study-the-properties-of-the-neutrino-using-cosmic-ray-produced-atmospheric-neutrinos-develop-skilled-human-resources-for-experimental-programmes-in-part/article71875680.ece",
-      "published": "2026-12-31T14:56:40+05:30"
+      "title": "Coal India output rises 9% to 82.2 MT in December",
+      "url": "https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece",
+      "published": "2027-01-01T20:23:57+05:30"
     },
     {
-      "title": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
-      "url": "https://www.thehindu.com/news/national/isro-plans-14-launches-in-2027-minister-jitendra-singh/article71872358.ece",
-      "published": "2026-12-30T16:53:03+05:30"
+      "title": "ISRO invites proposals to study data from XPoSat mission",
+      "url": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece",
+      "published": "2027-01-01T14:31:49+05:30"
     },
     {
-      "title": "From Africa to Arunachal, local guardians rewrite rules for research",
-      "url": "https://www.thehindu.com/sci-tech/science/science-and-the-oversight-of-indigenous-intellectual-rights/article71867263.ece",
-      "published": "2026-12-29T09:37:27+05:30"
+      "title": "First usable electricity from nuclear energy",
+      "url": "https://www.thehindu.com/sci-tech/science/first-usable-electricity-from-nuclear-energy/article71799183.ece",
+      "published": "2027-01-01T11:21:49+05:30"
     },
     {
-      "title": "In 2026, India’s space economy fell out of step with the space programme",
-      "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-      "published": "2026-12-29T08:44:49+05:30"
+      "title": "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
+      "url": "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece",
+      "published": "2026-12-31T21:01:57+05:30"
     },
     {
-      "title": "A common insecticide makes a pest eat even more pepper, tomatoes",
-      "url": "https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
-      "published": "2026-12-29T07:17:34+05:30"
+      "title": "What can hospitals teach artificial intelligence?",
+      "url": "https://www.thehindu.com/sci-tech/health/what-can-hospitals-teach-artificial-intelligence/article71864030.ece",
+      "published": "2026-12-31T11:35:45+05:30"
     },
     {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T17:53:40+00:00"
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T17:37:50+00:00"
     },
     {
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T00:02:30+00:00"
+      "title": "Kashmir avalanches kill at least 72 people",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T18:29:39+00:00"
     },
     {
-      "title": "Why has the US banned Chinese cars?",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T15:16:36+00:00"
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T10:43:50+00:00"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T04:10:27+00:00"
     },
     {
       "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -2025,44 +2213,44 @@
       "published": "2026-12-31T07:20:23+00:00"
     },
     {
-      "title": "Bet365 boss gets £276m payout but profits fall",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T08:11:04+00:00"
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T19:31:21+00:00"
     },
     {
-      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-      "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T00:07:05+00:00"
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T17:44:05+00:00"
     },
     {
-      "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T06:52:41+00:00"
+      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T16:37:30+00:00"
     },
     {
-      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-      "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T00:10:50+00:00"
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T02:43:08+00:00"
     },
     {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T12:33:17+00:00"
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T17:12:38+00:00"
     },
     {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T20:05:30+00:00"
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T18:18:02+00:00"
     },
     {
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T08:35:33+00:00"
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T20:09:27+00:00"
     },
     {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T10:52:37+00:00"
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T19:10:11+00:00"
     }
   ]
 }
